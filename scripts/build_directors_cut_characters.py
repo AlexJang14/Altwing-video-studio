@@ -113,7 +113,9 @@ for side,label in [(-1,'L'),(1,'R')]:
  ell('WangEyeGlint'+label,(-.009,-.015,.013),(.0060,.0025,.007),opened,sparkle,24,16)
  ell('WangEyeGlintSmall'+label,(.011,-.015,-.013),(.0025,.002,.0027),opened,sparkle,16,12)
  smile=empty('WangEyeSmile'+label,eye)
- pts=[((i/12-.5)*.070,-.012,.005+.025*math.sin(math.pi*i/12))for i in range(13)]
+ pts=[]
+ for i in range(13):
+  dx=(i/12-.5)*.070;dz=.005+.025*math.sin(math.pi*i/12);pts.append((dx,face_y(side*.105+dx,.032+dz)-face_y(side*.105,.032)-.002,dz))
  curve('WangEyeCrescent'+label,pts,.005,smile,thread)
  brow=empty('WangBrow'+label,eye,(0,0,.069))
  curve('WangBrowStitch'+label,[(-.032,-.008,-.004),(0,-.012,.003),(.032,-.008,-.004)],.0024,brow,seam)

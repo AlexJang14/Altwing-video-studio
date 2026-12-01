@@ -9,7 +9,7 @@ export function camera(t:number):Shot{const b=blocking(t),a=b.a.p,w=b.w.p;
  if(t>=22.6&&t<24)return{p:[w[0]-.65,.74,w[2]+1.8],look:[w[0],.43,w[2]-.05],fov:58};
  if(t<26.25)return oldCamera(t);
  if(t<26.55)return{p:[.85,1.48,-9.9],look:[.5,1.38,-10.93],fov:41};
- if(t<28.45)return{p:[-.25,1.25,-9.15],look:[.05,1.10,-11.0],fov:43};
+ if(t<28.45)return{p:[0,1.30,-8.9],look:[0,1.10,-11.0],fov:67};
  if(t<29.35)return{p:[-.30,1.25,-9.85],look:[-.40,1.08,-11.08],fov:44};
  if(t<30.6)return{p:[.10,1.25,-9.85],look:[.38,1.08,-11.07],fov:48};
  if(t<32)return{p:[w[0]-.65,.81,w[2]-1.35],look:[w[0],.51,w[2]],fov:50};
