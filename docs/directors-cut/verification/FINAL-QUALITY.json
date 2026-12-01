@@ -1,0 +1,308 @@
+{
+  "audioTechnical": {
+    "file": "the-last-wing-ep01-fake-sos-directors-cut.mp4",
+    "method": "FFmpeg loudnorm input analysis of decoded delivery; oversampled true peak",
+    "integratedLUFS": -17.87,
+    "loudnessRangeLU": 14.7,
+    "truePeakDBTP": -1.19,
+    "status": "PASS",
+    "audioHumanAudition": false
+  },
+  "visualSourceCommit": "53e081fdb11c8df3d4d05d59f4c5ce79617c8b8e",
+  "audioCorrection": "One shared knock-source gain reduced from .24 to .16; actual encoded delivery checked below -1 dBTP. Native pictures and all timings unchanged.",
+  "title": "THE FAKE SOS \u2014 DIRECTOR'S CUT",
+  "episode": 1,
+  "sourceCommit": "81157a0bb4173b1b0b37cfc311805160851e2186",
+  "technicalVideo": {
+    "file": "the-last-wing-ep01-fake-sos-directors-cut.mp4",
+    "mode": "final",
+    "duration": "72.000000",
+    "frames": 2160,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "sha256": "c12930093312de25ae934174887c96eec432c39e2039710786fd916729c33219",
+    "decodedAllFrames": true,
+    "segments": [
+      {
+        "file": "directors-cut-final-0-269.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-270-539.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-540-809.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-810-1079.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-1080-1349.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-1350-1619.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-1620-1889.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-1890-2159.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
+  },
+  "browserPlayback": {
+    "atUTC": "2026-12-01T05:14:20.749Z",
+    "audioHumanAudition": false,
+    "samples": [
+      {
+        "requested": 0.5,
+        "actual": 0.5,
+        "readyState": 4
+      },
+      {
+        "requested": 7,
+        "actual": 7,
+        "readyState": 4
+      },
+      {
+        "requested": 14.4,
+        "actual": 14.4,
+        "readyState": 4
+      },
+      {
+        "requested": 17.95,
+        "actual": 17.95,
+        "readyState": 4
+      },
+      {
+        "requested": 27.3,
+        "actual": 27.3,
+        "readyState": 4
+      },
+      {
+        "requested": 35.8,
+        "actual": 35.8,
+        "readyState": 4
+      },
+      {
+        "requested": 44.5,
+        "actual": 44.5,
+        "readyState": 4
+      },
+      {
+        "requested": 49.5,
+        "actual": 49.5,
+        "readyState": 4
+      },
+      {
+        "requested": 58.5,
+        "actual": 58.5,
+        "readyState": 4
+      },
+      {
+        "requested": 63,
+        "actual": 63,
+        "readyState": 4
+      },
+      {
+        "requested": 69.5,
+        "actual": 69.5,
+        "readyState": 4
+      },
+      {
+        "requested": 71.3,
+        "actual": 71.3,
+        "readyState": 4
+      }
+    ],
+    "errors": [],
+    "duration": 72,
+    "width": 1080,
+    "height": 1920,
+    "playedTo": 0.549612,
+    "error": null,
+    "status": "PASS"
+  },
+  "motionSampling": {
+    "timelineFrames": 2160,
+    "samples": 1830,
+    "thiefFrames": 330,
+    "sampleRate": 30,
+    "minFloor": -1.3052062552282306e-08,
+    "maxContact": 4.4443378936287823e-07,
+    "maxSlide": 0.004841258052581694,
+    "minPair": 0.031983540630080645,
+    "maxGateHeight": 1.4651244966150652,
+    "controlContact": 2.743411023544953e-08,
+    "transmissionContact": 1.4037191025868217e-08,
+    "environmentChecks": 4498470,
+    "types": {}
+  },
+  "openingIdentity": {
+    "status": "PASS",
+    "checks": [
+      {
+        "frame": 0,
+        "time": 0,
+        "patchPixels": 0,
+        "helmetPixels": 0,
+        "expected": "HIDDEN"
+      },
+      {
+        "frame": 12,
+        "time": 0.4,
+        "patchPixels": 0,
+        "helmetPixels": 0,
+        "expected": "HIDDEN"
+      },
+      {
+        "frame": 27,
+        "time": 0.9,
+        "patchPixels": 0,
+        "helmetPixels": 0,
+        "expected": "HIDDEN"
+      },
+      {
+        "frame": 34,
+        "time": 1.1333333333333333,
+        "patchPixels": 0,
+        "helmetPixels": 0,
+        "expected": "HIDDEN"
+      },
+      {
+        "frame": 36,
+        "time": 1.2,
+        "patchPixels": 0,
+        "helmetPixels": 0,
+        "expected": "HIDDEN"
+      },
+      {
+        "frame": 54,
+        "time": 1.8,
+        "patchPixels": 0,
+        "helmetPixels": 0,
+        "expected": "HIDDEN"
+      },
+      {
+        "frame": 78,
+        "time": 2.6,
+        "patchPixels": 0,
+        "helmetPixels": 0,
+        "expected": "HIDDEN"
+      },
+      {
+        "frame": 80,
+        "time": 2.6666666666666665,
+        "patchPixels": 0,
+        "helmetPixels": 0,
+        "expected": "HIDDEN"
+      },
+      {
+        "frame": 90,
+        "time": 3,
+        "patchPixels": 5119,
+        "helmetPixels": 34917,
+        "expected": "PATCH VISIBLE"
+      },
+      {
+        "frame": 105,
+        "time": 3.5,
+        "patchPixels": 8976,
+        "helmetPixels": 57978,
+        "expected": "PATCH VISIBLE"
+      }
+    ]
+  },
+  "storyTiming": {
+    "voicePhrases": 12,
+    "captions": 12,
+    "overlappingPhrases": 0,
+    "flashbackLabels": 1,
+    "lastNarrationEnd": 64.774125,
+    "decisionHoldSeconds": 6.0,
+    "episode2Produced": false
+  },
+  "sound": {
+    "duration": 72,
+    "sampleRate": 48000,
+    "stockVoice": "am_michael",
+    "lastNarrationEnd": 64.774125,
+    "knocks": {
+      "file": "metal-knock.wav",
+      "sha256": "23ad5c85a367b90b6e277ffab09aaeec9ed1e18512301b8cb34d3c72eaf40f69",
+      "identicalSourceAt": [
+        21.7,
+        22,
+        22.3,
+        24.8,
+        25.1,
+        25.4,
+        29.2,
+        29.5,
+        29.8,
+        71,
+        71.3,
+        71.6
+      ],
+      "gain": 0.16,
+      "pan": -0.3
+    },
+    "silenceBeforeTransmission": [
+      67.5,
+      68.62
+    ],
+    "blackAt": 71.64,
+    "audioHumanAudition": false
+  },
+  "fiveFacialStates": [
+    "happy",
+    "curious",
+    "surprised",
+    "frightened",
+    "relieved"
+  ],
+  "activatedWing": "Only Scout; energy 74 to 26. Boost and Shield cartridges remain inactive.",
+  "narrative": "Anonymous hook, one labeled flashback, rescue briefing, coordinated tool catch/head pat/happy hops, Scout-caused speaker/cable discovery, orange patch match, ship departure, physical return/rescue, one charge, six-second vote with AltWing, actual wrist message, identical triple knock and black.",
+  "finalMessage": "I DIDN'T SEND THE SOS.",
+  "blackAt": 71.64,
+  "brandWindow": [
+    61.5,
+    67.5
+  ],
+  "preservedOriginalCommit": "27c27b27e70ec2b1766f016c9bece62ab44536fc",
+  "originalVideoSha256": "b64740d13f501b11bbe23cfd8cb64302ce05ef307c2b3617890d5720e912b07e",
+  "referenceLimit": "Original physical plush photograph is unavailable. Exact photographic resemblance UNVERIFIED.",
+  "audioHumanAudition": false,
+  "audienceEnding": "A/B comment voting; MP4 does not contain clickable controls.",
+  "websiteModified": false,
+  "episode2Produced": false,
+  "reviewEvidence": "Full low-resolution preview rendered and decoded before final export. Representative actual frame/motion samples reviewed; see PREVIEW-REVIEW.json for the precise review scope. Final contact sheet extracted from the completed final MP4."
+}

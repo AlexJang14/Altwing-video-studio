@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "method": "SHA-256 of the complete Annex B H.264 elementary stream",
+  "videoStreamSHA256": "886b10c3b598b7d6b83ba0a86abad147ccfdd1aa3fc6d6710815cf8ee3e15964",
+  "visualSourceCommit": "53e081fdb11c8df3d4d05d59f4c5ce79617c8b8e",
+  "nativeRenderRun": 46577135626,
+  "allPicturesBitIdentical": true
+}

@@ -1,0 +1,113 @@
+{
+  "status": "PASS",
+  "sourceCommit": "81157a0bb4173b1b0b37cfc311805160851e2186",
+  "tag": "fake-sos-directors-cut-81157a0b",
+  "releaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/fake-sos-directors-cut-81157a0b",
+  "publicAssets": [
+    {
+      "name": "audio-meter.json",
+      "http": 200,
+      "bytes": 282,
+      "sha256": "f7dee98f623e9507e276117bec5666c7370e0c046e63a9af67c853fb3497fd5e",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/audio-meter.json"
+    },
+    {
+      "name": "episode1-contact-sheet-final.jpg",
+      "http": 200,
+      "bytes": 739541,
+      "sha256": "a0047d8b54b5f5d841f399242f68ffafc046c824cc9c6868d997bcbdab539c18",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/episode1-contact-sheet-final.jpg"
+    },
+    {
+      "name": "frozen-video-verification.json",
+      "http": 200,
+      "bytes": 322,
+      "sha256": "7c35392a4a302ea151d089ae54033c20ed2c57f51d4c7e41e39306ae91c569d6",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/frozen-video-verification.json"
+    },
+    {
+      "name": "instagram-caption.txt",
+      "http": 200,
+      "bytes": 537,
+      "sha256": "b391b0d068e885d50fe6dfdcc69cdb4d6f7cbb947784e2a63a5b2226710dd947",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/instagram-caption.txt"
+    },
+    {
+      "name": "narration-script.txt",
+      "http": 200,
+      "bytes": 540,
+      "sha256": "85de4b14483eef6ee8b5c33aefab61ca3bae8e118439fc241190437224c2c106",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/narration-script.txt"
+    },
+    {
+      "name": "narration.srt",
+      "http": 200,
+      "bytes": 750,
+      "sha256": "c60a0a0b7a8536bf042ade1726b0bf52ab59062eb534620ef2cd616755e3ea04",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/narration.srt"
+    },
+    {
+      "name": "pinned-comment.txt",
+      "http": 200,
+      "bytes": 106,
+      "sha256": "6f25cb16b9ce89f6b4237d698d9fff853b9b1e938ee5e1cd2f8fbc8d992cdfdd",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/pinned-comment.txt"
+    },
+    {
+      "name": "quality-control-report.json",
+      "http": 200,
+      "bytes": 7789,
+      "sha256": "0a0af2aee58b6ff14570cb71a60b37c9870ac634dfebf898da3f4e37e1d17a68",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/quality-control-report.json"
+    },
+    {
+      "name": "quality-control-report.txt",
+      "http": 200,
+      "bytes": 921,
+      "sha256": "160d29785c9a145e35f338c0f821245a849e3c252863738fa1cfff3830cb6661",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/quality-control-report.txt"
+    },
+    {
+      "name": "the-last-wing-ep01-fake-sos-directors-cut-editable-source.zip",
+      "http": 200,
+      "bytes": 78714693,
+      "sha256": "f29ffb22caa006f7b3dd7192a42ff81e1aeec56376698a24a11ffbb0207021c3",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/the-last-wing-ep01-fake-sos-directors-cut-editable-source.zip"
+    },
+    {
+      "name": "the-last-wing-ep01-fake-sos-directors-cut-preview.mp4",
+      "http": 200,
+      "bytes": 6408855,
+      "sha256": "25053bf2a7e3ada6edc1225df3ae4b2e034ca831cf94338a13b83810990877d0",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/the-last-wing-ep01-fake-sos-directors-cut-preview.mp4"
+    },
+    {
+      "name": "the-last-wing-ep01-fake-sos-directors-cut.mp4",
+      "http": 200,
+      "bytes": 25326980,
+      "sha256": "c12930093312de25ae934174887c96eec432c39e2039710786fd916729c33219",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/the-last-wing-ep01-fake-sos-directors-cut.mp4"
+    },
+    {
+      "name": "wangdoo-expression-contact-sheet.jpg",
+      "http": 200,
+      "bytes": 124613,
+      "sha256": "5b87b958ba36ec35bc3d07afca6d5daa3d1900bf14899cbec411e69ae34bdbcd",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-81157a0b/wangdoo-expression-contact-sheet.jpg"
+    }
+  ],
+  "zipEntries": 545,
+  "frozenGitSourceFilesVerified": 541,
+  "zipCRC": "PASS",
+  "videoMetadata": {
+    "duration": "72.000000",
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "audioChannels": 2
+  },
+  "qualityReportConsistent": true,
+  "allDownloadedAssetsMatchManifest": true
+}

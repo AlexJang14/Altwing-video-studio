@@ -1,0 +1,9 @@
+{
+  "file": "the-last-wing-ep01-fake-sos-directors-cut.mp4",
+  "method": "FFmpeg loudnorm input analysis of decoded delivery; oversampled true peak",
+  "integratedLUFS": -17.87,
+  "loudnessRangeLU": 14.7,
+  "truePeakDBTP": -1.19,
+  "status": "PASS",
+  "audioHumanAudition": false
+}

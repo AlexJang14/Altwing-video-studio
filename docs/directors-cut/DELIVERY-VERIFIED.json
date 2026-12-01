@@ -1,0 +1,103 @@
+{
+  "status": "DELIVERED_AND_READ_BACK",
+  "sourceCommit": "81157a0bb4173b1b0b37cfc311805160851e2186",
+  "visualSourceCommit": "53e081fdb11c8df3d4d05d59f4c5ce79617c8b8e",
+  "previewRenderRun": 46574827791,
+  "nativeRenderRun": 46577135626,
+  "audioFinishingRun": 46581345418,
+  "releaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/fake-sos-directors-cut-81157a0b",
+  "finalVideo": {
+    "file": "the-last-wing-ep01-fake-sos-directors-cut.mp4",
+    "mode": "final",
+    "duration": "72.000000",
+    "frames": 2160,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "sha256": "c12930093312de25ae934174887c96eec432c39e2039710786fd916729c33219",
+    "decodedAllFrames": true,
+    "segments": [
+      {
+        "file": "directors-cut-final-0-269.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-270-539.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-540-809.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-810-1079.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-1080-1349.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-1350-1619.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-1620-1889.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "directors-cut-final-1890-2159.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
+  },
+  "publicAssetsVerified": 14,
+  "sourceFilesVerifiedAgainstGit": 541,
+  "zipEntries": 545,
+  "playback": "PASS",
+  "seekSamples": 12,
+  "encodedAudio": {
+    "file": "the-last-wing-ep01-fake-sos-directors-cut.mp4",
+    "method": "FFmpeg loudnorm input analysis of decoded delivery; oversampled true peak",
+    "integratedLUFS": -17.87,
+    "loudnessRangeLU": 14.7,
+    "truePeakDBTP": -1.19,
+    "status": "PASS",
+    "audioHumanAudition": false
+  },
+  "pictures": {
+    "status": "PASS",
+    "method": "SHA-256 of the complete Annex B H.264 elementary stream",
+    "videoStreamSHA256": "886b10c3b598b7d6b83ba0a86abad147ccfdd1aa3fc6d6710815cf8ee3e15964",
+    "visualSourceCommit": "53e081fdb11c8df3d4d05d59f4c5ce79617c8b8e",
+    "nativeRenderRun": 46577135626,
+    "allPicturesBitIdentical": true
+  },
+  "originalFilmPreserved": true,
+  "originalFilmSourceCommit": "27c27b27e70ec2b1766f016c9bece62ab44536fc",
+  "originalVideoSHA256": "b64740d13f501b11bbe23cfd8cb64302ce05ef307c2b3617890d5720e912b07e",
+  "exactPlushPhotoLikeness": "UNVERIFIED \u2014 source photograph unavailable",
+  "audioHumanAudition": false,
+  "websiteModified": false,
+  "episode2Produced": false
+}
