@@ -45,3 +45,6 @@ export function blocking(t:number):Motion{
 export function thief(t:number):Person{return previousThief(t<3.3?t*3.8/3.3:t<6.7?3.8+(t-3.3)*.5/3.4:t<8.7?4.3+(t-6.7)*.8/2:5.1);}
 export function openingActor(t:number):Person{return previousThief(t<1.15?.3+1.5*t:4.2+.7*(t-1.15));}
 export function transmittingActor(t:number):Person{let a=previousThief(5.4);a=turnPerson(a,t,Math.PI,3.0,0,.28,{from:a.pose.feet});a.pose.headYaw=-1.12;a.pose.headPitch=-.08;a.pose.leftTarget=blendV(restGripWorld(a,-1),[.65,1.09,-2.06],ramp(t,.28,.62));a.pose.leftPole=[-.5,0,1];return a;}
+
+// A real quarter-panel lands on the deck; collision extent includes both rotations.
+export function fallingPanelState(t:number){if(t<58.7)return null;const angle=.25*(1-ramp(t,58.7,59.287)),rotation:[number,number,number]=[angle,.15,0],m=new THREE.Matrix4().makeRotationFromEuler(new THREE.Euler(...rotation)),e=m.elements,half=Math.abs(e[1])*.125+Math.abs(e[5])*.045+Math.abs(e[9])*.12;return{p:[.92+.20*ramp(t,58.7,59.287),Math.max(1.75-4.9*(t-58.7)**2,half+.001),7.10+.70*ramp(t,58.7,59.287)] as V3,rotation};}
