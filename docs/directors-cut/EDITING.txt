@@ -35,3 +35,5 @@ Audience participation is an A/B comment vote, not clickable MP4 branching.
 The original plush photo is unavailable; exact-photo resemblance is unverified.
 
 Support clips/portrait are baked and hash documented. To regenerate them after editing their scenes, remove only the three public/directors-cut security MP4/portrait files before running support.
+
+Final delivery audio QA: python3 scripts/directors-cut/check-audio.py FILE.mp4. It measures the decoded AAC true peak rather than inferring safety from the source WAV/MP3. The audio-finishing workflow reuses the existing native frames without rerendering pictures.

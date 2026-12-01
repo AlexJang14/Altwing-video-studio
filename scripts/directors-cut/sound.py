@@ -19,7 +19,7 @@ t=np.arange(round(.39*SR))/SR;knock=(np.sin(2*np.pi*92*t)+.29*np.sin(2*np.pi*217
 with wave.open(str(PUB/'metal-knock.wav'),'wb')as f:f.setnchannels(1);f.setsampwidth(2);f.setframerate(SR);f.writeframes((knock*32767).astype('<i2').tobytes())
 # Decode the saved source for exact source reuse (not independent re-synthesis).
 with wave.open(str(PUB/'metal-knock.wav'),'rb')as f:knock=np.frombuffer(f.readframes(f.getnframes()),np.int16).astype(float)/32768
-for at in knock_times:add(knock,at,.24,-.3)
+for at in knock_times:add(knock,at,.16,-.3)
 for at,g in[(1.4,.06),(10.35,.13),(14.32,.08),(16.28,.025),(16.6,.022),(28.7,.06),(29.15,.08),(54.3,.05),(59.287,.16)]:
  t=np.arange(round(.18*SR))/SR;add((np.sin(2*np.pi*190*t)+.12*rng.normal(size=len(t)))*np.exp(-t*32),at,g)
 for at,d in[(22.6,.75),(26.25,.55),(28.75,.5),(45.64,1.10),(53.8,13.7)]:
@@ -51,5 +51,5 @@ def wav(p,a):
 wav(OUT/'fx.wav',fx);wav(OUT/'narration.wav',voice);wav(OUT/'mix-raw.wav',fx+voice)
 subprocess.run(['ffmpeg','-v','error','-y','-i',str(OUT/'mix-raw.wav'),'-af','loudnorm=I=-16:TP=-1.8:LRA=9','-ar',str(SR),str(OUT/'master.wav')],check=True)
 for name,codec,rate in[('master.mp3','libmp3lame','256k'),('final-mix.m4a','aac','192k')]:subprocess.run(['ffmpeg','-v','error','-y','-i',str(OUT/'master.wav'),'-c:a',codec,'-b:a',rate,'-ar',str(SR),str(PUB/name)],check=True)
-r={'duration':72,'sampleRate':SR,'stockVoice':'am_michael','lastNarrationEnd':entries[-1]['end'],'knocks':{'file':'metal-knock.wav','sha256':hashlib.sha256((PUB/'metal-knock.wav').read_bytes()).hexdigest(),'identicalSourceAt':knock_times,'gain':.24,'pan':-.3},'silenceBeforeTransmission':[67.5,68.62],'blackAt':71.64,'audioHumanAudition':False}
+r={'duration':72,'sampleRate':SR,'stockVoice':'am_michael','lastNarrationEnd':entries[-1]['end'],'knocks':{'file':'metal-knock.wav','sha256':hashlib.sha256((PUB/'metal-knock.wav').read_bytes()).hexdigest(),'identicalSourceAt':knock_times,'gain':.16,'pan':-.3},'silenceBeforeTransmission':[67.5,68.62],'blackAt':71.64,'audioHumanAudition':False}
 (PUB/'sound-provenance.json').write_text(json.dumps(r,indent=2)+'\n');print(json.dumps(r),flush=True)

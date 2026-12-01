@@ -125,6 +125,7 @@ jobs:
           ffmpeg -v error -y -i work/directors-cut/deliverables/the-last-wing-ep01-fake-sos-directors-cut.mp4 -vf scale=540:960 -c:v libx264 -crf 21 -c:a copy -movflags +faststart work/directors-cut/deliverables/the-last-wing-ep01-fake-sos-directors-cut-preview.mp4
           python3 -m http.server 8097 --directory work/directors-cut/deliverables --bind 127.0.0.1 > /tmp/directors-cut-http.log 2>&1 &
           CHROME_PATH=$(command -v google-chrome) node scripts/directors-cut/playback.mjs
+          python3 scripts/directors-cut/check-audio.py
           python3 scripts/directors-cut/package.py
       - uses: actions/upload-artifact@v4
         if: always()

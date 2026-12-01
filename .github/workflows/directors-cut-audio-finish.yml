@@ -1,0 +1,60 @@
+name: Finalize Director's Cut audio with unchanged native pictures
+on:
+  push:
+    branches: [codex/fake-sos-directors-cut]
+    paths: [docs/directors-cut/AUDIO-FINISH-REQUEST.json]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  finish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46577135626
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          pattern: directors-cut-chunk-*
+          merge-multiple: true
+          path: work/directors-cut/segments-final
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 46577135626
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          name: directors-cut-inspection
+          path: work/directors-cut
+      - name: Use lockfile-pinned media tools
+        run: echo "$PWD/node_modules/@remotion/compositor-linux-x64-gnu" >> "$GITHUB_PATH"
+      - name: Reuse unchanged reviewed visuals and remux corrected sound
+        run: |
+          python3 scripts/directors-cut/reuse-native-review.py
+          python3 scripts/directors-cut/assemble.py final
+          python3 scripts/directors-cut/check-frozen-video.py
+          python3 scripts/directors-cut/check-audio.py
+      - name: Verify playback and package the complete episode
+        run: |
+          ffmpeg -v error -y -i work/directors-cut/deliverables/the-last-wing-ep01-fake-sos-directors-cut.mp4 -vf scale=540:960 -c:v libx264 -crf 21 -c:a copy -movflags +faststart work/directors-cut/deliverables/the-last-wing-ep01-fake-sos-directors-cut-preview.mp4
+          python3 -m http.server 8097 --directory work/directors-cut/deliverables --bind 127.0.0.1 > /tmp/directors-cut-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/directors-cut/playback.mjs
+          python3 scripts/directors-cut/package.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: The-Fake-SOS-Directors-Cut-final-verified
+          path: work/directors-cut/deliverables/
+          compression-level: 0
+          retention-days: 30
+      - name: Deliver verified final episode
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="fake-sos-directors-cut-${GITHUB_SHA:0:8}"
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "The Last Wing — The Fake SOS: Director’s Cut" --notes-file work/directors-cut/deliverables/quality-control-report.txt work/directors-cut/deliverables/the-last-wing-ep01-fake-sos-directors-cut.mp4 work/directors-cut/deliverables/the-last-wing-ep01-fake-sos-directors-cut-preview.mp4 work/directors-cut/deliverables/the-last-wing-ep01-fake-sos-directors-cut-editable-source.zip work/directors-cut/deliverables/episode1-contact-sheet-final.jpg work/directors-cut/deliverables/wangdoo-expression-contact-sheet.jpg work/directors-cut/deliverables/quality-control-report.txt work/directors-cut/deliverables/quality-control-report.json work/directors-cut/deliverables/narration.srt work/directors-cut/deliverables/narration-script.txt work/directors-cut/deliverables/instagram-caption.txt work/directors-cut/deliverables/pinned-comment.txt work/directors-cut/deliverables/audio-meter.json work/directors-cut/deliverables/frozen-video-verification.json work/directors-cut/deliverables/MANIFEST.json

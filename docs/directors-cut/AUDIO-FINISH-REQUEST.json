@@ -1,0 +1,19 @@
+{
+  "reason": "Final AAC decoder analysis found +0.6 dBTP on a knock. Reduce the one shared knock-source mix gain from .24 to .16, preserving voice loudness, all timings, and every native video picture. No 3D rerender.",
+  "visualSourceCommit": "53e081fdb11c8df3d4d05d59f4c5ce79617c8b8e",
+  "nativeRenderRun": 46577135626,
+  "preCorrectionMovieSHA256": "0b5c379817c013ce220021a44c42877af227d9d0776d302483838bc734595c37",
+  "frozenH264ElementaryStreamSHA256": "886b10c3b598b7d6b83ba0a86abad147ccfdd1aa3fc6d6710815cf8ee3e15964",
+  "reuseAssets": [
+    {
+      "name": "episode1-contact-sheet-final.jpg",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-53e081fd/episode1-contact-sheet-final.jpg",
+      "sha256": "a0047d8b54b5f5d841f399242f68ffafc046c824cc9c6868d997bcbdab539c18"
+    },
+    {
+      "name": "wangdoo-expression-contact-sheet.jpg",
+      "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-directors-cut-53e081fd/wangdoo-expression-contact-sheet.jpg",
+      "sha256": "5b87b958ba36ec35bc3d07afca6d5daa3d1900bf14899cbec411e69ae34bdbcd"
+    }
+  ]
+}
