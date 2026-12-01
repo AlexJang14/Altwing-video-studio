@@ -1,0 +1,12 @@
+0.100–1.920 Someone is inside your ship.
+4.450–7.600 You came here to rescue an astronaut who went missing.
+12.000–13.056 Meet Wangdoo.
+13.236–15.289 Your tiny exploration companion.
+21.250–22.841 Someone’s calling for help.
+24.000–26.325 But Wangdoo finds something strange.
+27.900–29.441 Wait. That’s not a person.
+29.621–30.768 It’s a recording.
+35.300–37.385 It’s the astronaut you came to save.
+54.350–55.910 Only one charge left.
+61.500–63.413 One charge. Two choices.
+63.593–64.774 What would you do?

@@ -1,0 +1,76 @@
+{
+  "title": "The Fake SOS \u2014 Director's Cut",
+  "duration": 72,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "filename": "the-last-wing-ep01-fake-sos-directors-cut.mp4",
+  "narration": [
+    {
+      "at": 0.1,
+      "until": 2.65,
+      "phrases": [
+        "Someone is inside your ship."
+      ]
+    },
+    {
+      "at": 4.45,
+      "until": 10.6,
+      "phrases": [
+        "You came here to rescue an astronaut who went missing."
+      ]
+    },
+    {
+      "at": 12,
+      "until": 15.3,
+      "phrases": [
+        "Meet Wangdoo.",
+        "Your tiny exploration companion."
+      ]
+    },
+    {
+      "at": 21.25,
+      "until": 23.1,
+      "phrases": [
+        "Someone\u2019s calling for help."
+      ]
+    },
+    {
+      "at": 24,
+      "until": 26.8,
+      "phrases": [
+        "But Wangdoo finds something strange."
+      ]
+    },
+    {
+      "at": 27.9,
+      "until": 31.6,
+      "phrases": [
+        "Wait. That\u2019s not a person.",
+        "It\u2019s a recording."
+      ]
+    },
+    {
+      "at": 35.3,
+      "until": 38.4,
+      "phrases": [
+        "It\u2019s the astronaut you came to save."
+      ]
+    },
+    {
+      "at": 54.35,
+      "until": 57,
+      "phrases": [
+        "Only one charge left."
+      ]
+    },
+    {
+      "at": 61.5,
+      "until": 65.6,
+      "phrases": [
+        "One charge. Two choices.",
+        "What would you do?"
+      ]
+    }
+  ]
+}

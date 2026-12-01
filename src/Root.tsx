@@ -1,3 +1,7 @@
+import {DirectorsCutFilm} from './directorsCut/Film';
+import {Security as DCSecurity,SecurityFinale as DCFinale,MissingPortrait as DCPortrait} from './directorsCut/Security';
+import {ExpressionGate as DCExpressions} from './directorsCut/ExpressionGate';
+import {IdentityAudit} from './directorsCut/IdentityAudit';
 import{FakeSOSFilm}from'./fakeSOS/Film';
 import{Security as FakeSOSSecurity,MissingPortrait as FakeSOSPortrait}from'./fakeSOS/Security';
 import{ExpressionGate as FakeSOSExpressions}from'./fakeSOS/ExpressionGate';
@@ -21,6 +25,12 @@ import {PlushLookdev} from './rescue/Lookdev';
 import {RescueEpisode1,RescueEpisode2,RescueEpisode3} from './rescue/Film';
 import {PlushMemory,TrainingMemory,SecurityFeed,WarningFeed} from './rescue/Assets';
 export const RemotionRoot:React.FC=()=><>
+  <Composition id="Directors-Cut-Episode1" component={DirectorsCutFilm} durationInFrames={2160} fps={30} width={1080} height={1920}/>
+  <Composition id="Directors-Cut-Security-Entry" component={DCSecurity} durationInFrames={330} fps={30} width={960} height={720}/>
+  <Composition id="Directors-Cut-Security-Finale" component={DCFinale} durationInFrames={48} fps={30} width={960} height={720}/>
+  <Composition id="Directors-Cut-Portrait" component={DCPortrait} durationInFrames={30} fps={30} width={960} height={1080}/>
+  <Composition id="Directors-Cut-Expressions" component={DCExpressions} durationInFrames={180} fps={30} width={1080} height={1350}/>
+  <Composition id="Directors-Cut-Identity-Audit" component={IdentityAudit} durationInFrames={120} fps={30} width={1080} height={1920}/>
   <Composition id="Fake-SOS-Episode1" component={FakeSOSFilm} durationInFrames={2160} fps={30} width={1080} height={1920}/>
   <Composition id="Fake-SOS-Security" component={FakeSOSSecurity} durationInFrames={270} fps={30} width={960} height={720}/>
   <Composition id="Fake-SOS-Portrait" component={FakeSOSPortrait} durationInFrames={30} fps={30} width={960} height={1080}/>

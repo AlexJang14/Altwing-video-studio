@@ -1,0 +1,98 @@
+[
+  {
+    "at": 0.1,
+    "end": 1.919958,
+    "duration": 1.8199583333333333,
+    "text": "Someone is inside your ship.",
+    "file": "directors-cut/voice/00-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 4.45,
+    "end": 7.599542,
+    "duration": 3.1495416666666665,
+    "text": "You came here to rescue an astronaut who went missing.",
+    "file": "directors-cut/voice/01-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 12,
+    "end": 13.055625,
+    "duration": 1.055625,
+    "text": "Meet Wangdoo.",
+    "file": "directors-cut/voice/02-00.wav",
+    "synthesisSpeed": 1.115329828608472
+  },
+  {
+    "at": 13.235625,
+    "end": 15.289208,
+    "duration": 2.0535833333333335,
+    "text": "Your tiny exploration companion.",
+    "file": "directors-cut/voice/02-01.wav",
+    "synthesisSpeed": 1.115329828608472
+  },
+  {
+    "at": 21.25,
+    "end": 22.841083,
+    "duration": 1.5910833333333334,
+    "text": "Someone\u2019s calling for help.",
+    "file": "directors-cut/voice/03-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 24,
+    "end": 26.325333,
+    "duration": 2.3253333333333335,
+    "text": "But Wangdoo finds something strange.",
+    "file": "directors-cut/voice/04-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 27.9,
+    "end": 29.440625,
+    "duration": 1.540625,
+    "text": "Wait. That\u2019s not a person.",
+    "file": "directors-cut/voice/05-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 29.620625,
+    "end": 30.768083,
+    "duration": 1.1474583333333332,
+    "text": "It\u2019s a recording.",
+    "file": "directors-cut/voice/05-01.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 35.3,
+    "end": 37.384708,
+    "duration": 2.0847083333333334,
+    "text": "It\u2019s the astronaut you came to save.",
+    "file": "directors-cut/voice/06-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 54.35,
+    "end": 55.90975,
+    "duration": 1.55975,
+    "text": "Only one charge left.",
+    "file": "directors-cut/voice/07-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 61.5,
+    "end": 63.412875,
+    "duration": 1.912875,
+    "text": "One charge. Two choices.",
+    "file": "directors-cut/voice/08-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 63.592875,
+    "end": 64.774125,
+    "duration": 1.18125,
+    "text": "What would you do?",
+    "file": "directors-cut/voice/08-01.wav",
+    "synthesisSpeed": 0.99
+  }
+]

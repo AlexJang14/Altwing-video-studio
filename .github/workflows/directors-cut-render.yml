@@ -1,0 +1,142 @@
+name: Render The Fake SOS — Director's Cut
+on:
+  push:
+    branches: [codex/fake-sos-directors-cut]
+    paths: [docs/directors-cut/RENDER-REQUEST.json]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs:
+      mode: ${{ steps.request.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - id: request
+        run: |
+          MODE=$(node -p "JSON.parse(require('fs').readFileSync('docs/directors-cut/RENDER-REQUEST.json')).mode")
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - name: Use lockfile-pinned media binaries
+        run: echo "$PWD/node_modules/@remotion/compositor-linux-x64-gnu" >> "$GITHUB_PATH"
+      - name: Check physical contact, planted feet, environment and Wing energy
+        run: npx tsx scripts/directors-cut/check-motion.ts
+      - run: python3 scripts/directors-cut/story-check.py
+      - run: CHROME_PATH=$(command -v google-chrome) node scripts/directors-cut/render.mjs support
+      - run: CHROME_PATH=$(command -v google-chrome) node scripts/directors-cut/render.mjs qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directors-cut-support
+          path: |
+            public/directors-cut/security-entry.mp4
+            public/directors-cut/security-finale.mp4
+            public/directors-cut/missing-portrait.png
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directors-cut-inspection
+          path: |
+            work/directors-cut/qa/
+            work/directors-cut/characters/
+            work/directors-cut/identity/
+            work/directors-cut/story-timing-check.json
+            work/directors-cut/*validation.json
+            work/directors-cut/footsteps.json
+          retention-days: 30
+  render:
+    needs: prepare
+    if: needs.prepare.outputs.mode != 'qa'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          name: directors-cut-support
+          path: public/directors-cut
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+          CHUNK: ${{ matrix.chunk }}
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/directors-cut/render.mjs "$MODE" "$CHUNK"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: directors-cut-chunk-${{ matrix.chunk }}
+          path: work/directors-cut/renders/*.mp4
+          compression-level: 0
+          retention-days: 30
+  finish:
+    needs: [prepare,render]
+    if: needs.prepare.outputs.mode != 'qa'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: directors-cut-chunk-*
+          merge-multiple: true
+          path: work/directors-cut/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: directors-cut-support
+          path: public/directors-cut
+      - uses: actions/download-artifact@v4
+        with:
+          name: directors-cut-inspection
+          path: work/directors-cut
+      - name: Use bundled media tools and image-review dependency
+        run: |
+          echo "$PWD/node_modules/@remotion/compositor-linux-x64-gnu" >> "$GITHUB_PATH"
+          python3 -m venv /tmp/directors-cut-tools
+          /tmp/directors-cut-tools/bin/pip install pillow
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          python3 scripts/directors-cut/assemble.py "$MODE"
+          /tmp/directors-cut-tools/bin/python scripts/directors-cut/contact-sheet.py "$MODE"
+      - name: Browser-playback check and editable delivery
+        if: needs.prepare.outputs.mode == 'final'
+        run: |
+          ffmpeg -v error -y -i work/directors-cut/deliverables/the-last-wing-ep01-fake-sos-directors-cut.mp4 -vf scale=540:960 -c:v libx264 -crf 21 -c:a copy -movflags +faststart work/directors-cut/deliverables/the-last-wing-ep01-fake-sos-directors-cut-preview.mp4
+          python3 -m http.server 8097 --directory work/directors-cut/deliverables --bind 127.0.0.1 > /tmp/directors-cut-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/directors-cut/playback.mjs
+          python3 scripts/directors-cut/package.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: The-Fake-SOS-Directors-Cut-${{ needs.prepare.outputs.mode }}
+          path: work/directors-cut/deliverables/
+          compression-level: 0
+          retention-days: 30
+      - name: Deliver completed Episode 1 in video-studio release assets
+        if: needs.prepare.outputs.mode == 'final'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="fake-sos-directors-cut-${GITHUB_SHA:0:8}"
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "The Last Wing — The Fake SOS: Director’s Cut" --notes-file work/directors-cut/deliverables/quality-control-report.txt work/directors-cut/deliverables/the-last-wing-ep01-fake-sos-directors-cut.mp4 work/directors-cut/deliverables/the-last-wing-ep01-fake-sos-directors-cut-preview.mp4 work/directors-cut/deliverables/the-last-wing-ep01-fake-sos-directors-cut-editable-source.zip work/directors-cut/deliverables/episode1-contact-sheet-final.jpg work/directors-cut/deliverables/wangdoo-expression-contact-sheet.jpg work/directors-cut/deliverables/quality-control-report.txt work/directors-cut/deliverables/quality-control-report.json work/directors-cut/deliverables/narration.srt work/directors-cut/deliverables/narration-script.txt work/directors-cut/deliverables/instagram-caption.txt work/directors-cut/deliverables/pinned-comment.txt work/directors-cut/deliverables/MANIFEST.json

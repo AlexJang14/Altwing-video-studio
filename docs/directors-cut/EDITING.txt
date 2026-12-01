@@ -1,0 +1,35 @@
+THE LAST WING — THE FAKE SOS — DIRECTOR'S CUT
+
+72 seconds; 2160 frames; 1080 x 1920; 30fps.
+Existing film and its source remain on codex/the-fake-sos-episode1.
+Revision branch: codex/fake-sos-directors-cut.
+
+Reproducible setup: Node 22+, npm ci (package-lock.json is pinned).
+Start editor: npm start; choose Directors-Cut-Episode1.
+Baked GLBs, Blender scene, voice takes, captions and master audio are included.
+No credentials or paid tools are needed to edit or render the baked project.
+
+Checks: npm run typecheck; npx tsx scripts/directors-cut/check-motion.ts;
+python3 scripts/directors-cut/story-check.py.
+Render support: CHROME_PATH=/path/to/chrome node scripts/directors-cut/render.mjs support
+Render preview: same script with preview CHUNK, where CHUNK is 0..7.
+Render final: same script with final CHUNK, where CHUNK is 0..7.
+Collect segment MP4s into work/directors-cut/segments-preview or segments-final.
+Assemble: python3 scripts/directors-cut/assemble.py preview (or final).
+Media tools: system ffmpeg/ffprobe or node_modules/@remotion/compositor-linux-x64-gnu.
+GitHub Actions directors-cut-render.yml performs the same build with actual Chromium.
+
+Optional model rebuilding requires Blender 4.3.2:
+blender -b --python scripts/build_directors_cut_characters.py
+Optional audio regeneration: pip install numpy kokoro-onnx==0.6.1 onnxruntime.
+Download full-precision kokoro-v1.0.onnx and voices-v1.0.bin from the official
+kokoro-onnx model-files-v1.0 release into work/reset/voice, then run
+scripts/directors-cut/voice.py. Run the motion pass before sound.py to obtain
+actual landing times. Model weights are not needed for the included baked voice.
+Contact sheets require Pillow. Playback verification uses pinned Playwright.
+
+Story timing lives in src/directorsCut/episode.json and motion.ts.
+Physical wrist display, not a HUD, is in WristDisplay.tsx and wrist.ts.
+The final three knocks use the exact same saved PCM source as earlier knocks.
+Audience participation is an A/B comment vote, not clickable MP4 branching.
+The original plush photo is unavailable; exact-photo resemblance is unverified.

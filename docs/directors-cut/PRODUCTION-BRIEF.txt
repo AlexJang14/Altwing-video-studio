@@ -1,0 +1,534 @@
+# THE LAST WING — EPISODE 1 FINAL CREATIVE REVISION
+## THE FAKE SOS — Director's Cut
+
+You are the creative director, suspense screenwriter, character animation director, 3D technical artist, film editor, sound designer, and senior Remotion engineer for THE LAST WING.
+
+I have reviewed the existing 72-second final video, `the-last-wing-ep01-the-fake-sos-final.mp4`.
+
+The current version is technically functional, but it still needs substantial improvements before public release.
+
+Your mission is to **revise the existing episode, render the entire improved video, inspect it, and deliver a polished final MP4**.
+
+DO NOT produce additional episodes.
+
+DO NOT restart the entire project.
+
+Use the existing repository:
+
+`AlexJang14/Altwing-video-studio`
+
+Preserve the original completed video and working source code.
+
+Create a dedicated revision branch.
+
+# 1. THE FOUR MOST IMPORTANT CHANGES
+
+## A. Fix the opening spoiler
+
+The current opening immediately tells viewers:
+
+"Now he's stealing your ship."
+
+This reveals the main plot twist before the story develops.
+
+Remove that narration.
+
+Instead, show an unidentified person entering the spacecraft and activating the controls.
+
+Do not reveal the person's face, identity, or orange shoulder patch during the opening.
+
+Use:
+
+"Someone is inside your ship."
+
+Then transition to:
+
+"ONE MINUTE EARLIER."
+
+Let viewers discover the person's identity later.
+
+## B. Make Wangdoo significantly more lovable
+
+The current character has larger eyes than before, but the model still looks too smooth, simple, and plastic-like.
+
+Use the uploaded photograph of my original gray-and-white penguin plush as the primary design reference.
+
+Improve the actual character geometry and facial rig.
+
+Requirements:
+
+- Clearly recognizable rounded gray head.
+- Distinct gray-and-white facial markings.
+- Large, soft white cheeks.
+- Plump, rounded white belly.
+- Small pale-yellow beak.
+- Short, rounded yellow feet.
+- Soft, naturally hanging gray flippers.
+- Plush fabric materials.
+- Soft contact shadows.
+- Attractive rounded proportions.
+- A warm, comforting silhouette.
+
+The eyes must be significantly more expressive.
+
+Create five facial expressions:
+
+1. Happy: large smiling crescent eyes.
+2. Curious: attentive open eyes.
+3. Surprised: round eyes with catchlights.
+4. Frightened: wide eyes with subtle trembling.
+5. Relieved: soft smiling eyes.
+
+Do not make the default eyes permanently tiny or fully closed.
+
+Do not replace the original penguin's identity with generic anime-style eyes.
+
+Make Wangdoo cute through facial proportions, expressive movements, and appealing animation.
+
+### Mandatory emotional scene
+
+During the introduction, Wangdoo excitedly waddles toward the astronaut while carrying a small tool.
+
+He almost drops it.
+
+The astronaut catches the tool and gently pats Wangdoo's head.
+
+Wangdoo responds with a happy bounce.
+
+This should be a brief, charming interaction that establishes their bond.
+
+Use coordinated physical animation.
+
+Hands must not pass through Wangdoo's head.
+
+The character must not slide across the floor.
+
+## C. Make Scout Wing genuinely useful
+
+Currently Scout Wing appears, but the ability does not have enough dramatic impact.
+
+Redesign the sequence so Scout Wing actively uncovers the fake rescue signal.
+
+Wangdoo activates his cyan Scout Wing.
+
+The wing panels unfold naturally from a compact backpack module.
+
+The initial scan detects an SOS signal behind the locked door.
+
+Wangdoo performs a closer scan.
+
+The enhanced scan reveals that the knocking is produced by a hidden electronic speaker connected to a communications cable.
+
+Show the actual speaker and wire behind the wall panel through a brief cutaway or reconstructed scan view.
+
+The discovery must be visually understandable.
+
+Narration:
+
+"Wait. That's not a person. It's a recording."
+
+The astronaut realizes that somebody deliberately created a fake distress signal.
+
+But do not reveal who created it.
+
+This discovery is the first major twist.
+
+Scout Wing must cause the discovery, not merely decorate the scene.
+
+## D. End with a real cliffhanger
+
+The current ending spends too much time on static A/B choices.
+
+Reduce the decision screen to approximately five to six seconds.
+
+Integrate AltWing branding into the decision interface.
+
+Then add a short final twist.
+
+The missing astronaut, now inside the departing spacecraft, notices the security camera.
+
+He activates a simple emergency text transmission.
+
+The message appears on the protagonist's wrist display:
+
+"I DIDN'T SEND THE SOS."
+
+The protagonist looks stunned.
+
+At that instant, the original SOS speaker begins playing again behind them.
+
+Three heavy knocks.
+
+Cut to black.
+
+END EPISODE 1.
+
+Do not explain the message.
+
+Do not add another advertisement after the final reveal.
+
+This must be the final image and sound the viewer remembers.
+
+The reveal should make the audience reconsider whether the missing astronaut is actually the villain.
+
+# 2. COMPLETE REVISED TIMELINE
+
+Target duration: 72 seconds.
+
+## 0–4 seconds — THE HOOK
+
+Show a close-up of someone entering the protagonist's spaceship.
+
+The person's identity is hidden.
+
+A departure control activates.
+
+Narrator:
+
+"Someone is inside your ship."
+
+Cut to black briefly.
+
+Text:
+
+"ONE MINUTE EARLIER."
+
+## 4–12 seconds — THE RESCUE MISSION
+
+Show the black-suited astronaut approaching an abandoned space station with Wangdoo.
+
+A mission briefing displays:
+
+"ONE MISSING ASTRONAUT."
+
+Show a recognizable photograph of the missing astronaut wearing a bright orange shoulder patch.
+
+Narrator:
+
+"You came here to rescue an astronaut who went missing."
+
+Clearly establish the rescue mission and the spacecraft that brought the protagonist there.
+
+## 12–19 seconds — MEET WANGDOO
+
+Introduce Wangdoo with an attractive close-up.
+
+Show the short tool-dropping interaction and affectionate head pat.
+
+Narrator:
+
+"Meet Wangdoo. Your tiny exploration companion."
+
+Show a compact backpack containing swappable Wing modules.
+
+Do not explain every Wing yet.
+
+Keep this scene warm, adorable, and brief.
+
+## 19–32 seconds — THE FAKE SOS
+
+The astronaut and Wangdoo enter the abandoned station.
+
+They hear three knocks behind a locked door.
+
+Wangdoo activates Scout Wing.
+
+The initial scan detects a distress signal.
+
+The enhanced scan reveals a hidden electronic speaker and communications cable.
+
+Narrator:
+
+"Someone's calling for help. But Wangdoo finds something strange."
+
+Pause.
+
+"It's a recording."
+
+Make the discovery clear through visuals rather than excessive interface text.
+
+The astronaut realizes the distress signal was deliberately placed.
+
+## 32–43 seconds — THE REVEAL
+
+An alert appears on the astronaut's wrist.
+
+Show the live camera inside the protagonist's spacecraft.
+
+The unidentified figure walks toward the cockpit.
+
+The camera angle changes to reveal the bright orange shoulder patch.
+
+Briefly match this with the earlier rescue photograph.
+
+Narrator:
+
+"It's the astronaut you came to save."
+
+The figure activates the ship's departure sequence.
+
+A countdown begins.
+
+The astronaut and Wangdoo exchange a frightened look.
+
+## 43–54 seconds — THE ESCAPE
+
+The astronaut immediately runs toward the ship.
+
+Wangdoo runs beside him.
+
+The ship begins undocking.
+
+A safety system closes the station's emergency barrier.
+
+Wangdoo stumbles as the barrier moves.
+
+The astronaut stops, turns back, and rescues him.
+
+The rescue must involve genuine coordinated character animation.
+
+Show that helping Wangdoo costs valuable time.
+
+The barrier continues closing.
+
+The astronaut and Wangdoo are now in danger of being trapped near the damaged departure corridor.
+
+## 54–61 seconds — ONE CHARGE LEFT
+
+Wangdoo's backpack shows:
+
+"ONE CHARGE LEFT."
+
+Scout Wing retracts.
+
+Two emergency Wing modules are available.
+
+BOOST WING:
+
+A short propulsion burst may allow them to reach the departing spacecraft.
+
+SHIELD WING:
+
+A temporary protective barrier may keep them safe from the damaged corridor and closing bulkhead.
+
+Show the physical danger that makes Shield Wing necessary.
+
+The astronaut cannot use both.
+
+Wangdoo looks up with large, worried eyes.
+
+The astronaut hesitates.
+
+## 61–68 seconds — THE AUDIENCE DECISION + ALTWING
+
+Display:
+
+"A — BOOST WING"
+
+"Try to catch the ship."
+
+"B — SHIELD WING"
+
+"Stay safe, but lose the ship."
+
+Narrator:
+
+"One charge. Two choices. What would you do?"
+
+Show:
+
+"COMMENT A OR B."
+
+Keep the departing spacecraft and the moving emergency barrier visible.
+
+Integrate AltWing branding:
+
+"THE LAST WING — AN ALTWING ORIGINAL"
+
+"Which Wing fits you?"
+
+"Explore your interests and real engineering challenges."
+
+"ALTWING.ORG"
+
+Use authentic AltWing branding and, if it fits without clutter, a short genuine capture of Find My Wing.
+
+Do not imply that these fictional superpowered Wings exist in the real platform.
+
+Make the brand visible, but do not cover the voting choices.
+
+## 68–72 seconds — FINAL TWIST
+
+Return to the live spacecraft camera.
+
+The missing astronaut notices the camera and transmits an emergency message.
+
+The protagonist's wrist display reads:
+
+"I DIDN'T SEND THE SOS."
+
+Hold long enough for the audience to read it.
+
+The protagonist freezes.
+
+Three heavy knocks sound again from the abandoned station.
+
+Cut instantly to black.
+
+Do not play another promotional card.
+
+Do not explain the twist.
+
+# 3. CINEMATIC ANIMATION REQUIREMENTS
+
+Fix the current scenes that feel like static demonstrations.
+
+Improve:
+
+- Actual running movement.
+- Character acceleration and stopping.
+- Wangdoo's short waddling run.
+- Emergency barrier movement.
+- The astronaut's physical rescue of Wangdoo.
+- Camera tracking during the chase.
+- Character facial reactions.
+- Eye-line coordination between characters.
+- Clear spatial relationship between the station and spacecraft.
+
+Do not simply translate characters across the screen while their limbs remain stiff.
+
+Do not have Wangdoo and the astronaut stand still for extended periods during dangerous situations.
+
+Use dynamic shots, but preserve visual clarity.
+
+# 4. CHARACTER COLLISION VALIDATION
+
+Perform actual checks throughout the revised sequence.
+
+Prevent:
+
+- Wangdoo intersecting the astronaut's legs.
+- Flippers passing through the astronaut.
+- Hands intersecting Wangdoo during the head pat.
+- Foot sliding.
+- Floating characters.
+- Passing through doors or walls.
+- Camera clipping.
+- Sudden changes in character size.
+
+During Wangdoo's rescue, explicitly coordinate the astronaut's hands and the penguin's body pose.
+
+Use physically plausible contact.
+
+Inspect actual motion frames.
+
+# 5. NARRATION AND SOUND
+
+Keep one natural American English storyteller.
+
+Use simple, accessible vocabulary.
+
+Avoid technical jargon.
+
+Do not clone an unauthorized existing voice.
+
+Wangdoo and the astronaut remain nonverbal.
+
+Create stronger sound design:
+
+- Distress signal static.
+- Three metallic knocks.
+- Scout Wing deployment.
+- Scanner activation.
+- The electronic speaker discovery.
+- Ship security alert.
+- Spaceship departure alarm.
+- Running footsteps.
+- Emergency barrier movement.
+- Wangdoo stumbling.
+- Wing energy warning.
+- Sudden silence before the final message.
+
+Use a restrained cinematic score.
+
+Let major revelations breathe.
+
+The final three knocks should sound identical to the earlier fake SOS knocks.
+
+# 6. ALTWING BRAND REQUIREMENTS
+
+AltWing is a real platform at:
+
+https://altwing.org
+
+The platform helps students explore their interests, experience engineering challenges, and build projects.
+
+The fictional Wing modules symbolize different ways of solving problems.
+
+The audience chooses which Wing to use.
+
+AltWing helps users explore which interests, skills, and approaches fit them.
+
+Use the actual Find My Wing experience when relevant.
+
+Do not fabricate website features.
+
+Use authentic approved product assets.
+
+Do not modify the production website.
+
+Keep branding integrated into the story.
+
+The final mystery must remain the closing moment.
+
+# 7. FINAL QUALITY CONTROL
+
+Before final export, verify:
+
+- The opening no longer reveals the missing astronaut's identity.
+- Wangdoo is significantly more lovable and expressive.
+- Scout Wing causes the discovery of the fake SOS.
+- The orange shoulder patch is clearly recognizable.
+- The pursuit has genuine movement and urgency.
+- The astronaut's rescue of Wangdoo is emotionally meaningful.
+- The Wing modules are introduced before the final choice.
+- The two options are visually and logically understandable.
+- AltWing promotion is clear but does not interrupt the climax.
+- The final message changes the audience's interpretation of the missing astronaut.
+- The ending produces a strong unresolved question.
+- No serious character collisions remain.
+- Narration and subtitles are synchronized.
+- The video is playable at 1080×1920, 30 FPS.
+
+Render a complete low-resolution preview first.
+
+Inspect representative frames and relevant motion sequences.
+
+Correct meaningful issues.
+
+Then render the entire final 72-second MP4.
+
+Do not stop at a partial preview.
+
+# 8. DELIVERABLES
+
+Deliver:
+
+- `the-last-wing-ep01-fake-sos-directors-cut.mp4`
+- Updated editable Remotion source.
+- Improved Wangdoo facial rig and animations.
+- Updated Scout Wing animation.
+- Final narration and subtitles.
+- Contact sheet.
+- Quality-control report.
+- Instagram caption and pinned comment.
+
+Save the implementation on a dedicated Git branch.
+
+Preserve the original version.
+
+Do not generate Episode 2.
+
+**The goal is one complete, emotionally engaging, suspenseful Episode 1 with an adorable Wangdoo, a meaningful Wing System, a clear story, and a cliffhanger that makes people want to watch Episode 2.**
+
+Implement the full revision and render the actual final video.

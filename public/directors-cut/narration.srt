@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:01,920
+Someone is inside your ship.
+
+2
+00:00:04,450 --> 00:00:07,600
+You came here to rescue an astronaut who went missing.
+
+3
+00:00:12,000 --> 00:00:13,056
+Meet Wangdoo.
+
+4
+00:00:13,236 --> 00:00:15,289
+Your tiny exploration companion.
+
+5
+00:00:21,250 --> 00:00:22,841
+Someone’s calling for help.
+
+6
+00:00:24,000 --> 00:00:26,325
+But Wangdoo finds something strange.
+
+7
+00:00:27,900 --> 00:00:29,441
+Wait. That’s not a person.
+
+8
+00:00:29,621 --> 00:00:30,768
+It’s a recording.
+
+9
+00:00:35,300 --> 00:00:37,385
+It’s the astronaut you came to save.
+
+10
+00:00:54,350 --> 00:00:55,910
+Only one charge left.
+
+11
+00:01:01,500 --> 00:01:03,413
+One charge. Two choices.
+
+12
+00:01:03,593 --> 00:01:04,774
+What would you do?

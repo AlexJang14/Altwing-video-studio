@@ -1,0 +1,32 @@
+{
+  "duration": 72,
+  "sampleRate": 48000,
+  "stockVoice": "am_michael",
+  "lastNarrationEnd": 64.774125,
+  "knocks": {
+    "file": "metal-knock.wav",
+    "sha256": "23ad5c85a367b90b6e277ffab09aaeec9ed1e18512301b8cb34d3c72eaf40f69",
+    "identicalSourceAt": [
+      21.7,
+      22,
+      22.3,
+      24.8,
+      25.1,
+      25.4,
+      29.2,
+      29.5,
+      29.8,
+      71,
+      71.3,
+      71.6
+    ],
+    "gain": 0.24,
+    "pan": -0.3
+  },
+  "silenceBeforeTransmission": [
+    67.5,
+    68.62
+  ],
+  "blackAt": 71.64,
+  "audioHumanAudition": false
+}
