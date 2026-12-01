@@ -1,0 +1,104 @@
+{
+  "previewSourceCommit": "86475204be083152b78d95365ebbd521567fb775",
+  "githubActionsRun": 46574827791,
+  "completePreview": {
+    "file": "the-last-wing-ep01-fake-sos-directors-cut-preview.mp4",
+    "mode": "preview",
+    "duration": "72.000000",
+    "frames": 2160,
+    "fps": 30,
+    "width": 540,
+    "height": 960,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "sha256": "ec5fd7d8d0b1eeb99ef3a2baf08afd2bca762772adc0da8665a7853c053787a9",
+    "decodedAllFrames": true,
+    "segments": [
+      {
+        "file": "directors-cut-preview-0-269.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "directors-cut-preview-270-539.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "directors-cut-preview-540-809.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "directors-cut-preview-810-1079.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "directors-cut-preview-1080-1349.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "directors-cut-preview-1350-1619.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "directors-cut-preview-1620-1889.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "directors-cut-preview-1890-2159.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      }
+    ]
+  },
+  "scope": "39 extracted preview frames plus 36 sampled warmth/rescue/ending motion-strip frames, and focused actual-render correction stills. Not a continuous human viewing claim.",
+  "observations": [
+    "Anonymous boot/control hook; one labeled flashback; missing-astronaut briefing.",
+    "Tool release/catch, deliberate head contact and two small happy hops.",
+    "Scout unfolds from backpack and reconstructs the speaker/recorder before manual opening.",
+    "Orange patch match on actual rendered ship camera.",
+    "Pursuit, barrier closure, return, pack-handle support and passage beneath the barrier.",
+    "Physical emergency cartridges and real falling-debris hazard.",
+    "Six-second A/B vote and authentic AltWing branding stop before final reveal.",
+    "Physical wrist message is readable, then a stunned reaction and black."
+  ],
+  "correctedFindings": [
+    {
+      "issue": "Scan framing cropped speaker/cable",
+      "fix": "Widened actual 26.55\u201328.45s camera; focused rendered frame 27.3s inspected."
+    },
+    {
+      "issue": "Smile stitching stood away from cheek in side view",
+      "fix": "Conformed actual crescent geometry to the padded surface; focused rendered frame 12.25s inspected."
+    },
+    {
+      "issue": "Oversized inactive wrist background competed with final camera feed",
+      "fix": "Isolated final camera against black; actual rendered frames 68.3 and 68.72s inspected."
+    },
+    {
+      "issue": "Physical playback button overlaid SOS label",
+      "fix": "Moved and resized physical recorder label below the button; included in final focused render at29.6s."
+    }
+  ],
+  "geometryRegressionErrors": 0,
+  "openingMaskAudit": "Eight opening samples hide patch and helmet; two calibrated positive-control views show them.",
+  "readyForNativeRender": true,
+  "audioHumanAudition": false,
+  "photoLikeness": "UNVERIFIED: original physical plush photo is unavailable.",
+  "episode2Produced": false
+}

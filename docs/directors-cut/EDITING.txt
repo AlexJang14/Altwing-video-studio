@@ -33,3 +33,5 @@ Physical wrist display, not a HUD, is in WristDisplay.tsx and wrist.ts.
 The final three knocks use the exact same saved PCM source as earlier knocks.
 Audience participation is an A/B comment vote, not clickable MP4 branching.
 The original plush photo is unavailable; exact-photo resemblance is unverified.
+
+Support clips/portrait are baked and hash documented. To regenerate them after editing their scenes, remove only the three public/directors-cut security MP4/portrait files before running support.
