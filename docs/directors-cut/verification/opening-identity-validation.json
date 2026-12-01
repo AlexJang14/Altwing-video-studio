@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "frame": 0,
+      "time": 0,
+      "patchPixels": 0,
+      "helmetPixels": 0,
+      "expected": "HIDDEN"
+    },
+    {
+      "frame": 12,
+      "time": 0.4,
+      "patchPixels": 0,
+      "helmetPixels": 0,
+      "expected": "HIDDEN"
+    },
+    {
+      "frame": 27,
+      "time": 0.9,
+      "patchPixels": 0,
+      "helmetPixels": 0,
+      "expected": "HIDDEN"
+    },
+    {
+      "frame": 34,
+      "time": 1.1333333333333333,
+      "patchPixels": 0,
+      "helmetPixels": 0,
+      "expected": "HIDDEN"
+    },
+    {
+      "frame": 36,
+      "time": 1.2,
+      "patchPixels": 0,
+      "helmetPixels": 0,
+      "expected": "HIDDEN"
+    },
+    {
+      "frame": 54,
+      "time": 1.8,
+      "patchPixels": 0,
+      "helmetPixels": 0,
+      "expected": "HIDDEN"
+    },
+    {
+      "frame": 78,
+      "time": 2.6,
+      "patchPixels": 0,
+      "helmetPixels": 0,
+      "expected": "HIDDEN"
+    },
+    {
+      "frame": 80,
+      "time": 2.6666666666666665,
+      "patchPixels": 0,
+      "helmetPixels": 0,
+      "expected": "HIDDEN"
+    },
+    {
+      "frame": 90,
+      "time": 3,
+      "patchPixels": 5119,
+      "helmetPixels": 34917,
+      "expected": "PATCH VISIBLE"
+    },
+    {
+      "frame": 105,
+      "time": 3.5,
+      "patchPixels": 8976,
+      "helmetPixels": 57978,
+      "expected": "PATCH VISIBLE"
+    }
+  ]
+}

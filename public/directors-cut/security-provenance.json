@@ -1,0 +1,19 @@
+{
+  "sourceCommit": "86475204be083152b78d95365ebbd521567fb775",
+  "githubActionsRun": 46574827791,
+  "description": "Actual animated security compositions and rescue portrait, rendered by Chromium; reused unchanged in final revision. No production site footage or synthetic website claims.",
+  "assets": [
+    {
+      "file": "missing-portrait.png",
+      "sha256": "7b0453de25b7ba67012070c6dd46eee97a05d1ae8331426488ed9154c4c83ff3"
+    },
+    {
+      "file": "security-finale.mp4",
+      "sha256": "0b62348613df3c14dbaa91d626e9bc6886f4f3134b94dd53979d0088f2a87b72"
+    },
+    {
+      "file": "security-entry.mp4",
+      "sha256": "154c1bb19340e95fb9d84a214811e8246d86692f7f8cc5bf6926e6f317f332b3"
+    }
+  ]
+}
