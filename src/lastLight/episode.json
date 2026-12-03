@@ -1,0 +1,25 @@
+{
+  "title": "THE LAST WING — EPISODE 1: THE LAST LIGHT",
+  "duration": 70,
+  "fps": 30,
+  "narration": [
+    {"at":0.08,"until":4.95,"phrases":["You came here to save one astronaut.","But the lights are going out."]},
+    {"at":5.30,"until":11.85,"phrases":["He's trapped on the other side of the station.","You have to reach him before the power dies."]},
+    {"at":12.25,"until":16.25,"phrases":["Luckily, Wangdoo can find a safer way through."]},
+    {"at":23.65,"until":26.95,"phrases":["Whatever's out there... it won't go near the light."]},
+    {"at":39.85,"until":41.8,"phrases":["You finally reach him."]},
+    {"at":45.8,"until":48.25,"phrases":["But he shuts off your lights."]},
+    {"at":49.30,"until":52.55,"phrases":["Wait. He wasn't just saving himself."]},
+    {"at":55.0,"until":56.2,"phrases":["One charge."]},
+    {"at":56.45,"until":58.15,"phrases":["Stay and help."]},
+    {"at":59.35,"until":61.3,"phrases":["Or run for your ship?"]},
+    {"at":62.0,"until":63.8,"phrases":["What would you do?"]}
+  ],
+  "story": {
+    "lightRule":"Creature avoids active blue safety illumination; gold Shield has a distinct blue-violet light emitter.",
+    "geography":"Dock behind; medical shelter ahead; parallel service passage; exposed return route to dock.",
+    "decisionA":"SHIELD — stay and help; temporary protection while trying the shelter door.",
+    "decisionB":"BOOST — Wangdoo flies alone to the escape release; the astronaut must still run.",
+    "cliffhanger":"Wangdoo frightened, original creature behind him, final blue bulb flickers; cut before contact."
+  }
+}

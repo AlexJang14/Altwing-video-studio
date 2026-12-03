@@ -1,0 +1,69 @@
+{
+  "duration": 70,
+  "sampleRate": 48000,
+  "stockVoice": "am_michael",
+  "lastNarrationEnd": 63.18125,
+  "originalCreatureSignature": {
+    "file": "creature-signature.wav",
+    "sha256": "6ab768dc8d9c581ad2835323000b6d0c865855127177b5fd1a1eb3a3b712d4a6",
+    "events": [
+      [
+        1.15,
+        0.13,
+        -0.55
+      ],
+      [
+        20.65,
+        0.11,
+        0.65
+      ],
+      [
+        23.12,
+        0.08,
+        0.65
+      ],
+      [
+        27.1,
+        0.13,
+        -0.45
+      ],
+      [
+        31.25,
+        0.14,
+        -0.45
+      ],
+      [
+        35.3,
+        0.14,
+        -0.45
+      ],
+      [
+        46.45,
+        0.11,
+        -0.6
+      ],
+      [
+        65.4,
+        0.1,
+        -0.65
+      ],
+      [
+        68.83,
+        0.22,
+        -0.5
+      ]
+    ]
+  },
+  "decodedCodecTruePeaksDBTP": {
+    "master.mp3": -2.49,
+    "final-mix.m4a": -2.84
+  },
+  "deliveryGainDB": 0,
+  "silenceDrop": [
+    68.1,
+    68.65
+  ],
+  "blackAt": 69.84,
+  "music": "Original procedural score and foley, no sampled commercial music.",
+  "audioHumanAudition": false
+}

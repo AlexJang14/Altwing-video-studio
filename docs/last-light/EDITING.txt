@@ -1,0 +1,18 @@
+THE LAST WING — EPISODE 1: THE LAST LIGHT
+
+START: npm ci --no-audit --no-fund (Node 22+). npm run typecheck.
+Open the editable timeline: npm start; choose Last-Light-Episode1.
+The film is exactly 2100 frames / 70 seconds / 30 fps / 1080x1920.
+
+Last Light source: src/lastLight. All earlier film sources are preserved.
+New assets: public/last-light. Native Blender characters, environment and Wing mechanisms, glTF models and clips are supplied. Character builders: scripts/build_last_light_characters.py and scripts/last-light/build-*.ts. Three.js builders run with npx tsx. Blender 4.3+ runs the Python builders headlessly. No payment or model-generation account is needed to edit supplied assets.
+
+Audio and captions are supplied ready to use. To regenerate stock narration, create a Python environment with numpy, onnxruntime and kokoro-onnx; use Kokoro v1.0 FP32 ONNX model and voices-v1.0.bin from the model-files-v1.0 release linked in LICENSES. Set KOKORO_MODEL and KOKORO_VOICES to their local paths. PYTHONPATH may point to an isolated installed dependency directory. Run scripts/last-light/voice.py, then the motion check and scripts/last-light/sound.py. FFmpeg/ffprobe must be on PATH; lockfile-pinned Linux media binaries are in node_modules/@remotion/compositor-linux-x64-gnu. Python sound tools require numpy. No external API or secret is needed.
+
+Checks: npx tsx scripts/last-light/check-motion.ts; python3 scripts/last-light/story-check.py.
+Support clips + expression renders: node scripts/last-light/render.mjs support.
+Preview/final is rendered as eight 270-frame chunks (last 210 frames) using scripts/last-light/render.mjs preview|final 0..7. Place chunks in work/last-light/segments-preview|final, then python3 scripts/last-light/assemble.py preview|final. Native final rendering requires the completed PREVIEW-REVIEW checksum lock. The GitHub Actions last-light-render workflow performs the complete sequence and preserves verification artifacts.
+
+Complete supplied masters: public/last-light/master.mp3 (editor) and final-mix.m4a (continuous final assembly), with exact narration.srt and voice-timing.json. The final MP4 has one continuous audio track, not repeated chunk audio. Media tooling and source remain editable; node_modules and model weights are reproducible dependencies rather than bundled credentials.
+
+For contact sheets install Pillow, then run scripts/last-light/contact-sheet.py and dense-review.py with preview|final. Technical playback scripts use Playwright Core and system Chromium. A/B voting is via audience comments; an MP4 does not contain clickable controls. No separate interactive player or Episode 2 has been built.

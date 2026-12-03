@@ -1,0 +1,24 @@
+{
+  "name": "Original lamellar shadow creature",
+  "source": "Original procedural ellipsoids, folded sensory ribbons and four articulated two-segment limbs; no copied game model, texture, voice or animation.",
+  "builder": "scripts/last-light/build-world-assets.ts",
+  "runtime": "src/lastLight/creatureMotion.ts",
+  "clips": [
+    {
+      "name": "pursuit",
+      "seconds": 3,
+      "channels": 32
+    },
+    {
+      "name": "recoil",
+      "seconds": 3,
+      "channels": 31
+    },
+    {
+      "name": "stalk",
+      "seconds": 3,
+      "channels": 31
+    }
+  ],
+  "view": "Only partial silhouettes shown in the episode; source includes the editable mesh."
+}

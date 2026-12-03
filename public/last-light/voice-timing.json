@@ -1,0 +1,106 @@
+[
+  {
+    "at": 0.08,
+    "end": 2.302,
+    "duration": 2.222,
+    "text": "You came here to save one astronaut.",
+    "file": "last-light/voice/00-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 2.422,
+    "end": 4.000167,
+    "duration": 1.5781666666666667,
+    "text": "But the lights are going out.",
+    "file": "last-light/voice/00-01.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 5.3,
+    "end": 7.593792,
+    "duration": 2.2937916666666665,
+    "text": "He's trapped on the other side of the station.",
+    "file": "last-light/voice/01-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 7.773792,
+    "end": 10.283125,
+    "duration": 2.509333333333333,
+    "text": "You have to reach him before the power dies.",
+    "file": "last-light/voice/01-01.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 12.25,
+    "end": 15.215333,
+    "duration": 2.965333333333333,
+    "text": "Luckily, Wangdoo can find a safer way through.",
+    "file": "last-light/voice/02-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 23.65,
+    "end": 26.452458,
+    "duration": 2.8024583333333335,
+    "text": "Whatever's out there... it won't go near the light.",
+    "file": "last-light/voice/03-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 39.85,
+    "end": 41.246708,
+    "duration": 1.3967083333333334,
+    "text": "You finally reach him.",
+    "file": "last-light/voice/04-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 45.8,
+    "end": 47.354958,
+    "duration": 1.5549583333333334,
+    "text": "But he shuts off your lights.",
+    "file": "last-light/voice/05-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 49.3,
+    "end": 51.401333,
+    "duration": 2.1013333333333333,
+    "text": "Wait. He wasn't just saving himself.",
+    "file": "last-light/voice/06-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 55.0,
+    "end": 56.040875,
+    "duration": 1.040875,
+    "text": "One charge.",
+    "file": "last-light/voice/07-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 56.45,
+    "end": 57.485083,
+    "duration": 1.0350833333333334,
+    "text": "Stay and help.",
+    "file": "last-light/voice/08-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 59.35,
+    "end": 60.649167,
+    "duration": 1.2991666666666666,
+    "text": "Or run for your ship?",
+    "file": "last-light/voice/09-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 62.0,
+    "end": 63.18125,
+    "duration": 1.18125,
+    "text": "What would you do?",
+    "file": "last-light/voice/10-00.wav",
+    "synthesisSpeed": 0.99
+  }
+]

@@ -1,0 +1,185 @@
+name: Render The Last Wing — The Last Light
+on:
+  push:
+    branches: [codex/ep01-last-light]
+    paths: [docs/last-light/RENDER-REQUEST.json]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs:
+      mode: ${{ steps.request.outputs.mode }}
+      chunks: ${{ steps.request.outputs.chunks }}
+      reuse_run: ${{ steps.request.outputs.reuse_run }}
+      reuse_patch: ${{ steps.request.outputs.reuse_patch }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - id: request
+        run: |
+          MODE=$(node -p "JSON.parse(require('fs').readFileSync('docs/last-light/RENDER-REQUEST.json')).mode")
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          CHUNKS=$(node -p "JSON.stringify(JSON.parse(require('fs').readFileSync('docs/last-light/RENDER-REQUEST.json')).chunks || [0,1,2,3,4,5,6,7])")
+          REUSE=$(node -p "JSON.parse(require('fs').readFileSync('docs/last-light/RENDER-REQUEST.json')).reusePreviewRun || ''")
+          echo "chunks=$CHUNKS" >> "$GITHUB_OUTPUT"
+          echo "reuse_run=$REUSE" >> "$GITHUB_OUTPUT"
+          PATCH=$(node -p "JSON.parse(require('fs').readFileSync('docs/last-light/RENDER-REQUEST.json')).reusePatchRun || ''")
+          echo "reuse_patch=$PATCH" >> "$GITHUB_OUTPUT"
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - name: Use lockfile-pinned media binaries
+        run: echo "$PWD/node_modules/@remotion/compositor-linux-x64-gnu" >> "$GITHUB_PATH"
+      - name: Check physical contact, planted feet, environment and Wing energy
+        run: npx tsx scripts/last-light/check-motion.ts
+      - run: python3 scripts/last-light/story-check.py
+      - run: CHROME_PATH=$(command -v google-chrome) node scripts/last-light/render.mjs support
+      - if: steps.request.outputs.mode == 'preview' && steps.request.outputs.reuse_run == ''
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/last-light/render.mjs qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: last-light-support
+          path: |
+            public/last-light/medical-live.mp4
+            public/last-light/possibility-boost.mp4
+            public/last-light/possibility-shield.mp4
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: last-light-inspection
+          path: |
+            work/last-light/qa/
+            work/last-light/characters/
+            work/last-light/story-timing-check.json
+            work/last-light/*validation.json
+            work/last-light/footsteps.json
+          retention-days: 30
+  render:
+    needs: prepare
+    if: needs.prepare.outputs.mode != 'qa'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.prepare.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          name: last-light-support
+          path: public/last-light
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+          CHUNK: ${{ matrix.chunk }}
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/last-light/render.mjs "$MODE" "$CHUNK"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: last-light-chunk-${{ matrix.chunk }}
+          path: work/last-light/renders/*.mp4
+          compression-level: 0
+          retention-days: 30
+  finish:
+    needs: [prepare,render]
+    if: needs.prepare.outputs.mode != 'qa'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Wait for the preserved full-preview chunks before assembling a focused correction
+        if: needs.prepare.outputs.reuse_run != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REUSE_RUN: ${{ needs.prepare.outputs.reuse_run }}
+        run: gh run watch "$REUSE_RUN" --exit-status --interval 20
+      - uses: actions/download-artifact@v4
+        if: needs.prepare.outputs.reuse_run != ''
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ needs.prepare.outputs.reuse_run }}
+          pattern: last-light-chunk-*
+          merge-multiple: true
+          path: work/last-light/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        if: needs.prepare.outputs.reuse_patch != ''
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ needs.prepare.outputs.reuse_patch }}
+          pattern: last-light-chunk-*
+          merge-multiple: true
+          path: work/last-light/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: last-light-chunk-*
+          merge-multiple: true
+          path: work/last-light/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: last-light-support
+          path: public/last-light
+      - uses: actions/download-artifact@v4
+        with:
+          name: last-light-inspection
+          path: work/last-light
+      - name: Use bundled media tools and image-review dependency
+        run: |
+          echo "$PWD/node_modules/@remotion/compositor-linux-x64-gnu" >> "$GITHUB_PATH"
+          python3 -m venv /tmp/last-light-tools
+          /tmp/last-light-tools/bin/pip install pillow
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          python3 scripts/last-light/assemble.py "$MODE"
+          /tmp/last-light-tools/bin/python scripts/last-light/contact-sheet.py "$MODE"
+          /tmp/last-light-tools/bin/python scripts/last-light/dense-review.py "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: last-light-action-review-${{ needs.prepare.outputs.mode }}
+          path: |
+            work/last-light/action-review-${{ needs.prepare.outputs.mode }}/
+            work/last-light/review-${{ needs.prepare.outputs.mode }}/
+          retention-days: 30
+      - name: Browser-playback check and editable delivery
+        if: needs.prepare.outputs.mode == 'final'
+        run: |
+          ffmpeg -v error -y -i work/last-light/deliverables/the-last-wing-ep01-the-last-light-final.mp4 -vf scale=540:960 -c:v libx264 -crf 21 -c:a copy -movflags +faststart work/last-light/deliverables/the-last-wing-ep01-the-last-light-final-preview.mp4
+          python3 -m http.server 8097 --directory work/last-light/deliverables --bind 127.0.0.1 > /tmp/last-light-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/last-light/playback.mjs
+          CHROME_PATH=$(command -v google-chrome) node scripts/last-light/continuous-playback.mjs
+          python3 scripts/last-light/check-audio.py
+          python3 scripts/last-light/package.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: The-Last-Light-${{ needs.prepare.outputs.mode }}
+          path: work/last-light/deliverables/
+          compression-level: 0
+          retention-days: 30
+      - name: Deliver completed Episode 1 in video-studio release assets
+        if: needs.prepare.outputs.mode == 'final'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="last-light-${GITHUB_SHA:0:8}"
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "The Last Wing — Episode 1: The Last Light" --notes-file work/last-light/deliverables/quality-control-report.txt work/last-light/deliverables/the-last-wing-ep01-the-last-light-final.mp4 work/last-light/deliverables/the-last-wing-ep01-the-last-light-final-preview.mp4 work/last-light/deliverables/the-last-wing-ep01-the-last-light-final-editable-source.zip work/last-light/deliverables/episode1-contact-sheet-final.jpg work/last-light/deliverables/wangdoo-expression-contact-sheet.jpg work/last-light/deliverables/quality-control-report.txt work/last-light/deliverables/quality-control-report.json work/last-light/deliverables/narration.srt work/last-light/deliverables/narration-script.txt work/last-light/deliverables/instagram-caption.txt work/last-light/deliverables/pinned-comment.txt work/last-light/deliverables/last-light-assets-and-animation-previews.zip work/last-light/deliverables/scout-transformation.mp4 work/last-light/deliverables/boost-possibility.mp4 work/last-light/deliverables/shield-possibility.mp4 work/last-light/deliverables/EPISODE2-CONTINUITY-NOTES.md work/last-light/deliverables/MANIFEST.json

@@ -1,0 +1,797 @@
+# THE LAST WING — EPISODE 1: THE LAST LIGHT
+## Complete Cinematic Survival Horror Rebuild
+
+You are a senior survival-horror game director, suspense screenwriter, cinematic 3D animator, cinematographer, character artist, sound designer, interactive storyteller, and expert Remotion/Three.js engineer.
+
+Your mission is to transform the existing Episode 1 into a genuinely suspenseful, cinematic, easy-to-understand interactive survival thriller.
+
+**Create and render ONE complete episode. Do not stop at a concept, storyboard, preview, or partial implementation.**
+
+## 1. Existing production
+
+Repository:
+
+`AlexJang14/Altwing-video-studio`
+
+Existing reference:
+
+`the-last-wing-ep01-wing-reveal-final.mp4`
+
+Website being promoted:
+
+https://altwing.org
+
+Use the uploaded original Wangdoo plush photograph as the primary character reference.
+
+Preserve existing completed work in Git.
+
+Reuse functional characters, animations, environments, narration tools, Remotion configuration, and Wing components where technically appropriate.
+
+However, the existing Fake SOS storyline is being replaced.
+
+The new episode title is:
+
+**THE LAST LIGHT**
+
+Do not reuse the previous fake-SOS plot, stolen-spaceship storyline, or confusing message twist.
+
+## 2. Why the previous episode failed
+
+The current 68-second video has several storytelling weaknesses.
+
+- There is almost no genuine sense of danger.
+- The threat is mainly described rather than experienced.
+- The astronaut and Wangdoo spend too much time walking slowly or standing still.
+- Scout Wing is visually interesting but does not create enough action.
+- The plot twist is unclear and emotionally weak.
+- The final two Wing simulations interrupt the story.
+- Camera work often resembles a basic 3D game prototype.
+- The audience lacks a clear survival objective.
+- The rescue mission does not create enough emotional investment.
+- The marketing section competes with the climax.
+
+Fix these problems through a stronger narrative structure, not additional technical labels or arbitrary effects.
+
+## 3. Dying Light — Creative lessons
+
+I recently enjoyed the survival-horror game Dying Light.
+
+Study its general game-design strengths:
+
+- Safety versus danger.
+- The vulnerability of being caught outside a safe zone.
+- Enemies that become genuinely threatening under specific environmental conditions.
+- Continuous physical pursuit.
+- Escape routes that require fast decisions.
+- Tension created by limited tools.
+- Discoveries that change how characters understand other people.
+- Moments of apparent safety followed by unexpected danger.
+- Clear stakes and urgent objectives.
+- Physical action that follows understandable environmental rules.
+
+Use these principles to create an original science-fiction story.
+
+Do not copy Dying Light's zombies, Volatiles, character designs, city environments, dialogue, music, or specific missions.
+
+The goal is to recreate the feeling of vulnerability, pursuit, and desperate survival, not reproduce the game.
+
+## 4. New core premise
+
+An astronaut and Wangdoo arrive at a damaged space station to rescue a missing astronaut.
+
+The station's emergency lighting is failing.
+
+Something dangerous moves through the dark areas.
+
+The mysterious presence avoids the station's remaining bright blue safety lights.
+
+Wangdoo can use modular Wings to help investigate and survive.
+
+The protagonist must reach the trapped astronaut before the lights fail completely.
+
+However, the missing astronaut makes an unexpected decision that puts the protagonist and Wangdoo in danger.
+
+Eventually, the protagonist discovers why.
+
+The story ends with a genuine moral and survival dilemma.
+
+## 5. Make the world rules understandable
+
+The audience must learn the survival rule through action.
+
+Rule:
+
+**The unidentified creature can move freely through darkness but retreats from the station's bright blue safety lights.**
+
+Show this physically.
+
+For example:
+
+A shadow moves toward Wangdoo from a dark hallway.
+
+A nearby blue safety light flashes on.
+
+The creature recoils and disappears into the darkness.
+
+No technical explanation is necessary.
+
+The viewer should immediately understand:
+
+LIGHT = TEMPORARY SAFETY.
+
+DARKNESS = DANGER.
+
+Do not change this rule midway through the episode without a clearly demonstrated reason.
+
+The lights are powered by a failing emergency power system.
+
+Power can be redirected between the corridor and the medical shelter.
+
+The missing astronaut has access to the controls inside the medical shelter.
+
+This power distribution system must be established visually before it becomes important to the plot twist.
+
+## 6. Wangdoo — Improve the character
+
+Wangdoo must look like an adorable animated version of the uploaded real penguin plush.
+
+Preserve:
+
+- Large rounded gray head.
+- Soft white cheeks.
+- Plump white belly.
+- Small pale-yellow beak.
+- Short yellow feet.
+- Gray flippers.
+- Soft fabric appearance.
+- Recognizable friendly expression.
+
+Improve:
+
+- Head-to-body proportions.
+- Soft material shading.
+- Eye size and expressiveness.
+- Natural waddling.
+- Body squash and stretch.
+- Emotional reactions.
+- Eye-line coordination.
+- Interaction with the astronaut.
+
+Facial expressions should include:
+
+Happy, curious, frightened, surprised, determined, and relieved.
+
+His eyes must be large enough to communicate emotion in a mobile video.
+
+Do not make Wangdoo a hard plastic robot.
+
+Wangdoo is a lovable AI exploration companion who wears interchangeable Wing modules.
+
+His abilities come from the Wings, not unexplained built-in superpowers.
+
+The Wings must deploy from his backpack and physically affect the environment.
+
+## 7. The Wing system
+
+Wangdoo begins with TWO energy charges.
+
+Only ONE Wing may operate at a time.
+
+Scout Wing consumes one charge during the investigation.
+
+One charge remains for the final decision.
+
+### Scout Wing
+
+Color: cyan.
+
+Purpose: find hidden movement, identify safer routes, analyze environmental hazards.
+
+Show a visually impressive deployment.
+
+The Wing unfolds with articulated feather-like mechanical panels.
+
+Cyan light flows through the panels.
+
+A focused scanning wave moves through the corridor.
+
+The scan reveals:
+
+- Safe illuminated areas.
+- Dark dangerous areas.
+- A possible path toward the medical shelter.
+- Movement inside an unlit passage.
+
+Show the actual 3D scanning effect interacting with the environment.
+
+Do not replace it with a static map.
+
+The Wing helps the astronaut understand where to go.
+
+It does not automatically solve the danger.
+
+### Shield Wing
+
+Color: warm gold with a visible blue-violet protective emitter.
+
+Purpose: generate a short protective field that can block or repel the unidentified threat for a limited time.
+
+The protective effect must be consistent with the creature's established aversion to bright safety lighting.
+
+The field consumes the final charge.
+
+It provides temporary protection, not unlimited invincibility.
+
+### Boost Wing
+
+Color: warm orange.
+
+Purpose: produce a short propulsion burst.
+
+In the final dilemma, Wangdoo can use the Wing to reach and activate a distant emergency escape control, opening the route back toward the rescue spacecraft.
+
+Wangdoo and the astronaut would still need to traverse the exposed route.
+
+The Wing must not magically teleport the astronaut or instantly move a full human body without a believable physical mechanism.
+
+It consumes the final charge.
+
+Only one final Wing can be selected.
+
+## 8. Full Episode 1 timeline
+
+Target duration: approximately 70 seconds.
+
+### 0:00–0:05 — Immediate hook
+
+Begin with the rescue spacecraft docked at a dark space station.
+
+Show the astronaut and Wangdoo entering an emergency-lit corridor.
+
+A warning sounds.
+
+The blue lights begin shutting off one by one behind them.
+
+In the newly dark section, something large and unnatural moves.
+
+Wangdoo turns sharply toward it.
+
+Narrator:
+
+"You came here to save one astronaut. But the lights are going out."
+
+Show an unmistakable threat in the first three seconds.
+
+Do not begin with a long title sequence.
+
+### 0:05–0:12 — Why you are here
+
+Show a short visual mission briefing.
+
+One astronaut is trapped inside the station's medical shelter.
+
+Show a live camera image of the missing astronaut behind an illuminated window.
+
+He has a recognizable orange shoulder patch.
+
+Display a short emergency request:
+
+"HELP. THE POWER IS FAILING."
+
+The protagonist prepares to reach him.
+
+Wangdoo activates a small navigation display.
+
+Narrator:
+
+"He's trapped on the other side of the station. You have to reach him before the power dies."
+
+Make the objective unmistakable.
+
+### 0:12–0:20 — Meet Wangdoo and Scout Wing
+
+Show an appealing close-up of Wangdoo.
+
+The astronaut gently checks his backpack.
+
+Wangdoo notices the failing lights.
+
+His Scout Wing deploys.
+
+Show the actual mechanical transformation:
+
+Backpack unlocks.
+
+Cyan wings unfold.
+
+Segments illuminate.
+
+A scanning wave moves outward.
+
+The scanning wave highlights an illuminated route leading toward the medical shelter.
+
+It also detects movement in a nearby dark passage.
+
+Narrator:
+
+"Luckily, Wangdoo can find a safer way through."
+
+Make the Wing's abilities visually obvious.
+
+### 0:20–0:27 — Establish the danger rule
+
+The astronaut and Wangdoo move along the indicated route.
+
+A shadow emerges from an unlit side corridor.
+
+The camera shows the threatening creature approaching.
+
+Before it reaches Wangdoo, a blue emergency light flashes on.
+
+The creature immediately retreats.
+
+The astronaut and Wangdoo react.
+
+Narrator:
+
+"Whatever's out there... it won't go near the light."
+
+The viewer must understand this through the physical action.
+
+Do not reveal the creature's full appearance.
+
+### 0:27–0:39 — The first real chase
+
+The station's emergency lights begin shutting down in sequence.
+
+The creature is no longer contained within the dark corridor.
+
+It begins pursuing the astronaut and Wangdoo.
+
+Show continuous, physically coherent action.
+
+The astronaut runs around equipment.
+
+Wangdoo follows quickly.
+
+The camera tracks them from behind and through over-the-shoulder views.
+
+The creature moves faster through the darkness.
+
+A blue safe-light zone is visible ahead.
+
+They must reach it.
+
+Show actual running, acceleration, turning, and near misses.
+
+Do not replace the chase with repeated static walking shots.
+
+Use dynamic camera movement, environmental occlusion, sound, and short cuts.
+
+The characters reach the final illuminated section.
+
+Scout Wing retracts.
+
+The battery display clearly shows:
+
+"ONE CHARGE LEFT."
+
+### 0:39–0:49 — The betrayal
+
+The astronaut and Wangdoo arrive outside the medical shelter.
+
+The missing astronaut is visible through a large window.
+
+He reaches toward the door controls.
+
+For a moment, it appears that he will let them inside.
+
+Then he notices the approaching creature.
+
+He looks toward another person lying in a medical bed behind him.
+
+He makes a desperate decision.
+
+Show his hand moving a clearly labeled power control:
+
+"CORRIDOR" → "MED BAY"
+
+Power is redirected to the medical shelter.
+
+The shelter lights become brighter.
+
+The corridor lights switch off.
+
+The door locks.
+
+The protagonist and Wangdoo are now stranded in darkness.
+
+Narrator:
+
+"You finally reach him. But he shuts off your lights."
+
+The creature approaches.
+
+The astronaut pounds on the door.
+
+Wangdoo looks terrified.
+
+Make the action and consequences visually unmistakable.
+
+### 0:49–0:55 — The real reason
+
+The camera moves closer to the shelter window.
+
+The protagonist sees a second person lying injured in a medical bed.
+
+The shelter's life-support equipment was losing power.
+
+The missing astronaut redirected electricity to keep that person alive.
+
+Show the injured person's life-support monitor stabilizing.
+
+Narrator:
+
+"Wait. He wasn't just saving himself."
+
+Do not add complicated explanations.
+
+The audience should understand the moral conflict from the visuals.
+
+### 0:55–1:03 — The final Wing choice
+
+The creature is approaching through the dark corridor.
+
+Wangdoo has one charge left.
+
+Two Wing options appear.
+
+A — SHIELD WING
+
+Stay. Protect yourselves long enough to attempt to open the medical shelter and help the trapped survivors.
+
+B — BOOST WING
+
+Send Wangdoo to the escape control and attempt to reach the rescue spacecraft.
+
+Leave the trapped survivors behind.
+
+Show each possible Wing with a short visual simulation.
+
+The simulations must be clearly presented as possible outcomes, not events already happening.
+
+Do not hold static diagrams for several seconds.
+
+Use dynamic short previews.
+
+### 1:03–1:08 — Vote and cliffhanger
+
+Display large readable choices:
+
+A — STAY AND HELP
+
+Shield Wing.
+
+B — RUN FOR YOUR SHIP
+
+Boost Wing.
+
+Display:
+
+"COMMENT A OR B"
+
+"YOU DECIDE EPISODE 2"
+
+Keep the real emergency visible behind the choices.
+
+The final blue corridor light flickers.
+
+The creature's silhouette appears only a short distance behind Wangdoo.
+
+Cut to black before the creature reaches them.
+
+Do not explain the creature's identity.
+
+Do not resolve the vote.
+
+The last image must create a powerful need to see what happens next.
+
+### AltWing brand integration
+
+Include a concise, recognizable AltWing brand treatment during the Wing decision sequence.
+
+The branding must not replace the climax.
+
+Suggested copy:
+
+"Wangdoo has Wings. What could yours be?"
+
+"Explore engineering. Build real projects."
+
+"ALTWING.ORG"
+
+Use authentic AltWing assets where available.
+
+The fictional Wings are not the same as features on the actual website.
+
+Do not claim that students can equip Shield or Boost powers inside AltWing.
+
+AltWing is a real student platform for discovering interests and trying engineering challenges.
+
+The brand should feel connected through the idea of discovering different approaches and capabilities.
+
+Create an additional platform-focused promotional caption and pinned comment for social media.
+
+Do not add a long plain advertisement after the final cliffhanger.
+
+## 9. Cinematic chase requirements
+
+The chase must be the central action set piece.
+
+It should occupy approximately 10–12 seconds of meaningful movement.
+
+Use a consistent geography.
+
+Establish:
+
+- Where the astronaut and Wangdoo begin.
+- Where the safe area is located.
+- Where the creature is approaching from.
+- Which lights are about to fail.
+- Which direction the characters must run.
+
+The pursuit must be visible and understandable.
+
+Use:
+
+- Low tracking shots.
+- First-person or over-the-shoulder perspectives.
+- Rapid changes in proximity.
+- Movement through foreground obstacles.
+- Reflections of the threat.
+- Flashes of the creature's silhouette.
+- Clear environmental reactions.
+
+Avoid constant shaky camera movement.
+
+Avoid cheap, repetitive jump scares.
+
+Do not simply translate static models across a corridor.
+
+Use articulated animation and believable acceleration.
+
+The creature should feel dangerous because it moves quickly when the lights fail.
+
+## 10. Plot-twist quality requirements
+
+The major twist is the missing astronaut deliberately redirecting power away from the corridor.
+
+This twist must follow three clearly demonstrated facts.
+
+First:
+
+Corridor lights keep the characters safe.
+
+Second:
+
+The medical shelter needs power.
+
+Third:
+
+The missing astronaut controls the power routing.
+
+He chooses to preserve the medical shelter at the cost of the protagonist's safety.
+
+The second reveal is that another injured person depends on the shelter's life-support system.
+
+This changes the audience's interpretation of his decision.
+
+Do not introduce unrelated twists at the end.
+
+Do not use confusing messages such as:
+
+"I DIDN'T SEND THE SOS."
+
+The mystery must be understandable even without a narrator.
+
+The audience should wonder whether they would have made the same choice.
+
+## 11. Improve visual production quality
+
+The current output still looks too much like a game prototype.
+
+Improve:
+
+- Wangdoo's face and plush materials.
+- Astronaut articulation.
+- Character-environment shadows.
+- Environment texture detail.
+- Distinctive lighting.
+- Surface wear.
+- Spatial depth.
+- Camera framing.
+- Character movement.
+- Wing transformations.
+- Threat animation.
+- Sound synchronization.
+
+Use atmospheric darkness, but do not make the action unreadable.
+
+The creature can remain mostly silhouetted to preserve mystery and reduce the need for a complex detailed model.
+
+However, its movement must be believable and spatially coherent.
+
+A visible original threat is better than an elaborate monster design that cannot be animated convincingly.
+
+Do not copy the appearance of Dying Light's Volatiles.
+
+## 12. Narration
+
+Use one consistent natural American English narrator.
+
+Style:
+
+- Conversational.
+- Clear.
+- Slightly suspenseful.
+- Second-person.
+- Short everyday sentences.
+- No excessive exposition.
+- No technical jargon.
+
+Do not clone a third-party voice without permission.
+
+Wangdoo and the astronaut remain nonverbal.
+
+Allow moments of silence during major reveals.
+
+The narrator must never explain something contradictory to the images.
+
+## 13. Sound design
+
+Use layered atmospheric sound.
+
+Include:
+
+- Station ventilation.
+- Failing electrical equipment.
+- Emergency light shutdown.
+- Wangdoo footsteps.
+- Astronaut footsteps.
+- Scout Wing deployment.
+- Scanner pulse.
+- Distant creature movement.
+- Fast approaching footsteps.
+- Emergency alarms.
+- Heavy door locking.
+- Power-routing switch.
+- Medical equipment stabilizing.
+- Shield and Boost preview sounds.
+- Sudden silence before the final reveal.
+
+Give the creature a recognizable and consistent audio signature.
+
+Use purposeful silence to make its movement frightening.
+
+Do not make the music continuously loud.
+
+Use properly licensed assets.
+
+## 14. Physical animation and collision checks
+
+Mandatory:
+
+- No character-to-character intersections.
+- No wall clipping.
+- No floor penetration.
+- No floating feet.
+- No unnatural sliding.
+- No teleporting.
+- No Wing attachment clipping.
+- No impossible character rescue motions.
+- No unexplained changes in scale or position.
+
+Inspect intermediate frames during the chase.
+
+Wangdoo must remain visibly connected to the astronaut's route without intersecting his legs.
+
+The final Wing simulations must not be confused with actual events.
+
+Validate the creature's relationship to the illuminated areas.
+
+The creature should retreat from active safety lights and advance through darkness.
+
+## 15. Rendering workflow
+
+This is a complete production task.
+
+Do not stop after a partial preview.
+
+Inspect the existing project first.
+
+Preserve working assets.
+
+Implement the revised Episode 1.
+
+Render a low-resolution complete preview.
+
+Inspect the following especially carefully:
+
+1. First three seconds.
+2. Scout Wing transformation.
+3. Demonstration of the light/dark survival rule.
+4. The entire chase.
+5. The power-switch betrayal.
+6. The injured-person reveal.
+7. The A/B decision.
+8. The final cliffhanger.
+
+Fix significant issues.
+
+Then render the final complete MP4.
+
+Technical target:
+
+- 1080 × 1920.
+- 30 FPS.
+- H.264 MP4.
+- Approximately 68–70 seconds.
+- English narration.
+- Subtitles.
+- Cinematic audio.
+
+Do not produce Episode 2.
+
+Do not modify the production AltWing website.
+
+Do not use paid third-party generation services without approval.
+
+## 16. Final deliverables
+
+Deliver:
+
+- `the-last-wing-ep01-the-last-light-final.mp4`
+- Updated source code.
+- Improved Wangdoo model.
+- Reusable Wing animations.
+- Original creature animation.
+- Updated spaceship and station environments.
+- Complete narration script.
+- Sound assets.
+- Contact sheet.
+- Collision-check report.
+- Continuity notes.
+- Instagram caption.
+- Pinned promotional comment.
+
+Do not claim the final file is complete unless it has been rendered and verified.
+
+## FINAL DIRECTOR'S REQUIREMENTS
+
+The first three seconds must create immediate curiosity.
+
+The rescue mission must be easy to understand.
+
+Wangdoo must be lovable.
+
+His Scout Wing must have a clear, important function.
+
+The creature must feel genuinely dangerous.
+
+The characters must physically run for their lives.
+
+The rule about light and darkness must be obvious.
+
+The power-switch betrayal must shock the audience.
+
+The injured-person reveal must make the audience reconsider the missing astronaut's actions.
+
+The final choice must be morally and physically meaningful.
+
+AltWing must be promoted naturally and accurately.
+
+**Create a thrilling interactive survival story that people want to watch even if they have never heard of AltWing.**
+
+Then use the story to introduce the idea that exploring challenges helps people discover their own capabilities.
+
+Complete and render the entire Episode 1.
