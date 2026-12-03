@@ -1,9 +1,15 @@
 {
-  "mode": "preview",
-  "revision": "wing-reveal-full-episode-v4-clear-charge-and-cabin-clearance",
+  "mode": "final",
+  "revision": "wing-reveal-native-final-after-actual-full-preview-review",
   "chunks": [
+    0,
     1,
-    3
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
   ],
   "focusedTimes": [
     0.9,
@@ -24,7 +30,5 @@
     63.2,
     66.1,
     67.5
-  ],
-  "reusePreviewRun": 47040668001,
-  "reusePatchRun": 47041219250
+  ]
 }
