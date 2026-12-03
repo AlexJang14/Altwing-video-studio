@@ -10,7 +10,7 @@ function aNear(t:number){return humanWalk(t,nearA,19.8,22.2,'run');}function wNe
 function aChase(t:number){return humanWalk(t,CHASE_A,27,38.2,'run');}function wChase(t:number){return plushWalk(t,CHASE_W,27,38.2,true);}
 function toA(a:Person,t:number,from:number,to:number,start:number,end:number,next?:Person){return turnPerson(a,t,from,to,start,end,{from:a.pose.feet,to:next?.pose.feet});}
 function toW(w:Plush,t:number,from:number,to:number,start:number,end:number,next?:Plush){return turnPenguin(w,t,from,to,start,end,{from:w.pose.feet,to:next?.pose.feet})as Plush;}
-export function controlPoint(t:number):V3{return[-.24,1.29-.25*switchState(t),35.99];}
+export function controlPoint(t:number):V3{return[-.24,1.29-.25*switchState(t),35.865];}
 export function missingActor(t:number):Person{
  let a:Person={p:[-.60,0,36.35],yaw:Math.PI,pose:{bodyY:-.115,headPitch:.10,feet:[{p:[-.132,.07,0],yaw:0},{p:[.132,.07,0],yaw:0}]}};
  const neutral=structuredClone(a);if(t>=40.2&&t<42.2){const u=between(t,40.2,42.2,.35);a.pose.leftTarget=blendV(restGripWorld(a,-1),[-.05,1.36,36.01],u);a.pose.leftPole=[-.4,.1,1];}
