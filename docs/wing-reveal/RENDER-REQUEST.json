@@ -1,13 +1,7 @@
 {
   "mode": "preview",
-  "revision": "wing-reveal-full-episode-v1",
+  "revision": "wing-reveal-full-episode-v2-caption-clearance",
   "chunks": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
     6,
     7
   ],
@@ -30,5 +24,6 @@
     63.2,
     66.1,
     67.5
-  ]
+  ],
+  "reusePreviewRun": 47040668001
 }

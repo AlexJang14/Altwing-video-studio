@@ -108,6 +108,12 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - name: Wait for the preserved full-preview chunks before assembling a focused correction
+        if: needs.prepare.outputs.reuse_run != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REUSE_RUN: ${{ needs.prepare.outputs.reuse_run }}
+        run: gh run watch "$REUSE_RUN" --exit-status --interval 20
       - uses: actions/download-artifact@v4
         if: needs.prepare.outputs.reuse_run != ''
         with:

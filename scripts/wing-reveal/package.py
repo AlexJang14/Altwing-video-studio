@@ -27,7 +27,7 @@ with zipfile.ZipFile(out/'the-last-wing-ep01-wing-reveal-final-editable-source.z
  for top in ['src','public','scripts','docs','.github']:
   for p in sorted((ROOT/top).rglob('*')):
    if p.is_file()and'__pycache__'not in p.parts and p.suffix not in ['.pyc','.log','.blend1']:z.write(p,p.relative_to(ROOT))
- for n in ['package.json','package-lock.json','remotion.config.ts','tsconfig.json','README.md','ASSETS.md','.gitignore']:
+ for n in ['package.json','package-lock.json','remotion.config.ts','tsconfig.json','README.md','ASSETS.md','CINEMATIC-REBUILD.md','.npmrc','.gitignore']:
   if(ROOT/n).exists():z.write(ROOT/n,n)
  z.write(ROOT/'docs/wing-reveal/EDITING.txt','START-HERE.txt')
  for name in ['motion-validation.json','story-timing-check.json']:z.write(ROOT/'work/wing-reveal'/name,'verification/'+name)

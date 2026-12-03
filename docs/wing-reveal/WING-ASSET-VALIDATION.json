@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "method": "GLB binary headers, internal references, one-slot nodes and real animation channels",
+  "assets": [
+    {
+      "file": "wing-system.glb",
+      "bytes": 1532912,
+      "sha256": "253200a568e2dabbb7ea16e36716ae4d5c11177632ec216ddd5e3d76ea24a999",
+      "animations": [
+        {
+          "name": "scout-deploy",
+          "channels": 57
+        },
+        {
+          "name": "boost-deploy",
+          "channels": 57
+        },
+        {
+          "name": "shield-deploy",
+          "channels": 57
+        }
+      ],
+      "selfContained": true
+    },
+    {
+      "file": "scout-wing.glb",
+      "bytes": 541588,
+      "sha256": "fecc6dfde12698a4bb9f6f0921d427f99f96097b6593fe57d376549e1bde775b",
+      "animations": [
+        {
+          "name": "scout-deploy",
+          "channels": 33
+        }
+      ],
+      "selfContained": true
+    },
+    {
+      "file": "boost-wing.glb",
+      "bytes": 267900,
+      "sha256": "c2e0ba670838355b33ba088a7c6b61d3e7a891b34aea60b1054386a1cd0098e4",
+      "animations": [
+        {
+          "name": "boost-deploy",
+          "channels": 17
+        }
+      ],
+      "selfContained": true
+    },
+    {
+      "file": "shield-wing.glb",
+      "bytes": 613828,
+      "sha256": "ad33e3525e2cdf94b07ebbb2bbb17d8c96683318a37d1287b6343519eb4dd481",
+      "animations": [
+        {
+          "name": "shield-deploy",
+          "channels": 21
+        }
+      ],
+      "selfContained": true
+    }
+  ]
+}
