@@ -8,7 +8,7 @@ export const DockingFilm:React.FC=()=>{const t=useCurrentFrame()/30,{width,heigh
  {t>=3&&t<4.2&&<div style={{position:'absolute',top:170,left:65,right:85,fontSize:48,fontWeight:700,textAlign:'center',letterSpacing:2}}>60 SECONDS EARLIER</div>}
  {t>=5.2&&t<8&&<div style={{position:'absolute',left:80,right:90,top:180,display:'flex',alignItems:'center',gap:28,padding:24,background:'#0c141bed',borderRadius:10}}><Img src={staticFile('docking/missing-portrait.png')} style={{width:300,height:360,objectFit:'cover',borderRadius:6}}/><div><div style={{...small,color:gold}}>RESCUE BRIEFING</div><div style={{fontSize:47,fontWeight:700,lineHeight:1.13,marginTop:20}}>ONE MISSING<br/>ASTRONAUT</div><div style={{fontSize:30,lineHeight:1.25,marginTop:20,color:'#ffb375'}}>Remember the<br/>orange patch.</div></div></div>}
  {t>=10&&t<10.6&&<div style={{position:'absolute',left:65,top:174}}><div style={{...small,color:gold}}>YOUR LITTLE EXPLORATION COMPANION</div><div style={{fontSize:77,fontWeight:700,marginTop:10}}>WANGDOO</div></div>}
- {t>=15.5&&t<16&&<div style={{position:'absolute',left:65,top:165,...small,color:gold}}>TWO CHARGES · MODULAR WINGS</div>}
+ {t>=14.4&&t<16&&<div style={{position:'absolute',left:65,top:165,...small,color:gold}}>TWO CHARGES · MODULAR WINGS</div>}
  {t>=19&&t<20.3&&<div style={{position:'absolute',left:65,top:170,...small,color:blue}}>SCOUT WING · SIGNAL DETECTED</div>}
  {t>=19.7&&t<20.7&&<div style={{position:'absolute',left:65,top:225,...small,color:gold}}>ONE CHARGE REMAINS</div>}
  {t>=20.7&&t<22.8&&<div style={{position:'absolute',left:65,right:85,top:175,...small,color:blue,textAlign:'center'}}>SCOUT · RECONSTRUCTED SCAN</div>}

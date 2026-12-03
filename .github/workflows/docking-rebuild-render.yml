@@ -11,6 +11,8 @@ jobs:
     timeout-minutes: 45
     outputs:
       mode: ${{ steps.request.outputs.mode }}
+      chunks: ${{ steps.request.outputs.chunks }}
+      reuse_run: ${{ steps.request.outputs.reuse_run }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,6 +23,10 @@ jobs:
         run: |
           MODE=$(node -p "JSON.parse(require('fs').readFileSync('docs/docking/RENDER-REQUEST.json')).mode")
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          CHUNKS=$(node -p "JSON.stringify(JSON.parse(require('fs').readFileSync('docs/docking/RENDER-REQUEST.json')).chunks || [0,1,2,3,4,5,6,7])")
+          REUSE=$(node -p "JSON.parse(require('fs').readFileSync('docs/docking/RENDER-REQUEST.json')).reusePreviewRun || ''")
+          echo "chunks=$CHUNKS" >> "$GITHUB_OUTPUT"
+          echo "reuse_run=$REUSE" >> "$GITHUB_OUTPUT"
       - run: npm ci --no-audit --no-fund
       - run: npm run typecheck
       - name: Use lockfile-pinned media binaries
@@ -29,7 +35,8 @@ jobs:
         run: npx tsx scripts/docking/check-motion.ts
       - run: python3 scripts/docking/story-check.py
       - run: CHROME_PATH=$(command -v google-chrome) node scripts/docking/render.mjs support
-      - run: CHROME_PATH=$(command -v google-chrome) node scripts/docking/render.mjs qa
+      - if: steps.request.outputs.mode == 'preview' && steps.request.outputs.reuse_run == ''
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/docking/render.mjs qa
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -58,7 +65,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        chunk: [0,1,2,3,4,5,6,7]
+        chunk: ${{ fromJSON(needs.prepare.outputs.chunks) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -88,6 +95,7 @@ jobs:
     timeout-minutes: 25
     permissions:
       contents: write
+      actions: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -95,6 +103,14 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        if: needs.prepare.outputs.reuse_run != ''
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ needs.prepare.outputs.reuse_run }}
+          pattern: docking-chunk-*
+          merge-multiple: true
+          path: work/docking/segments-${{ needs.prepare.outputs.mode }}
       - uses: actions/download-artifact@v4
         with:
           pattern: docking-chunk-*
@@ -131,7 +147,7 @@ jobs:
         if: needs.prepare.outputs.mode == 'final'
         run: |
           ffmpeg -v error -y -i work/docking/deliverables/the-last-wing-ep01-fake-sos-final-rebuild.mp4 -vf scale=540:960 -c:v libx264 -crf 21 -c:a copy -movflags +faststart work/docking/deliverables/the-last-wing-ep01-fake-sos-final-rebuild-preview.mp4
-          python3 -m http.server 8097 --directory work/docking/deliverables --bind 127.0.0.1 > /tmp/directors-cut-http.log 2>&1 &
+          python3 -m http.server 8097 --directory work/docking/deliverables --bind 127.0.0.1 > /tmp/docking-http.log 2>&1 &
           CHROME_PATH=$(command -v google-chrome) node scripts/docking/playback.mjs
           python3 scripts/docking/check-audio.py
           python3 scripts/docking/package.py
