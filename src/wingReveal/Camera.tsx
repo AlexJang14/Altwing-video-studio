@@ -8,15 +8,15 @@ export function camera(display:number):Shot{const t=storyTime(display),b=blockin
  if(t<10)return introCamera(9+(t-8.4)*3/1.6);
  if(t<10.9)return{p:[w[0]+.74,.75,w[2]-1.36],look:[w[0],.49,w[2]],fov:40};
  if(t<15.5)return introCamera(introTime(t));
- if(t<17)return{p:[w[0]-.78,.70,w[2]-.80],look:[w[0],.35,w[2]],fov:51};
+ if(t<17)return{p:[w[0]-1.45,.50,w[2]-.10],look:[w[0]-.20,.35,w[2]],fov:50};
  if(t<17.7)return{p:[-1.4,1.40,-5.8],look:[.05,.91,-9.5],fov:62};
  if(t<20.6){const u=ramp(t,18.25,19.95);return{p:[w[0]-.10,.72+.10*u,w[2]+1.35+.75*u],look:[w[0],.37,w[2]+.12],fov:64};}
  if(t<22.7)return{p:[w[0]+.52,1.1,w[2]+.85],look:[.05,1.02,-10.6],fov:69};
  if(t<24.4){const u=ramp(t,22.7,24.4);return{p:blendV([-.4,1.30,-8.4],[0,1.25,-9.65],u),look:[0,1.08,-11.03],fov:74};}
  if(t<25.7)return{p:[-.48,1.16,-9.85],look:[-.13,1.07,-11.08],fov:70};
  if(t<27)return{p:[w[0]-.7,.79,w[2]+1.35],look:[w[0],.38,w[2]],fov:55};
- if(t<28.3)return{p:[w[0]-.47,.56,w[2]+.85],look:[w[0],.23,w[2]],fov:44};
- if(t<30)return{p:[w[0]+.45,.87,w[2]-.95],look:[w[0]+.25,.72,w[2]-.1],fov:60};
+ if(t<28.3)return{p:[w[0]-.16,.16,w[2]+1.0],look:[w[0],.215,w[2]+.35],fov:40};
+ if(t<30)return{p:[-1.9,1.4,-9.8],look:[.02,.90,-9.35],fov:65};
  if(t<37.5)return{p:[a[0]-1.45,1.6,a[2]+4.2],look:[a[0]-.30,.94,a[2]-.25],fov:59};
  if(t<42.3)return{p:[a[0]-1.8,1.38,a[2]+3.25],look:[a[0]-.30,.75,a[2]-.45],fov:66};
  if(t<47.3){const u=ramp(t,43.5,47.1);return{p:blendV([-5,2.5,1],[-2.8,1.42,2.50],u),look:blendV([-1,1,7.5],[-.35,.75,6.3],u),fov:73-11*u};}
