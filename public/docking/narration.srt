@@ -1,0 +1,51 @@
+1
+00:00:00,050 --> 00:00:01,113
+That's your ship.
+
+2
+00:00:01,233 --> 00:00:02,822
+And it's leaving without you.
+
+3
+00:00:03,550 --> 00:00:06,072
+You came to rescue a missing astronaut.
+
+4
+00:00:10,050 --> 00:00:11,106
+Meet Wangdoo.
+
+5
+00:00:11,286 --> 00:00:13,413
+Your tiny exploration companion.
+
+6
+00:00:17,250 --> 00:00:18,841
+Someone's calling for help.
+
+7
+00:00:22,500 --> 00:00:24,098
+The call for help was fake.
+
+8
+00:00:27,200 --> 00:00:29,285
+It's the astronaut you came to save.
+
+9
+00:00:48,100 --> 00:00:49,371
+One charge left.
+
+10
+00:00:50,200 --> 00:00:51,639
+Boost to reach the ship.
+
+11
+00:00:52,650 --> 00:00:54,504
+Or Shield to block the blast.
+
+12
+00:00:56,100 --> 00:00:57,543
+Which Wing would you choose?
+
+13
+00:01:03,150 --> 00:01:05,319
+Explore your own path on AltWing.

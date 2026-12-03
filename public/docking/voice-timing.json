@@ -1,0 +1,106 @@
+[
+  {
+    "at": 0.05,
+    "end": 1.113417,
+    "duration": 1.0634166666666667,
+    "text": "That's your ship.",
+    "file": "docking/voice/00-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 1.233417,
+    "end": 2.822042,
+    "duration": 1.588625,
+    "text": "And it's leaving without you.",
+    "file": "docking/voice/00-01.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 3.55,
+    "end": 6.071625,
+    "duration": 2.521625,
+    "text": "You came to rescue a missing astronaut.",
+    "file": "docking/voice/01-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 10.05,
+    "end": 11.105625,
+    "duration": 1.055625,
+    "text": "Meet Wangdoo.",
+    "file": "docking/voice/02-00.wav",
+    "synthesisSpeed": 1.0907184109273904
+  },
+  {
+    "at": 11.285625,
+    "end": 13.41325,
+    "duration": 2.127625,
+    "text": "Your tiny exploration companion.",
+    "file": "docking/voice/02-01.wav",
+    "synthesisSpeed": 1.0907184109273904
+  },
+  {
+    "at": 17.25,
+    "end": 18.841083,
+    "duration": 1.5910833333333334,
+    "text": "Someone's calling for help.",
+    "file": "docking/voice/03-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 22.5,
+    "end": 24.098417,
+    "duration": 1.5984166666666666,
+    "text": "The call for help was fake.",
+    "file": "docking/voice/04-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 27.2,
+    "end": 29.284708,
+    "duration": 2.0847083333333334,
+    "text": "It's the astronaut you came to save.",
+    "file": "docking/voice/05-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 48.1,
+    "end": 49.371417,
+    "duration": 1.2714166666666666,
+    "text": "One charge left.",
+    "file": "docking/voice/06-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 50.2,
+    "end": 51.638542,
+    "duration": 1.4385416666666666,
+    "text": "Boost to reach the ship.",
+    "file": "docking/voice/07-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 52.65,
+    "end": 54.504,
+    "duration": 1.854,
+    "text": "Or Shield to block the blast.",
+    "file": "docking/voice/08-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 56.1,
+    "end": 57.542667,
+    "duration": 1.4426666666666668,
+    "text": "Which Wing would you choose?",
+    "file": "docking/voice/09-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 63.15,
+    "end": 65.319042,
+    "duration": 2.1690416666666668,
+    "text": "Explore your own path on AltWing.",
+    "file": "docking/voice/10-00.wav",
+    "synthesisSpeed": 0.99
+  }
+]

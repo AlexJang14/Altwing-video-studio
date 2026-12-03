@@ -1,0 +1,33 @@
+THE LAST WING — EPISODE 1: THE FAKE SOS — CAUSAL DOCKING REBUILD
+70 seconds / 2100 frames / 1080x1920 / 30 fps
+
+Source is editable Remotion/React/Three.js plus Blender source/builders. Earlier films and compositions are preserved; this is not Episode 2.
+
+Reproducible setup: Node 22; npm ci --no-audit --no-fund; npm run typecheck.
+Open editor: npx remotion studio src/index.ts --port 3000
+Select Docking-Rebuild-Episode1. No website/backend credentials are needed.
+
+New source: src/docking; baked assets/public audio: public/docking; scripts: scripts/docking.
+Main blocking and all contact/energy/rope/debris mathematics: src/docking/motion.ts.
+Camera/shot changes: src/docking/Camera.tsx. Physical environment: Environment.tsx and sceneMath.ts.
+Dialogue/cue timing: src/docking/episode.json; final SRT/voice timing in public/docking.
+
+Verification:
+  npx tsx scripts/docking/check-motion.ts
+  python3 scripts/docking/story-check.py
+  CHROME_PATH=/usr/bin/chromium node scripts/docking/render.mjs support
+  CHROME_PATH=/usr/bin/chromium node scripts/docking/render.mjs qa
+
+Render each chunk 0..7:
+  CHROME_PATH=/usr/bin/chromium node scripts/docking/render.mjs final 0
+Move generated work/docking/renders/docking-final-*.mp4 to work/docking/segments-final/.
+Then python3 scripts/docking/assemble.py final.
+Preview mode uses identical scene source at half resolution. Main export is native 1080x1920, not an upscaled preview. ffmpeg/ffprobe must be on PATH; the lockfile-pinned Remotion binaries are in node_modules/@remotion/compositor-linux-x64-gnu. Python image tools require Pillow.
+
+Blender 4.3.2 rebuild: blender -b -t 2 --python scripts/build_docking_characters.py
+Blender source: public/docking/docking-characters.blend.
+Optional narrator regeneration requires Python kokoro-onnx, soundfile, NumPy and official full-precision v1.0 model weights/voices documented in LICENSES.md. Existing rendered waveforms are included, so these large model dependencies are unnecessary to edit/render the film.
+
+Audio final-mix.m4a is a continuous AAC master used at assembly. master.mp3 is the Remotion preview track. The canonical knock has a recorded checksum. Stock American English am_michael is the only narrator; no voice cloning. Check the actual encoded MP4 with scripts/docking/check-audio.py.
+
+Review scope and limitations are in quality-control-report.json and docs/docking/PREVIEW-REVIEW.json. No exact plush-photo likeness or human-by-ear audio review is claimed. A/B interaction is comment voting; the MP4 itself does not contain clickable branching. No separate web player is required.

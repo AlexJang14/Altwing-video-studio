@@ -1,0 +1,89 @@
+{
+  "title": "THE LAST WING \u2014 THE FAKE SOS: Final Story Rebuild",
+  "duration": 70,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "filename": "the-last-wing-ep01-fake-sos-final-rebuild.mp4",
+  "narration": [
+    {
+      "at": 0.05,
+      "until": 2.9,
+      "phrases": [
+        "That's your ship.",
+        "And it's leaving without you."
+      ]
+    },
+    {
+      "at": 3.55,
+      "until": 7.2,
+      "phrases": [
+        "You came to rescue a missing astronaut."
+      ]
+    },
+    {
+      "at": 10.05,
+      "until": 13.45,
+      "phrases": [
+        "Meet Wangdoo.",
+        "Your tiny exploration companion."
+      ]
+    },
+    {
+      "at": 17.25,
+      "until": 19.3,
+      "phrases": [
+        "Someone's calling for help."
+      ]
+    },
+    {
+      "at": 22.5,
+      "until": 24.9,
+      "phrases": [
+        "The call for help was fake."
+      ]
+    },
+    {
+      "at": 27.2,
+      "until": 30.0,
+      "phrases": [
+        "It's the astronaut you came to save."
+      ]
+    },
+    {
+      "at": 48.1,
+      "until": 50.0,
+      "phrases": [
+        "One charge left."
+      ]
+    },
+    {
+      "at": 50.2,
+      "until": 52.4,
+      "phrases": [
+        "Boost to reach the ship."
+      ]
+    },
+    {
+      "at": 52.65,
+      "until": 55.2,
+      "phrases": [
+        "Or Shield to block the blast."
+      ]
+    },
+    {
+      "at": 56.1,
+      "until": 59.2,
+      "phrases": [
+        "Which Wing would you choose?"
+      ]
+    },
+    {
+      "at": 63.15,
+      "until": 65.8,
+      "phrases": [
+        "Explore your own path on AltWing."
+      ]
+    }
+  ]
+}

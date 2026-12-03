@@ -1,0 +1,440 @@
+# THE LAST WING — EPISODE 1
+## FINAL STORY LOGIC AND CINEMATIC RETENTION REBUILD
+
+You are the lead film director, suspense screenwriter, character animator, cinematographer, sound designer, and senior Remotion engineer.
+
+I reviewed the latest complete 72-second video:
+
+`the-last-wing-ep01-fake-sos-directors-cut.mp4`
+
+The episode has serious storytelling and physical-action problems.
+
+**Your assignment is to FIX THE ENTIRE COMPLETED EPISODE, not just adjust a few transitions. Deliver one finished, fully rendered MP4.**
+
+Work in the existing repository:
+
+`AlexJang14/Altwing-video-studio`
+
+Preserve previous versions and reuse functional infrastructure.
+
+Do not produce Episode 2.
+
+## 1. Critical problem: the shutter rescue scene makes no sense
+
+Around 44–52 seconds, an emergency shutter appears, Wangdoo inexplicably slows or stops, and the astronaut turns back and appears to rescue him.
+
+The animation does not establish:
+
+- What caused the shutter to close.
+- Why Wangdoo stopped.
+- Whether Wangdoo was physically trapped.
+- What the astronaut actually did to rescue him.
+- What danger the rescue prevented.
+
+This creates confusion instead of emotional impact.
+
+**DELETE THIS ENTIRE CONTRIVED RESCUE SEQUENCE.**
+
+Do not attempt to explain it with extra narration or text.
+
+Replace it with a physically understandable docking-bay emergency.
+
+The astronaut and Wangdoo reach the spacecraft docking area together.
+
+The rescue spacecraft begins undocking.
+
+Its engines activate.
+
+Show the actual engine nozzles, increasing light, flying debris, and the physical direction of the dangerous exhaust.
+
+Wangdoo begins moving too close to the hazardous area.
+
+The astronaut clearly sees the engine hazard, grabs Wangdoo by his backpack harness, and pulls him backward to safety.
+
+Show the complete action in a clear wide shot, followed by a close-up of the frightened penguin.
+
+This must be an actual coordinated motion sequence with believable contact.
+
+If the animation cannot convincingly depict this action, show the astronaut stepping between Wangdoo and the danger and guiding him to cover instead.
+
+Do not create another arbitrary fall or rescue event.
+
+The cause of the danger, the characters' reaction, and the successful avoidance must be visually unmistakable.
+
+## 2. Fundamental narrative reset
+
+The current story still does not feel exciting enough.
+
+Do not add another unrelated mystery or random monster.
+
+Use a single straightforward premise:
+
+**An astronaut travels to a space station to rescue a missing person. The distress signal is a trap. While investigating it, the missing person takes the astronaut's rescue ship.**
+
+Everything that happens must follow logically from that situation.
+
+The audience should understand the story without knowing anything about engineering or science fiction.
+
+The underlying mystery — who actually sent the SOS — remains unresolved until future episodes.
+
+Do not introduce time travel, clones, alternate realities, or unrelated plot devices.
+
+## 3. Rebuild the first three seconds
+
+Start immediately with the rescue spacecraft activating its engines while the astronaut is still inside the station.
+
+Show the spacecraft moving away from the docking structure.
+
+Narrator:
+
+"That's your ship. And it's leaving without you."
+
+Do not reveal the thief's identity yet.
+
+Immediately transition to a clear short flashback:
+
+"60 SECONDS EARLIER"
+
+The next shots establish why the astronaut came to the station.
+
+Avoid a confusing opening of close-ups showing anonymous legs, unrecognizable machinery, or mostly black frames.
+
+The hook must be understandable within three seconds.
+
+## 4. Establish the rescue mission
+
+Show a simple rescue briefing with one missing astronaut.
+
+The missing person wears a clearly recognizable orange shoulder patch.
+
+Show the protagonist and Wangdoo arriving in their own small rescue spacecraft.
+
+Narrator:
+
+"You came to rescue a missing astronaut."
+
+The audience must understand:
+
+- Who needs rescuing.
+- Why the protagonist entered the station.
+- Which spacecraft belongs to the protagonist.
+- Who Wangdoo is.
+
+Do not overload the viewer with technical details.
+
+## 5. Improve Wangdoo's emotional appeal
+
+The current Wangdoo is still too visually simple.
+
+His eyes and face must become more expressive.
+
+Use the supplied real gray-and-white penguin plush reference.
+
+Improve:
+
+- Large rounded gray head.
+- Soft white cheeks and belly.
+- Yellow beak and feet.
+- Smooth, attractive plush proportions.
+- Soft fabric-like materials.
+- Readable facial expressions.
+- Happy, curious, frightened, and relieved expressions.
+- Natural waddling and body movement.
+
+His default eyes should be recognizable and cute.
+
+During surprise and danger, his eyes must open wide and show clear emotional reaction.
+
+Keep his eyes large enough to read on a phone screen.
+
+Use an actual character close-up early in the episode.
+
+Show a brief moment of warmth between Wangdoo and the astronaut.
+
+Wangdoo must feel like a character the audience wants to protect, not merely a moving scanner.
+
+## 6. Give Scout Wing a meaningful action
+
+During the station investigation, the astronaut hears an SOS and knocking behind a locked door.
+
+Wangdoo activates Scout Wing.
+
+He initially detects a distress signal.
+
+Then he scans more carefully and discovers that the knocking is coming from a concealed electronic speaker.
+
+Show the speaker and cable clearly.
+
+The astronaut realizes the SOS was prerecorded.
+
+Narrator:
+
+"The call for help was fake."
+
+This discovery must have a consequence.
+
+Immediately afterward, Wangdoo detects an unauthorized person inside the rescue spacecraft.
+
+The astronaut checks the live camera.
+
+The person has the same orange shoulder patch as the missing astronaut.
+
+The protagonist realizes the rescue target is taking the ship.
+
+This is the main visual twist.
+
+Do not reveal the identity before this moment.
+
+## 7. Replace the confusing chase with physical action
+
+After the ship alert, both characters immediately run together toward the docking bay.
+
+Use a continuous, understandable movement path.
+
+Show:
+
+- The astronaut turning toward the ship.
+- Wangdoo running beside or just behind the astronaut.
+- The departure countdown.
+- The open docking bay.
+- The spacecraft beginning to undock.
+- The engine hazard becoming visible.
+- The astronaut protecting Wangdoo from the exhaust and debris.
+
+Do not introduce a random emergency shutter.
+
+Do not make Wangdoo suddenly freeze for no reason.
+
+Do not show the astronaut returning to a location without explaining why.
+
+The camera must establish where both characters are in relation to the departing ship.
+
+Preserve the urgency.
+
+The characters should not casually stand still during the emergency.
+
+## 8. Make the Wing system logical
+
+Earlier in the episode, visually establish Wangdoo's backpack and modular Wings.
+
+Show that his battery initially has two charges.
+
+Scout Wing uses one charge during the investigation.
+
+The battery display drops to one remaining charge.
+
+This establishes the energy limitation before the final dilemma.
+
+At the docking bay, two emergency Wings are available.
+
+BOOST WING:
+
+A propulsion system that may allow Wangdoo to pull the astronaut toward the departing ship using a secured tow connection.
+
+Danger: the maneuver is risky and consumes the final charge.
+
+SHIELD WING:
+
+A brief protective field that can keep both characters safe from the immediate engine hazard.
+
+Danger: they remain stranded on the station while the ship departs.
+
+Both options require the remaining charge.
+
+Make the physical effects and limitations visually understandable.
+
+Do not claim Boost Wing can magically transport the characters instantly.
+
+Do not create an impossible propulsion sequence without a plausible animated attachment or towing mechanism.
+
+## 9. Revised final timeline
+
+Total duration: approximately 66–70 seconds.
+
+0–3 seconds:
+The rescue ship starts leaving without the protagonist. Immediate hook.
+
+3–10 seconds:
+Simple rescue briefing and arrival. One missing astronaut.
+
+10–16 seconds:
+Introduce the adorable Wangdoo, his personality, and modular backpack.
+
+16–25 seconds:
+Explore the station. Hear SOS. Scout Wing reveals an electronic speaker.
+
+25–34 seconds:
+Live spacecraft camera shows the missing astronaut with the orange patch activating the departure controls.
+
+34–48 seconds:
+Actual running, spacecraft undocking, engine hazard, and clear protective interaction between the astronaut and Wangdoo.
+
+48–56 seconds:
+One remaining Wing charge. Boost or Shield. Show why each choice matters.
+
+56–63 seconds:
+Interactive A/B ending. Large readable text. The physical emergency continues in the background.
+
+63–66 seconds:
+Integrate concise AltWing identity and a short reason to visit the real platform.
+
+66–70 seconds:
+The missing astronaut sends:
+
+"I DIDN'T SEND THE SOS."
+
+The original three-knock sound returns.
+
+The protagonist looks toward the locked station door.
+
+Cut to black.
+
+No further advertisement.
+
+## 10. Make the ending irresistible
+
+The final message must change how viewers understand the missing astronaut.
+
+Until this point, the audience believes the missing person deliberately lured the protagonist into a trap.
+
+The message suggests the missing astronaut may instead be fleeing from whoever created the false signal.
+
+Do not reveal whether the message is trustworthy.
+
+Do not introduce another random character or unrelated threat.
+
+Let viewers wonder:
+
+Who actually sent the SOS?
+
+Why is the missing astronaut stealing the spacecraft?
+
+What is behind the locked door?
+
+These unanswered questions should motivate Episode 2.
+
+## 11. AltWing branding
+
+This is a promotional video for the real website:
+
+https://altwing.org
+
+AltWing helps students explore engineering, discover their interests, and build projects.
+
+Wangdoo represents supportive guidance.
+
+The astronaut represents someone learning to make independent decisions.
+
+The modular Wing system symbolizes different abilities and ways of solving problems.
+
+Use authentic branding.
+
+Do not falsely claim that the fictional Boost and Shield powers exist on the real website.
+
+Integrate the message:
+
+"Which Wing would you choose?"
+
+"Explore your own path on AltWing."
+
+"ALTWING.ORG"
+
+Use the voting segment for the brand connection.
+
+Do not insert an unrelated advertising scene after the final plot twist.
+
+Prepare an Instagram caption and pinned comment separately to explain the actual platform features.
+
+## 12. Visual and technical quality
+
+Reuse working code where practical, but improve the actual visual presentation.
+
+Prioritize:
+
+- Clear environments and spatial continuity.
+- Better Wangdoo expressions.
+- Actual running movement.
+- Physically coherent character interactions.
+- Cinematic camera direction.
+- Understandable action.
+- Meaningful lighting.
+- Properly synchronized narration.
+- Distinctive suspense sound design.
+- No accidental character intersections.
+
+Inspect the entire 34–56-second movement sequence at short frame intervals.
+
+Verify there is no geometry intersection or physically impossible character motion.
+
+Do not rely on collision-test numbers alone.
+
+Actually inspect the rendered frames.
+
+Do not create another inexplicable rescue or unrelated mechanical accident.
+
+## 13. Narration and suspense
+
+Use one natural American English narrator.
+
+Use short, everyday sentences.
+
+Avoid technical vocabulary.
+
+Wangdoo and the astronaut do not speak.
+
+Narration should establish essential context and let the visual scenes carry the drama.
+
+Use sound effects for:
+
+- Fake knocking.
+- Scanner activation.
+- Recorded SOS.
+- Ship security warning.
+- Engine startup.
+- Docking mechanisms.
+- Running footsteps.
+- Flying debris.
+- Wing power depletion.
+- Final mysterious transmission.
+
+Use silence strategically.
+
+The final three-knock motif should be identical to the earlier knocking.
+
+## 14. Final delivery
+
+Complete and render the entire revised Episode 1.
+
+Do not stop after a storyboard or partial preview.
+
+Render a low-resolution preview first.
+
+Inspect the opening, physical-action continuity, Wangdoo expressions, final choice, and cliffhanger.
+
+Fix significant problems.
+
+Then render the final full-resolution MP4.
+
+Target:
+- 1080 × 1920.
+- 30 FPS.
+- H.264 MP4.
+- Approximately 66–70 seconds.
+
+Deliver:
+
+- Final playable MP4.
+- Updated source project.
+- Wangdoo expression previews.
+- Episode contact sheet.
+- Narration script.
+- Quality-control report.
+- Instagram caption and pinned comment.
+
+Preserve the previous versions.
+
+Do not create Episode 2.
+
+**The purpose of this revision is to eliminate confusing scenes, make every action causally understandable, create genuine suspense, make Wangdoo emotionally appealing, and make the audience want to watch Episode 2.**
+
+Implement the complete revision, verify the result, and deliver the final video.
