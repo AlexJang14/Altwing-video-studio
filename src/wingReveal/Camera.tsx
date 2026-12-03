@@ -8,7 +8,7 @@ export function camera(display:number):Shot{const t=storyTime(display),b=blockin
  if(t<10)return introCamera(9+(t-8.4)*3/1.6);
  if(t<10.9)return{p:[w[0]+.74,.75,w[2]-1.36],look:[w[0],.49,w[2]],fov:40};
  if(t<15.5)return introCamera(introTime(t));
- if(t<17)return{p:[w[0]-1.45,.50,w[2]-.10],look:[w[0]-.20,.35,w[2]],fov:50};
+ if(t<17)return{p:[w[0]-1.15,.50,w[2]-.10],look:[w[0]-.20,.35,w[2]],fov:58};
  if(t<17.7)return{p:[-1.4,1.40,-5.8],look:[.05,.91,-9.5],fov:62};
  if(t<20.6){const u=ramp(t,18.25,19.95);return{p:[w[0]-.10,.72+.10*u,w[2]+1.35+.75*u],look:[w[0],.37,w[2]+.12],fov:64};}
  if(t<22.7)return{p:[w[0]+.52,1.1,w[2]+.85],look:[.05,1.02,-10.6],fov:69};
