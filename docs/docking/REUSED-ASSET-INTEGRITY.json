@@ -1,0 +1,18 @@
+{
+  "astronaut-tailored.glb": {
+    "preservedByteIdentical": true,
+    "sha256": "06c3aeb94368a594a12807bb54f7089bbfd21a3ee3d12beb61a37eec8925ca3c"
+  },
+  "security-finale.mp4": {
+    "preservedByteIdentical": true,
+    "sha256": "0b62348613df3c14dbaa91d626e9bc6886f4f3134b94dd53979d0088f2a87b72"
+  },
+  "missing-portrait.png": {
+    "preservedByteIdentical": true,
+    "sha256": "7b0453de25b7ba67012070c6dd46eee97a05d1ae8331426488ed9154c4c83ff3"
+  },
+  "metal-knock.wav": {
+    "preservedByteIdentical": true,
+    "sha256": "23ad5c85a367b90b6e277ffab09aaeec9ed1e18512301b8cb34d3c72eaf40f69"
+  }
+}

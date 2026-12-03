@@ -1,0 +1,244 @@
+{
+  "status": "COMPLETE",
+  "visualSourceCommit": "01c657ba3ac1fcffb85498ba1e5dd376d432bc1d",
+  "fullPreviewRun": 47004533777,
+  "fullPreviewURL": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47004533777",
+  "previewArtifact": 15671967558,
+  "previewVideo": {
+    "file": "the-last-wing-ep01-fake-sos-final-rebuild-preview.mp4",
+    "mode": "preview",
+    "duration": "70.000000",
+    "frames": 2100,
+    "fps": 30,
+    "width": 540,
+    "height": 960,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "sha256": "6c8e4cdeb772283be7b84d722281a0b2a3bb24937d5c156b9ba9cc6ec7b003f6",
+    "decodedAllFrames": true,
+    "segments": [
+      {
+        "file": "docking-preview-0-269.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "docking-preview-270-539.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "docking-preview-540-809.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "docking-preview-810-1079.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "docking-preview-1080-1349.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "docking-preview-1350-1619.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "docking-preview-1620-1889.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "docking-preview-1890-2099.mp4",
+        "frames": 210,
+        "width": 540,
+        "height": 960
+      }
+    ]
+  },
+  "previewPlayback": {
+    "atUTC": "2026-12-03T00:42:26.908Z",
+    "audioHumanAudition": false,
+    "samples": [
+      {
+        "requested": 0.5,
+        "actual": 0.5,
+        "readyState": 4
+      },
+      {
+        "requested": 6,
+        "actual": 6,
+        "readyState": 4
+      },
+      {
+        "requested": 10.4,
+        "actual": 10.4,
+        "readyState": 4
+      },
+      {
+        "requested": 14,
+        "actual": 14,
+        "readyState": 4
+      },
+      {
+        "requested": 19.6,
+        "actual": 19.6,
+        "readyState": 4
+      },
+      {
+        "requested": 21.5,
+        "actual": 21.5,
+        "readyState": 4
+      },
+      {
+        "requested": 27.5,
+        "actual": 27.5,
+        "readyState": 4
+      },
+      {
+        "requested": 34.5,
+        "actual": 34.5,
+        "readyState": 4
+      },
+      {
+        "requested": 39.5,
+        "actual": 39.5,
+        "readyState": 4
+      },
+      {
+        "requested": 42.5,
+        "actual": 42.5,
+        "readyState": 4
+      },
+      {
+        "requested": 49.2,
+        "actual": 49.2,
+        "readyState": 4
+      },
+      {
+        "requested": 57.5,
+        "actual": 57.5,
+        "readyState": 4
+      },
+      {
+        "requested": 64,
+        "actual": 64,
+        "readyState": 4
+      },
+      {
+        "requested": 67.5,
+        "actual": 67.5,
+        "readyState": 4
+      },
+      {
+        "requested": 69.2,
+        "actual": 69.2,
+        "readyState": 4
+      }
+    ],
+    "errors": [],
+    "duration": 70,
+    "width": 540,
+    "height": 960,
+    "playedTo": 0.534405,
+    "error": null,
+    "status": "PASS"
+  },
+  "visualInputs": {
+    "files": 379,
+    "sha256": "b3ed003176f22826fa9bf09793ab8283a6ac94195537b5e88d39e62aee024e02",
+    "method": "Sorted Git-tracked src/, public/, package.json and package-lock.json; SHA256 of filename + NUL + per-file SHA256 + newline. Docs/render requests/verification scripts excluded; actual image, model, audio and font inputs included."
+  },
+  "denseActionReview": {
+    "start": 34,
+    "end": 56,
+    "intervalSeconds": 0.25,
+    "actualRenderedFrames": 89,
+    "sheetsInspected": [
+      "action-34.00-37.75.jpg",
+      "action-38.00-41.75.jpg",
+      "action-42.00-45.75.jpg",
+      "action-46.00-49.75.jpg",
+      "action-50.00-53.75.jpg",
+      "action-54.00-56.00.jpg"
+    ],
+    "result": "No significant visible character/prop intersection or unexplained rescue event observed in the corrected samples. Continuous engine cause / hand reach / harness grasp / backward pull remain visible in one fixed wide shot. Routed physical tow and carabiner are visible before the choice."
+  },
+  "additionalActualMovieFramesInspected": [
+    0.5,
+    2.1,
+    3.5,
+    6,
+    8.8,
+    10.4,
+    11.85,
+    12.1,
+    13.9,
+    15.6,
+    17.2,
+    19.6,
+    21.4,
+    23.3,
+    24.5,
+    25.3,
+    27.5,
+    31.3,
+    33.5,
+    57.5,
+    60.5,
+    62.2,
+    64.1,
+    66.4,
+    67.5,
+    68.6,
+    69.2,
+    69.8
+  ],
+  "findingsAndCorrections": [
+    {
+      "observed": "Far eye and brow protruded in the first character close-up.",
+      "fixed": "Eyes/brows conform to the local face normal; saved eye quaternion restored by the rig; actual close-up re-rendered and inspected."
+    },
+    {
+      "observed": "Relief began before the camera cut to the post-rescue close-up.",
+      "fixed": "Frightened open eyes remain until 45.1 seconds; relief follows within the same close-up."
+    },
+    {
+      "observed": "Initial charge label was too brief.",
+      "fixed": "Visible from 14.4 to 16 seconds; physical pack label also shows two charges; Scout reduces it to one."
+    },
+    {
+      "observed": "Docking clamp filled the chase camera at 37.25 seconds.",
+      "fixed": "Wide master now starts at 36.8 seconds; moving-clamp geometry added to checks; corrected full-preview samples show a clear view."
+    },
+    {
+      "observed": "46\u201348 second framing cropped the heroes.",
+      "fixed": "Wide master retains both heroes, exhaust and departing ship."
+    }
+  ],
+  "previewSectionProvenance": {
+    "baseRun": 47001901313,
+    "warmthChargeLabelRun": 47003793682,
+    "cameraCorrectionRun": 47004533777,
+    "finalFrameCount": 2100,
+    "nativeFinalPolicy": "Render all eight sections anew from the frozen scene source at native 1080x1920; no preview upscaling."
+  },
+  "reviewMethod": "AI-assisted inspection of extracted actual-film frames plus full technical decode and headless Chromium MP4 playback/15 seeks. Not independent human continuous viewing or by-ear audio audition.",
+  "audioHumanAudition": false,
+  "originalPlushPhotoAvailable": false,
+  "exactPhotoLikeness": "UNVERIFIED",
+  "furtherMajorVisualIssueObserved": false
+}

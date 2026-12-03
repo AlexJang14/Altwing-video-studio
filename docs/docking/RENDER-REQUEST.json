@@ -1,6 +1,6 @@
 {
-  "mode": "preview",
-  "revision": "causal-docking-03-clear-camera",
+  "mode": "final",
+  "revision": "reviewed-causal-docking-native-final",
   "focusedTimes": [
     0.5,
     2.1,
@@ -36,11 +36,5 @@
     67.5,
     69.2,
     69.8
-  ],
-  "chunks": [
-    4,
-    5
-  ],
-  "reusePreviewRun": 47001901313,
-  "reusePatchRun": 47003793682
+  ]
 }
