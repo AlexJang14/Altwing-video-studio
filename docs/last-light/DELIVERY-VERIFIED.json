@@ -1,0 +1,251 @@
+{
+  "sourceCommit": "499321018ba27f741b31fa2e78506784eee1fccb",
+  "releaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/last-light-49932101",
+  "tag": "last-light-49932101",
+  "publicAssetReads": [
+    {
+      "name": "altwing-promotional-caption.txt",
+      "status": 200,
+      "bytes": 444,
+      "sha256": "b02e755144a60b5f6421c718f4575cb79b9ff5076690d746c3e88b29a61f1e17"
+    },
+    {
+      "name": "altwing-promotional-pinned-comment.txt",
+      "status": 200,
+      "bytes": 259,
+      "sha256": "abd6b3e289109256c17321be2477f3fe50e09db4c607ad38babd8abf38e79690"
+    },
+    {
+      "name": "boost-possibility.mp4",
+      "status": 200,
+      "bytes": 883937,
+      "sha256": "c8f980f41f1bf07f2cb6b61a81859b45cf0fd056132a97ba41ba6bcde72ff3f6"
+    },
+    {
+      "name": "episode1-contact-sheet-final.jpg",
+      "status": 200,
+      "bytes": 744874,
+      "sha256": "a001576e562d27deb5e9f9515daeb702125f7c778815d30d55d34ec64afbbdde"
+    },
+    {
+      "name": "EPISODE2-CONTINUITY-NOTES.md",
+      "status": 200,
+      "bytes": 640,
+      "sha256": "3a06da94862f0182220010f5741ed1badb55d781c0c7a7acd90e9ad8914cb973"
+    },
+    {
+      "name": "instagram-caption.txt",
+      "status": 200,
+      "bytes": 467,
+      "sha256": "1768e4610ce1ce5221dce0d39a7b28b22f1a52eb07fcd439293386a666bbc721"
+    },
+    {
+      "name": "last-light-assets-and-animation-previews.zip",
+      "status": 200,
+      "bytes": 23389159,
+      "sha256": "ce0ecceb2c559cb1139bb12d9416f94fe7f3e3f953041038a7e68511286be399"
+    },
+    {
+      "name": "MANIFEST.json",
+      "status": 200,
+      "bytes": 3939,
+      "sha256": "813e6a905584d22797706a05217c084d67c0650075d99913226844c1ff53dc8f"
+    },
+    {
+      "name": "narration-script.txt",
+      "status": 200,
+      "bytes": 617,
+      "sha256": "3d93580bc7ee08ced6f2711fa72dd8e41906b317a492c35d7e82833746a0ef48"
+    },
+    {
+      "name": "narration.srt",
+      "status": 200,
+      "bytes": 848,
+      "sha256": "202c4d922bcd7460d484ebacf68c99e2fd23085766c86d6d400ea28b4e20721d"
+    },
+    {
+      "name": "pinned-comment.txt",
+      "status": 200,
+      "bytes": 204,
+      "sha256": "9b0bfa6de21e77538a5c5af346a2b50a733ed544bdeb79e6b468398b093b4d73"
+    },
+    {
+      "name": "quality-control-report.json",
+      "status": 200,
+      "bytes": 19535,
+      "sha256": "dfa3e1e03f0d369ae7ea87cd7b9057e74652baae25668385e747768f525e4626"
+    },
+    {
+      "name": "quality-control-report.txt",
+      "status": 200,
+      "bytes": 1209,
+      "sha256": "b260ce8a716a74f38f56328dc5cc0bc35ec9487f95b35fe3874cbcebf7ad9198"
+    },
+    {
+      "name": "scout-transformation.mp4",
+      "status": 200,
+      "bytes": 1908308,
+      "sha256": "af17fd33ecc47a5757d59d33c1ec11d42b9623af5efb7e3179c3311952717de9"
+    },
+    {
+      "name": "shield-possibility.mp4",
+      "status": 200,
+      "bytes": 699059,
+      "sha256": "f49bfcfd2e858dfc63bbdaa5e737c61dd27f212a2a7f1cdb0f4b47ef0517e573"
+    },
+    {
+      "name": "the-last-wing-ep01-the-last-light-final-editable-source.zip",
+      "status": 200,
+      "bytes": 137716950,
+      "sha256": "9b3d318bb05a848d1409b8f7a49dbfa3906772f3794a791e191c6b7c2d4e5d6d"
+    },
+    {
+      "name": "the-last-wing-ep01-the-last-light-final-preview.mp4",
+      "status": 200,
+      "bytes": 6000309,
+      "sha256": "42e7dfee0afe07ae36240f42ff851c8d566a10dd1b1d07f7c280a6d55f0b60cc"
+    },
+    {
+      "name": "the-last-wing-ep01-the-last-light-final.mp4",
+      "status": 200,
+      "bytes": 25324464,
+      "sha256": "70382ff7917efbdc7873078bc39828fe4ff9aa0b52c91853ea59af27f11a1d3e"
+    },
+    {
+      "name": "wangdoo-expression-contact-sheet.jpg",
+      "status": 200,
+      "bytes": 177224,
+      "sha256": "0aa7236e541054aeea27963ece2b92bbb90901902c29083f89e25e2cf45cb254"
+    }
+  ],
+  "publicFilesVerified": 19,
+  "frozenGitFilesVerifiedInEditableZIP": 793,
+  "editableZIPEntries": 810,
+  "zipCRC": "PASS",
+  "nativeTechnical": {
+    "file": "the-last-wing-ep01-the-last-light-final.mp4",
+    "mode": "final",
+    "duration": "70.000000",
+    "frames": 2100,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "sha256": "70382ff7917efbdc7873078bc39828fe4ff9aa0b52c91853ea59af27f11a1d3e",
+    "decodedAllFrames": true,
+    "segments": [
+      {
+        "file": "last-light-final-0-269.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "last-light-final-270-539.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "last-light-final-540-809.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "last-light-final-810-1079.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "last-light-final-1080-1349.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "last-light-final-1350-1619.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "last-light-final-1620-1889.mp4",
+        "frames": 270,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "last-light-final-1890-2099.mp4",
+        "frames": 210,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
+  },
+  "nativeAudio": {
+    "file": "the-last-wing-ep01-the-last-light-final.mp4",
+    "method": "FFmpeg loudnorm input analysis of decoded delivery; oversampled true peak",
+    "integratedLUFS": -18.25,
+    "loudnessRangeLU": 11.7,
+    "truePeakDBTP": -2.84,
+    "status": "PASS",
+    "audioHumanAudition": false
+  },
+  "nativeBrowser": {
+    "sourceCommit": "499321018ba27f741b31fa2e78506784eee1fccb",
+    "method": "Continuous real-time playback of the public-download MP4 in headless Chromium, without seeking",
+    "audioHumanAudition": false,
+    "browserVersion": "158.0.8127.36",
+    "ended": true,
+    "currentTime": 70,
+    "duration": 70,
+    "width": 1080,
+    "height": 1920,
+    "elapsedSeconds": 70.1095,
+    "totalVideoFrames": 2100,
+    "droppedVideoFrames": 0,
+    "presentedCallbacks": 2100,
+    "error": null,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "status": "PASS"
+  },
+  "websiteModified": false,
+  "verifiedAtUTC": "2026-12-03T09:13:55.785277+00:00",
+  "nativeRenderRun": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47067435203",
+  "publicDownloadedFileBrowserPlayback": {
+    "sourceCommit": "499321018ba27f741b31fa2e78506784eee1fccb",
+    "method": "Continuous real-time playback of the public-download MP4 in headless Chromium, without seeking",
+    "audioHumanAudition": false,
+    "browserVersion": "156.0.8078.79",
+    "ended": true,
+    "currentTime": 70,
+    "duration": 70,
+    "width": 1080,
+    "height": 1920,
+    "elapsedSeconds": 70.35729999999702,
+    "totalVideoFrames": 2100,
+    "droppedVideoFrames": 0,
+    "presentedCallbacks": 2100,
+    "error": null,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "status": "PASS"
+  },
+  "nativeVisualReview": {
+    "status": "COMPLETE",
+    "method": "Inspected all four sections of the actual native final contact sheet, plus full-resolution ending frame; reused the dense inspected full-preview action evidence for unchanged source.",
+    "contactFrames": 40,
+    "independentHumanContinuousReview": false
+  },
+  "limits": {
+    "exactPlushPhotoLikeness": "UNVERIFIED: physical plush photograph unavailable.",
+    "humanByEarAudioAudition": false,
+    "audienceChoice": "A/B voting through audience comments; no clickable MP4 controls."
+  },
+  "previousEpisodePreserved": true,
+  "episode2Produced": false
+}
