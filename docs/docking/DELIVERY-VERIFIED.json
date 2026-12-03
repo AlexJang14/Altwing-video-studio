@@ -1,0 +1,160 @@
+{
+  "status": "VERIFIED AND DELIVERED",
+  "sourceCommit": "c700aae4ae3ec630b721d165e879939f21ce80f4",
+  "renderRun": 47005845561,
+  "renderURL": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47005845561",
+  "releaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/fake-sos-rebuild-c700aae4",
+  "movieSHA256": "2a3813b3940bf8b01d1d41b3d915011d79088c7260236aaa8192f730bd24011e",
+  "publicDownloads": {
+    "status": "PASS",
+    "sourceCommit": "c700aae4ae3ec630b721d165e879939f21ce80f4",
+    "tag": "fake-sos-rebuild-c700aae4",
+    "releaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/fake-sos-rebuild-c700aae4",
+    "publicAssets": [
+      {
+        "name": "episode1-contact-sheet-final.jpg",
+        "http": 200,
+        "bytes": 783899,
+        "sha256": "380ad18ebaf139c58c8ef4d3ab7fa098ce81ecdc7d8637cbc7ffafee41b345dd",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-rebuild-c700aae4/episode1-contact-sheet-final.jpg"
+      },
+      {
+        "name": "instagram-caption.txt",
+        "http": 200,
+        "bytes": 538,
+        "sha256": "4961fe761e1d940d200f2c50c4acde2d1b437fbd66c285c585860d7e67b5a777",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-rebuild-c700aae4/instagram-caption.txt"
+      },
+      {
+        "name": "narration-script.txt",
+        "http": 200,
+        "bytes": 565,
+        "sha256": "acd76f6ec01ffa3cf98bc24e975d90c29bf1949c83b54c44571d9b389111050b",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-rebuild-c700aae4/narration-script.txt"
+      },
+      {
+        "name": "narration.srt",
+        "http": 200,
+        "bytes": 795,
+        "sha256": "f24b6efee249c860daa26f436b4bbad83aaae0e90591b4eb71585a867f2019e3",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-rebuild-c700aae4/narration.srt"
+      },
+      {
+        "name": "pinned-comment.txt",
+        "http": 200,
+        "bytes": 304,
+        "sha256": "e2c8134b27f129c6405e5e9fc0c21f2da188fe1d698da4b48e467561e34327b3",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-rebuild-c700aae4/pinned-comment.txt"
+      },
+      {
+        "name": "quality-control-report.json",
+        "http": 200,
+        "bytes": 14116,
+        "sha256": "b4e7e000964fef23830586499acc923afde0c92fea992f2b7370313dc26b472e",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-rebuild-c700aae4/quality-control-report.json"
+      },
+      {
+        "name": "quality-control-report.txt",
+        "http": 200,
+        "bytes": 1281,
+        "sha256": "9ca6c65f77ace025ae3a537992abf33a602ef291a383e66e6bda9ed8c45a109c",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-rebuild-c700aae4/quality-control-report.txt"
+      },
+      {
+        "name": "the-last-wing-ep01-fake-sos-final-rebuild-editable-source.zip",
+        "http": 200,
+        "bytes": 92073937,
+        "sha256": "d3d8fd8c0f3619b7e97abf8e986f8bf49efb71374ec9e19dcab7ce6a4acf030b",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-rebuild-c700aae4/the-last-wing-ep01-fake-sos-final-rebuild-editable-source.zip"
+      },
+      {
+        "name": "the-last-wing-ep01-fake-sos-final-rebuild-preview.mp4",
+        "http": 200,
+        "bytes": 6090394,
+        "sha256": "b84cb3cb086e21fedd0695cd219dcb4f57566a41bf3e5f084d5bfab000a729b6",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-rebuild-c700aae4/the-last-wing-ep01-fake-sos-final-rebuild-preview.mp4"
+      },
+      {
+        "name": "the-last-wing-ep01-fake-sos-final-rebuild.mp4",
+        "http": 200,
+        "bytes": 23524635,
+        "sha256": "2a3813b3940bf8b01d1d41b3d915011d79088c7260236aaa8192f730bd24011e",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-rebuild-c700aae4/the-last-wing-ep01-fake-sos-final-rebuild.mp4"
+      },
+      {
+        "name": "wangdoo-expression-contact-sheet.jpg",
+        "http": 200,
+        "bytes": 126553,
+        "sha256": "f0a37a348341b7078bc0fc11da68cf6d53c3359ed8b5b199d40d2823bc498f49",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/fake-sos-rebuild-c700aae4/wangdoo-expression-contact-sheet.jpg"
+      }
+    ],
+    "zipEntries": 626,
+    "frozenGitSourceFilesVerified": 618,
+    "zipCRC": "PASS",
+    "videoMetadata": {
+      "duration": "70.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "audioChannels": 2
+    },
+    "qualityReportConsistent": true,
+    "allDownloadedAssetsMatchManifest": true,
+    "completeEditableInputs": true,
+    "requiredEditableFiles": 615,
+    "omittedTrackedNonRuntimeFiles": [
+      ".npmrc",
+      "CINEMATIC-REBUILD.md"
+    ]
+  },
+  "continuousPlayback": {
+    "sourceCommit": "c700aae4ae3ec630b721d165e879939f21ce80f4",
+    "method": "Continuous real-time playback of the public-download MP4 in headless Chromium, without seeking",
+    "audioHumanAudition": false,
+    "browserVersion": "156.0.8078.79",
+    "ended": true,
+    "currentTime": 70,
+    "duration": 70,
+    "width": 1080,
+    "height": 1920,
+    "elapsedSeconds": 70.23110000000055,
+    "totalVideoFrames": 2100,
+    "droppedVideoFrames": 0,
+    "presentedCallbacks": 2100,
+    "error": null,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "status": "PASS"
+  },
+  "nativeVisualReview": "docs/docking/NATIVE-VISUAL-REVIEW.json",
+  "previewVisualReview": "docs/docking/PREVIEW-REVIEW.json",
+  "deliveryAudio": {
+    "file": "the-last-wing-ep01-fake-sos-final-rebuild.mp4",
+    "method": "FFmpeg loudnorm input analysis of decoded delivery; oversampled true peak",
+    "integratedLUFS": -18.45,
+    "loudnessRangeLU": 12.3,
+    "truePeakDBTP": -2.8,
+    "status": "PASS",
+    "audioHumanAudition": false
+  },
+  "frozenInputDigest": {
+    "files": 379,
+    "sha256": "b3ed003176f22826fa9bf09793ab8283a6ac94195537b5e88d39e62aee024e02",
+    "method": "Sorted Git-tracked src/, public/, package.json and package-lock.json; SHA256 of filename + NUL + per-file SHA256 + newline. Docs/render requests/verification scripts excluded; actual image, model, audio and font inputs included."
+  },
+  "visualInputsUnchangedSincePreview": true,
+  "priorDirectorsCutPreserved": {
+    "sourceCommit": "81157a0bb4173b1b0b37cfc311805160851e2186",
+    "videoSHA256": "c12930093312de25ae934174887c96eec432c39e2039710786fd916729c33219",
+    "releaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/fake-sos-directors-cut-81157a0b"
+  },
+  "limits": [
+    "Original plush photograph unavailable: exact photographic likeness UNVERIFIED.",
+    "No independent human-by-ear audio audition claimed.",
+    "Procedural stylized 3D; A/B participation is through comments rather than clickable MP4 controls."
+  ],
+  "websiteModified": false,
+  "episode2Produced": false
+}

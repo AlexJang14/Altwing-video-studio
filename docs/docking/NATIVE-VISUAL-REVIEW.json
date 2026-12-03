@@ -1,0 +1,87 @@
+{
+  "status": "COMPLETE",
+  "sourceCommit": "c700aae4ae3ec630b721d165e879939f21ce80f4",
+  "fullNativeRun": 47005845561,
+  "inputVideo": {
+    "file": "the-last-wing-ep01-fake-sos-final-rebuild.mp4",
+    "sha256": "2a3813b3940bf8b01d1d41b3d915011d79088c7260236aaa8192f730bd24011e",
+    "bytes": 23524635,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationSeconds": 70
+  },
+  "artifactId": 15671459627,
+  "artifactZIPsha256": "125dacac7696516bc919383eb19a0946899968c3a754c45aae21fe21d82938d0",
+  "actionSampling": {
+    "startSeconds": 34,
+    "endSeconds": 56,
+    "intervalSeconds": 0.25,
+    "actualFramesInspected": 89,
+    "sheetFiles": {
+      "action-34.00-37.75.jpg": "b2ac66de5c1f4e73271635ce6858da9c96b2f1a44451a6014b5bc3072f29777b",
+      "action-38.00-41.75.jpg": "75307bfc724bb74ae09528a6b87771eb76b8d811cd34f0e5411d580346bfdefd",
+      "action-42.00-45.75.jpg": "9804ac0d2647bc5e135cc01241a7ad3aa3c3edb5b4e66595a3c47da7d36fa439",
+      "action-46.00-49.75.jpg": "4a6564ac0f4d592adbb5427450cd233cb353d77e444cf20bf6365e68b9884539",
+      "action-50.00-53.75.jpg": "c56d6f3dff35884af0eb7e6a2a7e71e8f05ca06ba94e7e37cd751bb49e8d50f6",
+      "action-54.00-56.00.jpg": "58b68af4e696aa9b456435bd56feabe61ebe8d62a844a93d5f32e87b401609fb"
+    },
+    "method": "AI-assisted visual inspection of all six sheets extracted from the actual assembled native MP4; not an independent human continuous viewing claim."
+  },
+  "milestoneFramesAlsoInspected": [
+    0.5,
+    10.4,
+    21.4,
+    27.5,
+    64.1,
+    67.5,
+    69.2,
+    69.8
+  ],
+  "fullResolutionFocusedFrames": {
+    "sourceCommit": "c700aae4ae3ec630b721d165e879939f21ce80f4",
+    "run": 47005845561,
+    "reviewMethod": "AI-assisted visual inspection of full-resolution frames extracted from completed native H.264 segments; continuous video is assembled without re-encoding those pictures.",
+    "observations": {
+      "37.25": "Camera is clear of the docking clamp; both characters and the rescue ship remain visible.",
+      "41.2": "Astronaut glove is visibly connected to the backpack harness; both characters remain clear of the directed exhaust.",
+      "44.65": "Frightened eyes and brows are seated on the plush face; no glove/head overlap is visible.",
+      "49.5": "Carabiner remains secured after the glove releases; line visibly connects the belt to the backpack harness."
+    },
+    "frames": {
+      "37.25.png": {
+        "sha256": "3478cfdb10c731371aa27c5fb3470b4470f8c2c07f07547dad9d476d3ce9ed5d",
+        "bytes": 586496
+      },
+      "41.2.png": {
+        "sha256": "1de5f96829fc23c1562b1aa149fd27801d9453a306bc27f6254068d935ba813a",
+        "bytes": 786173
+      },
+      "44.65.png": {
+        "sha256": "89c1d4f3005a6bd6b148b72449309a1b7f684e40270ccb22084c6bd6dadef442",
+        "bytes": 546098
+      },
+      "49.5.png": {
+        "sha256": "641bf174bdb4f06b49422c09e6dea945913ba291896d5bed56d1a4646184dbdc",
+        "bytes": 919742
+      }
+    },
+    "reviewCompleted": true,
+    "audioHumanAudition": false
+  },
+  "observations": [
+    "The former 37.25-second docking-clamp obstruction is absent.",
+    "Both characters remain visible in the wide hazard shot, including 46\u201348 seconds.",
+    "The engine nozzles, directed exhaust and debris precede the harness grasp and backward pull. The cause, reach and pull share one uninterrupted wide master.",
+    "The close-up shows frightened open eyes before relief.",
+    "The physical tow clip remains secured after the glove releases; line and backpack attachments are visible.",
+    "The final choice is readable and both emergency cartridges remain inactive. AltWing branding ends before the final wrist message.",
+    "The final look-back retains both characters and the locked station door. The video ends on black."
+  ],
+  "significantNewVisualIssueObserved": false,
+  "scopeLimits": [
+    "Original plush photograph unavailable: exact photographic likeness UNVERIFIED.",
+    "No independent human-by-ear audio audition claimed.",
+    "Procedural stylized 3D; A/B participation is through comments rather than clickable MP4 controls."
+  ]
+}
