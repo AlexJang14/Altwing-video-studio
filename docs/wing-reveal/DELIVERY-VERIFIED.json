@@ -1,0 +1,334 @@
+{
+  "status": "PASS",
+  "verifiedAtUTC": "2026-12-03T06:11:15.868619+00:00",
+  "sourceCommit": "9cf789c316220cafdd4f208771a208b32ea13f46",
+  "reviewBranch": "codex/ep01-wing-reveal",
+  "nativeRenderRun": 47044648420,
+  "nativeRenderURL": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47044648420",
+  "workflowResult": "success",
+  "publicDelivery": {
+    "status": "PASS",
+    "sourceCommit": "9cf789c316220cafdd4f208771a208b32ea13f46",
+    "tag": "wing-reveal-9cf789c3",
+    "releaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/wing-reveal-9cf789c3",
+    "publicAssets": [
+      {
+        "name": "boost-possibility.mp4",
+        "http": 200,
+        "bytes": 2159768,
+        "sha256": "1f71373fc0a82f930f4b15bd53b3955205edd846e76489a0a62cf261364763f3",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/boost-possibility.mp4"
+      },
+      {
+        "name": "episode1-contact-sheet-final.jpg",
+        "http": 200,
+        "bytes": 828515,
+        "sha256": "78feca5345c95aa89d20ca00e0037ef35831eecf8619134d5843935027097cdb",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/episode1-contact-sheet-final.jpg"
+      },
+      {
+        "name": "EPISODE2-CONTINUITY-NOTES.md",
+        "http": 200,
+        "bytes": 1321,
+        "sha256": "8e4d56a57861f3a761b85548e5952910f66c6f90c57ee126e91e6776adabbc36",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/EPISODE2-CONTINUITY-NOTES.md"
+      },
+      {
+        "name": "instagram-caption.txt",
+        "http": 200,
+        "bytes": 610,
+        "sha256": "52b53fc26bcf75e864b3b61b7f0b98a8f1949b342c6b519366d29a1904584e09",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/instagram-caption.txt"
+      },
+      {
+        "name": "narration-script.txt",
+        "http": 200,
+        "bytes": 481,
+        "sha256": "225cae1ebce9847486c05ccd3d964aafb452ba348d15fd241f996cb5b572d953",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/narration-script.txt"
+      },
+      {
+        "name": "narration.srt",
+        "http": 200,
+        "bytes": 655,
+        "sha256": "e13beb3b38ba77a106df808508642aecfcff2e6c3e502d4ce0e60c75b3a29afb",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/narration.srt"
+      },
+      {
+        "name": "pinned-comment.txt",
+        "http": 200,
+        "bytes": 404,
+        "sha256": "19196f4292ffca141ce35140830cc45410a1635fc2f5e03d1dd50ac2d6188c49",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/pinned-comment.txt"
+      },
+      {
+        "name": "quality-control-report.json",
+        "http": 200,
+        "bytes": 21525,
+        "sha256": "b59d17757cccaf6f38e9c2e3c5b46283f41a5c78af90a6a3f945b2fc1701b098",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/quality-control-report.json"
+      },
+      {
+        "name": "quality-control-report.txt",
+        "http": 200,
+        "bytes": 1337,
+        "sha256": "70b44baf511858ba7b39ebb0d76173e1b08f687caff6bcc50d7f26138835efe8",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/quality-control-report.txt"
+      },
+      {
+        "name": "scout-transformation.mp4",
+        "http": 200,
+        "bytes": 1163652,
+        "sha256": "d4c9f93aa2e1215da7508ea589a61b9d450d93ef1cb81f174d926d8475197e21",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/scout-transformation.mp4"
+      },
+      {
+        "name": "shield-possibility.mp4",
+        "http": 200,
+        "bytes": 2176005,
+        "sha256": "8ac7b0727c7a0ce348a6e037c0605c3077229b135adce898f0aaae9152b90f3c",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/shield-possibility.mp4"
+      },
+      {
+        "name": "the-last-wing-ep01-wing-reveal-final-editable-source.zip",
+        "http": 200,
+        "bytes": 114572770,
+        "sha256": "610fe27df615f9603946e0402704f5752690c2e1332f02cc9a3586e33232a3a4",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/the-last-wing-ep01-wing-reveal-final-editable-source.zip"
+      },
+      {
+        "name": "the-last-wing-ep01-wing-reveal-final-preview.mp4",
+        "http": 200,
+        "bytes": 6410111,
+        "sha256": "086f39adece0439b929d39507abd3da62b8bf34cc83caec202f0cf7a2e302529",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/the-last-wing-ep01-wing-reveal-final-preview.mp4"
+      },
+      {
+        "name": "the-last-wing-ep01-wing-reveal-final.mp4",
+        "http": 200,
+        "bytes": 24376150,
+        "sha256": "c125f5e85af7a0ca166fd9ec9a8fb09633e4632ffaceaec9fbc7e930e14b06d8",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/the-last-wing-ep01-wing-reveal-final.mp4"
+      },
+      {
+        "name": "wangdoo-expression-contact-sheet.jpg",
+        "http": 200,
+        "bytes": 178516,
+        "sha256": "f634f8fcd9bc517a834cdf7171fd4678980322f09a7ebbbfd5786da812830dda",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/wangdoo-expression-contact-sheet.jpg"
+      },
+      {
+        "name": "wangdoo-wings-assets-and-animation-previews.zip",
+        "http": 200,
+        "bytes": 17472999,
+        "sha256": "934342d394d2d960d68e4d619130d33e5493686fc62b5d90bb36cb40fa85c245",
+        "url": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/wing-reveal-9cf789c3/wangdoo-wings-assets-and-animation-previews.zip"
+      }
+    ],
+    "zipEntries": 723,
+    "frozenGitSourceFilesVerified": 705,
+    "zipCRC": "PASS",
+    "videoMetadata": {
+      "duration": "68.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "audioChannels": 2
+    },
+    "qualityReportConsistent": true,
+    "allDownloadedAssetsMatchManifest": true
+  },
+  "publicDownloadedFilePlayback": {
+    "atUTC": "2026-12-03T06:08:49.138Z",
+    "audioHumanAudition": false,
+    "samples": [
+      {
+        "requested": 0.5,
+        "actual": 0.5,
+        "readyState": 4
+      },
+      {
+        "requested": 6,
+        "actual": 6,
+        "readyState": 4
+      },
+      {
+        "requested": 10.4,
+        "actual": 10.4,
+        "readyState": 4
+      },
+      {
+        "requested": 14,
+        "actual": 14,
+        "readyState": 4
+      },
+      {
+        "requested": 19.6,
+        "actual": 19.6,
+        "readyState": 4
+      },
+      {
+        "requested": 21.5,
+        "actual": 21.5,
+        "readyState": 4
+      },
+      {
+        "requested": 27.5,
+        "actual": 27.5,
+        "readyState": 4
+      },
+      {
+        "requested": 34.5,
+        "actual": 34.5,
+        "readyState": 4
+      },
+      {
+        "requested": 39.5,
+        "actual": 39.5,
+        "readyState": 4
+      },
+      {
+        "requested": 42.5,
+        "actual": 42.5,
+        "readyState": 4
+      },
+      {
+        "requested": 49.2,
+        "actual": 49.2,
+        "readyState": 4
+      },
+      {
+        "requested": 57.5,
+        "actual": 57.5,
+        "readyState": 4
+      },
+      {
+        "requested": 64,
+        "actual": 64,
+        "readyState": 4
+      },
+      {
+        "requested": 67.5,
+        "actual": 67.5,
+        "readyState": 4
+      },
+      {
+        "requested": 67.72,
+        "actual": 67.72,
+        "readyState": 4
+      }
+    ],
+    "errors": [],
+    "duration": 68,
+    "width": 1080,
+    "height": 1920,
+    "playedTo": 0.524581,
+    "error": null,
+    "status": "PASS"
+  },
+  "publicDownloadedFileContinuousPlayback": {
+    "sourceCommit": "9cf789c316220cafdd4f208771a208b32ea13f46",
+    "method": "Continuous real-time playback of the public-download MP4 in headless Chromium, without seeking",
+    "audioHumanAudition": false,
+    "browserVersion": "156.0.8078.79",
+    "ended": true,
+    "currentTime": 68,
+    "duration": 68,
+    "width": 1080,
+    "height": 1920,
+    "elapsedSeconds": 68.17739999999851,
+    "totalVideoFrames": 2040,
+    "droppedVideoFrames": 0,
+    "presentedCallbacks": 2040,
+    "error": null,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "status": "PASS"
+  },
+  "renderRunnerContinuousPlayback": {
+    "sourceCommit": "9cf789c316220cafdd4f208771a208b32ea13f46",
+    "method": "Continuous real-time playback of the public-download MP4 in headless Chromium, without seeking",
+    "audioHumanAudition": false,
+    "browserVersion": "158.0.8127.88",
+    "ended": true,
+    "currentTime": 68,
+    "duration": 68,
+    "width": 1080,
+    "height": 1920,
+    "elapsedSeconds": 68.11559999999997,
+    "totalVideoFrames": 2040,
+    "droppedVideoFrames": 0,
+    "presentedCallbacks": 2040,
+    "error": null,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "status": "PASS"
+  },
+  "audioTechnical": {
+    "file": "the-last-wing-ep01-wing-reveal-final.mp4",
+    "method": "FFmpeg loudnorm input analysis of decoded delivery; oversampled true peak",
+    "integratedLUFS": -18.74,
+    "loudnessRangeLU": 10.2,
+    "truePeakDBTP": -2.7,
+    "status": "PASS",
+    "audioHumanAudition": false
+  },
+  "nativeVisualInspection": {
+    "method": "Actual frames decoded from the native H.264 output; image-tool inspection, distinguished from automated playback",
+    "contactSheetFramesInspected": 40,
+    "actionSheetsActuallyInspected": {
+      "action-17.75-21.50.jpg": "964683245f4fbadeb95f80a6f1340e20928f849dfd36b53c06e02ad38172136a",
+      "action-25.75-42.75.jpg": "0d2696fd8e562146b665219e6402f6cb8a2e8d921dd6ae09a2ea78ecdb6f7799",
+      "action-43.00-46.75.jpg": "e05b314b2fd2ce7562abebbaa30ddec4fb8870afaad8ef77471204319bba8e36",
+      "action-50.50-53.50.jpg": "7ddd1d8604c521880f3cd492e920d32e3a8592a076651b5527249cf39c09a754",
+      "action-53.70-58.10.jpg": "e48a07e5ece1353059bdf777f3eff785591459846c3a21954fa432b27833451e"
+    },
+    "actionSheetFramesInspected": 80,
+    "fullResolutionFaceFrameInspectedAt": 10.4,
+    "findings": [
+      "Both Scout tips and the full deployment remain framed.",
+      "Physical two-to-one charge bars are readable; closing lid remains visibly attached.",
+      "Rescue motion, secure tether, actual jet directions and separate shield effects remain coherent.",
+      "No new major visual issue found in inspected native samples.",
+      "Captions, same-scene brand and the final wrist message remain legible."
+    ],
+    "scopeLimit": "Rendered samples and geometry checks; no independent human continuous visual viewing is claimed."
+  },
+  "reusableAssetVerification": {
+    "wingAssetZipCRC": "PASS",
+    "zipEntries": 30,
+    "threeTransformationClips": {
+      "framesEach": 90,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "status": "PASS"
+    },
+    "glTFDeploymentValidation": "docs/wing-reveal/WING-ASSET-VALIDATION.json"
+  },
+  "earlierFailedEvidencePreserved": {
+    "run": 47042143861,
+    "result": "failure",
+    "cause": "Forty-five camera-inside-cabin-wall samples in proposed initial battery close-up",
+    "resolution": "Moved camera inside the cabin; subsequent complete motion checks and full preview/native runs passed. Original failed run remains preserved."
+  },
+  "legacyPreservation": {
+    "previousRelease": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/fake-sos-rebuild-c700aae4",
+    "previousSource": "c700aae4ae3ec630b721d165e879939f21ce80f4",
+    "existingFilesModified": [
+      {
+        "file": "src/Root.tsx",
+        "reason": "Register additional Wing Reveal compositions; earlier compositions remain intact."
+      }
+    ],
+    "otherPreviousFilesModified": false
+  },
+  "limitations": {
+    "exactOriginalPlushPhotoLikeness": "UNVERIFIED \u2014 original physical plush photograph unavailable",
+    "humanByEarAudioAudition": "UNVERIFIED \u2014 no such review claimed",
+    "visualStyle": "Original procedural stylized 3D",
+    "interaction": "A/B comment voting; the MP4 has no clickable branching controls"
+  },
+  "episode2Produced": false,
+  "liveWebsiteModified": false
+}
