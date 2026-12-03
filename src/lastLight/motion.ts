@@ -54,6 +54,6 @@ export function blocking(t:number):Motion{
 export type SimKind='shield'|'boost';
 export function simulationBlocking(kind:SimKind,s:number):Motion{const b=structuredClone(blocking(55.4));b.w.expression='determined';b.w.yaw=0;b.w.pose.headYaw=0;b.w.squash=0;
  if(kind==='shield'){b.a=humanWalk(41.2,medA,39.8,41.2);b.a.yaw=0;b.a.pose.rightTarget=blendV(restGripWorld(b.a,1),[1.35,1.20,34.93],ramp(s,.45,1.0));b.a.pose.rightPole=[.6,-.1,1];b.w.pose.wingL=.25;b.w.pose.wingR=.25;}
- else{const u=ramp(s,.75,2.12),arc=Math.sin(Math.PI*u),start:V3=[.15,0,33.7],end:V3=[2.25,.75,30.3];b.w.p=blendV(start,end,u);b.w.p[1]+=1.05*arc;b.w.yaw=2.60+(Math.PI/2-2.60)*ramp(s,1.75,2.10);b.w.pose.headPitch=0;b.w.pose.headRoll=0;b.w.bodyPitch=.12*between(s,.75,2.0,.3);b.w.pose.wingL=.06;b.w.pose.wingR=.06;b.w.pose.feet=[{p:[-.108,0,.014],yaw:0},{p:[.108,0,.014],yaw:0}];}
+ else{const u=ramp(s,.75,2.02),arc=Math.sin(Math.PI*u),start:V3=[.15,0,33.7],end:V3=[2.25,.75,30.3];b.w.p=blendV(start,end,u);b.w.p[1]+=1.05*arc-4.9*Math.max(0,s-2.12)**2;b.w.yaw=2.60+(Math.PI/2-2.60)*ramp(s,1.70,1.98);b.w.pose.headPitch=0;b.w.pose.headRoll=0;b.w.bodyPitch=.12*between(s,.75,2.0,.3);b.w.pose.wingL=.06;b.w.pose.wingR=.06;b.w.pose.feet=[{p:[-.108,0,.014],yaw:0},{p:[.108,0,.014],yaw:0}];}
  return b;
 }

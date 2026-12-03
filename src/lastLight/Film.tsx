@@ -14,7 +14,7 @@ const captions=data as {at:number;end:number;text:string}[];
 const small:React.CSSProperties={fontSize:28,letterSpacing:1.4,fontWeight:700};
 const settings={antialias:true,alpha:false,toneMapping:THREE.ACESFilmicToneMapping,toneMappingExposure:1.15};
 
-const Choice:React.FC=()=><div style={{position:'absolute',left:65,right:85,top:1090,padding:'24px 22px',background:'linear-gradient(180deg,#070b10ac,#070b10ef)'}}>
+const Choice:React.FC=()=><div style={{position:'absolute',left:65,right:85,top:1260,padding:'24px 22px',background:'linear-gradient(180deg,#070b10ac,#070b10ef)'}}>
  <div style={{...small,color:gold,textAlign:'center'}}>ONE CHARGE. TWO POSSIBILITIES.</div>
  <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:28,marginTop:26}}>
   {[{key:'A',wing:'SHIELD WING',line:'STAY AND HELP',risk:'Temporary protection.',c:gold},{key:'B',wing:'BOOST WING',line:'RUN FOR YOUR SHIP',risk:'Wangdoo opens the way.',c:'#ffb578'}].map(x=><div key={x.key} style={{borderTop:'1px solid #b9bdb647',paddingTop:18}}><div style={{fontSize:68,lineHeight:1,color:x.c,fontWeight:700}}>{x.key}</div><div style={{fontSize:31,fontWeight:700,color:x.c,marginTop:14}}>{x.wing}</div><div style={{fontSize:33,fontWeight:700,lineHeight:1.15,marginTop:14}}>{x.line}</div><div style={{fontSize:26,color:'#d4ccbb',marginTop:15,lineHeight:1.25}}>{x.risk}</div></div>)}

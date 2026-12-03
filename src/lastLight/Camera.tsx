@@ -1,7 +1,6 @@
 import React,{useLayoutEffect}from'react';import{useThree}from'@react-three/fiber';import *as THREE from'three';import{ramp,blendV,type V3}from'../characters/performance';import{blocking,simulationBlocking,type SimKind}from'./motion';
 export type Shot={p:V3;look:V3;fov:number};
 export function camera(t:number,split=false):Shot{const b=blocking(t),a=b.a.p,w=b.w.p;
- if(t<.65)return{p:[-3.4,2.25,-11.2],look:[0,1.0,-4.2],fov:63};
  if(t<3.5)return{p:[0,1.05,a[2]+3.8],look:[.65,.90,a[2]-.8],fov:70};
  if(t<5)return{p:[-1.8,1.3,a[2]-2.5],look:[.2,.85,8.2],fov:62};
  if(t<9.2)return{p:[-1.9,1.3,1.2],look:[-.1,.90,5.3],fov:67};
@@ -28,5 +27,5 @@ export function camera(t:number,split=false):Shot{const b=blocking(t),a=b.a.p,w=
  if(t<68.2)return{p:[2.30,1.12,34.03],look:[-.15,.86,33.0],fov:66};
  const u=ramp(t,68.2,69.65);return{p:blendV([2.30,1.12,34.03],[1.40,.86,34.03],u),look:blendV([-.15,.86,33.0],[.15,.53,33.7],u),fov:66-8*u};
 }
-export function simulationCamera(kind:SimKind,s:number):Shot{if(kind==='shield'){const u=ramp(s,.5,1.8);return{p:blendV([2.0,1.05,31.3],[2.3,1.45,30.8],u),look:[.4,.95,34.0],fov:63};}const b=simulationBlocking(kind,s),w=b.w.p,u=ramp(s,.7,2.2);return{p:[w[0]-1.5,1.1+.45*u,Math.min(34.55,w[2]+1.8)],look:[w[0]+.12,w[1]+.50,w[2]-.25],fov:64};}
+export function simulationCamera(kind:SimKind,s:number):Shot{if(kind==='shield'){const u=ramp(s,.5,1.8);return{p:blendV([2.40,1.55,29.0],[2.30,1.75,29.2],u),look:[.25,1.0,33.4],fov:68};}const b=simulationBlocking(kind,s),w=b.w.p,u=ramp(s,.7,2.2);return{p:[w[0]-1.5,1.1+.45*u,Math.min(34.55,w[2]+1.8)],look:[w[0]+.12,w[1]+.50,w[2]-.25],fov:64};}
 export const FilmCamera:React.FC<{time:number;split?:boolean;simulation?:SimKind;live?:boolean}>=({time,split=false,simulation,live=false})=>{const{camera:c}=useThree();useLayoutEffect(()=>{const k=live?{p:[-1.65,1.75,32.8]as V3,look:[-.55,1.25,36.4]as V3,fov:39}:simulation?simulationCamera(simulation,time):camera(time,split);c.position.set(...k.p);c.up.set(0,1,0);c.lookAt(...k.look);(c as THREE.PerspectiveCamera).fov=k.fov;c.near=.045;c.far=180;c.updateProjectionMatrix();},[c,time,split,simulation,live]);return null;};
