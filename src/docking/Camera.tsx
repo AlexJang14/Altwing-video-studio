@@ -16,10 +16,10 @@ export function camera(t:number):Shot{const b=blocking(t),a=b.a.p,w=b.w.p;
  if(t<24)return{p:[.1,1.25,-9.85],look:[.38,1.08,-11.07],fov:48};
  if(t<25)return{p:[w[0]-.5,.84,w[2]-1.2],look:[w[0],.55,w[2]],fov:50};
  if(t<32.8)return{p:[a[0]-1.45,1.6,a[2]+4.2],look:[a[0]-.30,.94,a[2]-.25],fov:59};
- if(t<37.5)return{p:[a[0]-2.0,1.5,a[2]+3.8],look:[a[0]-.30,.85,a[2]-.6],fov:65};
+ if(t<36.8)return{p:[a[0]-2.0,1.5,a[2]+3.8],look:[a[0]-.30,.85,a[2]-.6],fov:65};
  if(t<44.3)return{p:[-5,2.5,1],look:[-1,1,7.5],fov:73}; // One uninterrupted cause / grasp / pull master.
  if(t<46)return{p:[.15,.83,7.2],look:[-.6,.52,5.8],fov:46};
- if(t<48)return{p:[-2.9,1.4,3.3],look:[-.5,.85,8.5],fov:66};
+ if(t<48)return{p:[-5,2.5,1],look:[-1,1,7.5],fov:73};
  if(t<50.4)return{p:[-1.6,.95,4.2],look:[-.4,.51,5.65],fov:52};
  if(t<52.8)return{p:[-.35,.68,4.35],look:[-.6,.43,5.65],fov:45};
  if(t<55.3)return{p:[-5,2.5,1],look:[-1,1,8],fov:68};

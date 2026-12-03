@@ -13,6 +13,7 @@ jobs:
       mode: ${{ steps.request.outputs.mode }}
       chunks: ${{ steps.request.outputs.chunks }}
       reuse_run: ${{ steps.request.outputs.reuse_run }}
+      reuse_patch: ${{ steps.request.outputs.reuse_patch }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -27,6 +28,8 @@ jobs:
           REUSE=$(node -p "JSON.parse(require('fs').readFileSync('docs/docking/RENDER-REQUEST.json')).reusePreviewRun || ''")
           echo "chunks=$CHUNKS" >> "$GITHUB_OUTPUT"
           echo "reuse_run=$REUSE" >> "$GITHUB_OUTPUT"
+          PATCH=$(node -p "JSON.parse(require('fs').readFileSync('docs/docking/RENDER-REQUEST.json')).reusePatchRun || ''")
+          echo "reuse_patch=$PATCH" >> "$GITHUB_OUTPUT"
       - run: npm ci --no-audit --no-fund
       - run: npm run typecheck
       - name: Use lockfile-pinned media binaries
@@ -108,6 +111,14 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           run-id: ${{ needs.prepare.outputs.reuse_run }}
+          pattern: docking-chunk-*
+          merge-multiple: true
+          path: work/docking/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        if: needs.prepare.outputs.reuse_patch != ''
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ needs.prepare.outputs.reuse_patch }}
           pattern: docking-chunk-*
           merge-multiple: true
           path: work/docking/segments-${{ needs.prepare.outputs.mode }}

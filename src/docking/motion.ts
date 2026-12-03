@@ -10,7 +10,7 @@ export const LAMP_RELEASE=10+(14.05-12)*6/7,LAMP_CATCH=10+(14.32-12)*6/7;
 export const droppedLamp=(t:number)=>oldDrop(introTime(t));
 export const lampState=(t:number,b:Motion)=>oldLamp(t<16?introTime(t):19,b);
 export const KNOCKS=[17.1,17.4,17.7,20.1,20.4,20.7,22.0,22.3,22.6,69.0,69.3,69.6];
-export const CUTS=[0,3,5.2,8,10,10.6,11.474,13.0,14.886,15.5,16,17.8,19,20.7,22.8,24,25,27.2,28.7,31.2,32.8,34,36.8,37.5,44.3,46,48,49.6,50.4,52.8,56,63,66,66.85,68.65,69.64];
+export const CUTS=[0,3,5.2,8,10,10.6,11.474,13.0,14.886,15.5,16,17.8,19,20.7,22.8,24,25,27.2,28.7,31.2,32.8,34,36.8,44.3,46,48,49.6,50.4,52.8,56,63,66,66.85,68.65,69.64];
 export const enhancedScan=(t:number)=>between(t,20.65,24.0,.35);
 export const hatchOpen=(_t:number)=>0; // Scout sees through the service cover; the locked door never opens.
 export const enginePower=(t:number)=>ramp(t,37.2,39.6)*(.55+.45*ramp(t,46,54));

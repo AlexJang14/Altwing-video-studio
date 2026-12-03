@@ -1,6 +1,6 @@
 {
   "mode": "preview",
-  "revision": "causal-docking-02-fright-charge",
+  "revision": "causal-docking-03-clear-camera",
   "focusedTimes": [
     0.5,
     2.1,
@@ -38,9 +38,9 @@
     69.8
   ],
   "chunks": [
-    1,
     4,
     5
   ],
-  "reusePreviewRun": 47001901313
+  "reusePreviewRun": 47001901313,
+  "reusePatchRun": 47003793682
 }
