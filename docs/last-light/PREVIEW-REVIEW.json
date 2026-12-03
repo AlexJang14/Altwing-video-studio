@@ -1,0 +1,393 @@
+{
+  "status": "COMPLETE",
+  "fullEpisodeInspected": true,
+  "recordedAtUTC": "2026-12-03T08:32:21.979481+00:00",
+  "previewRun": 47063955178,
+  "previewRenderSourceCommit": "8f37d6817fecc10dc6e6a4d1e576315b6f10f8d4",
+  "reusedUnchangedSceneRun": 47061380914,
+  "reusedUnchangedChunks": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "correctionChunks": [
+    0,
+    6,
+    7
+  ],
+  "preview": {
+    "file": "the-last-wing-ep01-the-last-light-final-preview.mp4",
+    "mode": "preview",
+    "duration": "70.000000",
+    "frames": 2100,
+    "fps": 30,
+    "width": 540,
+    "height": 960,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "sha256": "48c86d916a8a55800ab81017a21cd1e9c8aa7bcdd9cd71ca0811cb175e6e8f51",
+    "decodedAllFrames": true,
+    "segments": [
+      {
+        "file": "last-light-preview-0-269.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "last-light-preview-270-539.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "last-light-preview-540-809.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "last-light-preview-810-1079.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "last-light-preview-1080-1349.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "last-light-preview-1350-1619.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "last-light-preview-1620-1889.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "last-light-preview-1890-2099.mp4",
+        "frames": 210,
+        "width": 540,
+        "height": 960
+      }
+    ]
+  },
+  "actualBrowserPreviewPlayback": {
+    "atUTC": "2026-12-03T08:30:03.936Z",
+    "audioHumanAudition": false,
+    "samples": [
+      {
+        "requested": 0.4,
+        "actual": 0.4,
+        "readyState": 4
+      },
+      {
+        "requested": 2.4,
+        "actual": 2.4,
+        "readyState": 4
+      },
+      {
+        "requested": 5.8,
+        "actual": 5.8,
+        "readyState": 4
+      },
+      {
+        "requested": 12.5,
+        "actual": 12.5,
+        "readyState": 4
+      },
+      {
+        "requested": 15.5,
+        "actual": 15.5,
+        "readyState": 4
+      },
+      {
+        "requested": 18.5,
+        "actual": 18.5,
+        "readyState": 4
+      },
+      {
+        "requested": 23.5,
+        "actual": 23.5,
+        "readyState": 4
+      },
+      {
+        "requested": 30.6,
+        "actual": 30.6,
+        "readyState": 4
+      },
+      {
+        "requested": 37.9,
+        "actual": 37.9,
+        "readyState": 4
+      },
+      {
+        "requested": 39.4,
+        "actual": 39.4,
+        "readyState": 4
+      },
+      {
+        "requested": 45.8,
+        "actual": 45.8,
+        "readyState": 4
+      },
+      {
+        "requested": 50.5,
+        "actual": 50.5,
+        "readyState": 4
+      },
+      {
+        "requested": 53,
+        "actual": 53,
+        "readyState": 4
+      },
+      {
+        "requested": 57,
+        "actual": 57,
+        "readyState": 4
+      },
+      {
+        "requested": 60.6,
+        "actual": 60.6,
+        "readyState": 4
+      },
+      {
+        "requested": 62.4,
+        "actual": 62.4,
+        "readyState": 4
+      },
+      {
+        "requested": 64.5,
+        "actual": 64.5,
+        "readyState": 4
+      },
+      {
+        "requested": 69.5,
+        "actual": 69.5,
+        "readyState": 4
+      },
+      {
+        "requested": 69.9,
+        "actual": 69.9,
+        "readyState": 4
+      }
+    ],
+    "errors": [],
+    "duration": 70,
+    "width": 540,
+    "height": 960,
+    "playedTo": 0.5286,
+    "error": null,
+    "status": "PASS"
+  },
+  "visualInputs": {
+    "files": 491,
+    "sha256": "92179e06657717429140d11d1d3e2443cfa0b9def6c13d27b2a63c3dcc5d167c",
+    "definition": "Sorted tracked src/**, public/**, package.json and package-lock.json; path, NUL, SHA256, newline."
+  },
+  "inspection": {
+    "contactFrames": 40,
+    "denseFrames": 165,
+    "groups": [
+      [
+        "hook",
+        0.7,
+        3.5,
+        0.2
+      ],
+      [
+        "scout",
+        13,
+        19.75,
+        0.25
+      ],
+      [
+        "chase",
+        27,
+        39,
+        0.25
+      ],
+      [
+        "reversal",
+        42,
+        54.5,
+        0.5
+      ],
+      [
+        "choices",
+        55.8,
+        61.4,
+        0.2
+      ],
+      [
+        "ending",
+        63,
+        69.8,
+        0.4
+      ]
+    ],
+    "allMajorStoryBeatsInspected": true,
+    "continuousHumanVisualReview": false,
+    "scope": "Actual decoded full-episode preview frames, all four contact-sheet sections and dense hook/Scout/chase/reversal/choice/ending sheets. This is sampled visual inspection, with every-frame geometry checks; not a claim that an independent human watched uninterrupted.",
+    "findingsAddressed": [
+      "Removed hull-obstructed opening angle.",
+      "Normalized exported creature root; fixed planted limb positions.",
+      "Corrected deep crouch and actual backpack contact.",
+      "Preserved blue-field creature clearance and coherent chase geography.",
+      "Made lever sphere and actual glove movement visible.",
+      "Improved glass-door patient reveal and face/bandage view.",
+      "Removed hero obstruction from final Wangdoo close-up.",
+      "Lowered vote panel so Wangdoo eyes remain visible.",
+      "Framed creature recoil in Shield projection.",
+      "Shortened projected Boost jets and added post-thrust descent."
+    ],
+    "remainingLimits": [
+      "Stylized procedural 3D; not a photorealism claim.",
+      "Physical plush photograph unavailable; exact photographic resemblance UNVERIFIED.",
+      "No independent human by-ear audio audition.",
+      "MP4 voting is through audience comments, not clickable controls."
+    ]
+  },
+  "measuredMixBalance": {
+    "method": "Actual isolated pre-normalization stereo stems, RMS over each exact narrated phrase; energy ratio does not replace by-ear intelligibility review.",
+    "minimumNarrationToBackgroundRMSDB": 15.26,
+    "phrases": [
+      {
+        "at": 0.08,
+        "text": "You came here to save one astronaut.",
+        "narrationToBackgroundRMSDB": 15.94
+      },
+      {
+        "at": 2.422,
+        "text": "But the lights are going out.",
+        "narrationToBackgroundRMSDB": 17.4
+      },
+      {
+        "at": 5.3,
+        "text": "He's trapped on the other side of the station.",
+        "narrationToBackgroundRMSDB": 27.54
+      },
+      {
+        "at": 7.773792,
+        "text": "You have to reach him before the power dies.",
+        "narrationToBackgroundRMSDB": 27.55
+      },
+      {
+        "at": 12.25,
+        "text": "Luckily, Wangdoo can find a safer way through.",
+        "narrationToBackgroundRMSDB": 23.69
+      },
+      {
+        "at": 23.65,
+        "text": "Whatever's out there... it won't go near the light.",
+        "narrationToBackgroundRMSDB": 23.92
+      },
+      {
+        "at": 39.85,
+        "text": "You finally reach him.",
+        "narrationToBackgroundRMSDB": 25.49
+      },
+      {
+        "at": 45.8,
+        "text": "But he shuts off your lights.",
+        "narrationToBackgroundRMSDB": 15.26
+      },
+      {
+        "at": 49.3,
+        "text": "Wait. He wasn't just saving himself.",
+        "narrationToBackgroundRMSDB": 28.44
+      },
+      {
+        "at": 55.0,
+        "text": "One charge.",
+        "narrationToBackgroundRMSDB": 22.48
+      },
+      {
+        "at": 56.45,
+        "text": "Stay and help.",
+        "narrationToBackgroundRMSDB": 15.99
+      },
+      {
+        "at": 59.35,
+        "text": "Or run for your ship?",
+        "narrationToBackgroundRMSDB": 18.9
+      },
+      {
+        "at": 62.0,
+        "text": "What would you do?",
+        "narrationToBackgroundRMSDB": 24.45
+      }
+    ],
+    "humanAudition": false
+  },
+  "nativeSupportAndBrand": {
+    "support": [
+      {
+        "file": "medical-live.mp4",
+        "width": 960,
+        "height": 720,
+        "frames": 210,
+        "duration": "7.000000",
+        "sha256": "9f1c4ab43b05d7b52d9f055122eacc524ccdabc164955e116d55121fb7b05385",
+        "fullDecode": "PASS",
+        "originRun": 47063955178
+      },
+      {
+        "file": "possibility-shield.mp4",
+        "width": 1080,
+        "height": 900,
+        "frames": 72,
+        "duration": "2.400000",
+        "sha256": "7580984db0dcbf4682a2e2b1a8415b8f47883cf8894431b11c919548f62f54d1",
+        "fullDecode": "PASS",
+        "originRun": 47063955178
+      },
+      {
+        "file": "possibility-boost.mp4",
+        "width": 1080,
+        "height": 900,
+        "frames": 72,
+        "duration": "2.400000",
+        "sha256": "365c85bb202aabaf58e40f8e7be107ffda43c820266b1b96f36ad0f0a4bded1c",
+        "fullDecode": "PASS",
+        "originRun": 47063955178
+      }
+    ],
+    "brand": {
+      "file": "public/brand/official-penguin.png",
+      "sha256": "ba5278a01945231847b44295d56e0617bf8a7b922c5bd26c00e685fcab76b975",
+      "gitBlobSHA1": "7ffe9eb481faede47c5faf71e752feffb6b430e2",
+      "liveAssetSHA256": "ba5278a01945231847b44295d56e0617bf8a7b922c5bd26c00e685fcab76b975",
+      "exactLiveMatch": true,
+      "method": "Single static-asset GET; no JavaScript, analytics beacon or data submission."
+    }
+  },
+  "geometry": {
+    "timelineFrames": 2100,
+    "simulationFrames": 144,
+    "sampleRate": 30,
+    "minimumFloor": -1.187125759499752e-08,
+    "maxContactGap": 5.4544276222085385e-08,
+    "maxPlantedChaseFootSlide": 0.00030404092845183185,
+    "environmentChecks": 8596434,
+    "wingVertexChecks": 1547952,
+    "lightVertexChecks": 11380896,
+    "minimumCreatureBlueClearance": 0.10520857541724261,
+    "maxBoostControlGap": 0.0149999851919711,
+    "contactFrames": 73,
+    "types": {}
+  },
+  "detectedGeometryErrors": 0,
+  "websiteModified": false,
+  "episode2Produced": false
+}

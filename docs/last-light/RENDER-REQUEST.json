@@ -1,18 +1,15 @@
 {
-  "mode": "preview",
+  "mode": "final",
   "chunks": [
     0,
+    1,
+    2,
+    3,
+    4,
+    5,
     6,
     7
   ],
-  "focusedTimes": [
-    0.4,
-    2.4,
-    56.9,
-    60.5,
-    64.5,
-    69.3
-  ],
-  "request": "Final focused correction: uninterrupted rescue hook, threat visible during Shield recoil, brief Boost plume with physical descent, unobstructed voting expression. Reuse exactly unchanged preview chunks 1\u20135 from 375de0a. Medical support clip is checksum-verified from that run; regenerate both revised possibility clips.",
-  "reusePreviewRun": "47061380914"
+  "focusedTimes": [],
+  "request": "Native 1080x1920 full 70-second final, after completed checksum-locked full-preview review. All supporting clips are frozen at their verified native resolutions; no upscaled main frames. Preserve all prior films."
 }
