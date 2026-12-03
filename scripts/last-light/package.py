@@ -22,7 +22,7 @@ for name,start,duration in [('scout-transformation',13.0,3.6),('shield-possibili
  p=out/(name+'.mp4');subprocess.run(['ffmpeg','-v','error','-y','-ss',str(start),'-i',str(movie),'-t',str(duration),'-c:v','libx264','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',str(p)],check=True);clips.append(p)
 with zipfile.ZipFile(out/'last-light-assets-and-animation-previews.zip','w',zipfile.ZIP_DEFLATED,compresslevel=6)as z:
  for p in sorted((R/'public/last-light').iterdir()):
-  if p.is_file()and p.suffix in ['.glb','.blend','.json','.png','.wav']:z.write(p,'assets/'+p.name)
+  if p.is_file()and p.suffix in ['.glb','.blend','.json','.png','.wav','.flac']:z.write(p,'assets/'+p.name)
  for p in sorted((R/'work/last-light/characters').glob('*.png')):z.write(p,'expressions/'+p.name)
  for p in clips:z.write(p,'animation-previews/'+p.name)
  for n in ['CHARACTER-BIBLE.md','LICENSES.md','EPISODE2-CONTINUITY-NOTES.md','README.txt']:z.write(out/n,n)

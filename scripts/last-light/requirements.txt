@@ -1,0 +1,5 @@
+# Versions used for the supplied original audio and local review assets.
+numpy==2.5.5
+onnxruntime==1.32.0
+kokoro-onnx==0.6.1
+pillow==13.0.0
