@@ -1,3 +1,5 @@
+import{WingRevealFilm,BoostSimulation,ShieldSimulation}from'./wingReveal/Film';
+import{ExpressionGate as WingExpressions}from'./wingReveal/ExpressionGate';
 import {DockingFilm} from './docking/Film';
 import {Security as DockingSecurity,SecurityFinale as DockingFinale,MissingPortrait as DockingPortrait} from './docking/Security';
 import {ExpressionGate as DockingExpressions} from './docking/ExpressionGate';
@@ -28,6 +30,10 @@ import {PlushLookdev} from './rescue/Lookdev';
 import {RescueEpisode1,RescueEpisode2,RescueEpisode3} from './rescue/Film';
 import {PlushMemory,TrainingMemory,SecurityFeed,WarningFeed} from './rescue/Assets';
 export const RemotionRoot:React.FC=()=><>
+  <Composition id="Wing-Reveal-Episode1" component={WingRevealFilm} durationInFrames={2040} fps={30} width={1080} height={1920}/>
+  <Composition id="Wing-Reveal-Boost-Simulation" component={BoostSimulation} durationInFrames={90} fps={30} width={1080} height={1920}/>
+  <Composition id="Wing-Reveal-Shield-Simulation" component={ShieldSimulation} durationInFrames={90} fps={30} width={1080} height={1920}/>
+  <Composition id="Wing-Reveal-Expressions" component={WingExpressions} durationInFrames={270} fps={30} width={1080} height={1350}/>
   <Composition id="Docking-Rebuild-Episode1" component={DockingFilm} durationInFrames={2100} fps={30} width={1080} height={1920}/>
   <Composition id="Docking-Rebuild-Security-Entry" component={DockingSecurity} durationInFrames={270} fps={30} width={960} height={720}/>
   <Composition id="Docking-Rebuild-Security-Finale" component={DockingFinale} durationInFrames={48} fps={30} width={960} height={720}/>

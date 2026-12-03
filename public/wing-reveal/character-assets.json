@@ -1,0 +1,13 @@
+{
+  "front": "+Z",
+  "up": "+Y",
+  "units": "meters",
+  "wangdooHeight": 0.78,
+  "astronautHeight": 1.953,
+  "reference": "Refined from the supplied gray-and-white plush description and existing project renders. Definitive plush photograph unavailable; exact photographic match UNVERIFIED.",
+  "parts": "Compact broad penguin torso with a distinct white bib and gray sides/back, round embroidered/button eyes, soft shaped cheeks, golden yellow bill and short feet, physically strapped single-slot backpack, articulated plush flippers, woven normals and short surface fibers.",
+  "models": [
+    "wangdoo-sculpted.glb",
+    "astronaut-tailored.glb"
+  ]
+}

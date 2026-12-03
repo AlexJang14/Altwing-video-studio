@@ -1,0 +1,43 @@
+THE LAST WING — EPISODE 1: THE FAKE SOS — WING REVEAL
+68 seconds / 2040 frames / native 1080x1920 / 30fps
+
+Node 22: npm ci --no-audit --no-fund; npm run typecheck.
+Editor: npx remotion studio src/index.ts --port 3000
+Select Wing-Reveal-Episode1. Previous compositions and films remain intact.
+
+Source: src/wingReveal; assets/audio: public/wing-reveal; builders/checkers: scripts/wing-reveal.
+Timing/blocking: motion.ts; shared physical cartridge and energy controls: wingRig.ts.
+Effects.tsx has scanner origins, actual nozzle directions, reflected shield debris and projected-outcome blocking.
+Scout is the only real Wing activation. Boost and Shield are labeled possible outcomes; neither is canonically chosen.
+Camera.tsx controls mobile framing. Film.tsx controls captions and the integrated vote/AltWing branding.
+Narration: episode.json; supplied WAVs, captions.json and narration.srt need no model downloads.
+
+Checks: npx tsx scripts/wing-reveal/check-motion.ts
+        python3 scripts/wing-reveal/story-check.py
+Support: CHROME_PATH=/usr/bin/chromium node scripts/wing-reveal/render.mjs support
+QA:      CHROME_PATH=/usr/bin/chromium node scripts/wing-reveal/render.mjs qa
+Render:  CHROME_PATH=/usr/bin/chromium node scripts/wing-reveal/render.mjs final 0
+Repeat chunk 0..7. Move work/wing-reveal/renders/wing-reveal-final-*.mp4 into
+work/wing-reveal/segments-final/ then python3 scripts/wing-reveal/assemble.py final.
+Preview mode uses identical scene source at half resolution. Final is rendered natively, never upscaled.
+Media binaries: node_modules/@remotion/compositor-linux-x64-gnu (lockfile pinned); add to PATH if needed.
+Image tooling: Python 3 with Pillow; score regeneration additionally requires NumPy.
+
+Editable Blender sources: public/wing-reveal/wing-reveal-characters.blend and wing-attachments.blend.
+Characters: blender -b -t 2 --python scripts/build_wing_reveal_characters.py
+Wing assets: npx tsx scripts/wing-reveal/build-wings.ts
+Wing Blender import: blender -b -t 2 --python scripts/wing-reveal/export-wing-blend.py
+The reusable glTF files include deployment keyframes; the runtime additionally animates retraction, emitters, charge LEDs and environment effects.
+For the combined GLB, show only the chosen scoutModule, boostModule or shieldModule. Standalone GLBs already contain just one module.
+If changing a Wing simulation, preserve/delete only its new baked simulation MP4 and run render.mjs simulations to rebuild it.
+
+Audio: supplied final-mix.m4a is the continuous AAC assembly master; master.mp3 drives Remotion preview.
+Optional VO regeneration requires the official Kokoro v1.0 ONNX weights, voices-v1.0.bin, kokoro-onnx, soundfile and NumPy.
+The existing project's work/reset/voice/ files are the expected model paths; large weights are not included.
+Stock licensed am_michael is the sole narrator. No cloned voice, paid service or website credentials.
+
+Delivery includes a complete source ZIP, reusable asset/animation ZIP, 40-frame film contact sheet,
+9 expression/attachment views, narration/subtitles, QC summary and original Instagram/pinned-comment copy.
+The original physical plush photograph remains unavailable; exact photo likeness is UNVERIFIED.
+Voting takes place through audience comments. MP4 does not contain clickable interactive controls.
+No human-by-ear audio audition or independent audience response is claimed.

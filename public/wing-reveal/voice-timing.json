@@ -1,0 +1,82 @@
+[
+  {
+    "at": 0.08,
+    "end": 2.344875,
+    "duration": 2.264875,
+    "text": "Your only clue is this tiny penguin.",
+    "file": "wing-reveal/voice/00-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 3.65,
+    "end": 5.850208,
+    "duration": 2.2002083333333333,
+    "text": "You came to save a missing astronaut.",
+    "file": "wing-reveal/voice/01-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 10.1,
+    "end": 11.539417,
+    "duration": 1.4394166666666666,
+    "text": "And this is Wangdoo.",
+    "file": "wing-reveal/voice/02-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 11.719417,
+    "end": 13.175167,
+    "duration": 1.45575,
+    "text": "He helps you find a way.",
+    "file": "wing-reveal/voice/02-01.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 24.85,
+    "end": 26.448417,
+    "duration": 1.5984166666666666,
+    "text": "The call for help was fake.",
+    "file": "wing-reveal/voice/03-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 30.7,
+    "end": 33.856708,
+    "duration": 3.1567083333333334,
+    "text": "The astronaut you came to save is taking your ship.",
+    "file": "wing-reveal/voice/04-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 49.7,
+    "end": 51.088625,
+    "duration": 1.388625,
+    "text": "Boost. Catch the ship.",
+    "file": "wing-reveal/voice/05-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 53.0,
+    "end": 54.356208,
+    "duration": 1.3562083333333332,
+    "text": "Shield. Stay safe.",
+    "file": "wing-reveal/voice/06-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 56.12,
+    "end": 57.562667,
+    "duration": 1.4426666666666668,
+    "text": "Which Wing would you choose?",
+    "file": "wing-reveal/voice/07-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 62.12,
+    "end": 64.927958,
+    "duration": 2.807958333333333,
+    "text": "Explore engineering. Build projects. Find your Wing.",
+    "file": "wing-reveal/voice/08-00.wav",
+    "synthesisSpeed": 1.22
+  }
+]

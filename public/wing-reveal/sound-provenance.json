@@ -1,0 +1,42 @@
+{
+  "duration": 68,
+  "sampleRate": 48000,
+  "stockVoice": "am_michael",
+  "lastNarrationEnd": 64.927958,
+  "knocks": {
+    "file": "metal-knock.wav",
+    "sha256": "23ad5c85a367b90b6e277ffab09aaeec9ed1e18512301b8cb34d3c72eaf40f69",
+    "identicalSourceAt": [
+      0.1,
+      0.42,
+      0.74,
+      17.8,
+      18.12,
+      18.44,
+      22.6,
+      22.92,
+      23.24,
+      67.05,
+      67.37,
+      67.69
+    ],
+    "gain": 0.16,
+    "pan": -0.3
+  },
+  "decodedCodecTruePeaksDBTP": {
+    "master.mp3": -2.96,
+    "final-mix.m4a": -2.7
+  },
+  "deliveryGainDB": 0,
+  "silenceBeforeTransmission": [
+    65,
+    65.45
+  ],
+  "blackAt": 67.82,
+  "wingSignatures": {
+    "scout": "cartridge lock, servo unfold and paired scan tones",
+    "boost": "rising whine and directed thruster wash",
+    "shield": "low resonant pulse and three shield impacts"
+  },
+  "audioHumanAudition": false
+}

@@ -1,0 +1,843 @@
+# THE LAST WING — EPISODE 1
+## Wing Transformation, Viral Storytelling & Cinematic Quality Overhaul
+
+You are the creative director, 3D character animation supervisor, short-form entertainment strategist, cinematographer, sound designer, and senior Remotion/Three.js engineer for THE LAST WING.
+
+Your assignment is to improve and fully render the existing Episode 1 into a visually compelling, emotionally engaging, interactive science-fiction survival story.
+
+**Do not stop at a plan. Complete and render the entire revised Episode 1.**
+
+### Project
+
+Repository: AlexJang14/Altwing-video-studio
+
+Existing video: the-last-wing-ep01-fake-sos-final-rebuild.mp4
+
+Real platform: https://altwing.org
+
+Use the supplied original gray-and-white Wangdoo plush photograph as the definitive character reference.
+
+Preserve the existing working source project and create a separate revision branch.
+
+Do not modify the AltWing production website.
+
+Do not create Episode 2.
+
+---
+
+# PART 1 — WHAT IS CURRENTLY WRONG
+
+I reviewed the existing 70-second video.
+
+The most important remaining problems:
+
+1. Wangdoo's Wings are not visually impressive.
+2. The Wing activation happens briefly, then cuts to a static scanning interface.
+3. Viewers cannot clearly understand what the Wing physically does.
+4. Boost Wing and Shield Wing appear primarily as text and backpack icons.
+5. Wing transformations do not have a recognizable signature animation.
+6. Wangdoo remains visually too simple and emotionally limited.
+7. Too many shots contain static characters or nearly identical compositions.
+8. The rescue sequence is not physically exciting enough.
+9. The final A/B segment lasts too long without meaningful action.
+10. AltWing branding is visible, but its connection to the Wing concept remains weak.
+
+Do not solve these problems merely by making the music louder or adding glowing text.
+
+The characters and environment must visibly react to the powers.
+
+---
+
+# PART 2 — NEW CREATIVE STANDARD
+
+Study successful short-form interactive survival stories and AI animated serials.
+
+The important principles are:
+
+- Immediately recognizable danger or curiosity.
+- A visually distinctive recurring character.
+- A clear goal.
+- Meaningful action every few seconds.
+- Strong cause-and-effect storytelling.
+- Visually satisfying transformations.
+- An emotionally engaging companion.
+- A major reveal that changes the situation.
+- Two understandable choices.
+- A cliffhanger that motivates the next episode.
+
+Use inspiration from these formats without copying protected characters, scripts, or specific scenes.
+
+The current episode must feel less like a simple 3D game prototype and more like a polished animated short.
+
+The goal is to increase the likelihood of strong retention, shares, comments, profile visits, and interest in AltWing.
+
+Do not promise any particular view count.
+
+---
+
+# PART 3 — WANGDOO MUST BECOME THE STAR
+
+Wangdoo should be the most emotionally memorable character in the series.
+
+His original design must remain based on my uploaded plush penguin:
+
+- Large, soft gray head.
+- Rounded white face and cheeks.
+- Plump white belly.
+- Yellow beak.
+- Short yellow feet.
+- Soft gray flippers.
+- Cute, rounded silhouette.
+- Recognizable facial markings.
+- Gentle plush-fabric appearance.
+
+Improve the model's actual geometry, materials, facial proportions, and animation.
+
+Do not create an egg-shaped white body with generic cartoon eyes.
+
+### Facial expression requirements
+
+Implement expressive facial states:
+
+HAPPY:
+Large smiling crescent eyes, slight cheek movement, happy body bounce.
+
+CURIOUS:
+Attentive open eyes, gentle head tilt, focused gaze.
+
+SURPRISED:
+Clearly visible round eyes, catchlights, quick backward movement.
+
+FRIGHTENED:
+Wide eyes, lowered flippers, subtle trembling.
+
+PROTECTIVE:
+Focused expression, flippers slightly raised, determined posture.
+
+RELIEVED:
+Soft smiling eyes, gentle bounce.
+
+Make expressions large enough to read on a phone.
+
+Do not exaggerate the eyes so much that Wangdoo loses resemblance to the original plush.
+
+### Movement
+
+Use charming, believable movement:
+
+- Waddling.
+- Small excited hops.
+- Slight body squash and stretch.
+- Looking upward at the astronaut.
+- Curiously approaching objects.
+- Quickly moving away from danger.
+- Reaching toward the astronaut.
+- Expressive flipper movements.
+
+Wangdoo should have a distinctive personality.
+
+Do not use repeated generic idle loops for every emotion.
+
+---
+
+# PART 4 — THE WING SYSTEM IS THE VISUAL SIGNATURE
+
+The modular Wing System must become instantly recognizable.
+
+This is not simply a collection of glowing equipment icons.
+
+Every Wing needs:
+
+1. A recognizable physical attachment.
+2. A unique shape.
+3. A clear activation sequence.
+4. A distinct color.
+5. A visible physical effect.
+6. A defined limitation.
+7. A meaningful story consequence.
+
+### Shared Wing attachment system
+
+Wangdoo wears a tiny removable modular backpack.
+
+The backpack contains one active Wing slot.
+
+When activated:
+
+- The selected Wing module locks into the backpack.
+- Mechanical components unfold outward.
+- The Wing opens into a recognizable silhouette.
+- Energy flows through the Wing.
+- A subtle signature sound plays.
+- Wangdoo performs the relevant action.
+- The environment responds to the effect.
+
+The animation should be physically connected to Wangdoo's model.
+
+No detached floating glowing rods.
+
+No Wings suddenly appearing without an attachment or deployment transition.
+
+Use tasteful and cinematic effects rather than excessive neon.
+
+---
+
+# PART 5 — SCOUT WING: COMPLETE TRANSFORMATION AND DEMONSTRATION
+
+Color: electric cyan.
+
+Purpose: reveal hidden objects and investigate uncertain information.
+
+### The existing problem
+
+In the current video, Scout Wing becomes visible around 19–20 seconds, but the camera quickly switches to a diagram showing a hidden speaker.
+
+The viewer sees the discovery but does not see enough of the power being used.
+
+### New sequence
+
+Step 1 — Wangdoo discovers a clue.
+
+The astronaut approaches the locked door.
+
+A distress signal can be heard behind it.
+
+Wangdoo stops.
+
+He tilts his head.
+
+His backpack indicator turns cyan.
+
+Step 2 — Module deployment.
+
+A small compartment opens on Wangdoo's backpack.
+
+The Scout Wing module moves into position.
+
+Two folded mechanical wings extend outward.
+
+Individual wing segments unfold like layered feathers.
+
+The wings become illuminated with thin cyan lines.
+
+Show the transformation in a clear medium close-up of Wangdoo.
+
+Do not hide it behind a cut.
+
+Step 3 — Scanner activation.
+
+Wangdoo raises his flippers.
+
+The wing segments point toward the locked wall.
+
+A focused cyan scanning wave moves across the wall.
+
+The wave must visibly originate from the Wing.
+
+The wall surface briefly becomes translucent where scanned.
+
+Step 4 — First discovery.
+
+The first scan detects a signal suggesting a person needs help.
+
+Show a simple signal indication.
+
+The astronaut prepares to open the door.
+
+Step 5 — Second discovery.
+
+Wangdoo notices an abnormal repeating pattern.
+
+He performs a more focused scan.
+
+The camera moves through the transparent scanning layer.
+
+Reveal a hidden speaker, a cable, and a prerecorded SOS device behind the panel.
+
+The recording loops repeatedly.
+
+The viewer should visually understand:
+
+THE SIGNAL IS FAKE.
+
+Step 6 — Energy consequence.
+
+Wangdoo's Wing light becomes weaker.
+
+The scan finishes.
+
+The wings fold back into the backpack.
+
+A physical battery indicator decreases from two charges to one.
+
+Wangdoo looks tired for a brief moment.
+
+The astronaut looks down and gently reassures him.
+
+### Quality requirement
+
+The full Scout Wing sequence should have the visual satisfaction of an exciting character transformation while remaining clear and story-driven.
+
+The scanner must do something the characters could not have achieved without it.
+
+---
+
+# PART 6 — BOOST AND SHIELD WING PREVIEWS
+
+The final choice must involve two visually distinctive Wing options.
+
+Do not show them only as text.
+
+Wangdoo has one remaining charge after Scout Wing.
+
+The astronaut must choose which Wing to activate.
+
+### BOOST WING
+
+Color: warm orange.
+
+Shape:
+Compact jet-like wings with two small propulsion units.
+
+Function:
+Provide a short burst of thrust.
+
+In this scene, the Wing could tow the astronaut toward the departing rescue ship using a secured tether.
+
+Risk:
+One attempt. High energy consumption. A failed maneuver leaves no remaining power.
+
+### SHIELD WING
+
+Color: warm gold.
+
+Shape:
+Wide, rounded protective wings that unfold around Wangdoo.
+
+Function:
+Project a short-duration protective field.
+
+In this scene, the field could protect the astronaut and Wangdoo from dangerous debris and heat in the damaged docking area.
+
+Risk:
+Using the final charge for defense means they cannot pursue the departing ship.
+
+### Mandatory preview sequence
+
+When both options appear, show two brief projected simulations.
+
+Simulation A:
+
+Boost Wing unfolds on Wangdoo.
+
+Orange thrusters activate.
+
+Show Wangdoo connected to the astronaut with a clear safety tether.
+
+They accelerate toward the departing ship.
+
+Simulation ends before showing success or failure.
+
+Simulation B:
+
+Shield Wing unfolds.
+
+A warm golden protective dome appears around Wangdoo and the astronaut.
+
+Small fragments strike and deflect from the barrier.
+
+The ship departs in the background.
+
+Simulation ends.
+
+Then return to the real present-day scene.
+
+The two previews should be clearly identified as possible outcomes, not events that already happened.
+
+The final selection remains unresolved until the audience votes.
+
+Make the visuals so recognizable that viewers can understand the choice even without reading the labels.
+
+---
+
+# PART 7 — STORY AND PACING REBUILD
+
+Target duration: approximately 63–68 seconds.
+
+Keep the central story:
+
+The astronaut comes to rescue a missing astronaut.
+
+A distress signal lures the protagonist into an abandoned station.
+
+Wangdoo discovers that the distress signal is fake.
+
+The missing astronaut is seen attempting to leave in the protagonist's rescue ship.
+
+The protagonist and Wangdoo face an urgent choice.
+
+The final message raises doubt about who really sent the SOS.
+
+Do not introduce unrelated monsters, timeline loops, or random dangers.
+
+### New edit plan
+
+0:00–0:03 — HOOK
+
+Open with a close-up of Wangdoo's Scout Wing unfolding as three loud knocks shake a metal door.
+
+A cyan scan races across the surface.
+
+Narrator:
+
+"Your only clue is this tiny penguin."
+
+Cut before the scan reveals the truth.
+
+0:03–0:10 — THE RESCUE
+
+Show the missing astronaut's distress signal.
+
+Establish the orange shoulder patch.
+
+Show the protagonist arriving at the station with Wangdoo.
+
+Narrator:
+
+"You came to save a missing astronaut."
+
+0:10–0:17 — INTRODUCE WANGDOO
+
+Give Wangdoo an attractive close-up and a short, charming physical interaction with the astronaut.
+
+Briefly establish the modular backpack.
+
+Narrator:
+
+"And this is Wangdoo. He helps you find a way."
+
+Avoid explaining every Wing.
+
+0:17–0:30 — SCOUT WING REVEAL
+
+Return to the locked door.
+
+Show the complete Scout Wing transformation.
+
+Show the scanning wave.
+
+Reveal the hidden recording device.
+
+The astronaut realizes the SOS is fake.
+
+The Wing retracts.
+
+Battery: one charge remaining.
+
+This should be a visually satisfying sequence, not a static diagnostic diagram.
+
+0:30–0:39 — THE BETRAYAL
+
+An alert arrives from the rescue spacecraft.
+
+Security-camera footage reveals the person inside.
+
+The orange shoulder patch matches the missing astronaut.
+
+The figure starts the ship's departure system.
+
+Narrator:
+
+"The astronaut you came to save is taking your ship."
+
+Make the identification visually obvious.
+
+0:39–0:49 — THE CHASE
+
+The protagonist and Wangdoo run toward the docking bay.
+
+Show a clear route and consistent character locations.
+
+The spacecraft begins undocking.
+
+The departure activates a dangerous nearby engine and docking system.
+
+Use dynamic camera angles, moving machinery, visible hazards, and urgent character behavior.
+
+Do not invent an unrelated shutter accident or an inexplicable fall.
+
+The characters take cover as debris and engine heat threaten the area.
+
+0:49–0:56 — WING SELECTION
+
+Wangdoo's backpack indicates one remaining charge.
+
+Show the two projected Wing simulations.
+
+Boost Wing: pursue the ship.
+
+Shield Wing: protect the pair.
+
+The astronaut looks between them.
+
+Wangdoo looks up anxiously.
+
+0:56–1:02 — AUDIENCE DECISION
+
+Return to the real docking area.
+
+Display:
+
+A — BOOST WING
+
+Catch the ship.
+
+B — SHIELD WING
+
+Stay safe.
+
+Display:
+
+"COMMENT A OR B."
+
+Keep the ship moving in the background.
+
+Do not freeze the story during the choice screen.
+
+1:02–1:05 — NATURAL ALTWING PROMOTION
+
+Keep the Wing selection visuals visible.
+
+Show:
+
+"Wangdoo has Wings. What could yours be?"
+
+"Explore real engineering and projects at AltWing."
+
+"ALTWING.ORG"
+
+Use authentic brand assets.
+
+Do not falsely claim the fictional Wing powers are available on the real website.
+
+Do not create a separate plain promotional end card.
+
+1:05–1:08 — FINAL TWIST
+
+The missing astronaut inside the spacecraft sends a text message to the protagonist.
+
+Display clearly:
+
+"I DIDN'T SEND THE SOS."
+
+The same three knocks sound again.
+
+Cut abruptly to black.
+
+No additional advertisement.
+
+Do not explain the mystery.
+
+---
+
+# PART 8 — CINEMATIC VISUAL QUALITY
+
+The current video looks too much like a simple 3D prototype.
+
+Improve the cinematic quality through:
+
+- Better Wangdoo geometry and proportions.
+- Soft plush materials.
+- Expressive facial rigging.
+- Stronger silhouettes.
+- More detailed environments.
+- Motivated lighting.
+- More dynamic camera compositions.
+- Character and environment depth.
+- Detailed Wing mechanisms.
+- Properly synchronized light effects.
+- Stronger anticipation and movement.
+- Better integration of characters into the environment.
+
+Use actual reusable 3D assets where possible.
+
+If Blender assets are available, inspect and refine them.
+
+Do not assume a text prompt can automatically turn simple procedural geometry into professional character animation.
+
+Improve the actual model, materials, rigging, and scene construction.
+
+For particularly difficult hero shots, investigate whether approved external AI image-to-video assets already exist in the project. Do not call paid generation services or spend credits without authorization.
+
+Any use of pre-rendered assets must preserve character continuity.
+
+---
+
+# PART 9 — MOBILE-FIRST CINEMATOGRAPHY
+
+The video is intended for Instagram Reels and YouTube Shorts.
+
+Important visual actions must be readable on a phone.
+
+Keep Wangdoo large enough during key moments.
+
+Use close-ups for:
+
+- His face.
+- Wing deployment.
+- Battery status.
+- His reactions.
+- Wing selection.
+
+Avoid extremely wide shots where both characters occupy only a tiny part of the frame for several seconds.
+
+Use dynamic but deliberate edits.
+
+Prefer meaningful cuts over random movement.
+
+Reduce static diagnostic screens.
+
+Avoid repeating nearly identical shots of the docking area.
+
+During Wing activation, use a clear close-up followed by a wide shot showing its effect.
+
+During the chase, use a wide shot to establish geography, followed by closer action shots.
+
+During the final decision, keep the Wing choices and the ongoing emergency visible together.
+
+---
+
+# PART 10 — AUDIO AND NARRATION
+
+Keep one natural American English narrator.
+
+Use clear, conversational language.
+
+Avoid technical jargon.
+
+Wangdoo and the astronaut remain nonverbal.
+
+Use recognizable sounds for each Wing:
+
+Scout:
+A short electronic unfolding sound and scanning pulse.
+
+Boost:
+A rising mechanical whine and controlled thruster ignition.
+
+Shield:
+A low resonant energy pulse and soft impact sounds.
+
+Use distinct sounds consistently across future episodes.
+
+Add:
+
+- Three metallic knocks.
+- Fake SOS recording.
+- Security alert.
+- Ship departure.
+- Running footsteps.
+- Wing deployment.
+- Mechanical motion.
+- Environmental danger.
+- Final mysterious message.
+
+Do not make the soundtrack continuously loud.
+
+Preserve moments of silence before important reveals.
+
+Use properly licensed audio.
+
+Do not clone a third-party narrator without authorization.
+
+---
+
+# PART 11 — ALTWING V1 PROMOTION
+
+AltWing is a real platform:
+
+https://altwing.org
+
+The platform helps students explore their interests, engage with engineering activities, and develop projects.
+
+Wangdoo's Wings symbolize different capabilities and ways to solve problems.
+
+Do not market AltWing as a fictional superpower game.
+
+Create a clear conceptual bridge:
+
+Wangdoo chooses the appropriate Wing for a challenge.
+
+Students use AltWing to explore their interests, try engineering challenges, and discover what they enjoy building.
+
+Use concise language.
+
+Suggested promotional copy:
+
+"Wangdoo has Wings. What could yours be?"
+
+"Explore engineering. Build projects. Find your Wing."
+
+"ALTWING.ORG"
+
+Use authentic AltWing brand assets.
+
+For a secondary promotional cut or pinned comment, showcase the actual Find My Wing or aerospace engineering experience.
+
+Do not invent product features.
+
+Do not modify the production website.
+
+Keep the story itself as the dominant experience.
+
+---
+
+# PART 12 — STORY AND PHYSICS VALIDATION
+
+Before rendering, verify:
+
+- The astronaut has a clear reason to visit the station.
+- The fake SOS leads to the investigation.
+- Scout Wing reveals the recording device.
+- The discovery creates suspicion.
+- The ship security alert reveals the missing astronaut.
+- The ship departure forces immediate action.
+- The final Wing selection responds to a clearly visible physical threat.
+- The remaining charge is consistent with Scout Wing's earlier use.
+- The final text message creates an understandable new question.
+
+Check that all character motion is coherent.
+
+No teleporting.
+
+No character intersection.
+
+No floating feet.
+
+No Wings clipping through Wangdoo.
+
+No beams appearing from the wrong location.
+
+No props intersecting character bodies.
+
+No impossible hand-to-character contact.
+
+Ensure the Wing selection previews cannot be mistaken for completed actions in the real timeline.
+
+---
+
+# PART 13 — PRODUCTION WORKFLOW
+
+I have limited Codex usage.
+
+Complete the entire episode in this task.
+
+Do not create multiple unrelated concepts or redo working infrastructure.
+
+Follow this sequence autonomously:
+
+1. Inspect the existing project and video.
+2. Preserve the original version.
+3. Improve the reusable Wangdoo character model.
+4. Create the Scout, Boost, and Shield Wing assets.
+5. Build the actual Scout Wing transformation and scanning sequence.
+6. Build the short Boost and Shield simulations.
+7. Improve story pacing, camera work, and character reactions.
+8. Integrate the improved AltWing CTA.
+9. Render a complete low-resolution preview.
+10. Inspect actual frames and movement.
+11. Fix meaningful visual and narrative problems.
+12. Render the complete final 1080×1920 MP4.
+13. Verify the exported file, duration, resolution, audio, and playback.
+14. Save source changes to a reviewable Git branch.
+
+Do not stop after a character preview or a transformation test.
+
+Do not generate Episode 2.
+
+---
+
+# PART 14 — ACCEPTANCE TESTS
+
+The episode is not ready unless these questions can be answered YES.
+
+### Wangdoo
+
+- Is Wangdoo adorable and recognizable?
+- Does his face convey emotion?
+- Does his appearance resemble the plush reference?
+- Does the modular backpack look physically connected to him?
+
+### Wing system
+
+- Can viewers clearly see Scout Wing being attached and unfolded?
+- Can they see the scan originating from the Wing?
+- Can they see what the scan reveals?
+- Does using the Wing cause a visible battery cost?
+- Are Boost and Shield visually distinct?
+- Do the final choices make sense without narration?
+
+### Story
+
+- Is the rescue mission obvious?
+- Is the fake SOS reveal understandable?
+- Is the missing astronaut's identity clear at the correct moment?
+- Is the pursuit physically coherent?
+- Is the final decision urgent?
+- Does the last message create curiosity?
+
+### Production
+
+- Does the video maintain meaningful action?
+- Is the character animation believable?
+- Are the main shots attractive?
+- Are captions readable?
+- Is the audio synchronized?
+- Are AltWing and the Wing System connected naturally?
+- Is the complete MP4 rendered and playable?
+
+---
+
+# PART 15 — FINAL DELIVERABLES
+
+Deliver:
+
+- `the-last-wing-ep01-wing-reveal-final.mp4`
+- Updated Remotion project.
+- Redesigned Wangdoo.
+- Reusable Scout, Boost, and Shield Wing assets.
+- Wing transformation animations.
+- Character-expression previews.
+- Complete contact sheet.
+- Updated narration and captions.
+- Quality-control summary.
+- Instagram caption and pinned comment.
+- Episode 2 branch-continuity notes.
+
+Preserve previous episodes.
+
+Do not modify the live AltWing website.
+
+Do not claim completion until the actual final video has been rendered and verified.
+
+## FINAL DIRECTOR'S INSTRUCTION
+
+The first thing viewers should remember is Wangdoo.
+
+The second is his incredible Wing transformation.
+
+The third is the unexpected betrayal.
+
+The fourth is the choice they must make.
+
+Make the transformation beautiful.
+
+Make the abilities understandable.
+
+Make Wangdoo lovable.
+
+Make the story exciting.
+
+Make AltWing relevant.
+
+**Create a complete first episode worth rewatching and sharing, not another ordinary AI animation demo.**

@@ -1,0 +1,16 @@
+{
+ "title":"THE LAST WING — EPISODE 1: THE FAKE SOS — WING REVEAL",
+ "duration":68,
+ "fps":30,
+ "narration":[
+  {"at":0.08,"until":2.88,"phrases":["Your only clue is this tiny penguin."]},
+  {"at":3.65,"until":6.90,"phrases":["You came to save a missing astronaut."]},
+  {"at":10.10,"until":14.70,"phrases":["And this is Wangdoo.","He helps you find a way."]},
+  {"at":24.85,"until":26.85,"phrases":["The call for help was fake."]},
+  {"at":30.70,"until":35.20,"phrases":["The astronaut you came to save is taking your ship."]},
+  {"at":49.70,"until":52.05,"phrases":["Boost. Catch the ship."]},
+  {"at":53.00,"until":55.20,"phrases":["Shield. Stay safe."]},
+  {"at":56.12,"until":58.45,"phrases":["Which Wing would you choose?"]},
+  {"at":62.12,"until":64.95,"phrases":["Explore engineering. Build projects. Find your Wing."]}
+ ]
+}

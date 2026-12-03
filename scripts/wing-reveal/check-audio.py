@@ -1,0 +1,6 @@
+"""Measure the decoded delivery codec, including its intersample true peak."""
+from pathlib import Path
+import subprocess,json,re,sys
+ROOT=Path(__file__).resolve().parents[2];file=Path(sys.argv[1])if len(sys.argv)>1 else ROOT/'work/wing-reveal/deliverables/the-last-wing-ep01-wing-reveal-final.mp4'
+r=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',str(file),'-vn','-af','loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json','-c:a','pcm_s16le','-f','null','-'],text=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,check=True)
+m=re.search(r'\{\s*"input_i".*?\}',r.stderr,re.S);assert m,'Missing actual decoder loudness measurement';d=json.loads(m[0]);peak=float(d['input_tp']);report={'file':file.name,'method':'FFmpeg loudnorm input analysis of decoded delivery; oversampled true peak','integratedLUFS':float(d['input_i']),'loudnessRangeLU':float(d['input_lra']),'truePeakDBTP':peak,'status':'PASS'if peak<=-1.0 else'FAIL','audioHumanAudition':False};out=ROOT/'work/wing-reveal/deliverables';out.mkdir(parents=True,exist_ok=True);(out/'audio-meter.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report));assert report['status']=='PASS','Decoded codec true peak exceeds -1 dBTP safety threshold'

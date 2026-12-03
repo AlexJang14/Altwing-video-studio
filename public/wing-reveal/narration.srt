@@ -1,0 +1,39 @@
+1
+00:00:00,080 --> 00:00:02,345
+Your only clue is this tiny penguin.
+
+2
+00:00:03,650 --> 00:00:05,850
+You came to save a missing astronaut.
+
+3
+00:00:10,100 --> 00:00:11,539
+And this is Wangdoo.
+
+4
+00:00:11,719 --> 00:00:13,175
+He helps you find a way.
+
+5
+00:00:24,850 --> 00:00:26,448
+The call for help was fake.
+
+6
+00:00:30,700 --> 00:00:33,857
+The astronaut you came to save is taking your ship.
+
+7
+00:00:49,700 --> 00:00:51,089
+Boost. Catch the ship.
+
+8
+00:00:53,000 --> 00:00:54,356
+Shield. Stay safe.
+
+9
+00:00:56,120 --> 00:00:57,563
+Which Wing would you choose?
+
+10
+00:01:02,120 --> 00:01:04,928
+Explore engineering. Build projects. Find your Wing.

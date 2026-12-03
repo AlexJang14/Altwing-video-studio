@@ -1,0 +1,34 @@
+{
+  "units": "meters",
+  "up": "+Y",
+  "mount": [
+    0,
+    0.335,
+    -0.31
+  ],
+  "oneActiveSlot": true,
+  "animations": [
+    {
+      "name": "scout-deploy",
+      "duration": 3,
+      "tracks": 57
+    },
+    {
+      "name": "boost-deploy",
+      "duration": 3,
+      "tracks": 57
+    },
+    {
+      "name": "shield-deploy",
+      "duration": 3,
+      "tracks": 57
+    }
+  ],
+  "source": "scripts/wing-reveal/build-wings.ts",
+  "models": [
+    "wing-system.glb",
+    "scout-wing.glb",
+    "boost-wing.glb",
+    "shield-wing.glb"
+  ]
+}
