@@ -1,7 +1,7 @@
 """Wangdoo Hero V2: new connected, sculpted surface, not the legacy sphere rig.
 Blender 4.3.2, metres; export glTF +Y up, +Z face. No external textures/assets.
 """
-import bpy, math, json, os
+import bpy, bmesh, math, json, os
 import numpy as np
 from mathutils import Vector
 
@@ -97,6 +97,8 @@ for j in range(H):
         a=j*(N+1)+i; faces.append((a,a+1,a+N+2,a+N+1))
 faces.extend([tuple(reversed(range(N))),tuple(H*(N+1)+i for i in range(N))])
 skin=mesh('WangHeroSurface',verts,faces,body,grey,uv,1)
+# Weld the coincident UV seam before subdivision; UV loop coordinates remain split.
+bm=bmesh.new();bm.from_mesh(skin.data);bmesh.ops.remove_doubles(bm,verts=list(bm.verts),dist=.000001);bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces));bm.to_mesh(skin.data);bm.free();skin.data.update()
 skin['deformation']='Continuous weighted head/neck bend; base positions and normals retained'
 
 W=2048; T=2048
