@@ -1,0 +1,30 @@
+THE LAST WING — EPISODE 1: IT KNOWS WANGDOO
+Complete editable continuation. Previous films are preserved.
+
+Node22+, npm and Chrome/Chromium: npm ci; npm start.
+Choose It-Knows-Wangdoo-Episode1 or Wangdoo-Duality-Model-Views.
+Main source: src/duality. Assets and baked audio: public/duality.
+Geometry rebuild: Blender4.3.2, blender -b --python scripts/duality/build_character.py;
+then npx tsx scripts/duality/build-wings.ts.
+Model geometry is editable in public/duality/wangdoo-duality.blend.
+Facial groups and continuous head deformation are executed in TypeScript.
+
+Checks: npm run typecheck; npx tsx scripts/duality/check-face.ts;
+npx tsx scripts/duality/check-motion.ts; python3 scripts/duality/check-preservation.py.
+Render: CHROME_PATH=/path/to/chrome node scripts/duality/render.mjs preview CHUNK
+(CHUNK0..7). Final uses mode final after the documented full-preview inspection.
+Place the eight range files in work/duality/segments-preview or segments-final,
+then python3 scripts/duality/assemble.py preview (or final).
+The isolated GitHub workflow automates the native rendering and verification.
+FFmpeg/FFprobe and Pillow11.3 are used for assembly and inspection; pinned
+FFmpeg is also included in the installed Remotion compositor dependency.
+
+Audio is baked and ready to use; no paid service or voice cloning is required.
+Optional regeneration uses kokoro_onnx0.6.1, ONNX Runtime, NumPy, soundfile and
+espeak-ng, plus the licensed Kokoro model/voice links in LICENSES.md. Run the
+voice script, motion check for footfalls, and sound script in that order.
+
+Current reference is visible in the conversation; original image binary was
+not available in the workspace. The eight-view sheet shows actual model renders.
+The A/B film ending asks for audience comments; MP4 does not contain clickable
+story controls. No Episode 2 is rendered. AltWing production is unchanged.

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "bodyVertices": 9312,
+  "bodyPolygons": 9218,
+  "bodyConnectedComponents": 1,
+  "bodyNonmanifoldEdges": 0,
+  "sceneMeshes": 87,
+  "gltfSHA256": "875d7144a5070463ca76a043efcf14e9bcc3de9fd14f04f18c91bd2f045aebf1",
+  "blendSHA256": "8b3005a215393c3fa599c158c832ed946ec7dfe904fdb774a4f1095352b890d7",
+  "method": "Opened actual delivered .blend; inspected undeformed body topology, actual mesh inventory and file hashes. Facial runtime is separately checked from the exported GLB."
+}
