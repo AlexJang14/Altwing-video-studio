@@ -34,8 +34,9 @@ export function applyPresence(root:THREE.Group,c:Presence,t:number){
   const palm=new THREE.Mesh(new THREE.SphereGeometry(1,24,16),m);palm.scale.set(.15,.052,.19);palm.castShadow=true;hand.add(palm);
   for(let i=0;i<4;i++){const x=new THREE.Mesh(new THREE.CapsuleGeometry(.023,.17,8,14),m);x.name='OfferingFinger'+i;x.rotation.x=Math.PI/2-.34;x.position.set((i-1.5)*.062,.033,.18);x.castShadow=true;hand.add(x);}
  }
- const arm=root.getObjectByName('OfferingArm')!;arm.visible=t>=58.2;
+ const arm=root.getObjectByName('OfferingArm')!;arm.visible=t>=56;
  const inv=root.matrixWorld.clone().invert(),target=new THREE.Vector3(...offeringPoint(t)).applyMatrix4(inv);
+ if(t<59.6)target.lerp(new THREE.Vector3(-.43,.60,.34),1-ramp(t,58.2,59.6));
  const shoulder=new THREE.Vector3(-.31,1.22,.36),axis=target.clone().sub(shoulder),d=Math.min(1.55,axis.length()),v=axis.normalize();
  const perp=new THREE.Vector3(-1,.15,.1).addScaledVector(v,-new THREE.Vector3(-1,.15,.1).dot(v)).normalize();
  const elbow=shoulder.clone().addScaledVector(v,d*.5).addScaledVector(perp,Math.sqrt(Math.max(.01,.81**2-(d*.5)**2)));

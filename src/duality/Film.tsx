@@ -18,6 +18,7 @@ export const DualityFilm:React.FC=()=>{
   {t>=4&&t<11&&<div style={{position:'absolute',top:150,left:65,right:85}}><div style={{...small,color:gold}}>RESCUE MISSION</div><div style={{fontSize:55,fontWeight:700,lineHeight:1.12,marginTop:15}}>ONE PERSON MISSING.</div></div>}
   {t>=11.1&&t<15.5&&<div style={{position:'absolute',top:150,left:65,right:85}}><div style={{...small,color:gold}}>YOUR EXPLORATION COMPANION</div><div style={{fontSize:71,fontWeight:700,marginTop:10}}>WANGDOO</div></div>}
   {t>=19.2&&t<28&&<div style={{position:'absolute',top:150,left:65,right:85}}><div style={{...small,color:cyan}}>SCOUT WING</div><div style={{fontSize:29,marginTop:12,color:'#e1dccf'}}>Curiosity reveals a path.</div></div>}
+  {t>=24.5&&t<26.4&&<div style={{position:'absolute',top:245,left:65,fontSize:25,fontWeight:700,letterSpacing:1.2,color:'#ffbc79'}}>BOOST MODULE · STOWED</div>}
   {t>=24.8&&t<26.5&&<div style={{position:'absolute',top:1360,left:65,right:85,fontSize:29,color:cyan,textAlign:'center',fontWeight:700}}>RESCUE ROUTE FOUND · MOVEMENT NEARBY</div>}
   {t>=56.3&&t<58&&<div style={{position:'absolute',top:150,left:65,...small,color:gold}}>SCOUT ENERGY LOW</div>}
   {t>=62.3&&t<64.4&&<div style={{position:'absolute',top:150,left:65,...small,color:cyan}}>THE SAME MARK.</div>}
