@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import {ramp} from '../characters/performance';
 export {realWingControls,simulationControls,chargeState,SCOUT_SPENT} from '../lastLight/wingRig';
 export type {WingKind,WingControls} from '../lastLight/wingRig';
 import type {WingKind,WingControls} from '../lastLight/wingRig';
@@ -17,6 +18,12 @@ export function updateWingControls(root:THREE.Group,c:WingControls){
       hinge.position.set(side*(.12+.145*c.unfold),.040+.025*c.carriage,-.081-.025*c.carriage);
       hinge.rotation.set(0,side*(1-c.unfold)*.55,side*(-.90*(1-c.unfold)+.10*c.unfold));
       hinge.scale.setScalar(.16+.84*c.unfold);
+      if(kind==='boost'){
+        const jet=root.getObjectByName('BoostJet'+label)!;
+        const power=ramp(c.flow,.72,.94)*(1-ramp(c.flow,1.95,2.12));
+        jet.visible=power>.01;jet.scale.set(1,1,.25+.35*power);
+        jet.traverse(o=>{if((o as THREE.Mesh).isMesh){const m=(o as THREE.Mesh).material as THREE.MeshBasicMaterial;m.opacity=power*(o.name.includes('Core')?.75:.45);m.blending=THREE.AdditiveBlending;m.depthWrite=false;}});
+      }
       const link=root.getObjectByName(kind+'CarrierLink'+label);
       if(link){link.scale.set((.12+.145*c.unfold)/.265,(.040+.025*c.carriage)/.065,1);link.position.z=.025*(1-c.carriage);}
       for(let j=0;j<(kind==='boost'?1:3);j++){

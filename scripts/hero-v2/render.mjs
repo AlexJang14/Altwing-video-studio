@@ -4,7 +4,7 @@ import fs from'node:fs';
 const mode=process.argv[2]||'preview',chunk=Number(process.argv[3]||0),base='work/hero-v2';
 fs.mkdirSync(`${base}/renders`,{recursive:true});
 const serveUrl=await bundle({entryPoint:'src/index.ts'}),o={serveUrl,browserExecutable:process.env.CHROME_PATH||'/usr/bin/chromium',timeoutInMilliseconds:120000,chromiumOptions:{gl:'swangle'}};
-if(['characters','support','simulations','qa'].includes(mode)){
+if(['characters','support','simulations','qa','wing-qa'].includes(mode)){
  const browser=await openBrowser('chrome',o);try{
   if(mode==='characters'||mode==='support'){
    fs.mkdirSync(`${base}/characters`,{recursive:true});const c=await selectComposition({...o,id:'Hero-V2-Model-Views',puppeteerInstance:browser});
@@ -16,6 +16,13 @@ if(['characters','support','simulations','qa'].includes(mode)){
    if(!fs.existsSync(`public/hero-v2/${file}`)){
     const c=await selectComposition({...o,id,puppeteerInstance:browser});let last=0;
     await renderMedia({...o,composition:c,puppeteerInstance:browser,frameRange:[0,71],codec:'h264',crf:18,pixelFormat:'yuv420p',colorSpace:'bt709',imageFormat:'jpeg',jpegQuality:94,concurrency:2,outputLocation:`public/hero-v2/${file}`,onProgress:p=>{if(Date.now()-last>15000||p.progress===1){last=Date.now();console.log(file,p.renderedFrames,p.progress);}}});
+   }
+  }
+  if(mode==='wing-qa'){
+   fs.mkdirSync(`${base}/wing-qa`,{recursive:true});
+   for(const [id,name] of [['Hero-V2-Boost','boost'],['Hero-V2-Shield','shield']]){
+    const c=await selectComposition({...o,id,puppeteerInstance:browser});
+    for(const f of [30,45,62]){await renderStill({...o,composition:c,puppeteerInstance:browser,frame:f,imageFormat:'png',scale:.6,output:`${base}/wing-qa/${name}-${f}.png`});console.log('ACTUAL WING',name,f);}
    }
   }
   if(mode==='qa'){

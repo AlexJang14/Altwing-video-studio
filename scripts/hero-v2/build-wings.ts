@@ -58,6 +58,11 @@ for(const kind of ['scout','boost','shield'] as WingKind[]){
       const emit=group('BoostEmitter'+label,pod,[0,0,-.073]);
       mesh('BoostCeramicNozzle'+label,new THREE.CylinderGeometry(.023,.028,.018,24),dark,emit).rotation.x=Math.PI/2;
       mesh('BoostNozzleInlay'+label,new THREE.SphereGeometry(.017,20,14),orange,emit,[0,0,-.012]).scale.z=.25;
+      const jet=group('BoostJet'+label,emit,[0,0,-.014]);
+      for(const [name,r1,r2,color,opacity] of [['Outer',.028,.002,'#ff8a37',.45],['Core',.012,.001,'#ffe8ba',.75]] as const){
+        const m=new THREE.MeshBasicMaterial({name:'Boost jet '+name,color,transparent:true,opacity,depthWrite:false,toneMapped:false,side:THREE.DoubleSide});
+        const flame=mesh('BoostJet'+name+label,new THREE.CylinderGeometry(r1,r2,1,24,1,true),m,jet,[0,0,-.5]);flame.rotation.x=Math.PI/2;
+      }
     }
   }
 }

@@ -27,7 +27,7 @@ export const HeroModelViews:React.FC=()=>{
       <directionalLight position={[3,5,4]} intensity={3.2} color="#fff2dc" castShadow shadow-mapSize={[1024,1024]} shadow-bias={-.0002}/>
       <directionalLight position={[-3,2,-2]} intensity={2.5} color="#b9d8ff"/>
       <directionalLight position={[-2,1,3]} intensity={.45} color="#cbdfff"/>
-      <Wangdoo actor={actor} time={10} onRig={setRig} controls={view===5?simulationControls('boost',1.4):noWing}/>{view===5&&<BoostEffects time={1.4} rig={rig}/>}
+      <Wangdoo actor={actor} time={10} onRig={setRig} controls={view===5?simulationControls('boost',1.4):noWing}/>
       <mesh rotation={[-Math.PI/2,0,0]} position={[0,-.002,0]} receiveShadow><planeGeometry args={[40,40]}/><meshStandardMaterial color="#26303d" roughness={.61}/></mesh>
     </ThreeCanvas>
     <div style={{position:'absolute',left:55,right:55,top:50,letterSpacing:2,fontSize:29,color:'#e6bb65'}}>WANGDOO · HERO MODEL V2</div>
