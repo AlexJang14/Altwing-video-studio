@@ -1,0 +1,70 @@
+THE LAST WING / THE LAST LIGHT / WANGDOO HERO V2
+
+Complete Episode 1: same 70-second, 2100-frame timeline as the last finished film.
+New composition: Hero-V2-Episode1 in src/Root.tsx.
+The entire old src/lastLight/, public/last-light/, scripts/last-light/ and its
+published release remain preserved. Only src/Root.tsx registers the new film.
+
+Reproduce with Node 22, npm ci, and Chromium/Google Chrome:
+  npm run typecheck
+  python3 scripts/hero-v2/check-preservation.py
+  npx tsx scripts/hero-v2/check-motion.ts
+  node scripts/hero-v2/render.mjs support
+  node scripts/hero-v2/render.mjs qa
+  node scripts/hero-v2/render.mjs preview 0
+Repeat preview for chunks 0–7, collect in work/hero-v2/segments-preview,
+then python3 scripts/hero-v2/assemble.py preview. FFmpeg/ffprobe are available
+in node_modules/@remotion/compositor-linux-x64-gnu (Linux x64).
+Use CHROME_PATH if Chrome is installed at another location.
+Final native rendering is gated by docs/hero-v2/PREVIEW-REVIEW.json.
+Inspect the complete assembled preview before setting that review record.
+Use the same 8 chunks with mode final, collect in segments-final, assemble final.
+The checked-in GitHub Actions workflow performs these operations in parallel.
+Python contact-sheet/dense-review scripts require Pillow (11.3.0).
+
+MODEL
+public/hero-v2/wangdoo-hero-v2.blend — original editable Blender 4.3.2 model.
+public/hero-v2/wangdoo-hero-v2.glb — full new hero mesh and attachment hierarchy.
+public/hero-v2/wing-system.glb — circular kit with three baked deployment clips.
+The standalone scout/boost/shield-wing.glb files contain matching modules.
+Run blender -b -t 3 --python scripts/hero-v2/build_character.py to regenerate.
+Run npx tsx scripts/hero-v2/build-wings.ts to regenerate the curved kit.
+No external visual asset downloads, image generation or paid service needed.
+
+RIG, +Y up / +Z face / metres
+WangBody controls bob, roll, lean and mild squash. Feet are root siblings.
+WangHead controls the head/face; src/heroV2/face.ts bends the connected skin
+through a smooth weighted neck transition, using preserved positions/normals.
+WangEyeL/R contain open and thick closed-crescent expression groups.
+WangWingL/R articulate the permanent curved flippers.
+WangFootL/R and WangSoleL/R retain the existing planted-foot controls.
+HeroCircularBackMount is circular; no rectangular backpack is injected.
+The Wing kit attaches at [0,0.46,-0.245]. updateWingControls exposes the same
+one-active-Wing, energy, two-to-one charges and Scout/Boost/Shield timings.
+Curved mechanical links physically connect the deployed modules to the hub.
+Named Scout/Boost/ShieldEmitterL/R nodes drive the existing world-space FX.
+Small open eyes, brows, blink, smile, head turns, walk, run, fear, flight and
+physical contact are executable controls, not an illustration substituted
+into the film. The .blend file uses empties; the procedural neck deformation
+and episode performance are in TypeScript, not a Blender armature animation.
+
+REFERENCE AND LIMITS
+Primary reference: the current four-view cyber-penguin collage attached by
+the user in this turn, visually inspected in the conversation. Smooth grey
+domed head, white cheeks/pear belly, thick smiling eyes, warm yellow bill and
+feet, navy swept flippers, cyan traces and circular propulsion hub guide the
+new construction. This is an original procedural interpretation, not a scan
+or a claim of exact reference-grade geometry or matching production polish.
+No local binary of that inline collage was exposed to this environment.
+Do not substitute an AI-generated imitation and call it the original.
+The package includes actual six-view model renders and an honest feature
+comparison. Literal pixel side-by-side with the original is unavailable.
+User-provided reference-image rights are not independently established here;
+this does not claim exclusive copyright or convey third-party permissions.
+Original music, stock licensed narrator and exact captions are reused.
+See docs/last-light/LICENSES.md and public/last-light/sound-provenance.json.
+
+The A/B ending is audience comment voting; an MP4 cannot contain functioning
+clickable in-video choices. No Episode 2 is produced and no website changed.
+Quality reports distinguish rendered-frame inspection, actual browser playback,
+deterministic geometry checks and unperformed independent human audio review.

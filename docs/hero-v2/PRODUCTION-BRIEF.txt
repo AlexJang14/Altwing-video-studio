@@ -1,0 +1,425 @@
+# CRITICAL CHARACTER REDESIGN — WANGDOO HERO MODEL V2
+
+## THIS IS A 3D MODEL REPLACEMENT TASK, NOT A COSMETIC ADJUSTMENT
+
+The current Wangdoo character in THE LAST WING looks angular, overly simplified, and visually unattractive.
+
+I am attaching `Altwing Wangdoo.webp`, a reference collage showing the exact character aesthetic I want.
+
+**Your highest priority is to replace the existing Wangdoo model with a premium-quality 3D character that closely reproduces this reference.**
+
+Do not merely adjust the current model's colors, eye size, roughness, lighting, or existing animations.
+
+Do not continue making minor changes to the same unattractive underlying geometry.
+
+Rebuild or substantially reconstruct the actual character mesh.
+
+### Existing project
+
+Repository: `AlexJang14/Altwing-video-studio`
+
+Relevant existing implementation:
+
+- `src/lastLight/Characters.tsx`
+- `src/lastLight/face.ts`
+- `src/lastLight/wingRig.ts`
+- `public/last-light/wangdoo-sculpted.glb`
+- `public/last-light/wing-system.glb`
+
+Inspect these files and the existing animation pipeline before implementation.
+
+Preserve the previous model as a backup.
+
+Do not change the storyline, scene timings, narration, or AltWing branding unless a minor adjustment is necessary to accommodate the improved character.
+
+---
+
+## 1. THE ATTACHED IMAGE IS THE DEFINITIVE DESIGN REFERENCE
+
+Reproduce the character in the provided collage as closely as technically feasible.
+
+The reference includes:
+
+- A large front three-quarter view.
+- A walking pose.
+- A rear view.
+- A flying pose with active propulsion Wings.
+
+Use all four views to reconstruct a coherent three-dimensional model.
+
+Do not use only the frontal view.
+
+The finished character must look like the SAME penguin from every camera angle.
+
+Do not replace the design with your own interpretation of a futuristic penguin.
+
+### Character identity
+
+Wangdoo is a small, adorable, rounded, premium animated penguin with integrated futuristic Wing technology.
+
+He should look like a main character from a beautifully art-directed 3D animated film.
+
+Not a generic robot.
+
+Not a low-poly game asset.
+
+Not a sphere with a beak attached.
+
+Not a collection of obvious primitive shapes.
+
+---
+
+## 2. EXACT SHAPE AND PROPORTIONS
+
+### Head
+
+Create a large, beautifully rounded head with a smooth organic silhouette.
+
+The head should be slightly oversized relative to the body, matching the image.
+
+Color: muted gray-lavender.
+
+The transition between the head, cheeks, neck, and body should feel soft and natural.
+
+Avoid a visible hard geometric seam between head and torso.
+
+### Face
+
+Create large white facial patches following the curvature of the head.
+
+Do not use flat white circles pasted onto the face.
+
+The patches should blend naturally into the gray facial area.
+
+The face must look warm, inviting, and adorable.
+
+### Eyes
+
+The reference uses clear, thick, black curved smiling eyes.
+
+These are significantly more visually appealing than the tiny thin eyes in the current character.
+
+Reproduce their approximate position, curve, thickness, and proportions.
+
+The default expression should look cheerful and innocent.
+
+Also support animated expressions:
+
+- Happy: recognizable curved smiling eyes.
+- Curious: gently opened eyes.
+- Surprised: round eyes with small catchlights.
+- Frightened: wide, expressive eyes.
+- Determined: focused eyes.
+- Relieved: softly smiling eyes.
+
+Do not make the eyes disproportionately enormous or turn Wangdoo into a different anime-style character.
+
+Preserve his identity.
+
+### Beak
+
+Small, rounded, warm-yellow beak.
+
+Smooth upper and lower beak shapes.
+
+Soft curved contours.
+
+The beak must not look like a triangular wedge or a low-poly cone.
+
+### Body
+
+Large, full, rounded white belly.
+
+Soft pear-like silhouette.
+
+A smooth three-dimensional transition from the neck to the abdomen.
+
+The belly should feel plump, warm, and huggable.
+
+Avoid hard edges and visible primitive intersections.
+
+### Feet
+
+Short, rounded yellow feet with natural volume.
+
+The feet should feel soft and substantial.
+
+Avoid blocky shoes, flat wedges, or unnaturally thin legs.
+
+### Flippers
+
+Create curved aerodynamic flippers inspired directly by the image.
+
+Their silhouette must feel smooth and naturally integrated into the body.
+
+They must be correctly attached and articulated.
+
+Avoid rigid rectangular blades attached to a spherical torso.
+
+---
+
+## 3. MATERIAL AND SURFACE QUALITY
+
+The attached reference is NOT a rough, fuzzy stuffed animal.
+
+It has smooth, carefully sculpted, high-quality animated-film surfaces.
+
+Use that aesthetic.
+
+The materials should have:
+
+- Smooth shading.
+- Proper vertex normals.
+- Rounded surface curvature.
+- Soft studio-style highlights.
+- Appropriate roughness.
+- Subtle subsurface-like softness where practical.
+- High-quality color transitions.
+- No faceted polygon shading.
+- No obvious geometry intersections.
+
+Use a satin-soft surface finish.
+
+Do not make the body look like cheap glossy plastic.
+
+Do not add excessive visible fabric fuzz or rough noise textures.
+
+The priority is the same beautiful, smooth, organic appearance as the provided image.
+
+Inspect the model's actual polygon density, shading normals, and silhouette quality.
+
+Use Blender sculpting, subdivision-surface modeling, retopology, or suitable professional modeling tools where available.
+
+If the existing GLB mesh is fundamentally unsuitable, replace it.
+
+Do not expect lighting changes to fix poor geometry.
+
+---
+
+## 4. FUTURISTIC WING DESIGN
+
+The attached reference shows Wangdoo with integrated futuristic equipment.
+
+Reproduce this visual language.
+
+### Normal appearance
+
+Wangdoo has sleek dark navy-gray mechanical Wing panels attached along the sides and upper back.
+
+The panels follow his natural flipper silhouette.
+
+The Wings are streamlined and smoothly curved.
+
+Include subtle glowing cyan lines.
+
+Use restrained warm-orange illuminated edges.
+
+### Rear propulsion device
+
+Create a small circular propulsion assembly on the upper back.
+
+It should be visible in rear and three-quarter views.
+
+The mechanism must be smoothly integrated into the overall character.
+
+Avoid a large rectangular backpack.
+
+### Wing activation
+
+The mechanical Wing panels unfold through articulated joints.
+
+Their shape should remain elegant and aerodynamic.
+
+They should never appear as disconnected glowing rods.
+
+Provide a clear transition from compact mode into extended mode.
+
+### Flight mode
+
+Use the bottom-right flying pose in the attached image as the main reference.
+
+Wangdoo's body angles slightly forward.
+
+His Wings extend outward and backward.
+
+Orange propulsion trails emerge from the rear thrusters.
+
+The glowing elements illuminate nearby surfaces.
+
+His silhouette should remain recognizable in flight.
+
+### Modular abilities
+
+Preserve the existing functional Scout, Boost, and Shield Wing system.
+
+Different modules may change color, attachments, and effects, but Wangdoo's core character design must remain consistent.
+
+Do not let the modular equipment cover his face or make him look like a completely different character.
+
+---
+
+## 5. ANIMATION AND RIGGING
+
+The new model must be usable in the existing Remotion and Three.js animation project.
+
+Preserve or reconstruct suitable rigging for:
+
+- Head rotation.
+- Facial expression.
+- Eye animation.
+- Flipper movement.
+- Waddling.
+- Running.
+- Body rotation.
+- Gentle squash and stretch.
+- Wing deployment.
+- Wing retraction.
+- Flight.
+- Looking at the astronaut.
+- Frightened reactions.
+
+Update existing animation bindings and node references to support the new model.
+
+Do not allow the new model to break the existing episode.
+
+Avoid mesh intersections, detached parts, body deformation, sliding feet, or rigid character motion.
+
+The character should move with charm and believable physical weight.
+
+---
+
+## 6. REQUIRED VISUAL QUALITY TEST
+
+Before performing the final full-episode render, generate a high-resolution character reference sheet using the ACTUAL new 3D model.
+
+Include six views:
+
+1. Front view, happy expression.
+2. Three-quarter view, neutral standing pose.
+3. Side view.
+4. Rear view showing propulsion equipment.
+5. Walking pose.
+6. Flying pose with activated Wings.
+
+Use attractive but neutral cinematic lighting.
+
+Put the uploaded reference image beside the actual model renders for visual comparison.
+
+Evaluate:
+
+- Overall head and body proportions.
+- Facial resemblance.
+- Eye size and shape.
+- Beak appearance.
+- Belly volume.
+- Flipper curvature.
+- Foot shape.
+- Material smoothness.
+- Wing silhouettes.
+- Propulsion-module placement.
+- Consistency across camera angles.
+
+Do not judge success by polygon count or compilation alone.
+
+The new character must visibly resemble the supplied artwork.
+
+Correct significant mismatches before final rendering.
+
+Do not fabricate comparison images. All previews must come from the actual model used in the episode.
+
+---
+
+## 7. EXPLICIT REJECTION CRITERIA
+
+Reject and improve the model if any of the following remain:
+
+- Clearly faceted or angular head.
+- Box-like torso.
+- Obvious overlapping spheres.
+- Thin tiny eyes.
+- Flat white face patches.
+- Triangular or blocky beak.
+- Sharp mechanical flippers.
+- Oversized equipment hiding the body.
+- Poorly integrated Wing joints.
+- Unnatural feet.
+- Hard material boundaries.
+- Inconsistent front and rear appearance.
+- Different character proportions in flying mode.
+- Ugly silhouette when viewed from the side.
+
+The target is not merely a technically valid penguin.
+
+The target is the specific visually appealing character shown in `Altwing Wangdoo.webp`.
+
+---
+
+## 8. INTEGRATE THE NEW MODEL INTO EPISODE 1
+
+Replace the existing Wangdoo model throughout the latest THE LAST WING Episode 1.
+
+Update the relevant GLB reference and model-loading components.
+
+Preserve working scene animations and story continuity.
+
+Adapt the existing actions to the updated character rig.
+
+Pay particular attention to:
+
+- Wangdoo's first appearance.
+- Close-ups of his face.
+- Scout Wing deployment.
+- Running and frightened expressions.
+- His interaction with the astronaut.
+- The final Wing choice.
+- Any scenes involving flight or propulsion.
+
+Improve camera framing if necessary so the new character's face and Wing transformations are clearly visible.
+
+Render a complete low-resolution episode preview.
+
+Inspect the character in motion.
+
+Correct major defects.
+
+Then render the COMPLETE final Episode 1 at 1080 × 1920, 30 FPS.
+
+Do not stop after an isolated character preview.
+
+---
+
+## 9. DELIVERABLES
+
+Deliver:
+
+- A new reusable `wangdoo-hero-v2.glb` model.
+- Updated rigging and facial expression controls.
+- Updated Wing attachments.
+- A six-view character reference sheet.
+- Side-by-side comparison with the uploaded reference.
+- An updated Episode 1 preview.
+- The complete final Episode 1 MP4.
+- The edited source code on a dedicated Git branch.
+- A concise list of actual modeling changes and verified limitations.
+
+Do not modify the live AltWing website.
+
+Do not create Episode 2.
+
+Do not use paid third-party generation services without authorization.
+
+If the available environment cannot produce an attractive model comparable to the reference, explicitly identify the modeling limitation rather than silently delivering another low-quality procedural character.
+
+## FINAL DIRECTOR'S REQUIREMENT
+
+**STOP MODIFYING THE OLD UNATTRACTIVE MODEL. BUILD A NEW WANGDOO THAT ACTUALLY LOOKS LIKE THE ATTACHED REFERENCE.**
+
+I want the rounded silhouette, appealing face, smooth white belly, beautiful gray-lavender head, charming expressions, streamlined futuristic Wings, and polished animated-film appearance shown in the image.
+
+The Wing technology should enhance Wangdoo's charm, not replace it.
+
+This character is the visual identity of THE LAST WING and a central mascot of AltWing.
+
+Treat its quality as a primary production requirement.
+
+Complete the model redesign and integrate it into the full Episode 1.

@@ -1,3 +1,5 @@
+import {LastLightFilm as HeroV2Film,ShieldPossibility as HeroShield,BoostPossibility as HeroBoost} from './heroV2/Film';
+import {HeroModelViews} from './heroV2/ModelViews';
 import{LastLightFilm,MedicalLive,ShieldPossibility,BoostPossibility}from'./lastLight/Film';
 import{ExpressionGate as LastLightExpressions}from'./lastLight/ExpressionGate';
 import{WingRevealFilm,BoostSimulation,ShieldSimulation}from'./wingReveal/Film';
@@ -32,6 +34,10 @@ import {PlushLookdev} from './rescue/Lookdev';
 import {RescueEpisode1,RescueEpisode2,RescueEpisode3} from './rescue/Film';
 import {PlushMemory,TrainingMemory,SecurityFeed,WarningFeed} from './rescue/Assets';
 export const RemotionRoot:React.FC=()=><>
+  <Composition id="Hero-V2-Episode1" component={HeroV2Film} durationInFrames={2100} fps={30} width={1080} height={1920}/>
+  <Composition id="Hero-V2-Shield" component={HeroShield} durationInFrames={72} fps={30} width={1080} height={900}/>
+  <Composition id="Hero-V2-Boost" component={HeroBoost} durationInFrames={72} fps={30} width={1080} height={900}/>
+  <Composition id="Hero-V2-Model-Views" component={HeroModelViews} durationInFrames={360} fps={30} width={1080} height={1350}/>
   <Composition id="Last-Light-Episode1" component={LastLightFilm} durationInFrames={2100} fps={30} width={1080} height={1920}/>
   <Composition id="Last-Light-Medical-Live" component={MedicalLive} durationInFrames={210} fps={30} width={960} height={720}/>
   <Composition id="Last-Light-Shield-Possibility" component={ShieldPossibility} durationInFrames={72} fps={30} width={1080} height={900}/>

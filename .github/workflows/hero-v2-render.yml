@@ -1,0 +1,147 @@
+name: Render complete Episode 1 — Wangdoo Hero V2
+on:
+  push:
+    branches: [codex/ep01-wangdoo-hero-v2]
+    paths: [docs/hero-v2/RENDER-REQUEST.json]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs:
+      mode: ${{ steps.request.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - id: request
+        run: |
+          MODE=$(node -p "JSON.parse(require('fs').readFileSync('docs/hero-v2/RENDER-REQUEST.json')).mode")
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: python3 scripts/hero-v2/check-preservation.py
+      - run: npx tsx scripts/hero-v2/check-motion.ts
+      - run: CHROME_PATH=$(command -v google-chrome) node scripts/hero-v2/render.mjs support
+      - if: steps.request.outputs.mode == 'preview'
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/hero-v2/render.mjs qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hero-v2-support
+          path: public/hero-v2/possibility-*.mp4
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hero-v2-inspection
+          path: |
+            work/hero-v2/qa/
+            work/hero-v2/characters/
+            work/hero-v2/*validation.json
+            work/hero-v2/footsteps.json
+          retention-days: 30
+  render:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          name: hero-v2-support
+          path: public/hero-v2
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+          CHUNK: ${{ matrix.chunk }}
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/hero-v2/render.mjs "$MODE" "$CHUNK"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hero-v2-chunk-${{ matrix.chunk }}
+          path: work/hero-v2/renders/*.mp4
+          compression-level: 0
+          retention-days: 30
+  finish:
+    needs: [prepare,render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hero-v2-chunk-*
+          merge-multiple: true
+          path: work/hero-v2/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: hero-v2-support
+          path: public/hero-v2
+      - uses: actions/download-artifact@v4
+        with:
+          name: hero-v2-inspection
+          path: work/hero-v2
+      - name: Use pinned media tools and review dependency
+        run: |
+          echo "$PWD/node_modules/@remotion/compositor-linux-x64-gnu" >> "$GITHUB_PATH"
+          python3 -m venv /tmp/hero-v2-tools
+          /tmp/hero-v2-tools/bin/pip install pillow==11.3.0
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          python3 scripts/hero-v2/assemble.py "$MODE"
+          /tmp/hero-v2-tools/bin/python scripts/hero-v2/contact-sheet.py "$MODE"
+          /tmp/hero-v2-tools/bin/python scripts/hero-v2/dense-review.py "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hero-v2-action-review-${{ needs.prepare.outputs.mode }}
+          path: |
+            work/hero-v2/action-review-${{ needs.prepare.outputs.mode }}/
+            work/hero-v2/review-${{ needs.prepare.outputs.mode }}/
+          retention-days: 30
+      - name: Check actual final playback and package editable source
+        if: needs.prepare.outputs.mode == 'final'
+        run: |
+          ffmpeg -v error -y -i work/hero-v2/deliverables/the-last-wing-ep01-the-last-light-wangdoo-hero-v2-final.mp4 -vf scale=540:960 -c:v libx264 -crf 21 -c:a copy -movflags +faststart work/hero-v2/deliverables/the-last-wing-ep01-the-last-light-wangdoo-hero-v2-final-preview.mp4
+          python3 -m http.server 8097 --directory work/hero-v2/deliverables --bind 127.0.0.1 > /tmp/hero-v2-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/hero-v2/playback.mjs
+          CHROME_PATH=$(command -v google-chrome) node scripts/hero-v2/continuous-playback.mjs
+          python3 scripts/hero-v2/check-audio.py
+          python3 scripts/hero-v2/package.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Episode1-HeroV2-${{ needs.prepare.outputs.mode }}
+          path: work/hero-v2/deliverables/
+          compression-level: 0
+          retention-days: 30
+      - name: Deliver the completed film as direct-download release assets
+        if: needs.prepare.outputs.mode == 'final'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="wangdoo-hero-v2-${GITHUB_SHA:0:8}"
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "The Last Wing — The Last Light / Wangdoo Hero V2" --notes-file work/hero-v2/deliverables/quality-control-report.txt work/hero-v2/deliverables/the-last-wing-ep01-the-last-light-wangdoo-hero-v2-final.mp4 work/hero-v2/deliverables/the-last-wing-ep01-the-last-light-wangdoo-hero-v2-final-preview.mp4 work/hero-v2/deliverables/the-last-wing-ep01-hero-v2-editable-source.zip work/hero-v2/deliverables/wangdoo-hero-v2-model-and-wings.zip work/hero-v2/deliverables/wangdoo-hero-v2.glb work/hero-v2/deliverables/wangdoo-hero-v2.blend work/hero-v2/deliverables/wangdoo-hero-v2-six-views.jpg work/hero-v2/deliverables/episode1-contact-sheet-final.jpg work/hero-v2/deliverables/quality-control-report.txt work/hero-v2/deliverables/quality-control-report.json work/hero-v2/deliverables/narration.srt work/hero-v2/deliverables/narration-script.txt work/hero-v2/deliverables/reference-comparison.md work/hero-v2/deliverables/scout-transformation.mp4 work/hero-v2/deliverables/boost-possibility.mp4 work/hero-v2/deliverables/shield-possibility.mp4 work/hero-v2/deliverables/MANIFEST.json
