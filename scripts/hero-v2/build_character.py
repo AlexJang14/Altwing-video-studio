@@ -1,7 +1,7 @@
 """Wangdoo Hero V2: new connected, sculpted surface, not the legacy sphere rig.
 Blender 4.3.2, metres; export glTF +Y up, +Z face. No external textures/assets.
 """
-import bpy, bmesh, math, json, os
+import bpy, bmesh, math, json, os, struct
 import numpy as np
 from mathutils import Vector
 
@@ -121,7 +121,9 @@ pixels[:,:,:3]=pixels[:,:,:3]*(1-blush[:,:,None])+np.array(color('#efb9a3'))[Non
 pixels[:,:,:3]=np.where(pixels[:,:,:3]<=.0031308,pixels[:,:,:3]*12.92,1.055*np.power(pixels[:,:,:3],1/2.4)-.055)
 pixels[:,:,3]=1
 im=bpy.data.images.new('Wangdoo original painted face and belly',width=W,height=T,alpha=True)
-im.colorspace_settings.name='Non-Color';im.pixels.foreach_set(pixels.ravel());im.filepath_raw=OUT+'/hero-surface.png';im.file_format='PNG';im.save();im.pack()
+im.colorspace_settings.name='Non-Color';im.pixels.foreach_set(pixels.ravel());im.filepath_raw=OUT+'/hero-surface.png';im.file_format='PNG';im.save()
+# Read the encoded PNG as sRGB for both Blender and glTF; do not double-gamma.
+im=bpy.data.images.load(OUT+'/hero-surface.png',check_existing=False);im.colorspace_settings.name='sRGB';im.pack()
 skinmat=grey.copy();skinmat.name='Hero continuous satin skin, original UV colour'
 tex=skinmat.node_tree.nodes.new('ShaderNodeTexImage');tex.image=im
 skinmat.node_tree.links.new(tex.outputs['Color'],skinmat.node_tree.nodes.get('Principled BSDF').inputs['Base Color'])
@@ -163,7 +165,7 @@ for side,label in [(-1,'L'),(1,'R')]:
     bp=[(x,-.001,.005*(1-(x/.028)**2)) for x in np.linspace(-.028,.028,17)]
     stroke('WangBrowStitch'+label,bp,.0045,brow,grey)
     # Modelling file defaults to the smiling state.
-    op.hide_render=True;op.hide_viewport=True;op.scale=(0,0,0);brow.hide_render=True;brow.hide_viewport=True;brow.scale=(0,0,0)
+    op.hide_render=True;op.hide_viewport=True;brow.hide_render=True;brow.hide_viewport=True
 
 # Domed, two-part bill with a gently curved horizontal seam, no cone/pyramid.
 beak=empty('WangBeak',head,(0,-front(0,.655),.655-.620))
@@ -261,5 +263,14 @@ bpy.ops.wm.save_as_mainfile(filepath=OUT+'/wangdoo-hero-v2.blend')
 for o in bpy.context.scene.objects:o.hide_viewport=False;o.hide_render=False
 bpy.ops.object.select_all(action='SELECT')
 bpy.ops.export_scene.gltf(filepath=OUT+'/wangdoo-hero-v2.glb',export_format='GLB',use_selection=True,export_apply=True,export_yup=True,export_animations=False,export_materials='EXPORT')
+# Blender flattens a zero-scaled parent's child scale during export. Collapse
+# only the exported expression GROUPS afterwards; retain valid child geometry.
+path=OUT+'/wangdoo-hero-v2.glb';raw=open(path,'rb').read()
+json_len=struct.unpack_from('<I',raw,12)[0];gltf=json.loads(raw[20:20+json_len])
+for n in gltf['nodes']:
+    if n.get('name') in ['WangEyeOpenL','WangEyeOpenR','WangBrowL','WangBrowR']:n['scale']=[0,0,0]
+j=json.dumps(gltf,separators=(',',':')).encode();j+=b' '*((-len(j))%4)
+rest=raw[20+json_len:];header=struct.pack('<4sII',b'glTF',2,20+len(j)+len(rest))
+open(path,'wb').write(header+struct.pack('<I4s',len(j),b'JSON')+j+rest)
 with open(OUT+'/model-contract.json','w') as f:json.dump({'scale':S,'profile':PROFILE,'headPivot':[0,.620*S,0],'faceForward':'+Z','bodyMesh':'WangHeroSurface','continuousSkin':True,'defaultExpression':'happy','skinTexture':'hero-surface.png','referenceImageLocalFileAvailable':False,'source':'scripts/hero-v2/build_character.py','boundsNominal':[.72,.960*S,.66],'upperDome':{'fromY':.700,'centreY':.680,'radiusY':.280,'radiusX':.326,'radiusDepth':.278},'contactPad':[.081,.46,-.335]},f,indent=2)
 print('NEW CONTINUOUS HERO V2 MESH AND EDITABLE BLENDER PROJECT EXPORTED')
