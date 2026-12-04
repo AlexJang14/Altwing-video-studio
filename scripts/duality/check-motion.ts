@@ -33,6 +33,7 @@ for(let frame=0;frame<2100;frame++){
  if(b.showCreature)actorCheck('creature',c.p,.40,1.6,t);
  const check=(name:string,v:number[])=>{finiteChecks++;if(!v.every(Number.isFinite))add('nonfinite',t,{name,v});};
  check('camera',[...cam.p,...cam.look,cam.fov]);check('Wing controls',[control.unfold,control.carriage,control.energy]);check('offering',offeringPoint(t));
+ actorCheck('camera clearance',cam.p,.035,.01,t);
  if(t>=28&&t<=39){const d=Math.hypot(c.p[0]-b.w.p[0],c.p[2]-b.w.p[2]);minSeparation=Math.min(minSeparation,d);if(frame%30===0)chase.push({at:t,creatureToWangdoo:d,hero:b.a.p,wangdoo:b.w.p,creature:c.p});}
  if(b.showAstronaut){const d=Math.hypot(b.a.p[0]-b.w.p[0],b.a.p[2]-b.w.p[2]);if(d<.46)add('hero/penguin centres too close',t,{distance:d});}
  if(b.showMissing){const d=Math.hypot(b.a.p[0]-b.missing.p[0],b.a.p[2]-b.missing.p[2]);if(d<.46)add('astronaut pair centres too close',t,{distance:d});}

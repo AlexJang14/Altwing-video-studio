@@ -9,7 +9,7 @@ import {plushWalk} from '../fakeSOS/motion';
 import type {Plush} from './face';
 import type {WingControls} from './wingRig';
 const labels=['FRONT · HAPPY','FRONT · SURPRISED','THREE-QUARTER · SOFT SILHOUETTE','REAR · INTEGRATED CYBERNETICS','REAR THREE-QUARTER · SCOUT DEPLOYED','WALK · PLANTED FEET','FLIGHT · BOOST MODULE','COMPANION · BLACK ASTRONAUT'];
-const placements=[[0,.70,2.2],[0,.72,2.2],[1.25,.78,1.9],[0,.80,-1.75],[-1.4,.80,-1.85],[1.2,.78,1.9],[1.45,1.0,1.9],[2.1,1.4,3.1]];
+const placements=[[0,.70,2.2],[0,.72,2.2],[1.25,.78,1.9],[0,.80,-1.75],[-1.70,.90,-2.25],[1.2,.78,1.9],[1.45,1.0,1.9],[2.1,1.4,3.1]];
 const Camera:React.FC<{view:number}>=({view})=>{const{camera}=useThree();useLayoutEffect(()=>{camera.position.set(...placements[view] as [number,number,number]);camera.lookAt(view===7?.35:0,view===7?.9:.45,0);(camera as THREE.PerspectiveCamera).fov=view===7?40:view===6?43:36;camera.updateProjectionMatrix();},[camera,view]);return null;};
 export const DualityModelViews:React.FC=()=>{
  const f=useCurrentFrame(),view=Math.min(7,Math.floor(f/60)),t=f%60/30,{width,height}=useVideoConfig(),dpr=usePixelDensity();

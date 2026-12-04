@@ -4,6 +4,9 @@ import fs from'node:fs';
 const mode=process.argv[2]||'preview',chunk=Number(process.argv[3]||0),base='work/duality';
 fs.mkdirSync(`${base}/renders`,{recursive:true});
 const serveUrl=await bundle({entryPoint:'src/index.ts'}),o={serveUrl,browserExecutable:process.env.CHROME_PATH||'/usr/bin/chromium',timeoutInMilliseconds:120000,chromiumOptions:{gl:'swangle'}};
+// A bundle contains a temporary copy of every preserved film's public assets.
+// Remove only this invocation's completed build when the renderer exits.
+process.on('exit',()=>{if(serveUrl.startsWith('/tmp/remotion-webpack-bundle-'))fs.rmSync(serveUrl,{recursive:true,force:true});});
 async function openRenderBrowser(){
  for(let attempt=1;attempt<=3;attempt++){
   try{return await openBrowser('chrome',o);}

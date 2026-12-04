@@ -13,10 +13,10 @@ export function camera(t:number):Shot{
  if(t<11)return{p:[-1.9,1.2,a[2]-2.1],look:[-.05,.95,a[2]+1.5],fov:68};
  if(t<15.8)return{p:[w[0]+.58,.76,w[2]+1.47],look:[w[0],.51,w[2]],fov:43};
  if(t<19)return{p:[w[0]+.88,.93,w[2]+1.6],look:[w[0]+.09,.73,w[2]-.05],fov:50};
- if(t<24.7){const u=ramp(t,19.3,24.4),angle=.12+2.22*u,dist=1.65+.85*u;return{p:[w[0]+Math.sin(angle)*dist,.76+.19*u,w[2]+Math.cos(angle)*dist],look:[w[0],.48,w[2]-.07],fov:48+9*u};}
+ if(t<24.7){const u=ramp(t,19.3,24.4),angle=.12-2.74*u,dist=1.65+.85*u;return{p:[w[0]+1.86*Math.tanh(Math.sin(angle)*dist/1.86),.76+.19*u,w[2]+Math.cos(angle)*dist],look:[w[0],.48,w[2]-.07],fov:48+9*u};}
  if(t<28)return{p:[-1.95,1.13,w[2]-2.1],look:[.35,.82,w[2]+2.8],fov:69};
  if(t<30.6)return{p:[a[0]+1.38,1.18,a[2]+3.5],look:[a[0]-.35,.9,a[2]-1.25],fov:73};
- if(t<33)return{p:[a[0]-1.50,1.06,a[2]-2.8],look:[a[0]-.30,.80,a[2]+1.5],fov:71};
+ if(t<33)return{p:[a[0]-1.25,1.85,a[2]+2.4],look:[a[0]-.25,.80,a[2]-.7],fov:73};
  if(t<35.7)return{p:[a[0]-1.25,1.65,a[2]+2.4],look:[a[0]-.25,.80,a[2]-.7],fov:73};
  if(t<39)return{p:[-2.04,1.20,a[2]+2.6],look:[a[0]-.15,.88,a[2]-1.5],fov:72};
  if(t<42.4)return{p:[-1.85,1.36,30.1],look:[.65,1.0,32.10],fov:61};

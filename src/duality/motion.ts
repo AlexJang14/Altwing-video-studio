@@ -24,13 +24,13 @@ export function blocking(t:number):Motion{
   w.pose.headRoll=.10*between(t,12.6,15.1,.4)-.09*between(t,17.3,19.4,.4);
   w.pose.headYaw=.12*between(t,12,16,.5)-.28*between(t,17.4,20.4,.4);
   w.pose.bob=.012*Math.sin(Math.PI*ramp(t,12.5,13.2))**2;
-  if(t>=19)w=turnPenguin(w,t,0,-.35,22.5,24.1) as Plush;
-  if(t>=22.5)w.pose.headYaw=.52*between(t,22.5,25.5,.55);
+  if(t>=19)w=turnPenguin(w,t,0,-.15,22.5,24.1) as Plush;
+  if(t>=22.5)w.pose.headYaw=-.52*between(t,22.5,25.5,.55);
   w.pose.wingL=w.pose.wingR=.06+.17*between(t,22.0,25.7,.7);
   if(t>=25.7&&t<26.4){
    const nextA=walkA(26.4,[[.35,0,4.8],[.35,0,9.2]],26.4,28),nextW=walkW(26.4,[[-.58,0,4.45],[-.57,0,8.75]],26.4,28);
    a=rawTurnPerson(a,t,0,0,25.7,26.4,{from:a.pose.feet,to:nextA.pose.feet});
-   w=rawTurnPenguin(w,t,-.35,nextW.yaw,25.7,26.4,{from:w.pose.feet,to:nextW.pose.feet}) as Plush;
+   w=rawTurnPenguin(w,t,-.15,nextW.yaw,25.7,26.4,{from:w.pose.feet,to:nextW.pose.feet}) as Plush;
   }
   if(t>=26.4){const an=walkA(28,[[.35,0,4.8],[.35,0,9.2]],26.4,28),wn=walkW(28,[[-.58,0,4.45],[-.57,0,8.75]],26.4,28);a=walkA(t,[[.35,0,4.8],[.35,0,9.2]],26.4,28);w=walkW(t,[[-.58,0,4.45],[-.57,0,8.75]],26.4,28);}
   w.expression=t<16?'happy':t<19?'curious':'determined';

@@ -1,5 +1,82 @@
 {
-  "status": "PENDING",
-  "fullEpisodeInspected": false,
-  "reason": "Full preview must be rendered and inspected before native final export."
+  "status": "COMPLETE",
+  "fullEpisodeInspected": true,
+  "reviewMethod": "AI visual inspection of actual decoded full-preview contact images spanning every story section, all12 dense action sheets and8 actual model views. Then inspect explicit corrective renders. Actual continuous70s browser playback plus19 seeks; not an independent human uninterrupted or by-ear review.",
+  "fullPreview": {
+    "run": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47433821346",
+    "renderedSourceCommit": "a6bb1371fe1a4b98e252299f38b0ad7cefced2e2",
+    "sha256": "aefbc2f6fd3e3a6ea19108ea843725463598cdbf697058670d1709ecb8ca95f5",
+    "durationSeconds": 70,
+    "frames": 2100,
+    "width": 540,
+    "height": 960,
+    "decodedAllFrames": true,
+    "continuousPlayback": {
+      "browserVersion": "156.0.8078.79",
+      "ended": true,
+      "currentTime": 70,
+      "totalVideoFrames": 2100,
+      "droppedVideoFrames": 0,
+      "error": null,
+      "status": "PASS"
+    },
+    "playbackCheckerCheckoutCommit": "936f40e68239e7540c3a3eabc6a7b302411625f5",
+    "checkerNote": "The checker ran from a later checkout against the downloaded a6bb137 film identified by the SHA256 above; that later checkout is not the preview render source.",
+    "seeks": 19,
+    "contactFramesInspected": 40,
+    "denseFramesInspected": 179,
+    "actionSheetsInspected": 12
+  },
+  "correctionsAfterFullPreview": [
+    {
+      "change": "Move transformation orbit to the open left side, away from the astronaut; adjust turn and head gaze to retain the rear three-quarter composition.",
+      "actualFocusedSeconds": [
+        19.5,
+        21.5,
+        23.8,
+        25.0
+      ]
+    },
+    {
+      "change": "Move the31\u201333s chase camera ahead of the runners, clear of the equipment cabinet and pursuing creature; add every-frame station clearance checks.",
+      "actualFocusedSeconds": [
+        32.25
+      ]
+    },
+    {
+      "change": "Connect the offering forearm to a wrist behind the palm; slide the module beyond the fingers before a short gravity drop; settle the prop flat above the floor.",
+      "actualFocusedSeconds": [
+        61,
+        63.4,
+        63.55,
+        63.7
+      ],
+      "actualSceneChecks": "71064 sampled actual arm/prop vertex checks, settled mesh floor bounds; PASS."
+    },
+    {
+      "change": "Match the radial symbol strokes and begin the old module pulse at65.1, synchronized with the original three-note cue.",
+      "actualFocusedSeconds": [
+        65,
+        65.5,
+        69.4
+      ]
+    },
+    {
+      "change": "Widen the model-gallery deployed rear view to retain both complete Wing tips.",
+      "actualRenderedView": "work/duality/characters/rear-scout.png"
+    }
+  ],
+  "finalCandidateIsPixelIdenticalToEarlierFullPreview": false,
+  "finalCandidateReview": "Complete earlier preview reviewed, listed corrections visually inspected from actual application renders; native final must still be rendered, decoded and checked. No unperformed final checks are claimed.",
+  "visualInputs": {
+    "files": 549,
+    "sha256": "dc00f6f53438a7585d6a19c931fa21d39e2bc573ed832a1875cb48822b9a4293",
+    "definition": "Sorted tracked src/**, public/**, package.json and package-lock.json, each path NUL fileSHA256 newline."
+  },
+  "limits": [
+    "Procedural stylized interpretation, not exact reference or studio-equivalence claim.",
+    "Inline reference binary unavailable for a literal reference-image composite.",
+    "Geometric tests use documented body proxies and mesh-vertex sampling, not universal surface intersection proof.",
+    "No independent human by-ear audio audition."
+  ]
 }
