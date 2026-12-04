@@ -20,7 +20,7 @@ export function creatureBlocking(t:number):Presence{
  const b=route(t,[[-.75,0,31.0],[-.65,0,31.55]],56,58.7);b.yaw=-.13;b.speed=0;b.offer=ramp(t,59.5,61.8);b.reach=ramp(t,58.6,59.8)*(1-ramp(t,60.4,62.5));return b;
 }
 export function offeringPoint(t:number):V3{
- const high:V3=[-.82,1.50,32.25],low:V3=[-1.06,.055,32.92];
+ const high:V3=[-.82,1.50,32.25],low:V3=[-1.06,.10,32.52];
  if(t>=63.5)return blendV(low,[-.90,.65,32.05],ramp(t,63.5,64.8));
  return blendV(high,low,ramp(t,61.0,63.4));
 }
@@ -37,11 +37,12 @@ export function applyPresence(root:THREE.Group,c:Presence,t:number){
  const arm=root.getObjectByName('OfferingArm')!;arm.visible=t>=56;
  const inv=root.matrixWorld.clone().invert(),target=new THREE.Vector3(...offeringPoint(t)).applyMatrix4(inv);
  if(t<59.6)target.lerp(new THREE.Vector3(-.43,.60,.34),1-ramp(t,58.2,59.6));
- const shoulder=new THREE.Vector3(-.31,1.22,.36),axis=target.clone().sub(shoulder),d=Math.min(1.55,axis.length()),v=axis.normalize();
+ const wrist=target.clone().add(new THREE.Vector3(0,-.015,-.24));
+ const shoulder=new THREE.Vector3(-.31,1.22,.36),axis=wrist.clone().sub(shoulder),d=Math.min(1.55,axis.length()),v=axis.normalize();
  const perp=new THREE.Vector3(-1,.15,.1).addScaledVector(v,-new THREE.Vector3(-1,.15,.1).dot(v)).normalize();
  const elbow=shoulder.clone().addScaledVector(v,d*.5).addScaledVector(perp,Math.sqrt(Math.max(.01,.81**2-(d*.5)**2)));
  const aim=(name:string,a:THREE.Vector3,b:THREE.Vector3)=>{const x=root.getObjectByName(name)!;x.position.copy(a).add(b).multiplyScalar(.5);x.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),b.clone().sub(a).normalize());x.scale.y=a.distanceTo(b)/1.14;};
- aim('OfferingUpper',shoulder,elbow);aim('OfferingFore',elbow,target);
+ aim('OfferingUpper',shoulder,elbow);aim('OfferingFore',elbow,wrist);
  const hand=root.getObjectByName('OfferingPalm')!;hand.position.copy(target);hand.rotation.set(.10*(1-c.offer),0,0);
  for(let i=0;i<4;i++){root.getObjectByName('OfferingFinger'+i)!.rotation.x=Math.PI/2-.34-(1-c.offer)*.55;}
  root.updateMatrixWorld(true);

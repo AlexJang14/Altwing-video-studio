@@ -27,6 +27,7 @@ jobs:
       - run: npm run typecheck
       - run: python3 scripts/duality/check-preservation.py
       - run: npx tsx scripts/duality/check-face.ts
+      - run: npx tsx scripts/duality/check-offering.tsx
       - run: npx tsx scripts/duality/check-motion.ts
       - run: CHROME_PATH=$(command -v google-chrome) node scripts/duality/render.mjs characters
       - if: steps.request.outputs.mode == 'preview'
