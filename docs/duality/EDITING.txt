@@ -12,8 +12,8 @@ Facial groups and continuous head deformation are executed in TypeScript.
 Checks: npm run typecheck; npx tsx scripts/duality/check-face.ts;
 npx tsx scripts/duality/check-motion.ts; python3 scripts/duality/check-preservation.py.
 Render: CHROME_PATH=/path/to/chrome node scripts/duality/render.mjs preview CHUNK
-(CHUNK0..7). Final uses mode final after the documented full-preview inspection.
-Place the eight range files in work/duality/segments-preview or segments-final,
+(CHUNK0..7). Final uses mode final and CHUNK0..15 after the documented full-preview inspection.
+Place the eight preview or sixteen native range files in work/duality/segments-preview or segments-final,
 then python3 scripts/duality/assemble.py preview (or final).
 The isolated GitHub workflow automates the native rendering and verification.
 FFmpeg/FFprobe and Pillow11.3 are used for assembly and inspection; pinned

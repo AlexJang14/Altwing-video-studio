@@ -31,7 +31,7 @@ if(['characters','qa'].includes(mode)){
  }finally{await browser.close({silent:true});}
 }else{
  if(mode==='final'&&!JSON.parse(fs.readFileSync('docs/duality/PREVIEW-REVIEW.json')).fullEpisodeInspected)throw Error('Full episode preview inspection required');
- const start=chunk*270,end=Math.min(start+269,2099);if(start>2099)throw Error('Invalid chunk');
+ const chunkSize=mode==='final'?135:270,start=chunk*chunkSize,end=Math.min(start+chunkSize-1,2099);if(start>2099)throw Error('Invalid chunk');
  const browser=await openRenderBrowser();try{
  const composition=await selectComposition({...o,id:'It-Knows-Wangdoo-Episode1',puppeteerInstance:browser});let last=0;
  await renderMedia({...o,composition,puppeteerInstance:browser,frameRange:[start,end],codec:'h264',crf:mode==='final'?18:20,pixelFormat:'yuv420p',colorSpace:'bt709',imageFormat:'jpeg',jpegQuality:94,scale:mode==='final'?1:.5,concurrency:2,outputLocation:`${base}/renders/duality-${mode}-${start}-${end}.mp4`,onProgress:p=>{if(Date.now()-last>15000||p.progress===1){last=Date.now();console.log(JSON.stringify({mode,start,end,frames:p.renderedFrames,progress:p.progress}));}},onBrowserLog:l=>{if(l.type==='error')console.error(l.text);}});
