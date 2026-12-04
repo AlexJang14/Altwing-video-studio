@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "release": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/wangdoo-hero-v2-7eff9863",
+  "releaseSourceCommit": "7eff9863cf18afcdd271a6ccdc0fa7a96bc802e0",
+  "film": {
+    "file": "the-last-wing-ep01-the-last-light-wangdoo-hero-v2-final.mp4",
+    "bytes": 25596928,
+    "sha256": "29e8dd0505cb83c761bc32587d2dde19c7ca8c7370fc88c2457bd4be3bbbc9b1",
+    "durationSeconds": 70,
+    "width": 1080,
+    "height": 1920,
+    "frames": 2100,
+    "fps": 30,
+    "video": "H.264/yuv420p",
+    "audio": "AAC/48000 Hz/stereo",
+    "entireDownloadedFilmDecoded": true,
+    "actualBrowserContinuousPlayback": {
+      "browser": "Chromium 158.0.8127.88",
+      "endedAtSeconds": 70,
+      "totalVideoFrames": 2100,
+      "droppedVideoFrames": 0,
+      "mediaErrors": 0
+    },
+    "downloadedFilmLocalBrowserSeekChecks": {
+      "completed": 19,
+      "errors": 0
+    }
+  },
+  "publicDownloadVerification": {
+    "anonymousHTTP200Assets": 17,
+    "payloadFilesMatchingPublishedManifest": 16,
+    "manifestSelfHash": "Not applicable; a manifest does not contain its own checksum.",
+    "sourceZipCRC": "PASS",
+    "sourceTrackedFilesExactGitByteMatches": 837,
+    "sourceZipEntries": 853,
+    "modelZipCRC": "PASS"
+  },
+  "renderEvidence": {
+    "correctedFullPreviewRun": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47259962545",
+    "initialNativeRun": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47264108904",
+    "initialNativeRunStatus": "FAILED: section 0 browser startup timed out before frames; sections 1 through 7 succeeded.",
+    "finalNativeRecoveryAssemblyAndPublicationRun": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47265643582",
+    "finalRunStatus": "SUCCESS",
+    "nativeRecovery": "Only section 0 was rendered again. Seven successful native sections were reused after source and visual-input verification.",
+    "frozenVisualInputFiles": 510,
+    "frozenVisualInputFingerprint": "960af95182d0876f673e800da33d108522a5cb36f358af09875319b9189315a3"
+  },
+  "preservation": {
+    "earlierEpisodeVersions": "Preserved",
+    "storyTimelineNarrationSubtitles": "Preserved",
+    "productionWebsiteDatabaseDomain": "Unchanged"
+  },
+  "limitations": [
+    "Stylized procedural interpretation of the current visible reference, not an exact replica or claim of studio-equivalent finish.",
+    "The inline reference binary was unavailable for a literal image-file comparison.",
+    "Visual inspection sampled the full preview and dense action frames; this is not an independent uninterrupted human review.",
+    "Audio was decoded and metered; no independent human by-ear audition is claimed.",
+    "Geometric collision checks use the documented proxies and sampling.",
+    "A/B voting uses audience comments, not clickable controls inside an MP4."
+  ]
+}
