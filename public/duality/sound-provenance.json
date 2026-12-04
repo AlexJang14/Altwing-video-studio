@@ -1,0 +1,56 @@
+{
+  "duration": 70,
+  "stockVoice": "Kokoro am_michael, Apache-2.0 model/MIT runtime; no cloned identity",
+  "originalSignalSHA256": "b05e52b39296cdf10c2064cbea340fbf63f7e4cc34ec24e2386c7577f9ed8232",
+  "signalEvents": [
+    [
+      0.35,
+      0.08,
+      0.3
+    ],
+    [
+      1.55,
+      0.068,
+      -0.55
+    ],
+    [
+      22.7,
+      0.06,
+      0.18
+    ],
+    [
+      25.0,
+      0.045,
+      0.18
+    ],
+    [
+      32.1,
+      0.042,
+      -0.2
+    ],
+    [
+      43.0,
+      0.062,
+      -0.25
+    ],
+    [
+      48.8,
+      0.07,
+      -0.4
+    ],
+    [
+      51.7,
+      0.06,
+      -0.25
+    ],
+    [
+      65.1,
+      0.052,
+      0.15
+    ]
+  ],
+  "echoUsesIdenticalSamples": true,
+  "musicAndFoley": "Original NumPy synthesis",
+  "narrationDucking": true,
+  "audioHumanAudition": false
+}

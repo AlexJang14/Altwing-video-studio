@@ -1,0 +1,134 @@
+name: Render complete Episode 1 — It Knows Wangdoo / cute-front cybernetic-back
+on:
+  push:
+    branches: [codex/ep01-wangdoo-duality]
+    paths: [docs/duality/RENDER-REQUEST.json]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs:
+      mode: ${{ steps.request.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - id: request
+        run: |
+          MODE=$(node -p "JSON.parse(require('fs').readFileSync('docs/duality/RENDER-REQUEST.json')).mode")
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: python3 scripts/duality/check-preservation.py
+      - run: npx tsx scripts/duality/check-face.ts
+      - run: npx tsx scripts/duality/check-motion.ts
+      - run: CHROME_PATH=$(command -v google-chrome) node scripts/duality/render.mjs characters
+      - if: steps.request.outputs.mode == 'preview'
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/duality/render.mjs qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: duality-inspection
+          path: |
+            work/duality/qa/
+            work/duality/characters/
+            work/duality/*validation.json
+            work/duality/footsteps.json
+          retention-days: 30
+  render:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+          CHUNK: ${{ matrix.chunk }}
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/duality/render.mjs "$MODE" "$CHUNK"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: duality-chunk-${{ matrix.chunk }}
+          path: work/duality/renders/*.mp4
+          compression-level: 0
+          retention-days: 30
+  finish:
+    needs: [prepare,render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: duality-chunk-*
+          merge-multiple: true
+          path: work/duality/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: duality-inspection
+          path: work/duality
+      - name: Use pinned media tools and review dependency
+        run: |
+          echo "$PWD/node_modules/@remotion/compositor-linux-x64-gnu" >> "$GITHUB_PATH"
+          python3 -m venv /tmp/duality-tools
+          /tmp/duality-tools/bin/pip install pillow==11.3.0
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          python3 scripts/duality/assemble.py "$MODE"
+          /tmp/duality-tools/bin/python scripts/duality/contact-sheet.py "$MODE"
+          /tmp/duality-tools/bin/python scripts/duality/dense-review.py "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: duality-action-review-${{ needs.prepare.outputs.mode }}
+          path: |
+            work/duality/action-review-${{ needs.prepare.outputs.mode }}/
+            work/duality/review-${{ needs.prepare.outputs.mode }}/
+          retention-days: 30
+      - name: Check actual final playback and package editable source
+        if: needs.prepare.outputs.mode == 'final'
+        run: |
+          ffmpeg -v error -y -i work/duality/deliverables/the-last-wing-ep01-it-knows-wangdoo-final.mp4 -vf scale=540:960 -c:v libx264 -crf 21 -c:a copy -movflags +faststart work/duality/deliverables/the-last-wing-ep01-it-knows-wangdoo-final-preview.mp4
+          python3 -m http.server 8097 --directory work/duality/deliverables --bind 127.0.0.1 > /tmp/duality-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/duality/playback.mjs
+          CHROME_PATH=$(command -v google-chrome) node scripts/duality/continuous-playback.mjs
+          python3 scripts/duality/check-audio.py
+          python3 scripts/duality/package.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Episode1-It-Knows-Wangdoo-${{ needs.prepare.outputs.mode }}
+          path: work/duality/deliverables/
+          compression-level: 0
+          retention-days: 30
+      - name: Publish verified film and editable source
+        if: needs.prepare.outputs.mode == 'final'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="it-knows-wangdoo-${GITHUB_SHA:0:8}"
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "The Last Wing — Episode 1: It Knows Wangdoo" --notes-file work/duality/deliverables/quality-control-report.txt work/duality/deliverables/the-last-wing-ep01-it-knows-wangdoo-final.mp4 work/duality/deliverables/the-last-wing-ep01-it-knows-wangdoo-final-preview.mp4 work/duality/deliverables/the-last-wing-ep01-it-knows-wangdoo-editable-source.zip work/duality/deliverables/wangdoo-duality-model-and-wings.zip work/duality/deliverables/wangdoo-duality.glb work/duality/deliverables/wangdoo-duality.blend work/duality/deliverables/wangdoo-duality-eight-views.jpg work/duality/deliverables/episode1-contact-sheet-final.jpg work/duality/deliverables/quality-control-report.txt work/duality/deliverables/quality-control-report.json work/duality/deliverables/narration.srt work/duality/deliverables/narration-script.txt work/duality/deliverables/reference-comparison.md work/duality/deliverables/scout-transformation.mp4 work/duality/deliverables/instagram-caption.txt work/duality/deliverables/pinned-comment.txt work/duality/deliverables/MANIFEST.json

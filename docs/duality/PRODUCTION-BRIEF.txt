@@ -1,0 +1,842 @@
+# THE LAST WING — EPISODE 1
+## ULTIMATE WANGDOO CHARACTER & CINEMATIC STORY PRODUCTION BRIEF
+
+You are the creative director, senior 3D character artist, cinematic animation director, survival-thriller screenwriter, cinematographer, sound designer, and senior Remotion/Three.js engineer for THE LAST WING.
+
+Your assignment is to create the strongest possible version of Episode 1 while fundamentally improving Wangdoo's character design.
+
+**The new Wangdoo must have two contrasting identities: an irresistibly adorable penguin from the front and a sophisticated cybernetic engineering marvel from the back.**
+
+This duality must become the defining visual characteristic of the entire series.
+
+Complete and render ONE full Episode 1.
+
+Do not stop after a model preview or storyboard.
+
+Do not produce Episode 2.
+
+---
+
+# 1. EXISTING PROJECT
+
+Repository:
+
+`AlexJang14/Altwing-video-studio`
+
+Website:
+
+https://altwing.org
+
+Primary visual reference:
+
+`Altwing Wangdoo.webp`
+
+Existing character assets include:
+
+- `wangdoo-sculpted.glb`
+- `wing-system.glb`
+
+Inspect the existing project's actual assets and source code before modifying them.
+
+Preserve previous versions and use a new revision branch.
+
+Reuse functional rendering infrastructure and useful environment assets.
+
+Do not modify the AltWing production website.
+
+This prompt supersedes conflicting earlier character-design instructions.
+
+---
+
+# 2. ABSOLUTE CHARACTER DESIGN PRIORITY
+
+The attached four-view image is the definitive visual reference.
+
+It shows the specific Wangdoo design I want.
+
+Reproduce its silhouette, proportions, facial appearance, material quality, Wing design, and rear propulsion details as closely as technically possible.
+
+**Do not merely recolor or modify the old unattractive Wangdoo model. Rebuild the underlying character geometry when necessary.**
+
+The current character has repeatedly failed to resemble the reference.
+
+The new character must look like a professionally art-directed, premium 3D animated-film character.
+
+The design must be consistent across frontal, side, three-quarter, rear, walking, and flying views.
+
+---
+
+# 3. THE TWO SIDES OF WANGDOO
+
+## FRONT — EXTREMELY CUTE
+
+From the front, Wangdoo must look innocent, friendly, rounded, warm, and immediately lovable.
+
+The viewer's first emotional reaction should be:
+
+"I love this little penguin."
+
+Use the attached reference for:
+
+- A large rounded gray-lavender head.
+- Beautiful smooth head curvature.
+- Large white facial patches wrapping naturally around the face.
+- Soft, round white cheeks.
+- Distinctive black curved smiling eyes.
+- Larger and more expressive eyes than the current model.
+- A small smooth yellow beak.
+- A very plump, rounded white belly.
+- Short yellow feet.
+- Tiny naturally curved flippers.
+- A gentle, warm, approachable silhouette.
+
+Use beautiful smooth shading.
+
+Avoid sharp edges, visible primitive intersections, and blocky proportions.
+
+Wangdoo should have a soft satin-like animated-film surface, not a low-poly appearance or cheap shiny plastic.
+
+The front must remain predominantly cute and organic.
+
+However, the reference does show elegant technological Wing surfaces along the outer flippers. Preserve these carefully rather than hiding all technology from the front.
+
+The machinery should frame Wangdoo's adorable appearance, not overwhelm it.
+
+## REAR — ADVANCED CYBERNETIC ENGINEERING
+
+From behind, Wangdoo must reveal a completely different visual personality.
+
+The viewer should think:
+
+"Wait, this little penguin is actually incredibly advanced."
+
+This is one of the most important visual requirements.
+
+The rear design must contain:
+
+### A. Circular propulsion core
+
+Create a distinctive circular propulsion core positioned on Wangdoo's upper-to-middle back, matching the reference.
+
+It should have:
+
+- A warm-orange illuminated central ring.
+- A refined dark mechanical housing.
+- Multiple concentric elements.
+- Subtle cyan circuit connections.
+- Functional-looking ventilation or energy channels.
+- Smooth, curved protective paneling.
+
+The propulsion core must be integrated into Wangdoo's silhouette.
+
+Do not attach a huge rectangular backpack.
+
+### B. Cybernetic Wing structure
+
+Design two elegant navy-blue mechanical Wing assemblies.
+
+They should wrap naturally around Wangdoo's upper back and flipper regions.
+
+Use:
+
+- Curved aerodynamic panels.
+- Articulated mechanical joints.
+- Layered protective surfaces.
+- Smooth integrated geometry.
+- Cyan glowing energy lines.
+- Small circular illuminated details near the Wing tips.
+- Warm-orange glowing accents along selected edges.
+
+The Wing surfaces must be substantial and beautifully sculpted.
+
+**Do not use thin rods, floating sticks, or flat triangular blades.**
+
+### C. Rear silhouette
+
+Wangdoo's back must look technically sophisticated and visually memorable.
+
+The design should be readable even without glowing effects.
+
+The machinery must feel engineered, compact, elegant, and functional.
+
+Avoid excessive random panels or unnecessary clutter.
+
+Use a coherent design language.
+
+---
+
+# 4. THE SIGNATURE FRONT-TO-BACK REVEAL
+
+Create a recognizable hero animation that demonstrates Wangdoo's dual identity.
+
+This must become one of the series' signature visual moments.
+
+### Sequence
+
+1. Start with a close-up of Wangdoo's adorable smiling face.
+
+2. Wangdoo hears something unusual.
+
+3. His expression changes from cheerful to curious.
+
+4. He slowly turns his body.
+
+5. The camera moves around him toward a rear three-quarter angle.
+
+6. His integrated cybernetic back becomes visible.
+
+7. The circular propulsion core illuminates orange.
+
+8. Cyan energy begins flowing through the Wing channels.
+
+9. Mechanical locking mechanisms activate.
+
+10. The curved Wing panels unfold outward.
+
+11. Wangdoo briefly raises his flippers as the Wing deployment completes.
+
+12. Show one beautiful three-quarter composition where his face remains partially visible and the full Wing structure can be appreciated.
+
+The transformation should feel surprising, cinematic, and visually satisfying.
+
+Use physical mechanical animation, not a simple opacity fade.
+
+Every panel should follow a plausible pivot or sliding mechanism.
+
+Avoid disconnected or intersecting parts.
+
+Use subtle mechanical sounds and carefully synchronized lighting.
+
+The movement should communicate that this small, lovable character possesses extraordinary technological abilities.
+
+---
+
+# 5. WANGDOO'S FACIAL ANIMATION
+
+The current character still lacks enough emotional expression.
+
+Implement a reliable facial-expression system.
+
+Required states:
+
+### Happy
+
+Clearly visible curved smiling eyes.
+
+Slight cheek lift.
+
+A gentle excited body bounce.
+
+### Curious
+
+Open, attentive eyes.
+
+A small head tilt.
+
+Focused gaze.
+
+### Surprised
+
+Wide round eyes with visible catchlights.
+
+A quick head movement.
+
+### Frightened
+
+Wide eyes.
+
+Subtle trembling.
+
+Flippers moving closer to the body.
+
+### Determined
+
+Focused expression.
+
+Forward-leaning posture.
+
+Controlled movement.
+
+### Relieved
+
+Soft smiling eyes.
+
+Relaxed shoulders and flippers.
+
+A gentle bounce.
+
+Eye animations must be visible on a phone screen.
+
+Avoid the previous problem of showing tiny, unchanging eyes throughout the entire episode.
+
+Maintain resemblance to the attached reference.
+
+---
+
+# 6. WING SYSTEM
+
+Wangdoo's Wings are modular engineering systems.
+
+His powers come from the Wings, not from random unexplained abilities.
+
+Each Wing should have a distinct shape, color, function, and limitation.
+
+For Episode 1, fully demonstrate Scout Wing and establish the possibility of other Wing modules.
+
+## Scout Wing
+
+Color: cyan-blue.
+
+Function:
+
+- Scan environments.
+- Identify hidden hazards.
+- Reveal paths.
+- Detect unusual signals.
+- Discover information unavailable to ordinary vision.
+
+The scanning effect must visibly originate from Wangdoo's Wings.
+
+Show the scan interacting with the actual 3D environment.
+
+Do not use only floating interface graphics.
+
+## Boost Wing
+
+Color: orange.
+
+Function:
+
+- Controlled short-distance propulsion.
+- Emergency repositioning.
+- Short bursts of aerial movement in suitable environments.
+
+It uses substantial energy.
+
+Its mechanical components should resemble the flying form in the supplied reference image.
+
+## Shield Wing
+
+Color: gold.
+
+Function:
+
+- Temporary protective energy field.
+- Short-duration defense from environmental hazards.
+
+It cannot provide unlimited protection.
+
+## Universal rules
+
+Only one Wing mode is active at a time.
+
+Each mode consumes energy.
+
+Every ability has clear limits.
+
+Wangdoo cannot automatically solve every problem.
+
+The astronaut must still make decisions and learn from experience.
+
+---
+
+# 7. REVISED EPISODE 1 STORY
+
+Title:
+
+**THE LAST WING — EPISODE 1: IT KNOWS WANGDOO**
+
+Genre:
+
+Science-fiction survival mystery, cinematic suspense, emotional adventure.
+
+Target duration:
+
+Approximately 70 seconds.
+
+The story must be extremely easy to understand.
+
+Use one clear mission, one threat, one important Wing ability, and one major mystery.
+
+Do not introduce complicated timelines, duplicate spacecraft, multiple unrelated villains, or excessive scientific terminology.
+
+## 0:00–0:04 — THE HOOK
+
+Open with Wangdoo in a dark space-station corridor.
+
+His scanner makes a distinctive three-note sound.
+
+Something hidden in the darkness repeats the exact same sound.
+
+Wangdoo freezes.
+
+His eyes open wide.
+
+A large mysterious silhouette begins moving toward him.
+
+Narrator:
+
+"Something in this station is copying Wangdoo."
+
+Cut sharply.
+
+Do not reveal what the creature is.
+
+## 0:04–0:11 — WHY THEY ARE HERE
+
+Show the protagonist, a black-suited astronaut, arriving at an abandoned space station.
+
+A short emergency message indicates:
+
+"ONE PERSON MISSING."
+
+The protagonist has come to rescue a missing astronaut.
+
+Wangdoo accompanies him as his small AI exploration guide.
+
+Narrator:
+
+"You came here to rescue a missing astronaut."
+
+Keep the mission context simple and visually obvious.
+
+## 0:11–0:19 — MAKE WANGDOO LOVABLE
+
+Introduce Wangdoo with a beautiful close-up.
+
+Show:
+
+- His rounded face.
+- Happy expressive eyes.
+- Small yellow beak.
+- Plump white belly.
+- Gentle waddling.
+- A brief affectionate interaction with the astronaut.
+
+The astronaut checks Wangdoo's equipment.
+
+Wangdoo happily reacts.
+
+Then he hears an unfamiliar sound.
+
+His expression changes.
+
+Narrator:
+
+"Luckily, Wangdoo is here to help you."
+
+## 0:19–0:28 — THE CYBERNETIC REVEAL
+
+Wangdoo activates Scout Wing.
+
+Use the signature front-to-back reveal.
+
+Show his adorable face first.
+
+Then rotate the camera to reveal the sophisticated cybernetic rear design.
+
+The orange propulsion core illuminates.
+
+Cyan energy lines activate.
+
+The Wing panels unfold.
+
+A scanning wave travels through the station.
+
+The scan reveals a route toward the missing astronaut.
+
+It also detects unusual movement in a nearby dark corridor.
+
+Narrator:
+
+"His Wing can find things you can't see."
+
+This must be one of the episode's best-looking moments.
+
+## 0:28–0:39 — ACTUAL DANGER
+
+The astronaut and Wangdoo follow the route.
+
+The station's lights begin failing.
+
+A large unidentified threat emerges from a dark passage.
+
+It moves quickly toward the protagonists.
+
+They run.
+
+Show a continuous, understandable chase.
+
+The threat becomes progressively closer.
+
+The astronaut changes direction to avoid an obstacle.
+
+Wangdoo uses Scout Wing to illuminate a safer route.
+
+The creature visibly reacts to the Wing's distinctive scanning pulse.
+
+Plant this clue without explaining it.
+
+The characters narrowly reach the missing astronaut's location.
+
+Avoid static corridor shots.
+
+The creature must feel physically dangerous.
+
+## 0:39–0:48 — RESCUE
+
+The missing astronaut is found alive near an emergency exit.
+
+The protagonist helps the survivor move toward the rescue route.
+
+The creature approaches again.
+
+Wangdoo realizes that the threat is responding to his Wing's scanning pulses.
+
+He notices that activating the Wing causes the creature to turn toward him.
+
+Make this connection visually obvious.
+
+## 0:48–0:56 — WANGDOO MAKES A BRAVE DECISION
+
+Wangdoo deliberately activates Scout Wing again.
+
+The creature immediately turns toward the new pulse.
+
+Wangdoo runs in another direction, leading the creature away from the astronaut and survivor.
+
+Show one wide shot clearly establishing:
+
+- The astronaut and survivor moving toward safety.
+- Wangdoo moving in the opposite direction.
+- The creature turning and following Wangdoo.
+
+The astronaut realizes what Wangdoo is doing.
+
+He turns and reaches toward him.
+
+Wangdoo continues leading the threat away.
+
+This is a deliberate sacrifice of safety, not an accidental separation.
+
+The audience should understand why Wangdoo is alone.
+
+## 0:56–1:04 — THE UNEXPECTED REVEAL
+
+Wangdoo reaches a dead end.
+
+His Wing's energy begins fading.
+
+The creature approaches.
+
+Wangdoo backs toward the wall.
+
+His eyes widen.
+
+The creature raises one large arm.
+
+The audience expects an attack.
+
+Instead, the creature stops.
+
+It slowly opens its hand.
+
+Inside is a damaged old Wing module.
+
+The module has the same distinctive circular energy symbol and design language as Wangdoo's cybernetic equipment.
+
+Use a clear visual comparison:
+
+Wangdoo's current Wing.
+
+The old damaged Wing.
+
+The matching symbol.
+
+The audience must immediately recognize the connection.
+
+The creature carefully places the old Wing in front of Wangdoo.
+
+Do not reveal the creature's identity.
+
+## 1:04–1:10 — THE CLIFFHANGER
+
+Wangdoo looks at the damaged Wing.
+
+The same three-note signal from the opening sounds again.
+
+The old Wing responds with a faint cyan pulse.
+
+Wangdoo reaches toward it.
+
+Show the audience two possibilities:
+
+A — INVESTIGATE THE WING
+
+Discover why the creature has it.
+
+B — BOOST AWAY
+
+Escape and return to the astronaut.
+
+The Boost module must have been visibly established earlier in Wangdoo's modular equipment.
+
+Display:
+
+"COMMENT A OR B"
+
+"YOU DECIDE EPISODE 2"
+
+The creature remains nearby.
+
+Wangdoo hesitates.
+
+Cut to black immediately before he touches the old Wing.
+
+Do not add another advertisement after the ending.
+
+---
+
+# 8. STORY LOGIC REQUIREMENTS
+
+Every major event must follow a comprehensible cause-and-effect chain.
+
+The rescue mission explains why the characters came to the station.
+
+Scout Wing helps locate the missing person.
+
+The Wing's signal attracts the mysterious presence.
+
+Wangdoo recognizes that the signal can be used to distract the threat.
+
+He deliberately leads it away to protect the astronaut and survivor.
+
+The creature's unexpected behavior reveals that it recognizes Wangdoo's technology.
+
+The matching Wing raises a meaningful question about Wangdoo's origin.
+
+Keep the underlying mystery logically consistent in an internal story bible.
+
+Do not introduce unexplained events solely because they look dramatic.
+
+The viewer should understand what is happening while still wanting to discover why.
+
+---
+
+# 9. CINEMATIC ANIMATION REQUIREMENTS
+
+The existing videos have repeatedly suffered from stiff motion and weak cinematography.
+
+Fix this through actual animation and camera design.
+
+Use:
+
+- Coordinated character movement.
+- Natural foot contact.
+- Believable acceleration.
+- Clear eye-line direction.
+- Emotional reactions.
+- Close-up character acting.
+- Purposeful camera tracking.
+- Foreground/background depth.
+- Atmospheric lighting.
+- Real moving threats.
+- Visually clear Wing effects.
+
+During the chase, the distance between the creature and protagonists must visibly change.
+
+Wangdoo's body must have natural bounce and weight.
+
+Do not translate rigid characters along the floor.
+
+Do not create impossible physical interactions.
+
+No characters passing through walls.
+
+No Wing parts clipping through Wangdoo.
+
+No character intersections.
+
+No floating or sliding feet.
+
+Use the correct rig and animation controls for the redesigned model.
+
+---
+
+# 10. VISUAL QUALITY GATE
+
+Before the final full-resolution export, produce actual renders from the new 3D model.
+
+Required images:
+
+1. Front happy pose.
+2. Front surprised pose.
+3. Three-quarter standing pose.
+4. Rear cybernetic close-up.
+5. Rear three-quarter Wing deployment.
+6. Walking pose.
+7. Flying pose.
+8. Cinematic shot beside the black astronaut.
+
+Compare these images directly with the supplied four-view reference.
+
+Check:
+
+- Head proportions.
+- Eye size.
+- Beak volume.
+- Belly silhouette.
+- Foot geometry.
+- Flipper geometry.
+- Cyan energy lines.
+- Orange propulsion core.
+- Cybernetic rear structure.
+- Wing panel curvature.
+- Smooth materials.
+- Character consistency.
+
+**Reject the model if it still looks like the previous simplified penguin with slightly different colors.**
+
+The new model must demonstrate a substantial geometry and design improvement.
+
+Do not fabricate render previews.
+
+---
+
+# 11. ALTWING BRAND INTEGRATION
+
+The story promotes the real platform:
+
+https://altwing.org
+
+AltWing helps students explore engineering interests, experiment with challenges, and discover paths that fit them.
+
+Wangdoo represents a guide who helps others explore possibilities.
+
+His modular Wings symbolize different abilities and approaches.
+
+Use subtle branded elements.
+
+Opening:
+
+"AN ALTWING ORIGINAL"
+
+During the final decision:
+
+"WHICH PATH WOULD YOU CHOOSE?"
+
+"DISCOVER YOUR OWN WING"
+
+"ALTWING.ORG"
+
+The brand must not interrupt the climax.
+
+Do not claim that the fictional Wing powers are actually playable on AltWing.
+
+Prepare a separate promotional caption and pinned comment connecting the series to actual AltWing experiences.
+
+Use authentic AltWing brand assets only.
+
+Do not modify the website.
+
+---
+
+# 12. PRODUCTION WORKFLOW
+
+I want the COMPLETE episode produced in one Codex task.
+
+Do not stop after building the character model.
+
+Do not stop after rendering the opening.
+
+Do not deliver only a storyboard.
+
+Perform internal quality checks without requiring intermediate approval unless payment or external permissions are necessary.
+
+Production sequence:
+
+1. Inspect the existing project.
+2. Preserve previous work.
+3. Rebuild Wangdoo's base geometry.
+4. Create the detailed cybernetic rear and Wing structure.
+5. Improve facial expressions and rigging.
+6. Render character previews and compare them with the supplied reference.
+7. Correct substantial character-design problems.
+8. Implement the revised Episode 1.
+9. Build the signature Wing transformation.
+10. Improve the chase and creature animation.
+11. Implement the emotional separation and old-Wing reveal.
+12. Add natural English narration and cinematic audio.
+13. Integrate AltWing branding.
+14. Render a low-resolution complete preview.
+15. Inspect story clarity, character design, animation, and camera work.
+16. Fix significant issues.
+17. Render the complete final 1080 × 1920 MP4.
+18. Verify duration, playback, sound, and resolution.
+19. Save editable source changes to a dedicated Git branch.
+
+Do not waste resources building unrelated features.
+
+Do not use paid third-party generation services without authorization.
+
+If the existing renderer cannot produce sufficient character quality, investigate available Blender-based modeling and offline rendering workflows.
+
+Do not pretend the character matches the reference if meaningful differences remain.
+
+---
+
+# 13. FINAL DELIVERABLES
+
+Deliver:
+
+- `the-last-wing-ep01-it-knows-wangdoo-final.mp4`
+- New reusable Wangdoo character GLB.
+- Updated cybernetic Wing system.
+- Improved facial rig.
+- Signature Wing transformation animation.
+- Reference-to-render comparison sheet.
+- Updated Remotion source code.
+- Complete episode contact sheet.
+- Narration and subtitles.
+- Sound assets.
+- Quality-control report.
+- Instagram caption and pinned comment.
+- Episode 2 continuity notes.
+
+Do not produce Episode 2.
+
+Do not modify the AltWing production website.
+
+Do not claim the MP4 is complete unless it was actually rendered and verified.
+
+---
+
+# FINAL CREATIVE DIRECTOR'S VISION
+
+Wangdoo should be a character viewers instantly love.
+
+From the front, he is an adorable little penguin with an innocent smile.
+
+From the back, he is a beautifully engineered cybernetic companion with sophisticated Wing technology.
+
+The audience should be surprised when he reveals his capabilities.
+
+They should feel excited when his Wings unfold.
+
+They should feel worried when he is chased.
+
+They should feel proud when he bravely protects the astronaut.
+
+And they should be shocked when the frightening creature reveals a Wing that looks exactly like Wangdoo's own.
+
+The ending should create genuine curiosity about Wangdoo's identity and history.
+
+The story must be entertaining independently of the marketing.
+
+AltWing should become meaningful through the idea of discovering abilities, exploring possibilities, and finding one's own path.
+
+**CUTE FROM THE FRONT. CYBERNETIC FROM THE BACK. EXTRAORDINARY WHEN THE WINGS UNFOLD.**
+
+Make Wangdoo unforgettable.
+
+Complete and render the entire Episode 1.

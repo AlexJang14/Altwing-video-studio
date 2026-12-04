@@ -1,0 +1,39 @@
+1
+00:00:00,350 --> 00:00:03,200
+Something in this station is copying Wangdoo.
+
+2
+00:00:05,150 --> 00:00:07,916
+You came here to rescue a missing astronaut.
+
+3
+00:00:12,150 --> 00:00:14,495
+Luckily, Wangdoo is here to help you.
+
+4
+00:00:22,150 --> 00:00:24,336
+His Wing can find things you can't see.
+
+5
+00:00:28,400 --> 00:00:29,809
+Then the lights go out.
+
+6
+00:00:39,700 --> 00:00:40,741
+He's alive.
+
+7
+00:00:44,000 --> 00:00:46,021
+But it follows Wangdoo's signal.
+
+8
+00:00:49,000 --> 00:00:51,005
+So he gives it someone else to follow.
+
+9
+00:01:02,450 --> 00:01:03,733
+It knows his Wing.
+
+10
+00:01:05,000 --> 00:01:07,036
+Find out why, or Boost away?

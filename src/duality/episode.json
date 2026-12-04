@@ -1,0 +1,17 @@
+{
+  "title": "THE LAST WING — EPISODE 1: IT KNOWS WANGDOO",
+  "seconds": 70,
+  "fps": 30,
+  "narration": [
+    {"at": 0.35, "until": 3.9, "phrases": ["Something in this station is copying Wangdoo."]},
+    {"at": 5.15, "until": 9.4, "phrases": ["You came here to rescue a missing astronaut."]},
+    {"at": 12.15, "until": 16.5, "phrases": ["Luckily, Wangdoo is here to help you."]},
+    {"at": 22.15, "until": 26.4, "phrases": ["His Wing can find things you can't see."]},
+    {"at": 28.4, "until": 31.0, "phrases": ["Then the lights go out."]},
+    {"at": 39.7, "until": 41.6, "phrases": ["He's alive."]},
+    {"at": 44.0, "until": 47.4, "phrases": ["But it follows Wangdoo's signal."]},
+    {"at": 49.0, "until": 53.2, "phrases": ["So he gives it someone else to follow."]},
+    {"at": 62.45, "until": 64.5, "phrases": ["It knows his Wing."]},
+    {"at": 65.0, "until": 68.6, "phrases": ["Find out why, or Boost away?"]}
+  ]
+}

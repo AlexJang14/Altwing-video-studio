@@ -1,0 +1,5 @@
+{
+  "status": "PENDING",
+  "fullEpisodeInspected": false,
+  "reason": "Full preview must be rendered and inspected before native final export."
+}
