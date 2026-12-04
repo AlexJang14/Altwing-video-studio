@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "validator": "Blender 4.3.2",
+  "asset": "public/hero-v2/wangdoo-hero-v2.blend",
+  "blendSHA256": "5527a174a9c754693777008be4ac88cd583c69db1b92583e1ae5db556bf12ff9",
+  "gltfSHA256": "513dfa55011149e3ff954bd207c38ac3bdf023ab2e6d3df706995afff384129d",
+  "bodyVertices": 9312,
+  "bodyFaces": 9218,
+  "connectedComponents": 1,
+  "nonManifoldBodyEdges": 0,
+  "finiteCoordinates": true,
+  "fuzzObjects": 0,
+  "subdivisionLevel": 1
+}

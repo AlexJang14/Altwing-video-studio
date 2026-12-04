@@ -1,5 +1,5 @@
 {
-  "mode": "preview",
+  "mode": "final",
   "chunks": [
     0,
     1,
@@ -10,30 +10,7 @@
     6,
     7
   ],
-  "focusedTimes": [
-    0.4,
-    2.4,
-    5.8,
-    12.5,
-    13.7,
-    15.5,
-    18.5,
-    23.5,
-    27.8,
-    30.6,
-    34.5,
-    37.9,
-    39.4,
-    45.8,
-    50.4,
-    53,
-    54.9,
-    57,
-    60.5,
-    61.2,
-    64.5,
-    69.5
-  ],
-  "request": "Complete 70-second Episode 1 with the new executable Hero V2 mesh, circular kit and curved Wings in every relevant shot and both outcome projections. Preserve the frozen Last Light film and every story/audio timing. Full-preview inspection before native final.",
-  "revision": "Corrected Blender zero-parent-scale export flattening: hide expression groups after GLB export while preserving child scales. All six actual exported facial states tested. Body texture pixels unchanged. Complete preview with regenerated native outcome clips."
+  "focusedTimes": [],
+  "request": "Render all 2100 native 1080x1920 frames after complete decoded-preview frame inspection, dense action inspection, full browser playback and checksum lock. No upscaled main frames. Preserve all earlier films.",
+  "revision": "Final native render from the inspected fixed-expression Hero V2 visual inputs; frozen native 72-frame outcome clips."
 }

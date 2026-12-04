@@ -1,0 +1,446 @@
+{
+  "status": "COMPLETE",
+  "fullEpisodeInspected": true,
+  "recordedAtUTC": "2026-12-04T04:06:38.865487+00:00",
+  "previewRun": 47259962545,
+  "previewRenderSourceCommit": "75e0bf3b7d695ede8b0a7bd6c4e9dcbcf842c642",
+  "preview": {
+    "file": "the-last-wing-ep01-the-last-light-wangdoo-hero-v2-final-preview.mp4",
+    "mode": "preview",
+    "duration": "70.000000",
+    "frames": 2100,
+    "fps": 30,
+    "width": 540,
+    "height": 960,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "sha256": "9062c1c2f4862d11a2cc09f2cb7cbe686743db78a9f4d2e6851fda231fd3c8da",
+    "decodedAllFrames": true,
+    "segments": [
+      {
+        "file": "hero-v2-preview-0-269.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "hero-v2-preview-270-539.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "hero-v2-preview-540-809.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "hero-v2-preview-810-1079.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "hero-v2-preview-1080-1349.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "hero-v2-preview-1350-1619.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "hero-v2-preview-1620-1889.mp4",
+        "frames": 270,
+        "width": 540,
+        "height": 960
+      },
+      {
+        "file": "hero-v2-preview-1890-2099.mp4",
+        "frames": 210,
+        "width": 540,
+        "height": 960
+      }
+    ]
+  },
+  "actualBrowserPreviewPlayback": {
+    "atUTC": "2026-12-04T04:03:11.823Z",
+    "audioHumanAudition": false,
+    "samples": [
+      {
+        "requested": 0.4,
+        "actual": 0.4,
+        "readyState": 4
+      },
+      {
+        "requested": 2.4,
+        "actual": 2.4,
+        "readyState": 4
+      },
+      {
+        "requested": 5.8,
+        "actual": 5.8,
+        "readyState": 4
+      },
+      {
+        "requested": 12.5,
+        "actual": 12.5,
+        "readyState": 4
+      },
+      {
+        "requested": 15.5,
+        "actual": 15.5,
+        "readyState": 4
+      },
+      {
+        "requested": 18.5,
+        "actual": 18.5,
+        "readyState": 4
+      },
+      {
+        "requested": 23.5,
+        "actual": 23.5,
+        "readyState": 4
+      },
+      {
+        "requested": 30.6,
+        "actual": 30.6,
+        "readyState": 4
+      },
+      {
+        "requested": 37.9,
+        "actual": 37.9,
+        "readyState": 4
+      },
+      {
+        "requested": 39.4,
+        "actual": 39.4,
+        "readyState": 4
+      },
+      {
+        "requested": 45.8,
+        "actual": 45.8,
+        "readyState": 4
+      },
+      {
+        "requested": 50.5,
+        "actual": 50.5,
+        "readyState": 4
+      },
+      {
+        "requested": 53,
+        "actual": 53,
+        "readyState": 4
+      },
+      {
+        "requested": 57,
+        "actual": 57,
+        "readyState": 4
+      },
+      {
+        "requested": 60.6,
+        "actual": 60.6,
+        "readyState": 4
+      },
+      {
+        "requested": 62.4,
+        "actual": 62.4,
+        "readyState": 4
+      },
+      {
+        "requested": 64.5,
+        "actual": 64.5,
+        "readyState": 4
+      },
+      {
+        "requested": 69.5,
+        "actual": 69.5,
+        "readyState": 4
+      },
+      {
+        "requested": 69.9,
+        "actual": 69.9,
+        "readyState": 4
+      }
+    ],
+    "errors": [],
+    "duration": 70,
+    "width": 540,
+    "height": 960,
+    "playedTo": 0.514758,
+    "error": null,
+    "status": "PASS"
+  },
+  "actualContinuousPreviewPlayback": {
+    "sourceCommit": "75e0bf3b7d695ede8b0a7bd6c4e9dcbcf842c642",
+    "method": "Continuous real-time playback of the public-download MP4 in headless Chromium, without seeking",
+    "audioHumanAudition": false,
+    "browserVersion": "156.0.8078.79",
+    "ended": true,
+    "currentTime": 70,
+    "duration": 70,
+    "width": 540,
+    "height": 960,
+    "elapsedSeconds": 70.40230000001192,
+    "totalVideoFrames": 2100,
+    "droppedVideoFrames": 0,
+    "presentedCallbacks": 2100,
+    "error": null,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "status": "PASS"
+  },
+  "playbackOriginClarification": "Downloaded the actual GitHub Actions preview artifact, SHA256/ZIP CRC checked, served locally on 127.0.0.1:8098; the reused test description says public-download, but no public release existed yet. No substituted video or fabricated human audition.",
+  "visualInputs": {
+    "files": 510,
+    "sha256": "960af95182d0876f673e800da33d108522a5cb36f358af09875319b9189315a3",
+    "definition": "Sorted tracked src/**, public/**, package.json and package-lock.json; path, NUL, SHA256, newline."
+  },
+  "nativeSupport": {
+    "sourceRun": 47259962545,
+    "support": [
+      {
+        "file": "possibility-boost.mp4",
+        "width": 1080,
+        "height": 900,
+        "frames": 72,
+        "sha256": "46f668a924c78b31de923eb4a1aee63db5704bfb136df448228a7ad36d89b872",
+        "fullDecode": "PASS"
+      },
+      {
+        "file": "possibility-shield.mp4",
+        "width": 1080,
+        "height": 900,
+        "frames": 72,
+        "sha256": "b84638da1119df731ef6eb8d7de099447e4b332594a96983bf7c4716425cd277",
+        "fullDecode": "PASS"
+      }
+    ]
+  },
+  "faceValidation": {
+    "status": "PASS",
+    "method": "Actual exported glTF loaded through Three.js, six activated expressions, both eyes, finite nonzero rendered-mesh bounds; catches flattened child transforms",
+    "samples": [
+      {
+        "emotion": "happy",
+        "side": "L",
+        "visibleGeometry": "WangEyeCrescentL",
+        "worldExtentMetres": [
+          0.08491111066370052,
+          0.032712858841050685,
+          0.025550294523558947
+        ]
+      },
+      {
+        "emotion": "happy",
+        "side": "R",
+        "visibleGeometry": "WangEyeCrescentR",
+        "worldExtentMetres": [
+          0.07224034134286986,
+          0.0341654649191776,
+          0.056064809779090896
+        ]
+      },
+      {
+        "emotion": "curious",
+        "side": "L",
+        "visibleGeometry": "WangEyeButtonL",
+        "worldExtentMetres": [
+          0.04241641595697487,
+          0.05646920380862663,
+          0.025019622348552956
+        ]
+      },
+      {
+        "emotion": "curious",
+        "side": "R",
+        "visibleGeometry": "WangEyeButtonR",
+        "worldExtentMetres": [
+          0.04241641595697487,
+          0.05646920380862663,
+          0.025019622348552956
+        ]
+      },
+      {
+        "emotion": "surprised",
+        "side": "L",
+        "visibleGeometry": "WangEyeButtonL",
+        "worldExtentMetres": [
+          0.045123788143369516,
+          0.06342209722793124,
+          0.026119329151575443
+        ]
+      },
+      {
+        "emotion": "surprised",
+        "side": "R",
+        "visibleGeometry": "WangEyeButtonR",
+        "worldExtentMetres": [
+          0.045123788143369536,
+          0.06342209722793124,
+          0.026119329151575443
+        ]
+      },
+      {
+        "emotion": "afraid",
+        "side": "L",
+        "visibleGeometry": "WangEyeButtonL",
+        "worldExtentMetres": [
+          0.04396664030758324,
+          0.06128255011579453,
+          0.025702253072540093
+        ]
+      },
+      {
+        "emotion": "afraid",
+        "side": "R",
+        "visibleGeometry": "WangEyeButtonR",
+        "worldExtentMetres": [
+          0.04396664030758324,
+          0.06128255011579453,
+          0.025702253072540093
+        ]
+      },
+      {
+        "emotion": "determined",
+        "side": "L",
+        "visibleGeometry": "WangEyeButtonL",
+        "worldExtentMetres": [
+          0.04010050369720235,
+          0.045238831752676734,
+          0.023849913865598343
+        ]
+      },
+      {
+        "emotion": "determined",
+        "side": "R",
+        "visibleGeometry": "WangEyeButtonR",
+        "worldExtentMetres": [
+          0.04010050369720233,
+          0.045238831752676734,
+          0.023849913865598316
+        ]
+      },
+      {
+        "emotion": "relieved",
+        "side": "L",
+        "visibleGeometry": "WangEyeCrescentL",
+        "worldExtentMetres": [
+          0.08062247454399288,
+          0.026534087648629634,
+          0.023901779075105045
+        ]
+      },
+      {
+        "emotion": "relieved",
+        "side": "R",
+        "visibleGeometry": "WangEyeCrescentR",
+        "worldExtentMetres": [
+          0.06794705196185516,
+          0.027943858115198394,
+          0.05453625396525613
+        ]
+      }
+    ]
+  },
+  "modelTopology": {
+    "status": "PASS",
+    "validator": "Blender 4.3.2",
+    "asset": "public/hero-v2/wangdoo-hero-v2.blend",
+    "blendSHA256": "5527a174a9c754693777008be4ac88cd583c69db1b92583e1ae5db556bf12ff9",
+    "gltfSHA256": "513dfa55011149e3ff954bd207c38ac3bdf023ab2e6d3df706995afff384129d",
+    "bodyVertices": 9312,
+    "bodyFaces": 9218,
+    "connectedComponents": 1,
+    "nonManifoldBodyEdges": 0,
+    "finiteCoordinates": true,
+    "fuzzObjects": 0,
+    "subdivisionLevel": 1
+  },
+  "inspection": {
+    "contactFrames": 40,
+    "denseFrames": 165,
+    "denseSheets": [
+      "action-0.70-13.00.jpg",
+      "action-13.25-17.00.jpg",
+      "action-17.25-28.00.jpg",
+      "action-28.25-32.00.jpg",
+      "action-32.25-36.00.jpg",
+      "action-36.25-43.50.jpg",
+      "action-44.00-51.50.jpg",
+      "action-52.00-57.60.jpg",
+      "action-57.80-60.80.jpg",
+      "action-61.00-67.80.jpg",
+      "action-68.20-69.80.jpg"
+    ],
+    "focusedFrames": 22,
+    "actualModelViews": 6,
+    "allMajorStoryBeatsInspected": true,
+    "continuousHumanVisualReview": false,
+    "scope": "Actual decoded full-episode preview contact frames plus all eleven dense action sheets, six actual model views and focused episode stills. Genuine browser play/seek and continuous full-film playback; not an independent human uninterrupted by-ear or visual review.",
+    "findingsAddressed": [
+      "Rebuilt the old two-part fuzzy character as a connected satin-surface hero mesh",
+      "Sculpted face, smiling crescents, smaller opened eyes, two-part bill and substantial feet",
+      "Replaced the rectangular pack with a circular hub and physically connected curved Wings",
+      "Welded the rear UV seam before subdivision",
+      "Routed the back-check elbow away from the larger head",
+      "Adjusted flight reach to touch the actual release surface within 0.338 mm",
+      "Preserved nonzero eye child geometry through Blender export, with six-state regression tests",
+      "Preserved the original timing, narration, subtitles, A/B options and final threat"
+    ],
+    "remainingLimits": [
+      "Stylized procedural interpretation; exact reference-grade likeness or commercial studio surface refinement not claimed",
+      "Current reference collage visually inspected in conversation; its local binary was not exposed, so literal image-file side-by-side unavailable",
+      "No independent human by-ear audio audition",
+      "MP4 audience voting uses comments; no clickable story controls"
+    ]
+  },
+  "geometry": {
+    "focusedCheck": false,
+    "character": "Wangdoo Hero V2",
+    "surfaceProxy": "New actual deformed continuous-mesh region bounds, ellipsoid/capsule proxies; gear vertices sampled",
+    "timelineFrames": 2100,
+    "simulationFrames": 144,
+    "sampleRate": 30,
+    "minimumFloor": -1.187125759499752e-08,
+    "maxContactGap": 5.6335420651952825e-08,
+    "maxPlantedChaseFootSlide": 0.00030404092845183185,
+    "environmentChecks": 8334510,
+    "wingVertexChecks": 1142208,
+    "lightVertexChecks": 11380896,
+    "minimumCreatureBlueClearance": 0.10520857541724261,
+    "maxBoostControlGap": 0.01966201782226573,
+    "maxBoostSurfaceGap": 0.0003379821777342862,
+    "contactFrames": 73,
+    "types": {}
+  },
+  "detectedGeometryErrors": 0,
+  "preservation": {
+    "status": "PASS",
+    "preservedBaseline": "d36fbb4",
+    "previousFilmFilesChanged": [],
+    "storyTimelineAndOverlaysUnchanged": true,
+    "onlyBlockingAdjustments": [
+      "Left elbow routed behind larger head during the existing back-mount check",
+      "Boost reach root (2.250,0.750) \u2192 (2.170,0.616) m for larger beak; forward flight lean 0.12 \u2192 0.25 rad"
+    ],
+    "audioAndCaptions": {
+      "master.mp3": "658b979b6c2ee9846f0abe24fe102c22447690aa5962290964fefa4548742e2b",
+      "final-mix.m4a": "21237fa62e14d25aa11af2ea95a64eec1a3e14bf7ab5331a8da107f119a58f90",
+      "narration.srt": "202c4d922bcd7460d484ebacf68c99e2fd23085766c86d6d400ea28b4e20721d",
+      "captions.json": "0398bb7ce43777b240f7548ffcbf6d64ebc4598d93a11bf9e324f14be43a3bbb",
+      "narration-script.txt": "3d93580bc7ee08ced6f2711fa72dd8e41906b317a492c35d7e82833746a0ef48"
+    },
+    "episodeSeconds": 70,
+    "frames": 2100,
+    "episode2Produced": false,
+    "websiteModified": false
+  },
+  "websiteModified": false,
+  "episode2Produced": false
+}
