@@ -1,0 +1,6 @@
+{
+  "originalRun": 47264108904,
+  "originalSourceCommit": "29e3da2cdc374c29625ca12c70fcd13e162f191c",
+  "recoverOnly": [0],
+  "reason": "Chrome failed to start within 25 seconds on section zero, before any frames were produced. Recover only this section on a fresh runner; preserve and reuse the other seven native sections. No visual-input changes."
+}
