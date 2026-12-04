@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "release": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/it-knows-wangdoo-ff705164",
+  "filmSourceCommit": "ff70516495ba0c06c5aa348ef5dadd339c162d88",
+  "sourceBranch": "codex/ep01-wangdoo-duality",
+  "successfulNativeWorkflow": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47438769175",
+  "nativeSections": 16,
+  "allNativeJobsAndFinishSucceeded": true,
+  "film": {
+    "file": "the-last-wing-ep01-it-knows-wangdoo-final.mp4",
+    "bytes": 26761068,
+    "sha256": "8cc8e86ae6af5d44dcb25621172d4ad4c32e82c2bb4226390f5a1ee7b87ef74a",
+    "durationSeconds": 70,
+    "nativeFrames": 2100,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video": "H.264/yuv420p",
+    "audio": "AAC/48000Hz/stereo",
+    "entirePublicDownloadDecoded": true,
+    "continuousBrowserPlayback": {
+      "browser": "Chromium 158.0.8127.88",
+      "endedAtSeconds": 70,
+      "frames": 2100,
+      "droppedFrames": 0,
+      "mediaError": null,
+      "status": "PASS"
+    },
+    "audioIntegratedLUFS": -19.22,
+    "audioTruePeakDBTP": -2.88,
+    "uniformNearBlackTailAtSeconds": 69.9
+  },
+  "publicFiles": {
+    "anonymousHTTP200Downloads": 17,
+    "manifestMatchedPayloads": 16,
+    "manifestSelfChecksum": "Not applicable",
+    "sourceZipBytes": 162540379,
+    "sourceZipCRC": "PASS",
+    "sourceTrackedFilesExactlyMatchingGit": 905,
+    "sourceZipEntries": 923,
+    "modelZipCRC": "PASS"
+  },
+  "finalVisualInspection": {
+    "actualNativeMovieContactFrames": 40,
+    "additionalActual1080x1920Frames": [21.5, 23.8, 63.4, 69.4],
+    "observations": "Cute front preserved; open-side orbit reveals complete rear Wing assembly without the astronaut crossing the camera; corrected module/hand shot is readable; matching mark and A/B ending present. Sampled inspection, not an independent uninterrupted human review."
+  },
+  "additionalDownloadedFileBrowserCheck": {
+    "actualPlaybackAnd19Seeks": "PASS",
+    "initialTestSetupError": "An overly strict literal-black assertion prevented a local file-serving link from being created; that local test received404. The actual file and uniform near-black tail were verified, serving was corrected, and actual playback plus all19 seeks passed. Initial local setup failure evidence is retained in the work directory. The film did not require a change."
+  },
+  "preservation": {
+    "earlierFilmModelAudioAndEvidenceFilesCompared": 102,
+    "baseline": "264d5e3",
+    "result": "Byte-identical",
+    "productionWebsiteModifiedByTask": false,
+    "episode2Produced": false
+  },
+  "limits": [
+    "Stylized procedural interpretation of the current reference; exact likeness or studio-equivalent finish is not claimed.",
+    "Inline reference image binary unavailable for a literal reference-file composite.",
+    "No independent human by-ear audio audition.",
+    "Geometric checks use documented proxies and mesh-vertex sampling, not universal collision proof.",
+    "A/B choice is through audience comments; an MP4 does not contain clickable story controls."
+  ]
+}
