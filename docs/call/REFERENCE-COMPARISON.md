@@ -6,7 +6,7 @@ Rebuilt anatomy: voxel-fused head/body/natural organic flippers with original ve
 
 The supplied illustration has more detailed material texture, cinematic reflections and sculpted facial character than this procedural, real-time 3D model. This reconstruction is not represented as a studio-quality or exact reproduction. Unknown upstream reference-image rights remain covered only by the previously accepted release-policy exception; that exception is not third-party permission.
 
-Rig: retained named head, body, foot, flipper and expression controls. Runtime seamless weighted skin/shoulder deformation in `src/call/face.ts`; broad Scout joints in the GLB. The editable Blender source contains the modeled surfaces and control hierarchy. It is not claimed to contain a conventional fully skinned Blender armature; the editable deterministic deformation is in TypeScript.
+Rig: retained named head, body, foot, flipper and expression controls. Runtime seamless weighted organic-skin deformation in `src/call/face.ts`; broad Scout joints in the GLB. The shoulder mantle is body-mounted in this export; its authoring-only deformation annotations were not exported as glTF extras. Natural flippers and the Scout vanes articulate, while the mantle stays attached to the body. The editable Blender source contains the modeled surfaces and control hierarchy. It is not claimed to contain a conventional fully skinned Blender armature; the editable deterministic deformation is in TypeScript.
 
 
 Observed comparison, using the illustration visible in the conversation and actual rendered views:

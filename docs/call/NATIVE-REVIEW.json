@@ -1,0 +1,211 @@
+{
+  "status": "PASS for actual media integrity, technical playback and listed sampled visual checks",
+  "renderSourceCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+  "workflowRun": 47492489555,
+  "workflowURL": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47492489555",
+  "workflowJobs": 19,
+  "successfulJobs": 19,
+  "nativeMedia": {
+    "file": "the-last-wing-ep01-who-called-wangdoo-final.mp4",
+    "mode": "final",
+    "duration": "70.000000",
+    "frames": 2100,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "audioChannels": 2,
+    "sha256": "a912370fcaf7f9ed0d53a772e737b051e5c2e3867f7319e0b1a746aee8bc5c49",
+    "decodedAllFrames": true,
+    "segments": [
+      {
+        "file": "call-final-0-134.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-135-269.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-270-404.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-405-539.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-540-674.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-675-809.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-810-944.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-945-1079.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-1080-1214.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-1215-1349.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-1350-1484.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-1485-1619.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-1620-1754.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-1755-1889.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-1890-2024.mp4",
+        "frames": 135,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "call-final-2025-2099.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
+  },
+  "integrity": {
+    "status": "PASS",
+    "originalCIManifestFilesChecked": 29,
+    "nativeMP4_SHA256": "a912370fcaf7f9ed0d53a772e737b051e5c2e3867f7319e0b1a746aee8bc5c49",
+    "nativeMP4Bytes": 20952423,
+    "originalSourceArchiveCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+    "originalSourceTrackedFilesCompared": 982,
+    "originalSourceMismatches": [],
+    "blackTailAtSeconds": 69.9,
+    "blackTailMaximumRGB": 7,
+    "blackTailMaximumChannelStdDev": 0.04302318576106049,
+    "modelAndBlendMatchCommittedAssets": true
+  },
+  "continuousPlayback": {
+    "sourceCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+    "method": "Continuous real-time playback of the actual local MP4 in headless Chromium, without seeking",
+    "audioHumanAudition": false,
+    "browserVersion": "158.0.8127.88",
+    "ended": true,
+    "currentTime": 70,
+    "duration": 70,
+    "width": 1080,
+    "height": 1920,
+    "elapsedSeconds": 70.11160000000004,
+    "totalVideoFrames": 2100,
+    "droppedVideoFrames": 0,
+    "presentedCallbacks": 2100,
+    "error": null,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "status": "PASS"
+  },
+  "audioMeter": {
+    "file": "the-last-wing-ep01-who-called-wangdoo-final.mp4",
+    "method": "FFmpeg loudnorm input analysis of decoded delivery; oversampled true peak",
+    "integratedLUFS": -19.58,
+    "loudnessRangeLU": 15.3,
+    "truePeakDBTP": -2.81,
+    "status": "PASS",
+    "audioHumanAudition": false
+  },
+  "visualInspection": {
+    "method": "Direct inspection of actual native-film frame sheets, not standalone mockups. All40storyframes and13denseaction sheets195frames, actual8modelviews, plus native station/security full-resolution stills and actual final12sproductpromo frames.",
+    "storyFrames": 40,
+    "denseActionFrames": 195,
+    "denseSheets": 13,
+    "modelViews": 8,
+    "nativePromoFrameTimes": [
+      1,
+      4.5,
+      8,
+      10.8
+    ],
+    "readableIdentityAndChoiceTextObserved": true,
+    "matchingPenguinDesignsObserved": true,
+    "visibleFrontToBackRevealObserved": true,
+    "twoTapActionObserved": true,
+    "fullRealtimeHumanWatchingOrListeningClaimed": false
+  },
+  "models": {
+    "wangdoo-coherent.glb": {
+      "bytes": 11962860,
+      "sha256": "29a15da7f864548e85d9d0749780fceb0f0ac007611f8e9247745c19aa2ae003"
+    },
+    "wangdoo-coherent.blend": {
+      "bytes": 7898360,
+      "sha256": "56ad19f0f81a2ef60a4ea49698948f61bebc11b89847ea064a98f24de7e088a4"
+    }
+  },
+  "rigImplementation": {
+    "organicSkin": "Runtime weighted surface deformation in TypeScript",
+    "scoutVanes": "Actual articulated GLB control hierarchy",
+    "shoulderMantle": "Body-mounted in this export",
+    "exportedShoulderDeformationExtras": false,
+    "conventionalBlenderArmatureClaimed": false
+  },
+  "limitations": [
+    "Original inline reference binary unavailable; no fabricated literal side-by-side. Exact illustration fidelity and equivalent studio-quality modeling are not certified.",
+    "The procedural model/materials are a simpler interpretation of the supplied illustration.",
+    "No human audio audition or exhaustive arbitrary-mesh collision proof is claimed.",
+    "A brief foreground astronaut silhouette at the laboratory entrance is retained; subsequent views clearly show the chamber and both penguins.",
+    "The runtime-assisted rig is not a conventional Blender armature; the mantle remains body-mounted.",
+    "model-contract.json retains legacy nominal dome descriptions; the authoritative sample() geometry and exact scaled dimensions are explained in REPRODUCTION.md.",
+    "The12s product edit uses authentic November25 footage, not a fresh December website capture.",
+    "The A/B ending is a viewer-comment decision, not clickable MP4 branching."
+  ],
+  "liveAltWingWebsiteChanged": false,
+  "episode2Produced": false,
+  "previousVersionsPreserved": true,
+  "postRenderChanges": "Documentation clarifications and this verification record only; rendering source/assets remain frozen and their approved fingerprint is unchanged."
+}
