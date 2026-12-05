@@ -1,0 +1,10 @@
+{
+  "releaseID": 470565485,
+  "renderRun": 47556442685,
+  "renderCommit": "4889b57cac7c9d6ab5839106e768d4424ec5cdb8",
+  "sourceArtifactRun": 47572337399,
+  "sourceArtifactName": "Episode1-The-Moon-Opened-complete",
+  "mainSHA256": "62bc4919ee78f18a952276115998fb9bc7901c32db243bb43abeeffa523b35b5",
+  "promoSHA256": "22b46449aae2b594f53dbae3ddaaf879f8863cd6fb3844cb83b8a0c4a85413b7",
+  "request": "Publish the exact complete inspected film, corrected optional promo and full editable source; do not render or change AltWing production."
+}

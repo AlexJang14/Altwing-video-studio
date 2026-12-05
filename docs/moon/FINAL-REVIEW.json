@@ -1,0 +1,772 @@
+{
+  "technicalAndSampledVisualReviewComplete": true,
+  "fullFilmExists": true,
+  "files": [
+    {
+      "file": "the-last-wing-ep01-the-moon-opened-final.mp4",
+      "bytes": 44190511,
+      "sha256": "62bc4919ee78f18a952276115998fb9bc7901c32db243bb43abeeffa523b35b5"
+    },
+    {
+      "file": "meet-wangdoo-moon-opened-altwing-promo.mp4",
+      "bytes": 4496969,
+      "sha256": "22b46449aae2b594f53dbae3ddaaf879f8863cd6fb3844cb83b8a0c4a85413b7"
+    }
+  ],
+  "nativeRenderCommit": "4889b57cac7c9d6ab5839106e768d4424ec5cdb8",
+  "nativeRenderRun": 47556442685,
+  "finishingCommit": "c1a381627cb03c70b09b6eab50b508cd638d5319",
+  "finishingRun": 47572337399,
+  "mainTechnical": {
+    "file": "the-last-wing-ep01-the-moon-opened-final.mp4",
+    "mode": "final",
+    "duration": "74.000000",
+    "frames": 2220,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "audioChannels": 2,
+    "sha256": "62bc4919ee78f18a952276115998fb9bc7901c32db243bb43abeeffa523b35b5",
+    "decodedAllFrames": true,
+    "segments": [
+      {
+        "file": "moon-final-0-74.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-75-149.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-150-224.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-225-299.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-300-374.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-375-449.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-450-524.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-525-599.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-600-674.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-675-749.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-750-824.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-825-899.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-900-974.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-975-1049.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1050-1124.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1125-1199.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1200-1274.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1275-1349.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1350-1424.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1425-1499.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1500-1574.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1575-1649.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1650-1724.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1725-1799.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1800-1874.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1875-1949.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-1950-2024.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-2025-2099.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-2100-2174.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "moon-final-2175-2219.mp4",
+        "frames": 45,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
+  },
+  "mainContinuousBrowserPlayback": {
+    "sourceCommit": "4889b57cac7c9d6ab5839106e768d4424ec5cdb8",
+    "method": "Continuous real-time playback of the actual local MP4 in headless Chromium, without seeking",
+    "audioHumanAudition": false,
+    "browserVersion": "158.0.8127.88",
+    "ended": true,
+    "currentTime": 74,
+    "duration": 74,
+    "width": 1080,
+    "height": 1920,
+    "elapsedSeconds": 74.198,
+    "totalVideoFrames": 2220,
+    "droppedVideoFrames": 0,
+    "presentedCallbacks": 2220,
+    "error": null,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "status": "PASS"
+  },
+  "mainDecodedAudio": {
+    "file": "the-last-wing-ep01-the-moon-opened-final.mp4",
+    "integratedLUFS": -20.42,
+    "truePeakDBTP": -2.93,
+    "loudnessRangeLU": 9.7,
+    "humanAudioAudition": false,
+    "method": "Analysis of the decoded delivered AAC track",
+    "status": "PASS"
+  },
+  "promoTechnical": {
+    "file": "meet-wangdoo-moon-opened-altwing-promo.mp4",
+    "seconds": 20,
+    "frames": 600,
+    "size": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "decodedAllFrames": true,
+    "sha256": "22b46449aae2b594f53dbae3ddaaf879f8863cd6fb3844cb83b8a0c4a85413b7",
+    "cinematicSource": "the-last-wing-ep01-the-moon-opened-final.mp4",
+    "cinematicSHA256": "62bc4919ee78f18a952276115998fb9bc7901c32db243bb43abeeffa523b35b5",
+    "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+    "productSource": "Existing verified public AltWing capture; see capture-provenance.json",
+    "productionRequestsDuringEdit": 0,
+    "syntheticStudentRecords": false,
+    "humanAudioAudition": false
+  },
+  "promoContinuousBrowserPlayback": {
+    "file": "meet-wangdoo-moon-opened-altwing-promo.mp4",
+    "browserVersion": "158.0.8127.88",
+    "humanAudioAudition": false,
+    "method": "Continuous real-time playback of the actual encoded 20-second promotional edit",
+    "ended": true,
+    "currentTime": 20,
+    "duration": 20,
+    "width": 1080,
+    "height": 1920,
+    "elapsedSeconds": 20.101399999999995,
+    "totalVideoFrames": 600,
+    "droppedVideoFrames": 0,
+    "error": null,
+    "status": "PASS"
+  },
+  "mainPreservation": {
+    "status": "PASS",
+    "file": "the-last-wing-ep01-the-moon-opened-final.mp4",
+    "sha256": "62bc4919ee78f18a952276115998fb9bc7901c32db243bb43abeeffa523b35b5",
+    "bytes": 44190511,
+    "nativeRenderRun": 47556442685,
+    "nativeRenderCommit": "4889b57cac7c9d6ab5839106e768d4424ec5cdb8",
+    "preservedNativeChecks": [
+      "Decode every video/audio frame",
+      "2220 frames / 74 s / 1080x1920 / H.264 yuv420p / stereo AAC 48 kHz",
+      "Continuous actual Chromium158 playback",
+      "No clipping in measured decoded audio"
+    ],
+    "nativeWorkflowConclusion": "FAIL only at optional promotional editing after all main-film checks passed",
+    "finishingCorrection": "Full system FFmpeg for 2D promotional filters; no 3D rerender or main-film re-encode",
+    "productionSiteChanged": false,
+    "humanAudioAudition": false
+  },
+  "actualMotionAndContacts": {
+    "status": "PASS within sampled/analytic scope",
+    "framesChecked": 2220,
+    "conventionalSkinnedMeshes": 38,
+    "embeddedClips": [
+      {
+        "name": "BoostWingDeploy",
+        "duration": 3,
+        "tracks": 36
+      },
+      {
+        "name": "ScoutWingDeploy",
+        "duration": 3,
+        "tracks": 36
+      }
+    ],
+    "modelSHA256": "67ab816dd3ada9ce20787dfefa72de30556cc187174023e4fc6472715596ab0d",
+    "maxRootStepMetres": 0.11256924154781055,
+    "maxRootRotationRadians": 0.2359389883737109,
+    "minEVAUpDot": 0.9610628350375439,
+    "maxActualGripContactErrorMetres": 2.6069959858047603e-08,
+    "maxActualTetherAnchorErrorMetres": 9.61096124231225e-09,
+    "maxDirectTetherSpanMetres": 3.2777347438392384,
+    "measurements": [
+      {
+        "t": 41.2,
+        "actualTip": [
+          4.260000005960466,
+          2.4799999746485786,
+          2.049999998807907
+        ],
+        "connectorNeck": [
+          4.26,
+          2.48,
+          2.05
+        ],
+        "error": 2.6069959837740875e-08
+      },
+      {
+        "t": 41.4,
+        "actualTip": [
+          4.260000005960466,
+          2.4799999746485786,
+          2.049999998807907
+        ],
+        "connectorNeck": [
+          4.26,
+          2.48,
+          2.05
+        ],
+        "error": 2.6069959837740875e-08
+      },
+      {
+        "t": 41.6,
+        "actualTip": [
+          4.260000005960466,
+          2.4799999746485786,
+          2.049999998807907
+        ],
+        "connectorNeck": [
+          4.26,
+          2.48,
+          2.05
+        ],
+        "error": 2.6069959837740875e-08
+      },
+      {
+        "t": 41.8,
+        "actualTip": [
+          4.260000005960466,
+          2.4799999746485786,
+          2.049999998807907
+        ],
+        "connectorNeck": [
+          4.26,
+          2.48,
+          2.05
+        ],
+        "error": 2.6069959837740875e-08
+      },
+      {
+        "t": 42,
+        "actualTip": [
+          4.260000005960466,
+          2.4799999746485786,
+          2.049999998807907
+        ],
+        "connectorNeck": [
+          4.26,
+          2.48,
+          2.05
+        ],
+        "error": 2.6069959837740875e-08
+      },
+      {
+        "t": 42.2,
+        "actualTip": [
+          4.260000005960466,
+          2.4799999746485786,
+          2.049999998807907
+        ],
+        "connectorNeck": [
+          4.26,
+          2.48,
+          2.05
+        ],
+        "error": 2.6069959837740875e-08
+      },
+      {
+        "t": 42.4,
+        "actualTip": [
+          4.2431895603983065,
+          2.473887085353248,
+          2.0461794429983255
+        ],
+        "connectorNeck": [
+          4.243189554437841,
+          2.4738871107046694,
+          2.046179444190418
+        ],
+        "error": 2.6069959837740875e-08
+      },
+      {
+        "t": 42.6,
+        "actualTip": [
+          4.172728756659038,
+          2.4482649749026053,
+          2.030165623966674
+        ],
+        "connectorNeck": [
+          4.172728750698572,
+          2.4482650002540263,
+          2.0301656251587668
+        ],
+        "error": 2.6069959405891622e-08
+      },
+      {
+        "t": 42.8,
+        "actualTip": [
+          4.08617284546664,
+          2.4167900981053694,
+          2.0104938259684015
+        ],
+        "connectorNeck": [
+          4.086172839506174,
+          2.416790123456791,
+          2.010493827160494
+        ],
+        "error": 2.6069959837740875e-08
+      },
+      {
+        "t": 43,
+        "actualTip": [
+          4.042537220815925,
+          2.400922598232382,
+          2.000576638547784
+        ],
+        "connectorNeck": [
+          4.042537214855459,
+          2.4009226235838033,
+          2.000576639739877
+        ],
+        "error": 2.6069959858047603e-08
+      },
+      {
+        "t": 43.2,
+        "actualTip": [
+          4.040000005960466,
+          2.3999999746485785,
+          1.9999999988079071
+        ],
+        "connectorNeck": [
+          4.04,
+          2.4,
+          2
+        ],
+        "error": 2.606995984789424e-08
+      },
+      {
+        "t": 43.4,
+        "actualTip": [
+          4.040000005960466,
+          2.3999999746485785,
+          1.9999999988079071
+        ],
+        "connectorNeck": [
+          4.04,
+          2.4,
+          2
+        ],
+        "error": 2.606995984789424e-08
+      },
+      {
+        "t": 43.6,
+        "actualTip": [
+          4.040000005960466,
+          2.3999999746485785,
+          1.9999999988079071
+        ],
+        "connectorNeck": [
+          4.04,
+          2.4,
+          2
+        ],
+        "error": 2.606995984789424e-08
+      }
+    ],
+    "faults": [],
+    "scope": "Finite camera/actor inputs at all frames, one Wing mode at a time, actual exported marker motion and repair contact, finite movement continuity and no EVA root inversion. This is not an exhaustive arbitrary-mesh collision or visible-foot-slip proof; those require rendered-frame review.",
+    "referenceBinaryAvailable": false
+  },
+  "visualInspection": {
+    "method": "Assistant inspected actual exported imagery with image tools, not a human acceptance session",
+    "nativeFilmSamplesInspected": 189,
+    "nativeFilmSampleTimes": [
+      0.25,
+      1.25,
+      2.25,
+      3.25,
+      4.25,
+      5.25,
+      6.25,
+      7.0,
+      7.25,
+      7.5,
+      7.75,
+      8.0,
+      8.25,
+      8.5,
+      8.75,
+      9.0,
+      9.25,
+      9.5,
+      9.75,
+      10.0,
+      10.25,
+      11.25,
+      12.0,
+      12.25,
+      12.5,
+      12.75,
+      13.0,
+      13.25,
+      13.5,
+      13.75,
+      14.0,
+      14.25,
+      14.5,
+      14.75,
+      15.0,
+      15.25,
+      15.5,
+      15.75,
+      16.0,
+      16.25,
+      16.5,
+      16.75,
+      17.0,
+      17.25,
+      17.5,
+      17.75,
+      18.0,
+      18.25,
+      19.25,
+      20.25,
+      21.25,
+      22.25,
+      23.25,
+      24.0,
+      24.25,
+      24.5,
+      24.75,
+      25.0,
+      25.25,
+      25.5,
+      25.75,
+      26.0,
+      26.25,
+      26.5,
+      26.75,
+      27.0,
+      27.25,
+      27.5,
+      27.75,
+      28.0,
+      28.25,
+      29.25,
+      30.25,
+      31.25,
+      32.25,
+      33.25,
+      34.0,
+      34.25,
+      34.5,
+      34.75,
+      35.0,
+      35.25,
+      35.5,
+      35.75,
+      36.0,
+      36.25,
+      36.5,
+      36.75,
+      37.0,
+      37.25,
+      37.5,
+      37.75,
+      38.0,
+      38.25,
+      38.5,
+      38.75,
+      39.0,
+      39.25,
+      39.5,
+      39.75,
+      40.0,
+      40.25,
+      40.5,
+      40.75,
+      41.0,
+      41.25,
+      41.5,
+      41.75,
+      42.0,
+      42.25,
+      42.5,
+      42.75,
+      43.0,
+      43.25,
+      43.5,
+      43.75,
+      44.0,
+      44.25,
+      44.5,
+      44.75,
+      45.0,
+      45.25,
+      45.5,
+      45.75,
+      46.0,
+      46.25,
+      46.5,
+      47.25,
+      48.25,
+      49.25,
+      50.25,
+      51.25,
+      52.25,
+      53.25,
+      54.25,
+      55.25,
+      56.0,
+      56.25,
+      56.5,
+      56.75,
+      57.0,
+      57.25,
+      57.5,
+      57.75,
+      58.0,
+      58.25,
+      58.5,
+      58.75,
+      59.0,
+      59.25,
+      59.5,
+      59.75,
+      60.0,
+      60.25,
+      60.5,
+      60.75,
+      61.0,
+      61.25,
+      61.5,
+      61.75,
+      62.0,
+      62.25,
+      62.5,
+      62.75,
+      63.0,
+      63.25,
+      64.25,
+      65.25,
+      66.25,
+      67.25,
+      68.25,
+      69.25,
+      70.0,
+      70.25,
+      70.5,
+      70.75,
+      71.0,
+      71.25,
+      71.5,
+      71.75,
+      72.0,
+      72.25,
+      72.5,
+      72.75,
+      73.0,
+      73.25,
+      73.5,
+      73.75,
+      73.9
+    ],
+    "nativeFilmSheetsInspected": 12,
+    "neutralModelViewsInspected": [
+      "front",
+      "side",
+      "back",
+      "three-quarter",
+      "Scout deployed",
+      "Boost flight",
+      "lights off"
+    ],
+    "promoSamplesInspected": [
+      0.7,
+      2.1,
+      3.5,
+      4.6,
+      5.5,
+      6.5,
+      7.6,
+      9.6,
+      11.8,
+      14.8,
+      16.8,
+      18.8
+    ],
+    "observations": [
+      "Rounded lavender crown and soft face readable in close-up",
+      "Coherent conforming dorsal shell/recessed core under neutral light",
+      "Actual panel articulation, continuous Scout shot ending with face and Wings",
+      "Source-loaded NASA Moon/Earth textures, moving crust and deep mechanical chamber",
+      "Tether check before launch and upright external flight without prior inversion",
+      "Visible actual gripper/connector interaction and green Earth-link recovery",
+      "Bending barrier/partial huge appendage, continuing A/B danger, core reaction and hard black ending",
+      "Authentic product capture shows changing Lost Sensor estimates; no fictional Wing powers marketed as website abilities"
+    ],
+    "status": "PASS for listed sampled checks, with artistic/scope limitations below"
+  },
+  "pipelineHistory": [
+    {
+      "run": 47554258371,
+      "status": "SUCCESS",
+      "scope": "Complete corrected 74s low-resolution preview, all frames decoded and actual continuous playback"
+    },
+    {
+      "run": 47556442685,
+      "status": "FAIL after successful main film checks",
+      "scope": "All 30 native render jobs, assembly, full decode, main playback and audio passed; separate optional promo failed because reduced FFmpeg lacked editing filters"
+    },
+    {
+      "run": 47572337399,
+      "status": "SUCCESS",
+      "scope": "Full system FFmpeg promotional edit and actual 20s playback; main movie preserved byte for byte without 3D rerender"
+    }
+  ],
+  "preservation": {
+    "renderedSourceChangesAfterNativeCommit": [],
+    "previousEpisodesPreserved": true,
+    "productionSiteChanged": false,
+    "productionDatabaseChanged": false,
+    "newProductionRequestsForEdit": 0,
+    "episode2Produced": false
+  },
+  "limitations": [
+    "Original named reference WebP unavailable as a binary; qualitative reference interpretation only, not an exact image comparison",
+    "Stylized procedural CGI and simplified mechanisms remain visually distinct from the polished concept illustration; no studio-equivalent quality certification",
+    "No human audio audition, audience comprehension study, or Mac/iOS/Safari device playback test",
+    "Finite-transform/contact checks and sampled visual review do not prove absence of every possible mesh collision or foot slip",
+    "Celestial distances and mechanism scale are compressed for fictional staging; this is not a scientific model of the Moon",
+    "Unknown upstream reference-image rights are not declared cleared; prior grant/exception records remain preserved"
+  ]
+}
