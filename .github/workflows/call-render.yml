@@ -31,6 +31,7 @@ jobs:
       - run: npx tsx scripts/call/check-face.ts
       - run: npx tsx scripts/call/check-contacts.ts
       - run: npx tsx scripts/call/check-motion.ts
+      - run: npx tsx scripts/call/check-environment.ts
       - run: CHROME_PATH=$(command -v google-chrome) node scripts/call/render.mjs characters
       - if: steps.request.outputs.mode == 'preview'
         run: CHROME_PATH=$(command -v google-chrome) node scripts/call/render.mjs qa
@@ -96,6 +97,7 @@ jobs:
       - name: Use pinned media tools and review dependency
         run: |
           echo "$PWD/node_modules/@remotion/compositor-linux-x64-gnu" >> "$GITHUB_PATH"
+          if [ ! -x /usr/bin/ffmpeg ]; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
           python3 -m venv /tmp/call-tools
           /tmp/call-tools/bin/pip install pillow==11.3.0
       - env:

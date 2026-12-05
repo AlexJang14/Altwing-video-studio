@@ -12,7 +12,7 @@ export function camera(t:number):Shot{
  if(t<16.1)return{p:[.02,.72,2.0],look:[-.4,.58,.80],fov:45};
  if(t<19)return{p:[.85,.82,1.95],look:[-.25,.56,.8],fov:53};
  if(t<20.8)return{p:[-.35,.83,3.25],look:[-.42,.61,2],fov:44};
- if(t<24.3){const u=ramp(t,20.8,24.3),angle=-Math.PI*.92*u;return{p:[w.p[0]+Math.sin(angle)*2.2,.86+.22*u,w.p[2]+Math.cos(angle)*2.2],look:[w.p[0],.48,w.p[2]],fov:49};}
+ if(t<24.3){const u=ramp(t,20.8,24.3),angle=-Math.PI*.92*u;return{p:[w.p[0]+Math.sin(angle)*1.72,.86+.22*u,w.p[2]+Math.cos(angle)*2.4],look:[w.p[0],.48,w.p[2]],fov:55};}
  if(t<26.2)return{p:[-1.40,1.20,2.25],look:[.25,.97,-.9],fov:63};
  if(t<28.1)return{p:[1.88,1.30,.05],look:[1.04,1.12,-1.02],fov:49};
  if(t<29)return{p:[-1.35,1.16,2.4],look:[.35,1.05,-1.45],fov:60};

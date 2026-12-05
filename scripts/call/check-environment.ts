@@ -1,0 +1,8 @@
+import fs from 'node:fs';import {blocking} from '../../src/call/motion';import {camera} from '../../src/call/Camera';import {ramp} from '../../src/characters/performance';
+const errors:any[]=[],solids=[{name:'cover equipment',p:[-.87,.47,-2.30],s:[1.35,.94,.60]},{name:'right equipment cabinet',p:[1.91,1.1,-3.8],s:[.45,2.2,1.25]}];let n=0;
+for(let f=0;f<2100;f++){const t=f/30,b=blocking(t),c=camera(t);if(b.exterior)continue;
+ if(Math.abs(c.p[0])>2.30)errors.push({t,kind:'camera beyond interior side wall',x:c.p[0]});
+ if(t>=29&&t<41)for(const [name,a,r,h]of [['human',b.a,.24,1.78-.53*(b.a.pose.crouch??0)],['Wangdoo',b.w,.30,.90]] as const)for(const s of solids){n++;const dy=Math.abs(a.p[1]+h/2-s.p[1])-(h+s.s[1])/2,dx=Math.max(0,Math.abs(a.p[0]-s.p[0])-s.s[0]/2),dz=Math.max(0,Math.abs(a.p[2]-s.p[2])-s.s[2]/2);if(dy<0&&Math.hypot(dx,dz)<r-.01)errors.push({t,kind:'central body/equipment overlap',name,solid:s.name,distance:Math.hypot(dx,dz)});}
+ if(t>=19&&t<29){const open=ramp(t,27.55,28.6);for(const[name,a,h]of [['human',b.a,1.78],['Wangdoo',b.w,.90]]as const){const radius=name==='human'?.25:.32;if(Math.abs(a.p[2]+1.55)<radius+.08&&open*2.86<h-.01)errors.push({t,kind:'closed gate/body overlap',name,clearance:open*2.86});}}
+}
+const r={status:errors.length?'FAIL':'PASS',checks:n,errors,method:'Every-frame central body proxies versus authored cover/cabinet/gate; actual camera points stay inside interior side walls. Bounded tests, not complete arbitrary mesh collision proof.'};fs.writeFileSync('work/call/environment-validation.json',JSON.stringify(r,null,2));console.log(JSON.stringify({...r,errors:errors.slice(0,8)}));if(errors.length)process.exitCode=1;
