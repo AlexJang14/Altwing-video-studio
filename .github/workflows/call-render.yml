@@ -32,8 +32,19 @@ jobs:
       - run: npx tsx scripts/call/check-contacts.ts
       - run: npx tsx scripts/call/check-motion.ts
       - run: npx tsx scripts/call/check-environment.ts
+  inspection:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
       - run: CHROME_PATH=$(command -v google-chrome) node scripts/call/render.mjs characters
-      - if: steps.request.outputs.mode == 'preview'
+      - if: needs.prepare.outputs.mode == 'preview'
         run: CHROME_PATH=$(command -v google-chrome) node scripts/call/render.mjs qa
       - uses: actions/upload-artifact@v4
         if: always()
@@ -72,7 +83,7 @@ jobs:
           compression-level: 0
           retention-days: 30
   finish:
-    needs: [prepare,render]
+    needs: [prepare,render,inspection]
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:

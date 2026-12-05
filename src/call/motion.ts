@@ -56,7 +56,7 @@ export function blocking(t:number):Blocking{
    w.pose.headPitch=-.20*ramp(t,67.2,68.5);a.pose.headPitch=-.02;
   }
  }
- const signal=Math.max(...SIGNALS.map(at=>between(t,at-.10,at+.85,.10))),deploy=ramp(t,21.7,23.15)*(1-ramp(t,40.0,41.2));
+ const signal=Math.max(...SIGNALS.map(at=>between(t,at-.10,at+.85,.10))),deploy=ramp(t,21.7,23.15)*(1-ramp(t,40.0,41.2))*(1-.75*between(t,29.2,34.75,.5));
  const wing:WingState={deploy,energy:Math.max(deploy,signal*.8),core:Math.max(signal,ramp(t,20.8,21.3)*(1-ramp(t,40,41.3))*.7)};
  const otherWing={deploy:0,energy:t>=49.2?.10:0,core:t>=68.6?ramp(t,68.6,69.15):t>=49.2?.25:0};
  return {a,w,other,contact,ship,exterior,lab,wing,otherWing};
