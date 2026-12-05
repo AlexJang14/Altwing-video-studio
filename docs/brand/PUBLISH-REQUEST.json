@@ -22,5 +22,6 @@
   "humanAudioAudition": "UNVERIFIED",
   "liveWebsiteChanges": false,
   "episode2Produced": false,
-  "previousVersionsPreserved": true
+  "previousVersionsPreserved": true,
+  "publicationRetry": "Use the create/PATCH response directly instead of immediately looking up a newly created draft in the releases list. Only an empty unpublished draft may follow this publication-only correction; inspected media is unchanged."
 }

@@ -44,10 +44,14 @@ def prepare():
  manifest={'sourceCommit':commit,'nativeBaseSHA256':NATIVE_SHA,'files':[{'name':p.name,'bytes':p.stat().st_size,'sha256':sha(p)}for p in sorted(out.iterdir())if p.is_file()and p.name!='MANIFEST.json']}
  (out/'MANIFEST.json').write_text(json.dumps(manifest,indent=2)+'\n');return out,manifest
 def publish(out,m):
- releases=api(f'repos/{REPO}/releases?per_page=100');release=next((r for r in releases if r['tag_name']==TAG),None)
+ releases=api(f'repos/{REPO}/releases?per_page=100&release_check={m["sourceCommit"]}');release=next((r for r in releases if r['tag_name']==TAG),None)
  if release is None:
-  command('gh','release','create',TAG,'--draft','--target',m['sourceCommit'],'--title','Episode 1 — AltWing Branded Edition + Meet Wangdoo Promo','--notes','Verified asset upload in progress.')
-  release=next(r for r in api(f'repos/{REPO}/releases?per_page=100')if r['tag_name']==TAG)
+  release=json.loads(command('gh','api','--method','POST',f'repos/{REPO}/releases','-f','tag_name='+TAG,'-f','target_commitish='+m['sourceCommit'],'-F','draft=true','-f','name=Episode 1 — AltWing Branded Edition + Meet Wangdoo Promo','-f','body=Verified asset upload in progress.'))
+ assert release['draft'],'Stop: release is already public'
+ if release['target_commitish']!=m['sourceCommit']:
+  assert not release['assets'],'Stop: a different source revision already has uploaded assets'
+  # An empty unpublished draft may follow the corrected publication-only revision.
+  release=json.loads(command('gh','api','--method','PATCH',f'repos/{REPO}/releases/{release["id"]}','-f','target_commitish='+m['sourceCommit']))
  assert release['draft']and release['target_commitish']==m['sourceCommit'],'Stop on an unexpected existing release state'
  base=f'https://github.com/{REPO}/releases/download/{TAG}/'
  notes=f'''[Download the full 70-second branded episode]({base}the-last-wing-ep01-altwing-branded-final.mp4)
