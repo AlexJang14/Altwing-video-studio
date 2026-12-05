@@ -1,0 +1,37 @@
+{
+  "preferredNativeCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+  "preferredBrandEditCommit": "6b3f63b1aacbdd148a300237492b0530f95be4a0",
+  "originalFile": "public/call/wangdoo-coherent.glb",
+  "originalSHA256": "29a15da7f864548e85d9d0749780fceb0f0ac007611f8e9247745c19aa2ae003",
+  "lockedOrganicFile": "public/signal/wangdoo-preferred-organic-locked.glb",
+  "lockedOrganicSHA256": "12f04a2862b487397a0d84cf77ebdc7a174e5bdf54b1ce8e2e0f42d1b159142b",
+  "restoration": "Removed only scene links to old arm sleeves, shoulder channels, arm-attached Scout vanes and previous rear machinery. Existing fused organic flippers are exposed unchanged.",
+  "removedSceneLinks": [
+    "ScoutJointL0",
+    "ScoutJointL1",
+    "ScoutJointL2",
+    "ScoutJointR0",
+    "ScoutJointR1",
+    "ScoutJointR2",
+    "Conforming dorsal exoshell",
+    "Continuous cyan shoulder channel L",
+    "Continuous cyan shoulder channel R",
+    "Continuous shoulder to flipper shell L",
+    "Continuous shoulder to flipper shell R",
+    "Core to shoulder cyan channel L",
+    "Core to shoulder cyan channel R",
+    "CoreLabel",
+    "RecessedPropulsionCore",
+    "Warm sculpted outer seam L",
+    "Warm sculpted outer seam R"
+  ],
+  "meshDefinitionsUnchanged": true,
+  "materialDefinitionsUnchanged": true,
+  "binaryVertexBufferUnchanged": true,
+  "naturalFlipperControlNodesPreserved": [
+    "WangWingL",
+    "WangWingR"
+  ],
+  "preservedAnimationImplementation": "src/call/face.ts applyPlush and src/reset/rig.ts applyPenguin, imported unchanged",
+  "policy": "This restored organic appearance is now locked. All new machinery must be under WangdooBackWingRoot, parented to WangBody only. No Moon character geometry is used."
+}

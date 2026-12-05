@@ -1,0 +1,58 @@
+[
+  {
+    "at": 0.32,
+    "end": 2.1965416666666666,
+    "text": "Someone out there knows Wangdoo.",
+    "file": "voice/00.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 4.45,
+    "end": 6.4658750000000005,
+    "text": "The signal is coming from inside.",
+    "file": "voice/01.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 8.05,
+    "end": 9.269250000000001,
+    "text": "You go in to help.",
+    "file": "voice/02.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 23.85,
+    "end": 25.234083333333334,
+    "text": "There's a hidden release.",
+    "file": "voice/03.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 46.55,
+    "end": 48.36333333333333,
+    "text": "Wait. There's another Wangdoo.",
+    "file": "voice/04.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 63.25,
+    "end": 64.71416666666667,
+    "text": "Do you open the chamber...",
+    "file": "voice/05.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 65.95,
+    "end": 67.675375,
+    "text": "or escape with your Wangdoo?",
+    "file": "voice/06.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  }
+]

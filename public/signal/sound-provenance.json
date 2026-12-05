@@ -1,0 +1,15 @@
+{
+  "duration": 70,
+  "stockVoice": "Kokoro am_michael; Apache-2.0 model / MIT runtime; no cloned identity",
+  "originalMusicAndFoley": "Original deterministic NumPy synthesis, seed 1709; existing original Call motifs reused",
+  "WangdooSpeech": false,
+  "identicalGreetingAtSeconds": [
+    13.1,
+    57.1
+  ],
+  "tapIntervalSeconds": 0.42,
+  "greetingSHA256": "720e6a739f1336e0ef321f58377257026e19a2ab70609857a81050036d50f249",
+  "signalSHA256": "34c02d21df1fed10f3d0dcfad4505779300f7a09540d1f41398ecf2fb8669a95",
+  "vacuumSoundTreatment": "Exterior score and equipment/radio conduction; no airborne exterior sound claim",
+  "humanAudioAudition": false
+}

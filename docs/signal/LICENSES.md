@@ -1,0 +1,28 @@
+# Asset and reuse record
+
+The preferred Wangdoo body and original rig, astronaut, orbital facility and
+craft are the existing project assets. Their earlier provenance, account-holder
+grant, dependency notices and explicitly accepted reference-image rights
+exception remain applicable. No new claim of exclusive copyright or verified
+unknown reference permissions is made.
+
+Only the independent back-mounted machine, its animation, this edit's fictional
+story, staging, original score and foley are newly project-created with AI coding
+assistance. The source builder never loads or edits the body or arms. No stock
+visual asset, generated replacement penguin, NASA image or lunar mechanism is
+introduced into this film. The actual model comparisons identify the restored
+preferred character as their baseline; no original reference image is fabricated.
+
+One licensed stock English narrator: Kokoro-82M `am_michael` (Apache-2.0 model,
+https://huggingface.co/hexgrad/Kokoro-82M) through kokoro-onnx (MIT runtime,
+https://github.com/thewh1teagle/kokoro-onnx). No voice cloning or paid service.
+Original greeting/signal waveforms retain their original hashes and are credited
+in `public/signal/sound-provenance.json`. DejaVu and existing software notices
+remain in the complete source. Remotion's applicable team/commercial terms depend
+on the user's circumstances; this delivery purchases no service and does not
+relicense AltWing proprietary source.
+
+The genuine AltWing wordmark retains
+`public/brand-integration/capture-provenance.json` and earlier branding records.
+Fictional Wings are storytelling symbols; the film does not imply that those
+powers are playable features. No outside organization endorses this fiction.

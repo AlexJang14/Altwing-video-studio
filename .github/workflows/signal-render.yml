@@ -1,0 +1,139 @@
+name: Render complete Episode 1 — The Signal
+on:
+  push:
+    branches: [codex/ep01-the-signal-back-wings]
+    paths: [docs/signal/RENDER-REQUEST.json]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      mode: ${{ steps.request.outputs.mode }}
+      chunks: ${{ steps.request.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - id: request
+        run: |
+          node -e "const fs=require('fs'),r=JSON.parse(fs.readFileSync('docs/signal/RENDER-REQUEST.json'));fs.appendFileSync(process.env.GITHUB_OUTPUT,'mode='+r.mode+'\nchunks='+JSON.stringify(r.chunks||Array.from({length:r.mode==='final'?28:14},(_,i)=>i))+'\n')"
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npx tsx scripts/signal/checks.ts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signal-validation
+          path: work/signal/model-motion-validation.json
+          retention-days: 30
+  inspection:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: CHROME_PATH=$(command -v google-chrome) node scripts/signal/render.mjs characters
+      - if: needs.prepare.outputs.mode == 'preview'
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/signal/render.mjs qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signal-inspection
+          path: |
+            work/signal/qa/
+            work/signal/characters/
+          retention-days: 30
+  render:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.prepare.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+          CHUNK: ${{ matrix.chunk }}
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/signal/render.mjs "$MODE" "$CHUNK"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signal-chunk-${{ matrix.chunk }}
+          path: work/signal/renders/*.mp4
+          compression-level: 0
+          retention-days: 30
+  finish:
+    needs: [prepare,render,inspection]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: signal-chunk-*
+          merge-multiple: true
+          path: work/signal/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: signal-inspection
+          path: work/signal
+      - uses: actions/download-artifact@v4
+        with:
+          name: signal-validation
+          path: work/signal
+      - name: Full media tools and image review dependency
+        run: |
+          if [ ! -x /usr/bin/ffmpeg ]; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
+          python3 -m venv /tmp/signal-tools
+          /tmp/signal-tools/bin/pip install pillow==11.3.0
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          python3 scripts/signal/assemble.py "$MODE"
+          /tmp/signal-tools/bin/python scripts/signal/contact-sheet.py "$MODE"
+      - name: Verify actual MP4 continuous playback, seeks and audio
+        env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          python3 -m http.server 8097 --directory work/signal/deliverables --bind 127.0.0.1 > /tmp/signal-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/signal/playback.mjs "$MODE"
+          CHROME_PATH=$(command -v google-chrome) node scripts/signal/continuous-playback.mjs "$MODE"
+          python3 scripts/signal/audio-check.py "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signal-action-review-${{ needs.prepare.outputs.mode }}
+          path: work/signal/action-review-${{ needs.prepare.outputs.mode }}/
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Episode1-The-Signal-${{ needs.prepare.outputs.mode }}
+          path: |
+            work/signal/deliverables/
+            work/signal/model-motion-validation.json
+          compression-level: 0
+          retention-days: 30

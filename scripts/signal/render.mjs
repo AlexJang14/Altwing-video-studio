@@ -1,0 +1,18 @@
+import {bundle} from '@remotion/bundler';
+import {selectComposition,renderStill,renderMedia,openBrowser} from '@remotion/renderer';
+import fs from 'node:fs';import crypto from 'node:crypto';
+const mode=process.argv[2]||'characters',chunk=Number(process.argv[3]||0),base='work/signal';fs.mkdirSync(base,{recursive:true});
+const serveUrl=await bundle({entryPoint:'src/signal/index.tsx'}),options={serveUrl,browserExecutable:process.env.CHROME_PATH||'/usr/bin/chromium',timeoutInMilliseconds:180000,chromiumOptions:{gl:'swangle'}};
+process.on('exit',()=>{if(serveUrl.startsWith('/tmp/remotion-webpack-bundle-'))fs.rmSync(serveUrl,{recursive:true,force:true});});
+const browser=await openBrowser('chrome',options);
+try{const characters=mode==='characters',c=await selectComposition({...options,id:characters?'Wangdoo-Signal-Model-Views':'The-Signal-Episode1',puppeteerInstance:browser});
+ if(characters||mode==='qa'){
+  const dir=base+'/'+(characters?'characters':'qa');fs.mkdirSync(dir,{recursive:true});
+  const samples=characters?[[0,'original-front'],[30,'new-front'],[60,'side-folded'],[90,'rear-folded'],[120,'rear-deployed'],[150,'three-quarter'],[180,'flight']]:(process.env.QA_TIMES?JSON.parse(process.env.QA_TIMES):[.5,2,3.2,6.5,10.4,12.6,13.1,14,16,17.6,19.3,21.6,23.6,24.8,26.8,27.4,29.4,32.6,35.7,36.8,38.7,40.4,43.4,46,49,53,57.1,59.6,62,64.5,66.4,68.7,69.5]).map(t=>[Math.round(t*30),t.toFixed(2)]);
+  for(const [frame,name]of samples){await renderStill({...options,composition:c,puppeteerInstance:browser,inputProps:{still:true},frame,imageFormat:'png',scale:characters?.65:.5,output:`${dir}/${name}.png`});console.log('ACTUAL RENDER',name);}
+ }else{
+  const final=mode==='final',size=final?75:150,start=chunk*size,end=Math.min(start+size-1,2099);if(start>2099)throw Error('Invalid Signal chunk');fs.mkdirSync(base+'/renders',{recursive:true});
+  if(final){const r=JSON.parse(fs.readFileSync('docs/signal/PREVIEW-REVIEW.json'));if(!r.fullEpisodeInspected||!r.characterComparisonsInspected)throw Error('Full preview and actual model review required');for(const [f,h]of Object.entries(r.approvedAssetSHA256))if(crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex')!==h)throw Error('Reviewed asset changed '+f);}
+  let last=0;await renderMedia({...options,composition:c,puppeteerInstance:browser,frameRange:[start,end],codec:'h264',crf:final?18:21,colorSpace:'bt709',pixelFormat:'yuv420p',imageFormat:'jpeg',jpegQuality:95,scale:final?1:.5,concurrency:1,outputLocation:`${base}/renders/signal-${mode}-${start}-${end}.mp4`,onProgress:p=>{if(Date.now()-last>20000||p.progress===1){last=Date.now();console.log(JSON.stringify({mode,start,end,rendered:p.renderedFrames,progress:p.progress}));}},onBrowserLog:l=>{if(l.type==='error')console.error(l.text);}});
+ }
+}finally{await browser.close({silent:true});}

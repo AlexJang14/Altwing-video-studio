@@ -1,0 +1,30 @@
+{
+  "root": "WangdooBackWingRoot",
+  "parent": "WangBody",
+  "anchor": [
+    0,
+    0.55,
+    -0.245
+  ],
+  "naturalFlipperDependencies": [],
+  "jointNames": [
+    "BackShoulderL",
+    "BackElbowL",
+    "BackFeatherL0",
+    "BackFeatherL1",
+    "BackFeatherL2",
+    "BackFeatherL3",
+    "BackShoulderR",
+    "BackElbowR",
+    "BackFeatherR0",
+    "BackFeatherR1",
+    "BackFeatherR2",
+    "BackFeatherR3"
+  ],
+  "clips": [
+    "ScoutBackWingDeploy",
+    "PropulsionBackWingDeploy"
+  ],
+  "bodyGeometryLoadedDuringBuild": false,
+  "design": "Compact rear teardrop core, independent folding shoulders/elbows and eight rounded tapered feather airfoils; no arm sleeves, rods, or flipper-mounted panels"
+}

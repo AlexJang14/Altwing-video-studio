@@ -1,0 +1,595 @@
+# THE LAST WING — EPISODE 1
+## FINAL CORRECTION: RESTORE WANGDOO + BACK-MOUNTED WINGS + CLEAR STORY
+
+You are the lead 3D character artist, animation director, science-fiction storyteller, cinematographer, and senior Remotion/Blender/Three.js engineer.
+
+I have reviewed the latest completed video:
+
+`the-last-wing-ep01-the-moon-opened-final.mp4`
+
+I am dissatisfied with the result.
+
+The story is confusing, the character design has regressed, and Wangdoo's mechanical-looking arms are not what I want.
+
+The earlier `the-last-wing-ep01-altwing-branded-final.mp4` had a more appealing Wangdoo and a more understandable story.
+
+**This instruction replaces previous conflicting design and storytelling requirements.**
+
+Your mission is to create one complete, improved Episode 1 without repeating our previous mistakes.
+
+## 1. Restore the preferred Wangdoo
+
+Use the previous `Who Called Wangdoo?` / AltWing-branded production as the starting point.
+
+Locate the exact character asset and source commit used in that version.
+
+Do not use the new Moon Opened model as the character foundation.
+
+Preserve the previous character's:
+
+- Rounded head.
+- Face and facial markings.
+- Eye expressions.
+- Beak.
+- Body proportions.
+- White belly.
+- Feet.
+- Organic penguin flippers.
+- Character personality.
+- Existing functional facial rig.
+
+Do not redesign these body parts.
+
+If the selected older asset has mechanical sleeves replacing the natural flippers, restore the original organic flipper appearance before locking the character.
+
+After that, the flippers must remain completely unchanged.
+
+### ABSOLUTE RULE: DO NOT MODIFY WANGDOO'S ARMS
+
+Do not:
+
+- Recolor the flippers.
+- Cover the flippers with new mechanical armor.
+- Replace them with robotic arms.
+- Extend their length.
+- Change their proportions.
+- Add propellers to their tips.
+- Attach mechanical Wing panels directly to them.
+- Change their animation rig.
+- Make them function as the new Wings.
+
+Wangdoo's arms and the new Wings are TWO DIFFERENT SYSTEMS.
+
+This is non-negotiable.
+
+## 2. Add an entirely new Wing assembly ONLY on Wangdoo's back
+
+The new Wing System must be mounted behind Wangdoo's body.
+
+It should be a beautiful, sophisticated, independent mechanical structure.
+
+The reference `Altwing Wangdoo.webp` is useful for its curved aerodynamic shapes, color palette, glowing circuitry, and propulsion design.
+
+However, ignore the reference's arm-covering structures where they conflict with this instruction.
+
+### Wing architecture
+
+Create a new dedicated back-mounted assembly consisting of:
+
+1. One compact central mounting housing.
+2. A recessed circular propulsion core.
+3. Two independent mechanical Wing roots.
+4. Large articulated left and right Wings.
+5. Multiple curved, layered aerodynamic feather-like panels.
+6. Cyan energy channels.
+7. Restrained warm-orange glowing propulsion details.
+8. Compact folding hinges and locking mechanisms.
+
+### Position
+
+The mounting system must attach to Wangdoo's upper back.
+
+Both Wing roots must extend from the back, behind the shoulders.
+
+The Wings must never be mistaken for Wangdoo's natural flippers.
+
+They must not intersect or replace his arms.
+
+When folded, the panels rest compactly along the rear shell.
+
+When deployed, they unfold outward to create a broad, visually impressive silhouette.
+
+The fully deployed Wings should be noticeably wider than Wangdoo's body.
+
+### Shape
+
+Use smooth, elegantly curved aerodynamic surfaces.
+
+Avoid:
+
+- Thin mechanical rods.
+- Straight sticks.
+- Rectangular plates.
+- Flat triangular blades.
+- Blocky armor.
+- Disconnected floating pieces.
+- Oversized backpacks.
+- Mechanical arms disguised as wings.
+
+The new Wing design should resemble a high-end futuristic aircraft mechanism adapted to an adorable small penguin.
+
+Make the physical geometry attractive even when the lights are turned off.
+
+### Materials
+
+Use:
+
+- Deep navy metallic surfaces.
+- Soft satin reflections.
+- Smooth curvature.
+- Fine mechanical panel seams.
+- Cyan embedded energy lines.
+- Warm orange propulsion highlights.
+- Proper shading and surface normals.
+
+Avoid excessive glowing effects that obscure the geometry.
+
+## 3. Critical design contrast
+
+The final character must have this visual identity:
+
+**FRONT:** An adorable, friendly, soft-looking penguin with completely natural flippers.
+
+**SIDE:** The organic penguin and the independently mounted mechanical Wings are clearly distinguishable.
+
+**BACK:** A spectacular compact propulsion mechanism with elegant, articulated Wings.
+
+**FLIGHT:** Wangdoo's natural flippers remain intact while his separate back-mounted Wings generate propulsion.
+
+The difference must be obvious.
+
+Never merge the natural flippers and mechanical Wings into a single structure.
+
+## 4. Technical implementation requirements
+
+Implement the new Wings as a separate reusable 3D model or component attached to an independent back anchor.
+
+Use a dedicated root such as:
+
+`WangdooBackWingRoot`
+
+The new Wing hierarchy should be independent of the existing flipper bones and meshes.
+
+Preserve existing body geometry, transforms, facial materials, and flipper animation bindings.
+
+Do not change the original flipper mesh to create the Wing transformation.
+
+Animate only the back-mounted mechanical components when Wings deploy.
+
+Ensure the new system follows Wangdoo naturally during walking, turning, jumping, and flight.
+
+Prevent geometry intersections between Wings, flippers, head, and body.
+
+Maintain consistent lighting and materials.
+
+## 5. Mandatory before-and-after visual verification
+
+Generate actual renders from the working 3D model.
+
+Required comparison views:
+
+- Front: original Wangdoo vs modified Wangdoo.
+- Side: folded Wings.
+- Rear: folded Wings.
+- Rear: fully deployed Wings.
+- Three-quarter: face and Wings visible together.
+- Flight: back Wings deployed while natural flippers remain unchanged.
+
+The front-facing character must be effectively identical to the preferred previous version, apart from portions of the new back-mounted Wings legitimately visible behind the silhouette.
+
+Explicitly check that the flippers retain the same geometry, materials, and animations.
+
+If the new design changes the arms, it fails.
+
+If the Wings look like mechanical arms, it fails.
+
+If the new character is less cute than the previous version, it fails.
+
+Do not claim success based only on code compilation.
+
+Inspect the actual model renders.
+
+---
+
+# 6. Story correction — do not use The Moon Opened
+
+The Moon Opened storyline was visually ambitious but confusing.
+
+The audience could not clearly understand:
+
+- What Wangdoo activated.
+- Why the Moon was opening.
+- What the giant mechanism represented.
+- Why the spacecraft had to be repaired.
+- What the final choices meant.
+
+Do not continue this storyline.
+
+Do not add more complex mechanisms or explanations to justify it.
+
+Return to the more understandable central mystery of the previous episode:
+
+**Someone is calling Wangdoo by name from an abandoned space facility.**
+
+However, improve the cinematic scale, suspense, and Wing action.
+
+## 7. New Episode 1: THE SIGNAL
+
+Target length: approximately 70 seconds.
+
+One central mystery.
+
+One clear mission.
+
+One meaningful Wing demonstration.
+
+One dangerous obstacle.
+
+One powerful final revelation.
+
+### 0–4 seconds — THE HOOK
+
+A mysterious transmission arrives:
+
+"HELP ME, WANGDOO."
+
+Wangdoo freezes.
+
+His rear propulsion core reacts without being activated.
+
+Narration:
+
+"Someone out there knows Wangdoo."
+
+Show the enormous abandoned orbital facility outside the spacecraft.
+
+No long introductory sequence.
+
+### 4–12 seconds — THE MISSION
+
+The astronaut and Wangdoo approach the giant abandoned facility in their small spacecraft.
+
+The signal is coming from deep inside.
+
+Establish that they are investigating a possible distress call.
+
+Show the enormous scale of the facility relative to their small ship.
+
+The audience must understand the reason for approaching.
+
+### 12–21 seconds — WANGDOO AND THE NEW WINGS
+
+Show Wangdoo's adorable face.
+
+The astronaut gives him a small affectionate greeting.
+
+Wangdoo responds happily.
+
+Then Wangdoo turns toward the unfamiliar signal.
+
+The camera rotates to reveal his new cybernetic back-mounted Wing System.
+
+The circular propulsion core illuminates.
+
+The independent Wings unfold behind him.
+
+Show the complete transformation.
+
+Keep his organic flippers completely unchanged.
+
+This must be the episode's signature hero shot.
+
+### 21–32 seconds — THE WING ACTUALLY HELPS
+
+The facility's main access route is blocked.
+
+Wangdoo activates Scout Wing.
+
+A scanning wave originates from the back-mounted Wing assembly.
+
+The scan reveals a hidden emergency-release mechanism behind a wall panel.
+
+Wangdoo points toward the mechanism.
+
+The astronaut physically operates it.
+
+The door opens.
+
+Make the cause and effect immediately clear.
+
+No complex diagnostic interface.
+
+### 32–44 seconds — REAL DANGER
+
+The pair enter a restricted section.
+
+A security system activates because they have entered an unauthorized area.
+
+A moving security drone blocks their route and locks onto them.
+
+Show a clear warning:
+
+"RESTRICTED AREA."
+
+The drone fires an energy pulse that strikes the wall behind them.
+
+The astronaut and Wangdoo rapidly take cover.
+
+Wangdoo uses his Wings to move around an obstacle and reveal another safe route.
+
+Show genuine movement and physical danger.
+
+Do not create a long repetitive corridor chase.
+
+The action should be short, understandable, and visually exciting.
+
+### 44–55 seconds — THE DISCOVERY
+
+The astronaut and Wangdoo reach the chamber containing the distress signal.
+
+They look through a large observation window.
+
+Inside is another small penguin.
+
+It looks almost exactly like Wangdoo.
+
+The second penguin has similar back-mounted Wing technology.
+
+Show the two penguins in the same wide composition.
+
+Use a close-up of Wangdoo's surprised expression.
+
+Narration:
+
+"Wait. There's another Wangdoo."
+
+Do not introduce complicated identification numbers.
+
+Do not explain the second penguin's origin.
+
+### 55–63 seconds — THE EMOTIONAL REVEAL
+
+The second penguin walks toward the glass.
+
+Our Wangdoo approaches from the opposite side.
+
+The astronaut watches.
+
+Earlier in the episode, the astronaut greeted Wangdoo by tapping twice.
+
+Now the second penguin slowly taps the glass using the exact same two-tap rhythm.
+
+Wangdoo recognizes the greeting.
+
+His expression changes.
+
+The audience should understand why this is surprising.
+
+Hold the two Wangdoos' faces long enough for the reaction to register.
+
+### 63–70 seconds — CHOICE AND CLIFFHANGER
+
+The facility security system begins sealing the chamber.
+
+The astronaut has two clear choices.
+
+A — OPEN THE CHAMBER
+
+Try to rescue the other Wangdoo.
+
+B — ESCAPE
+
+Protect your own Wangdoo and leave.
+
+Display:
+
+"COMMENT A OR B"
+
+Keep both Wangdoos visible.
+
+Add readable but restrained AltWing branding:
+
+"AN ALTWING ORIGINAL"
+
+"FIND YOUR OWN WING"
+
+"ALTWING.ORG"
+
+Then the second Wangdoo's rear propulsion core activates.
+
+Our Wangdoo's core responds automatically.
+
+Both cores illuminate in perfect synchronization.
+
+The astronaut notices.
+
+Cut to black.
+
+Do not explain the connection.
+
+Do not add another unrelated plot twist.
+
+---
+
+# 8. Improve cinematic scale without making the plot confusing
+
+The facility should feel enormous from the outside.
+
+Use one striking exterior shot showing the small spacecraft approaching a large abandoned orbital structure.
+
+However, keep interior geography simple.
+
+The characters enter through one docking area, pass one dangerous security section, and reach one chamber.
+
+Do not constantly teleport between unrelated locations.
+
+Do not introduce additional moons, planets, monsters, or unexplained mechanisms.
+
+Let the audience understand where the characters are at all times.
+
+## 9. Make Wangdoo's Wings memorable
+
+Use the Wing System in three meaningful shots:
+
+1. A beautiful deployment from behind Wangdoo.
+2. A scanning action that reveals the hidden mechanism.
+3. A brief propulsion-assisted movement during the security emergency.
+
+These moments must visibly demonstrate:
+
+- Where the Wings are mounted.
+- How they unfold.
+- What they do.
+- How they affect the physical environment.
+
+Do not replace these actions with text.
+
+Do not alter Wangdoo's natural flippers.
+
+## 10. Preserve AltWing marketing
+
+The episode is part of a promotional storytelling series for:
+
+https://altwing.org
+
+AltWing helps students explore engineering interests and experience real engineering challenges.
+
+Wangdoo represents an exploration guide.
+
+The fictional Wings symbolize different abilities and ways of approaching problems.
+
+Do not suggest that the fictional Wing powers are playable on the actual platform.
+
+Use a clear but unobtrusive call to action:
+
+"WANGDOO HAS HIS WINGS."
+
+"WHAT COULD YOURS BE?"
+
+"EXPLORE ENGINEERING AT ALTWING.ORG"
+
+Preserve the final emotional reveal.
+
+Do not replace the cliffhanger with a long advertising screen.
+
+## 11. Audio and story clarity
+
+Use simple English narration.
+
+One consistent, properly licensed narrator.
+
+No technical jargon.
+
+Wangdoo remains nonverbal.
+
+Sound effects should make the Wing deployment, security danger, and matching greeting recognizable.
+
+Do not use continuous loud dramatic music.
+
+Let the emotional reveal become quieter before the final synchronized Wing response.
+
+## 12. Production and quality control
+
+Use the existing project.
+
+Do not restart technical infrastructure unnecessarily.
+
+Preserve existing completed versions.
+
+First identify the exact approved previous Wangdoo asset.
+
+Create a separate new back-mounted Wing system.
+
+Verify that the front and natural flippers remain unchanged.
+
+Update the Episode 1 story and camera compositions.
+
+Render one complete low-resolution preview.
+
+Inspect the actual video for:
+
+- Character resemblance.
+- Untouched arms.
+- Independent rear Wing attachment.
+- Clear deployment.
+- Understandable action.
+- Story continuity.
+- AltWing branding.
+- Final mystery.
+- Mobile readability.
+
+Correct significant problems.
+
+Then render the complete final video.
+
+Target specifications:
+
+1080 × 1920.
+
+30 FPS.
+
+H.264 MP4.
+
+Approximately 70 seconds.
+
+Synchronized audio and English subtitles.
+
+Do not stop after preview or model replacement.
+
+Do not generate Episode 2.
+
+Do not edit or deploy the live AltWing website.
+
+Do not invoke paid external generation services without authorization.
+
+## 13. Deliverables
+
+Deliver:
+
+- `the-last-wing-ep01-the-signal-final.mp4`
+- Reusable back-mounted Wing GLB.
+- Existing Wangdoo model preserved.
+- Actual before-and-after comparison renders.
+- Updated editable animation source code.
+- Complete episode contact sheet.
+- Narration and sound assets.
+- Short quality-control report.
+- Instagram caption and pinned comment.
+
+Confirm the final MP4 exists and is playable.
+
+## ABSOLUTE FINAL REQUIREMENT
+
+Wangdoo must not become a robotic penguin.
+
+He is a cute penguin with an extraordinary machine on his BACK.
+
+Keep his head.
+
+Keep his face.
+
+Keep his belly.
+
+KEEP HIS ARMS EXACTLY AS THEY ARE.
+
+Add beautiful independent mechanical Wings behind him.
+
+Make the Wing deployment impressive.
+
+Make the story easy to follow.
+
+Make the ending emotionally intriguing.
+
+**DO NOT MODIFY WANGDOO'S ARMS. ONLY ADD WINGS TO HIS BACK.**
+
+Complete the entire finished Episode 1.
