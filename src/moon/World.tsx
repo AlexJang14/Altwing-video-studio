@@ -60,6 +60,7 @@ function Beam({from, to, radius = .65, color = '#45d9ff', opacity = .8}: {from: 
 export {Beam};
 function InternalLock({t}: {t: number}) {
   const opening = moonOpening(t), reveal = ramp(t, 20, 48), push = ramp(t, 56.8, 62.6), escape = ramp(t, 70, 73.8);
+  const shadowReveal = ramp(t, 55.5, 57.5);
   const hardware = useMemo(() => Array.from({length: 48}, (_, i) => ({angle: i * 2 * Math.PI / 48, radius: i % 3 === 0 ? 587 : 536})), []);
   const membrane = useMemo(() => {
     const positions: number[] = [], ids: number[] = [], n = 64;
@@ -90,8 +91,8 @@ function InternalLock({t}: {t: number}) {
       <mesh position={[0, 0, 58]}><boxGeometry args={[83, 2.2, 1.8]}/><meshBasicMaterial color={i % 4 ? '#60737c' : '#e4ad60'}/></mesh>
       <mesh position={[-47 * opening, 0, 45]}><boxGeometry args={[17, 23, 62]}/><meshStandardMaterial color="#a09a82" metalness={.8} roughness={.4}/></mesh>
     </group>)}
-    <mesh position={[0, 0, -760]}><circleGeometry args={[360, 96]}/><meshBasicMaterial color="#030508"/></mesh>
-    <mesh geometry={membrane}><meshStandardMaterial color="#6b7c8a" transparent opacity={.56} roughness={.38} metalness={.55} side={THREE.DoubleSide} depthWrite={false}/></mesh>
+    <mesh position={[0, 0, -760]}><circleGeometry args={[360, 96]}/><meshBasicMaterial color={new THREE.Color('#030508').lerp(new THREE.Color('#435568'), shadowReveal)}/></mesh>
+    <mesh geometry={membrane}><meshStandardMaterial color="#6b7c8a" transparent opacity={.56 - .32 * shadowReveal} roughness={.38} metalness={.55} side={THREE.DoubleSide} depthWrite={false}/></mesh>
     {Array.from({length: 13}, (_, i) => {
       const y = (i - 6) * 47, width = Math.sqrt(Math.max(10, 335 ** 2 - y ** 2)) * 2;
       const bulge = Math.exp(-((y / 350) ** 2)) * (140 * push + 145 * escape);

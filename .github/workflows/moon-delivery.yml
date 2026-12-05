@@ -1,0 +1,36 @@
+name: Publish inspected Episode 1 — The Moon Opened
+on:
+  push:
+    branches: [codex/ep01-the-moon-opened]
+    paths: [docs/moon/PUBLISH-REQUEST.json]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - id: request
+        run: |
+          RENDER_RUN=$(node -p "JSON.parse(require('fs').readFileSync('docs/moon/PUBLISH-REQUEST.json')).renderRun")
+          echo "run_id=$RENDER_RUN" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: Episode1-The-Moon-Opened-final
+          run-id: ${{ steps.request.outputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/moon/deliverables
+      - name: Verify, package and publish exact inspected media
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/moon/publish.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: The-Moon-Opened-publication-receipt
+          path: |
+            work/moon/publication-verification.json
+            work/moon/publication/MANIFEST.json
+            work/moon/publication/source-integrity-verification.json

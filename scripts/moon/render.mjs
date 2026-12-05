@@ -9,7 +9,7 @@ try{
  const character=mode==='characters',c=await selectComposition({...options,id:character?'Wangdoo-Moon-Model-Views':'The-Moon-Opened-Episode1',puppeteerInstance:browser});
  if(mode==='assets'){
   fs.mkdirSync(base+'/assets',{recursive:true});
-  for(const[frame,name]of[[300,'moon-closed.glb'],[1530,'moon-open.glb'],[2151,'moon-breached.glb']]){
+  for(const[frame,name]of[[300,'moon-closed.glb'],[1530,'moon-open.glb'],[2151,'moon-breached.glb']].filter(([,name])=>!process.env.ASSET_NAMES||JSON.parse(process.env.ASSET_NAMES).includes(name))){
    await renderStill({...options,composition:c,puppeteerInstance:browser,inputProps:{still:true,exportAsset:name},frame,imageFormat:'png',scale:.2,output:`${base}/assets/${name}.png`});console.log('EXPORTED ACTUAL ENVIRONMENT',name);
   }
  }else if(character||mode==='qa'){

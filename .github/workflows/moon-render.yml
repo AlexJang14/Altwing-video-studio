@@ -12,6 +12,7 @@ jobs:
     outputs:
       mode: ${{ steps.request.outputs.mode }}
       chunks: ${{ steps.request.outputs.chunks }}
+      reuse: ${{ steps.request.outputs.reuse }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,7 +25,10 @@ jobs:
         run: |
           MODE=$(node -p "JSON.parse(require('fs').readFileSync('docs/moon/RENDER-REQUEST.json')).mode")
           echo "mode=$MODE" >> "$GITHUB_OUTPUT"
-          if [ "$MODE" = final ]; then echo 'chunks=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]' >> "$GITHUB_OUTPUT"; else echo 'chunks=[0,1,2,3,4,5,6,7]' >> "$GITHUB_OUTPUT"; fi
+          REQUEST_CHUNKS=$(node -p "JSON.stringify(JSON.parse(require('fs').readFileSync('docs/moon/RENDER-REQUEST.json')).chunks || null)")
+          REUSE=$(node -p "JSON.parse(require('fs').readFileSync('docs/moon/RENDER-REQUEST.json')).reusePreviewRun || ''")
+          echo "reuse=$REUSE" >> "$GITHUB_OUTPUT"
+          if [ "$REQUEST_CHUNKS" != null ]; then echo "chunks=$REQUEST_CHUNKS" >> "$GITHUB_OUTPUT"; elif [ "$MODE" = final ]; then echo 'chunks=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]' >> "$GITHUB_OUTPUT"; else echo 'chunks=[0,1,2,3,4,5,6,7]' >> "$GITHUB_OUTPUT"; fi
       - run: npm ci --no-audit --no-fund
       - run: npm run typecheck
       - run: npx tsx scripts/moon/checks.ts
@@ -41,6 +45,9 @@ jobs:
     needs: prepare
     runs-on: ubuntu-24.04
     timeout-minutes: 45
+    permissions:
+      contents: read
+      actions: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -48,8 +55,18 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --no-audit --no-fund
-      - run: CHROME_PATH=$(command -v google-chrome) node scripts/moon/render.mjs characters
+      - if: needs.prepare.outputs.reuse == ''
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/moon/render.mjs characters
+      - if: needs.prepare.outputs.reuse != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: moon-inspection
+          run-id: ${{ needs.prepare.outputs.reuse }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/moon
       - if: needs.prepare.outputs.mode == 'preview'
+        env:
+          QA_TIMES: ${{ needs.prepare.outputs.reuse != '' && '[55,58.5,61.8,65,68,71.5,73.3]' || '' }}
         run: CHROME_PATH=$(command -v google-chrome) node scripts/moon/render.mjs qa
       - uses: actions/upload-artifact@v4
         if: always()
@@ -101,6 +118,14 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - if: needs.prepare.outputs.reuse != ''
+        uses: actions/download-artifact@v4
+        with:
+          pattern: moon-chunk-*
+          merge-multiple: true
+          run-id: ${{ needs.prepare.outputs.reuse }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/moon/segments-${{ needs.prepare.outputs.mode }}
       - uses: actions/download-artifact@v4
         with:
           pattern: moon-chunk-*
@@ -141,6 +166,7 @@ jobs:
           CHROME_PATH=$(command -v google-chrome) node scripts/moon/playback.mjs
           CHROME_PATH=$(command -v google-chrome) node scripts/moon/continuous-playback.mjs
           python3 scripts/moon/audio-check.py
+          python3 scripts/moon/promo.py
       - name: Verify continuous preview playback
         if: needs.prepare.outputs.mode == 'preview'
         run: |
