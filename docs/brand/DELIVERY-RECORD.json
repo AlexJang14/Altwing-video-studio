@@ -1,0 +1,124 @@
+{
+  "status": "DELIVERED \u2014 both MP4s and editable ZIP downloaded anonymously and checksums verified",
+  "releaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/ep01-altwing-brand-integration-v1",
+  "originalNativeRenderCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+  "brandEditAndInspectedMediaCommit": "6b3f63b1aacbdd148a300237492b0530f95be4a0",
+  "publishedSourceArchiveCommit": "f854becbb97224153783d405564b9a8bffa1a7f0",
+  "successfulPublicationRun": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47542733256",
+  "successfulPublicationConclusion": "success",
+  "releaseID": 470471922,
+  "publishedAssets": 21,
+  "publicDownloadVerification": {
+    "status": "PASS",
+    "releaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/ep01-altwing-brand-integration-v1",
+    "publicationCommit": "f854becbb97224153783d405564b9a8bffa1a7f0",
+    "publicRequestsAuthenticated": false,
+    "checks": [
+      {
+        "file": "the-last-wing-ep01-altwing-branded-final.mp4",
+        "status": "PASS",
+        "anonymousHTTP": 200,
+        "bytes": 24564845,
+        "sha256": "e6780fb9c2e70eb094aaa94d36345dc147183525ad1b655a633dff761a5059e8"
+      },
+      {
+        "file": "meet-wangdoo-discover-your-wing-promo.mp4",
+        "status": "PASS",
+        "anonymousHTTP": 200,
+        "bytes": 3233081,
+        "sha256": "36679cc238a9b7be3989dd2b615d64eb2cf1f29abc3a3f52da282769ed392597"
+      },
+      {
+        "file": "altwing-brand-integration-editable-source.zip",
+        "status": "PASS",
+        "anonymousHTTP": 200,
+        "bytes": 24828948,
+        "sha256": "2926c211824a6fbc86b82a9a0063cd0ee494073b03aab37741e56bdf8d1a7229",
+        "ZIP_CRC": "PASS",
+        "entries": 43
+      },
+      {
+        "file": "altwing-homepage-capture.mp4",
+        "status": "PASS for accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 413370
+      },
+      {
+        "file": "altwing-find-my-wing-capture.mp4",
+        "status": "PASS for accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 454335
+      },
+      {
+        "file": "altwing-lost-sensor-capture.mp4",
+        "status": "PASS for accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 54991
+      },
+      {
+        "file": "episode1-altwing-branded-contact-sheet.jpg",
+        "status": "PASS for accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 514138
+      },
+      {
+        "file": "meet-wangdoo-promo-contact-sheet.jpg",
+        "status": "PASS for accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 304249
+      },
+      {
+        "file": "marketing-quality-review.md",
+        "status": "PASS for accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 3170
+      },
+      {
+        "file": "instagram-caption.txt",
+        "status": "PASS for accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 515
+      },
+      {
+        "file": "pinned-comment.txt",
+        "status": "PASS for accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 288
+      }
+    ],
+    "sourceIntegrity": {
+      "status": "PASS",
+      "sourceCommit": "f854becbb97224153783d405564b9a8bffa1a7f0",
+      "trackedFilesCompared": 41,
+      "mismatches": [],
+      "ZIP_CRC": "PASS",
+      "encodedBaseSHA256": "a912370fcaf7f9ed0d53a772e737b051e5c2e3867f7319e0b1a746aee8bc5c49",
+      "sourceZIP_SHA256": "2926c211824a6fbc86b82a9a0063cd0ee494073b03aab37741e56bdf8d1a7229",
+      "renderingPerformedDuringPublication": false
+    }
+  },
+  "earlierPublicationOnlyAttempts": [
+    {
+      "run": 47542054933,
+      "conclusion": "failure",
+      "reason": "New draft was not found by the immediate list lookup."
+    },
+    {
+      "run": 47542283557,
+      "conclusion": "failure",
+      "reason": "Target-only draft update changed the pending tag to an untagged value; tag-based edit could not find it."
+    },
+    {
+      "run": 47542583283,
+      "conclusion": "failure",
+      "reason": "gh api --hostname rewrote the asset host to api.uploads.github.com."
+    }
+  ],
+  "publicationFixScope": "Only publisher and publication-request documentation changed after the inspected media commit. All media, 3D source, audio and captures remain byte-identical. Exact upload REST URL and explicit draft tag resolved publication.",
+  "sourceArchiveNote": "The archive contains 41 tracked source files, exact encoded base film and SOURCE-REVISION.json (43 entries). This subsequent delivery record is not inside that frozen archive.",
+  "humanAudioAudition": false,
+  "physicalPhoneTest": false,
+  "previousVideosPreserved": true,
+  "episode2Produced": false,
+  "liveAltWingChanges": false
+}
