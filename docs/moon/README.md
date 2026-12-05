@@ -19,6 +19,16 @@ weighted armature and embedded Scout/Boost deployment clips. Runtime facial
 expression, flight, gripper, tether, camera and spacecraft actions remain editable
 in `src/moon/`.
 
+Optional narration regeneration uses Python 3.11+, system `espeak-ng`, and
+`pip install -r scripts/moon/voice-requirements.txt`. Place the official
+`kokoro-v1.0.onnx` and `voices-v1.0.bin` from
+https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0 in
+`work/reset/voice/`, then run `scripts/moon/voice.py` and `sound.py` with that
+Python environment (the latter also needs FFmpeg). These external model binaries
+are not redistributed in the source ZIP. Ready voice recordings and the full
+audio master/stems are included; ordinary video rendering needs no voice-model
+download. Pillow and NumPy are needed only for optional texture regeneration.
+
 `node scripts/moon/render.mjs characters` renders the neutral inspection views.
 `node scripts/moon/render.mjs qa` renders story frames. Preview chunks are
 `node scripts/moon/render.mjs preview N` for N=0..7; final chunks are
@@ -34,7 +44,7 @@ The complete cockpit, ship, moving lunar crust, containment chamber, barrier and
 partial appendage are procedural editable 3D assets in `Ship.tsx`/`World.tsx`;
 NASA color/height/normal maps and original panel textures are included. Only
 Scout or Boost is active at a time. Deployment rotates real weighted panel bones,
-not opacity. Flight uses smooth curves and parallel-transported orientation;
+not opacity. Flight uses smooth curves and controlled upright yaw/pitch;
 the actual exported gripper marker meets the connector neck. These focused
 checks do not certify every possible mesh collision or physical simulation.
 

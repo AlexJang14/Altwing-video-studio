@@ -20,7 +20,7 @@ for i,(source,start,input_duration,duration,overlay,filters) in enumerate(clips)
  part=W/f'moon-promo-{i}.mp4';parts.append(part)
  ff(['-ss',start,'-t',input_duration,'-i',source,'-loop','1','-framerate','30','-i',P/overlay,'-filter_complex_threads','1','-filter_complex',f'[0:v]{filters},setsar=1,fps=30[b];[b][1:v]overlay=0:0,format=yuv420p[v]','-map','[v]','-an','-t',duration,'-r','30','-c:v','libx264','-preset','fast','-crf','17','-threads','2',part],f'promo-{i}.log')
 part=W/'moon-promo-6.mp4';parts.append(part)
-ff(['-loop','1','-framerate','30','-i',P/'promo-end.png','-vf','fade=t=in:st=0:d=.18,format=yuv420p','-an','-t','4','-c:v','libx264','-preset','fast','-crf','17','-threads','2',part],'promo-6.log')
+ff(['-loop','1','-framerate','30','-i',P/'promo-end.png','-vf','fade=t=in:st=0:d=0.18,format=yuv420p','-an','-t','4','-c:v','libx264','-preset','fast','-crf','17','-threads','2',part],'promo-6.log')
 listing=W/'promo-concat.txt';listing.write_text(''.join(f"file '{p.resolve()}'\n" for p in parts))
 file=O/'meet-wangdoo-moon-opened-altwing-promo.mp4'
 ff(['-f','concat','-safe','0','-i',listing,'-i',P/'promo-final-mix.m4a','-map','0:v','-map','1:a','-c','copy','-t','20','-movflags','+faststart',file],'promo-final.log')

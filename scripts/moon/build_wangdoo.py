@@ -63,6 +63,11 @@ def sample(h):
  k=next((i for i in range(len(profile)-1)if h<=profile[i+1][0]),len(profile)-2);a,b=profile[k:k+2];u=clamp((h-a[0])/(b[0]-a[0]));p=profile[max(0,k-1)];q=profile[min(len(profile)-1,k+2)];width=b[0]-a[0];out=[]
  for n in range(1,4):
   m0=(b[n]-p[n])/(b[0]-p[0]);m1=(q[n]-a[n])/(q[0]-a[0]);out.append((2*u**3-3*u*u+1)*a[n]+(u**3-2*u*u+u)*width*m0+(-2*u**3+3*u*u)*b[n]+(u**3-u*u)*width*m1)
+ # A true rounded ellipsoidal crown: a finite-slope spline ending at a
+ # near-zero ring made a small conical point visible in the full preview.
+ if h>1.16:
+  f=math.sqrt(max(.000001,1-((h-.95)/.324)**2));w=smooth(1.16,1.185,h)
+  out[0]=out[0]*(1-w)+.5185*f*w;out[1]=out[1]*(1-w)+.407*f*w;out[2]=out[2]*(1-w)-.012*w
  return out
 def cheeks(x,h):return .026*(math.exp(-((x-.245)/.105)**2-((h-.925)/.11)**2)+math.exp(-((x+.245)/.105)**2-((h-.925)/.11)**2))
 def front(x,h):rx,rz,c=sample(h);return c+rz*math.sqrt(max(.005,1-(x/max(rx,.002))**2))+cheeks(x,h)

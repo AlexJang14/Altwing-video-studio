@@ -34,24 +34,9 @@ const outbound = new THREE.CubicBezierCurve3(new THREE.Vector3(2.8, 0, 1.2), new
 const inbound = new THREE.CubicBezierCurve3(new THREE.Vector3(4.425, 1.93, 1.53), new THREE.Vector3(6.0, 2.5, 1.8), new THREE.Vector3(5.8, 0, 1.3), new THREE.Vector3(2.8, 0, 1.2));
 const repairQ = new THREE.Quaternion().setFromAxisAngle(Y, -Math.PI / 2);
 const repairPoint = (t: number) => gripTarget(t).sub(new THREE.Vector3(...GRIP).applyQuaternion(repairQ));
-function flightQ(direction: THREE.Vector3) {return new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().lookAt(direction, new THREE.Vector3(), Y));}
-// Parallel-transport the flight frame. Rebuilding lookAt against world-up at
-// every frame flips the character when a curved flight passes through vertical.
-function transportedFlight(curve: THREE.Curve<THREE.Vector3>) {
-  const frames: THREE.Quaternion[] = [], samples = 384;
-  let direction = curve.getTangentAt(0).normalize(), q = flightQ(direction);
-  frames.push(q.clone());
-  for (let i = 1; i <= samples; i++) {
-    const next = curve.getTangentAt(i / samples).normalize();
-    q = new THREE.Quaternion().setFromUnitVectors(direction, next).multiply(q).normalize();
-    frames.push(q.clone());direction = next;
-  }
-  return (u: number) => {
-    const index = Math.min(samples - 1, Math.floor(u * samples));
-    return frames[index].clone().slerp(frames[index + 1], u * samples - index);
-  };
-}
-const outboundFrame = transportedFlight(outbound), inboundFrame = transportedFlight(inbound);
+// Keep a controlled upright attitude through the evasive arc. The complete
+// preview exposed an unwanted inversion from tangent-based transported roll.
+const flightAttitude = (yaw: number, pitch: number) => new THREE.Quaternion().setFromEuler(new THREE.Euler(pitch, yaw, 0, 'YXZ'));
 export function wangdooPose(t: number): HeroPose {
   const p: HeroPose = {p: [.32, 0, -.90], yaw: Math.PI, emotion: t < 7 ? 'curious' : t < 11 ? 'happy' : t < 22 ? 'determined' : t < 34 ? 'afraid' : t < 46 ? 'determined' : t < 56 ? 'curious' : 'afraid', headRoll: .055 * Math.sin(t * 1.5), mode: 'none', deploy: 0, power: .12};
   if (t >= 8.4 && t < 9.4) p.p[1] = .028 * Math.sin((t - 8.4) * Math.PI) ** 2;
@@ -71,14 +56,13 @@ export function wangdooPose(t: number): HeroPose {
   if (t >= 37.65 && t < 41.2) {
     const u = ramp(t, 37.65, 41.2), point = outbound.getPointAt(u);
     point.y -= .22 * between(t, 39.0, 40.2, .35);
-    p.p = point.toArray() as V3; p.q = new THREE.Quaternion().setFromAxisAngle(Y, Math.PI / 2).slerp(outboundFrame(u), ramp(t, 37.65, 37.9)); p.q.slerp(repairQ, ramp(t, 40.1, 41.2));
+    p.p = point.toArray() as V3; p.q = flightAttitude(lerp(Math.PI / 2, -Math.PI / 2, ramp(t, 38.9, 40.9)), -.28 * Math.sin(Math.PI * u));p.q.slerp(repairQ, ramp(t, 40.5, 41.2));
     const end = repairPoint(41.2); point.lerp(end, ramp(t, 40.7, 41.2)); p.p = point.toArray() as V3;
     p.grip = ramp(t, 40.5, 41.3);
   }
   if (t >= 41.2 && t < 43.7) {p.p = repairPoint(t).toArray() as V3; p.q = repairQ.clone(); p.grip = 1; p.jaw = ramp(t, 41.5, 42);}
   if (t >= 43.7 && t < 46.5) {
-    const u = ramp(t, 43.7, 46.5), point = inbound.getPointAt(u); p.p = point.toArray() as V3; p.q = repairQ.clone().slerp(inboundFrame(u), ramp(t, 43.7, 44.3)); p.grip = 1 - ramp(t, 43.7, 44.2); p.jaw = p.grip;
-    if (t > 45.8) p.q.slerp(new THREE.Quaternion().setFromAxisAngle(Y, -Math.PI / 2), ramp(t, 45.8, 46.5));
+    const u = ramp(t, 43.7, 46.5), point = inbound.getPointAt(u); p.p = point.toArray() as V3; p.q = flightAttitude(-Math.PI / 2, .12 * Math.sin(Math.PI * u)); p.grip = 1 - ramp(t, 43.7, 44.2); p.jaw = p.grip;
   }
   if (t >= 43.15 && t < 46.5) p.emotion = 'relieved';
   if (t >= 46.5 && t < 49.2) {

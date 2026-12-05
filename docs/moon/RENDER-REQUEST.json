@@ -1,18 +1,10 @@
 {
-  "mode": "preview",
+  "mode": "final",
   "episode": "THE MOON OPENED",
   "durationSeconds": 74,
-  "revision": 3,
-  "chunks": [
-    10,
-    11,
-    12,
-    13,
-    14,
-    2
-  ],
-  "reusePreviewRun": 47552508753,
-  "reuseCorrectionRun": 47553562183,
-  "reason": "Rerender 10\u201320 s as five focused parts for an unobstructed face-and-Wings finish to the continuous Scout shot, and 20\u201330 s for the tapered scan beam. Reuse the inspected later prison-contrast corrections and all unchanged original sections.",
-  "referenceBinaryAvailable": false
+  "frames": 2220,
+  "nativeChunkSize": 75,
+  "approvedModelSHA256": "67ab816dd3ada9ce20787dfefa72de30556cc187174023e4fc6472715596ab0d",
+  "previewRun": 47554258371,
+  "request": "Render the entire native 1080x1920 film after actual complete-preview inspection and focused corrections. No further story or design changes."
 }

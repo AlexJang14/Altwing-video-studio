@@ -100,9 +100,9 @@ export function Spacecraft({t, interior}: {t: number; interior: boolean}) {
     <Antenna t={t}/>
     {(interior || t >= 33.4 && t < 46.5 || t >= 71.9) && <><Astronaut actor={a}/><Wangdoo pose={w} time={t}/><Tether t={t}/></>}
     {t >= 37.4 && t < 45.8 && (() => {
-      const q = heroQuaternion(w), origin = new THREE.Vector3(...w.p).add(new THREE.Vector3(0, .72, -.41).applyQuaternion(q));
-      const end = origin.clone().add(new THREE.Vector3(0, 0, -.35 - .12 * Math.sin(t * 26) ** 2).applyQuaternion(q));
-      return <><Beam from={origin} to={end} radius={.030} color="#ffbd72" opacity={.62}/><Beam from={origin} to={origin.clone().lerp(end, .6)} radius={.016} color="#fff4d9" opacity={.8}/></>;
+      const q = heroQuaternion(w), origin = new THREE.Vector3(...w.p).add(new THREE.Vector3(0, .72, -.37).applyQuaternion(q));
+      const end = origin.clone().add(new THREE.Vector3(0, 0, -.46 - .12 * Math.sin(t * 26) ** 2).applyQuaternion(q));
+      return <><Beam from={origin} to={end} startRadius={.047} radius={.001} color="#ffb04d" opacity={.28}/><Beam from={origin} to={origin.clone().lerp(end, .62)} startRadius={.022} radius={.001} color="#fff4d9" opacity={.78}/><pointLight position={origin} intensity={1.8} distance={1.3} color="#ffad54"/></>;
     })()}
     <spotLight position={[1.8, 3.6, -3.2]} intensity={37} angle={.75} penumbra={.8} color="#ffe4b8" castShadow={interior} shadow-mapSize={[1024, 1024]} shadow-camera-near={.08} shadow-camera-far={12} shadow-bias={-.0001}/>
     <pointLight position={[-2, 2.8, 1]} intensity={10} distance={9} color="#8cc8ed"/>
