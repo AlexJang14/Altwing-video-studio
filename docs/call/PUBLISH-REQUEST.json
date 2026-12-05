@@ -1,0 +1,7 @@
+{
+  "nativeRun": 47492489555,
+  "nativeCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+  "nativeMP4SHA256": "a912370fcaf7f9ed0d53a772e737b051e5c2e3867f7319e0b1a746aee8bc5c49",
+  "reason": "Direct Cloud uploads to uploads.github.com returned HTTP401 while repository API access worked. Use the existing Actions runner to publish the already verified native delivery. No rendering or production website changes.",
+  "verification": "All 19 native jobs passed; 235 actual native frames and eight model views inspected; complete 70-second Chromium playback passed with zero dropped frames. No human listening test or exact reference-fidelity claim."
+}

@@ -1,0 +1,37 @@
+name: Publish verified Who Called Wangdoo delivery — no render
+on:
+  push:
+    branches: [codex/ep01-who-called-wangdoo]
+    paths: [docs/call/PUBLISH-REQUEST.json]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: AlexJang14/Altwing-video-studio
+          run-id: 47492489555
+          name: Episode1-Who-Called-Wangdoo-final
+          path: work/call/native-verified
+      - name: Verify frozen media, refresh handoff archive and publish verified files
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/call/publish_delivery.py --native work/call/native-verified --out work/call/publication --publish
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Who-Called-Wangdoo-publication-receipt
+          path: |
+            work/call/publication-verification.json
+            work/call/publication/quality-control-report.txt
+            work/call/publication/MANIFEST.json
+            work/call/publication/source-integrity-verification.json
+          retention-days: 30
