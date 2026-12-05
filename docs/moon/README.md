@@ -22,7 +22,7 @@ in `src/moon/`.
 `node scripts/moon/render.mjs characters` renders the neutral inspection views.
 `node scripts/moon/render.mjs qa` renders story frames. Preview chunks are
 `node scripts/moon/render.mjs preview N` for N=0..7; final chunks are
-`node scripts/moon/render.mjs final N` for N=0..14. Final rendering checks the
+`node scripts/moon/render.mjs final N` for N=0..29 (75 frames per job). Final rendering checks the
 actual full-preview review record. Copy chunks into `work/moon/segments-preview`
 or `segments-final`, run `python3 scripts/moon/assemble.py preview` or `final`,
 then `python3 scripts/moon/contact-sheet.py MODE` (Pillow required). The dedicated

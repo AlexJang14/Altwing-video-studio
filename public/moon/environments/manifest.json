@@ -1,0 +1,32 @@
+{
+  "units": "metres in fictional scene; Moon radius 800 scene units for staging",
+  "exports": [
+    {
+      "file": "moon-open.glb",
+      "bytes": 19204628,
+      "sha256": "cd325769fe67bdb8800e70d36db08cc8ab603d95b63f95d4562038e5c31b7815",
+      "meshes": 284,
+      "materials": 272,
+      "embeddedImages": 3,
+      "provenance": "GLTFExporter of actual named MoonMechanicalEnvironment in rendered Three.js scene; not a replacement mesh"
+    },
+    {
+      "file": "moon-breached.glb",
+      "bytes": 19211204,
+      "sha256": "e504ff90c60896cdcb2367f9c261b2ae74fe2230a6b0632a1b789e975619f7f6",
+      "meshes": 284,
+      "materials": 272,
+      "embeddedImages": 3,
+      "provenance": "GLTFExporter of actual named MoonMechanicalEnvironment in rendered Three.js scene; not a replacement mesh"
+    },
+    {
+      "file": "moon-closed.glb",
+      "bytes": 19201760,
+      "sha256": "edde6da8790c7628d4231742836c08b4c4284f0a02fe51ce62098db99011e9e4",
+      "meshes": 284,
+      "materials": 272,
+      "embeddedImages": 3,
+      "provenance": "GLTFExporter of actual named MoonMechanicalEnvironment in rendered Three.js scene; not a replacement mesh"
+    }
+  ]
+}

@@ -2,13 +2,17 @@
   "mode": "preview",
   "episode": "THE MOON OPENED",
   "durationSeconds": 74,
-  "revision": 2,
+  "revision": 3,
   "chunks": [
-    5,
-    6,
-    7
+    10,
+    11,
+    12,
+    13,
+    14,
+    2
   ],
   "reusePreviewRun": 47552508753,
-  "reason": "Only the prison silhouette/background contrast changes, smoothly after 55.5 seconds; reuse unchanged 0\u201349.9667 s encoded sections. Full 74-second assembled preview is decoded, sampled and continuously played.",
+  "reuseCorrectionRun": 47553562183,
+  "reason": "Rerender 10\u201320 s as five focused parts for an unobstructed face-and-Wings finish to the continuous Scout shot, and 20\u201330 s for the tapered scan beam. Reuse the inspected later prison-contrast corrections and all unchanged original sections.",
   "referenceBinaryAvailable": false
 }

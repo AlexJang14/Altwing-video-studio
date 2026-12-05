@@ -3,8 +3,10 @@ from pathlib import Path
 import json,subprocess,sys,hashlib
 ROOT=Path(__file__).resolve().parents[2];mode=sys.argv[1]if len(sys.argv)>1 else'preview';assert mode in('preview','final')
 segments=ROOT/f'work/moon/segments-{mode}';out=ROOT/'work/moon/deliverables';out.mkdir(parents=True,exist_ok=True);entries=[];checks=[]
-for start in range(0,2220,150 if mode=='final' else 300):
- end=min(start+(149 if mode=='final' else 299),2219);name=f'moon-{mode}-{start}-{end}.mp4';files=list(segments.rglob(name));assert len(files)==1,(name,files)
+ranges=[(start,min(start+(74 if mode=='final' else 299),2219)) for start in range(0,2220,75 if mode=='final' else 300)]
+if mode=='preview' and list(segments.rglob('moon-preview-300-359.mp4')):ranges=[r for r in ranges if r[0]!=300]+[(s,s+59) for s in range(300,600,60)];ranges.sort()
+for start,end in ranges:
+ name=f'moon-{mode}-{start}-{end}.mp4';files=list(segments.rglob(name));assert len(files)==1,(name,files)
  p=files[0];s=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-count_frames','-show_streams','-of','json',str(p)]))['streams'][0]
  assert int(s['nb_read_frames'])==end-start+1,(name,s.get('nb_read_frames'));assert(s['width'],s['height'])==((1080,1920)if mode=='final'else(540,960));assert s['r_frame_rate']=='30/1'
  entries+=['file '+"'"+str(p).replace("'","'\\''")+"'",'duration '+f'{(end-start+1)/30:.9f}'];checks.append({'file':name,'frames':int(s['nb_read_frames']),'width':s['width'],'height':s['height']})

@@ -53,9 +53,9 @@ function Petal({i, opening, material}: {i: number; opening: number; material: TH
     {parts.edges.map((g, k) => <mesh key={k} geometry={g}><meshStandardMaterial color="#48433d" roughness={.9} side={THREE.DoubleSide}/></mesh>)}
   </group>;
 }
-function Beam({from, to, radius = .65, color = '#45d9ff', opacity = .8}: {from: THREE.Vector3; to: THREE.Vector3; radius?: number; color?: string; opacity?: number}) {
+function Beam({from, to, radius = .65, startRadius, color = '#45d9ff', opacity = .8}: {from: THREE.Vector3; to: THREE.Vector3; radius?: number; startRadius?: number; color?: string; opacity?: number}) {
   const delta = to.clone().sub(from), q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), delta.clone().normalize());
-  return <mesh position={from.clone().add(to).multiplyScalar(.5)} quaternion={q}><cylinderGeometry args={[radius, radius, delta.length(), 10]}/><meshBasicMaterial color={color} transparent opacity={opacity}/></mesh>;
+  return <mesh position={from.clone().add(to).multiplyScalar(.5)} quaternion={q}><cylinderGeometry args={[radius, startRadius ?? radius, delta.length(), 10]}/><meshBasicMaterial color={color} transparent opacity={opacity} depthWrite={startRadius === undefined}/></mesh>;
 }
 export {Beam};
 function InternalLock({t}: {t: number}) {
@@ -158,7 +158,7 @@ export function Universe({t}: {t: number}) {
       {[.30, .52, .72].map((theta, i) => <mesh key={i} position={[0, 0, Math.cos(theta) * (MOON_R + 2)]} rotation={[0, 0, i * .26]}><torusGeometry args={[Math.sin(theta) * (MOON_R + 2), 1.1, 6, i % 2 ? 12 : 96]}/><meshBasicMaterial color="#45b9d4" transparent opacity={signal * (1 - ramp(t, 22, 24))}/></mesh>)}
     </>}
     {beam > 0 && <>
-      <Beam from={shipPoint([.35, .85, -.9], t)} to={new THREE.Vector3(0, 0, MOON_R + 4)} radius={.60} opacity={beam * .8}/>
+      <Beam from={shipPoint([1.15, .95, -.9], t)} to={new THREE.Vector3(0, 0, MOON_R + 4)} radius={.60} startRadius={.018} opacity={beam * .7}/>
       <mesh position={[0, 0, Math.sqrt(MOON_R ** 2 - (Math.sin(ramp(t, 17, 19) * .75) * MOON_R) ** 2) + 3]}><torusGeometry args={[Math.max(2, Math.sin(ramp(t, 17, 19) * .75) * MOON_R), 1.6, 5, 128]}/><meshBasicMaterial color="#6ff4ff" transparent opacity={beam * .9}/></mesh>
     </>}
     <mesh position={[2300, 10800, -30000]} rotation={[.10, .6 + t * .0004, -.12]}><sphereGeometry args={[2930, 128, 64]}/><meshStandardMaterial key={earth.uuid} map={earth} roughness={.92} metalness={0}/></mesh>

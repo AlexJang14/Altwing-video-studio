@@ -59,6 +59,7 @@ export function wangdooPose(t: number): HeroPose {
     p.yaw = Math.PI - .34 * ramp(t, 12.4, 16.1) * (1 - ramp(t, 21.05, 22));
     p.deploy = ramp(t, 13.4, 17) * (1 - ramp(t, 21.05, 22));
     p.mode = 'scout'; p.power = ramp(t, 12.7, 14.2); p.headRoll = -.06;
+    p.headYaw = .15 * ramp(t, 16.5, 17.4) * (1 - ramp(t, 21.05, 22));
   }
   if (t >= 32.8 && t < 33.4) p.yaw = lerp(Math.PI, Math.atan2(1.33, 1.15), ramp(t, 32.8, 33.4));
   if (t >= 33.4 && t < 35.8) {
@@ -122,8 +123,8 @@ export function cameraState(t: number): {p: V3; target: V3; fov: number} {
   if (t < 10) return local([1.45, 1.45, -2.45], [.32, .87, -.90], 53);
   if (t < 12) return local([2.3, 1.60, .75], [.25, .78, -.88], 43);
   if (t < 18) {
-    const angle = Math.PI * (1 - ramp(t, 12, 16.5)), radius = 2.65;
-    return local([.32 + Math.sin(angle) * radius, 1.55, -.90 + Math.cos(angle) * radius], [.32, .75, -.90], 62);
+    const angle = Math.PI * (1 - ramp(t, 12, 15.2)) + 2.10 * ramp(t, 15.2, 17.8), radius = 2.65;
+    return local([.32 + Math.sin(angle) * radius, lerp(1.55, 1.75, ramp(t, 15.8, 17.8)), -.90 + Math.cos(angle) * radius], [.32, lerp(.75, .90, ramp(t, 15.8, 17.8)), -.90], 62);
   }
   if (t < 21.7) return {p: shipPoint([14, 8, 15], t).toArray() as V3, target: [0, 0, 750], fov: 57};
   if (t < 24) return {p: [60, 90, 2850], target: [0, 30, 250], fov: 55};

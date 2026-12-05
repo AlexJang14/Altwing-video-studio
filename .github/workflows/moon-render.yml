@@ -13,6 +13,7 @@ jobs:
       mode: ${{ steps.request.outputs.mode }}
       chunks: ${{ steps.request.outputs.chunks }}
       reuse: ${{ steps.request.outputs.reuse }}
+      corrections: ${{ steps.request.outputs.corrections }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -28,7 +29,9 @@ jobs:
           REQUEST_CHUNKS=$(node -p "JSON.stringify(JSON.parse(require('fs').readFileSync('docs/moon/RENDER-REQUEST.json')).chunks || null)")
           REUSE=$(node -p "JSON.parse(require('fs').readFileSync('docs/moon/RENDER-REQUEST.json')).reusePreviewRun || ''")
           echo "reuse=$REUSE" >> "$GITHUB_OUTPUT"
-          if [ "$REQUEST_CHUNKS" != null ]; then echo "chunks=$REQUEST_CHUNKS" >> "$GITHUB_OUTPUT"; elif [ "$MODE" = final ]; then echo 'chunks=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]' >> "$GITHUB_OUTPUT"; else echo 'chunks=[0,1,2,3,4,5,6,7]' >> "$GITHUB_OUTPUT"; fi
+          CORRECTIONS=$(node -p "JSON.parse(require('fs').readFileSync('docs/moon/RENDER-REQUEST.json')).reuseCorrectionRun || ''")
+          echo "corrections=$CORRECTIONS" >> "$GITHUB_OUTPUT"
+          if [ "$REQUEST_CHUNKS" != null ]; then echo "chunks=$REQUEST_CHUNKS" >> "$GITHUB_OUTPUT"; elif [ "$MODE" = final ]; then echo 'chunks=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29]' >> "$GITHUB_OUTPUT"; else echo 'chunks=[0,1,2,3,4,5,6,7]' >> "$GITHUB_OUTPUT"; fi
       - run: npm ci --no-audit --no-fund
       - run: npm run typecheck
       - run: npx tsx scripts/moon/checks.ts
@@ -66,7 +69,7 @@ jobs:
           path: work/moon
       - if: needs.prepare.outputs.mode == 'preview'
         env:
-          QA_TIMES: ${{ needs.prepare.outputs.reuse != '' && '[55,58.5,61.8,65,68,71.5,73.3]' || '' }}
+          QA_TIMES: ${{ needs.prepare.outputs.corrections != '' && '[13,15,17.6,18.5,20]' || needs.prepare.outputs.reuse != '' && '[55,58.5,61.8,65,68,71.5,73.3]' || '' }}
         run: CHROME_PATH=$(command -v google-chrome) node scripts/moon/render.mjs qa
       - uses: actions/upload-artifact@v4
         if: always()
@@ -124,6 +127,14 @@ jobs:
           pattern: moon-chunk-*
           merge-multiple: true
           run-id: ${{ needs.prepare.outputs.reuse }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/moon/segments-${{ needs.prepare.outputs.mode }}
+      - if: needs.prepare.outputs.corrections != ''
+        uses: actions/download-artifact@v4
+        with:
+          pattern: moon-chunk-*
+          merge-multiple: true
+          run-id: ${{ needs.prepare.outputs.corrections }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: work/moon/segments-${{ needs.prepare.outputs.mode }}
       - uses: actions/download-artifact@v4
