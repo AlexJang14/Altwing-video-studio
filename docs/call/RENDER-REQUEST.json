@@ -1,6 +1,6 @@
 {
-  "mode": "preview",
-  "revision": "continuous-exoshell / camera-and-cover-clearance-fixed / fullpreview2",
+  "mode": "final",
+  "revision": "frozen-coherent-character / complete70s-reviewed / native1080x1920",
   "focusedTimes": [
     0.6,
     2.4,
@@ -33,5 +33,7 @@
     67.52,
     68.3,
     69.2
-  ]
+  ],
+  "previewRun": 47490242610,
+  "approvedInputSHA256": "a19dca9c3aa814cd0770375af8cfe97137bd2a66c6767f0e09fa29b9e37aeb1b"
 }

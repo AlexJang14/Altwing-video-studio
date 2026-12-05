@@ -1,0 +1,267 @@
+{
+  "fullEpisodeInspected": true,
+  "completePreview": {
+    "sourceCommit": "4e9db6283cd805a9f85e3af6f2f3fd28b0bd9c57",
+    "workflowRun": 47490242610,
+    "url": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47490242610",
+    "mediaVerification": {
+      "file": "the-last-wing-ep01-who-called-wangdoo-final-preview.mp4",
+      "mode": "preview",
+      "duration": "70.000000",
+      "frames": 2100,
+      "fps": 30,
+      "width": 540,
+      "height": 960,
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audioRate": "48000",
+      "sha256": "84e1cbbffddd3f8a6ca3a0e9ff9bd27021de2afd2462f774502204e074682875",
+      "decodedAllFrames": true,
+      "segments": [
+        {
+          "file": "call-preview-0-269.mp4",
+          "frames": 270,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "call-preview-270-539.mp4",
+          "frames": 270,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "call-preview-540-809.mp4",
+          "frames": 270,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "call-preview-810-1079.mp4",
+          "frames": 270,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "call-preview-1080-1349.mp4",
+          "frames": 270,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "call-preview-1350-1619.mp4",
+          "frames": 270,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "call-preview-1620-1889.mp4",
+          "frames": 270,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "call-preview-1890-2099.mp4",
+          "frames": 210,
+          "width": 540,
+          "height": 960
+        }
+      ]
+    },
+    "inputs": {
+      "sha256": "f1445f896c195ef14da05d5e237d2bd87ac78504f5b0fbb04ed7ab8924553ebb",
+      "count": 580
+    },
+    "technicalPlayback": {
+      "atUTC": "2026-12-05T07:05:38.510Z",
+      "audioHumanAudition": false,
+      "samples": [
+        {
+          "requested": 0.4,
+          "actual": 0.4,
+          "readyState": 4
+        },
+        {
+          "requested": 2.4,
+          "actual": 2.4,
+          "readyState": 4
+        },
+        {
+          "requested": 5.8,
+          "actual": 5.8,
+          "readyState": 4
+        },
+        {
+          "requested": 12.5,
+          "actual": 12.5,
+          "readyState": 4
+        },
+        {
+          "requested": 15.5,
+          "actual": 15.5,
+          "readyState": 4
+        },
+        {
+          "requested": 18.5,
+          "actual": 18.5,
+          "readyState": 4
+        },
+        {
+          "requested": 23.5,
+          "actual": 23.5,
+          "readyState": 4
+        },
+        {
+          "requested": 30.6,
+          "actual": 30.6,
+          "readyState": 4
+        },
+        {
+          "requested": 37.9,
+          "actual": 37.9,
+          "readyState": 4
+        },
+        {
+          "requested": 39.4,
+          "actual": 39.4,
+          "readyState": 4
+        },
+        {
+          "requested": 45.8,
+          "actual": 45.8,
+          "readyState": 4
+        },
+        {
+          "requested": 50.5,
+          "actual": 50.5,
+          "readyState": 4
+        },
+        {
+          "requested": 53,
+          "actual": 53,
+          "readyState": 4
+        },
+        {
+          "requested": 57,
+          "actual": 57,
+          "readyState": 4
+        },
+        {
+          "requested": 60.6,
+          "actual": 60.6,
+          "readyState": 4
+        },
+        {
+          "requested": 62.4,
+          "actual": 62.4,
+          "readyState": 4
+        },
+        {
+          "requested": 64.5,
+          "actual": 64.5,
+          "readyState": 4
+        },
+        {
+          "requested": 69.5,
+          "actual": 69.5,
+          "readyState": 4
+        },
+        {
+          "requested": 69.9,
+          "actual": 69.9,
+          "readyState": 4
+        }
+      ],
+      "errors": [],
+      "duration": 70,
+      "width": 540,
+      "height": 960,
+      "playedTo": 0.518358,
+      "error": null,
+      "status": "PASS"
+    },
+    "continuousPlayback": {
+      "sourceCommit": "f17ec49f74d7d2f985d42ca31327da1fbbdbc2a8",
+      "method": "Continuous real-time playback of the actual local MP4 in headless Chromium, without seeking",
+      "audioHumanAudition": false,
+      "browserVersion": "156.0.8078.79",
+      "ended": true,
+      "currentTime": 70,
+      "duration": 70,
+      "width": 540,
+      "height": 960,
+      "elapsedSeconds": 70.164,
+      "totalVideoFrames": 2100,
+      "droppedVideoFrames": 0,
+      "presentedCallbacks": 2100,
+      "error": null,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+      "status": "PASS"
+    },
+    "playbackSourceNote": "The sourceCommit in raw local playback metadata identifies the local checkout. The MP4 itself was rendered from 4e9db6283cd805a9f85e3af6f2f3fd28b0bd9c57."
+  },
+  "visualReview": {
+    "storyFrames": 40,
+    "denseFrames": 195,
+    "denseSheetsInspected": 13,
+    "sheetPaths": [
+      "work/call/github-full-actions/action-review-preview/action-0.00-3.75.jpg",
+      "work/call/github-full-actions/action-review-preview/action-14.75-18.50.jpg",
+      "work/call/github-full-actions/action-review-preview/action-18.75-22.50.jpg",
+      "work/call/github-full-actions/action-review-preview/action-22.75-26.50.jpg",
+      "work/call/github-full-actions/action-review-preview/action-26.75-31.40.jpg",
+      "work/call/github-full-actions/action-review-preview/action-31.80-37.80.jpg",
+      "work/call/github-full-actions/action-review-preview/action-38.20-45.00.jpg",
+      "work/call/github-full-actions/action-review-preview/action-4.00-14.50.jpg",
+      "work/call/github-full-actions/action-review-preview/action-45.50-53.00.jpg",
+      "work/call/github-full-actions/action-review-preview/action-53.50-61.00.jpg",
+      "work/call/github-full-actions/action-review-preview/action-61.25-65.00.jpg",
+      "work/call/github-full-actions/action-review-preview/action-65.25-69.00.jpg",
+      "work/call/github-full-actions/action-review-preview/action-69.25-69.75.jpg"
+    ],
+    "method": "Direct visual inspection of actual assembled full-episode contact sheet and all action sheets, plus real Chromium full-duration playback. Not a claim of a human real-time watching/listening session.",
+    "narrativeCoverage": [
+      "named distress message",
+      "station investigation",
+      "private two-tap greeting",
+      "front-to-rear technology reveal",
+      "Scout unfolds and highlights manual release",
+      "human physically opens door",
+      "security detects Wing and pair escape",
+      "second same-model penguin behind window",
+      "readable 01/02 identities",
+      "A/B decision during lockdown",
+      "same rhythm on glass, reaction and core light, abrupt black"
+    ]
+  },
+  "postPreviewCorrections": {
+    "sourceCommit": "f17ec49f74d7d2f985d42ca31327da1fbbdbc2a8",
+    "record": "docs/call/CORRECTION-REVIEW.json",
+    "changes": [
+      "opening core response close-up",
+      "external establishing camera and original baked planetary background",
+      "slightly wider reveal composition",
+      "high-contrast essential identifiers",
+      "choice panel below feet"
+    ],
+    "actualFocusedFrameReviewCompleted": true,
+    "fullPreviewPixelsIdenticalToFinalInputs": false,
+    "note": "Full-length preview source and final corrected inputs are intentionally distinguished. Focused actual renders validate the documented corrections; final native film and derived full preview will be inspected again."
+  },
+  "approvedFinalInputs": {
+    "sha256": "a19dca9c3aa814cd0770375af8cfe97137bd2a66c6767f0e09fa29b9e37aeb1b",
+    "count": 582,
+    "excludedUnreferencedAssets": [
+      "public/call/promo-*"
+    ]
+  },
+  "referenceBinaryAvailable": false,
+  "exactReferenceFidelityCertified": false,
+  "audioHumanAudition": false,
+  "remainingVisualLimitations": [
+    "Procedural real-time model/materials differ from the supplied illustration.",
+    "A brief close foreground astronaut silhouette at the laboratory entrance is retained; the subsequent clear views show the chamber and both characters.",
+    "No exhaustive arbitrary-mesh collision guarantee is claimed."
+  ]
+}
