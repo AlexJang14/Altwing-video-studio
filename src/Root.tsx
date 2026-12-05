@@ -1,3 +1,5 @@
+import {CallFilm} from './call/Film';
+import {CallModelViews} from './call/ModelViews';
 import {DualityFilm} from './duality/Film';
 import {DualityModelViews} from './duality/ModelViews';
 import {LastLightFilm as HeroV2Film,ShieldPossibility as HeroShield,BoostPossibility as HeroBoost} from './heroV2/Film';
@@ -36,6 +38,8 @@ import {PlushLookdev} from './rescue/Lookdev';
 import {RescueEpisode1,RescueEpisode2,RescueEpisode3} from './rescue/Film';
 import {PlushMemory,TrainingMemory,SecurityFeed,WarningFeed} from './rescue/Assets';
 export const RemotionRoot:React.FC=()=><>
+  <Composition id="Who-Called-Wangdoo-Episode1" component={CallFilm} durationInFrames={2100} fps={30} width={1080} height={1920}/>
+  <Composition id="Wangdoo-Coherent-Model-Views" component={CallModelViews} durationInFrames={480} fps={30} width={1080} height={1350}/>
   <Composition id="It-Knows-Wangdoo-Episode1" component={DualityFilm} durationInFrames={2100} fps={30} width={1080} height={1920}/>
   <Composition id="Wangdoo-Duality-Model-Views" component={DualityModelViews} durationInFrames={480} fps={30} width={1080} height={1350}/>
   <Composition id="Hero-V2-Episode1" component={HeroV2Film} durationInFrames={2100} fps={30} width={1080} height={1920}/>

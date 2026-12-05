@@ -1,0 +1,137 @@
+name: Render complete Episode 1 — Who Called Wangdoo / coherent reconstruction
+on:
+  push:
+    branches: [codex/ep01-who-called-wangdoo]
+    paths: [docs/call/RENDER-REQUEST.json]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs:
+      mode: ${{ steps.request.outputs.mode }}
+      chunks: ${{ steps.request.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - id: request
+        run: |
+          MODE=$(node -p "JSON.parse(require('fs').readFileSync('docs/call/RENDER-REQUEST.json')).mode")
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          if [ "$MODE" = final ]; then echo 'chunks=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]' >> "$GITHUB_OUTPUT"; else echo 'chunks=[0,1,2,3,4,5,6,7]' >> "$GITHUB_OUTPUT"; fi
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: python3 scripts/call/check-preservation.py
+      - run: npx tsx scripts/call/check-face.ts
+      - run: npx tsx scripts/call/check-contacts.ts
+      - run: npx tsx scripts/call/check-motion.ts
+      - run: CHROME_PATH=$(command -v google-chrome) node scripts/call/render.mjs characters
+      - if: steps.request.outputs.mode == 'preview'
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/call/render.mjs qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: call-inspection
+          path: |
+            work/call/qa/
+            work/call/characters/
+            work/call/*validation.json
+            work/call/footsteps.json
+          retention-days: 30
+  render:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.prepare.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+          CHUNK: ${{ matrix.chunk }}
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/call/render.mjs "$MODE" "$CHUNK"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: call-chunk-${{ matrix.chunk }}
+          path: work/call/renders/*.mp4
+          compression-level: 0
+          retention-days: 30
+  finish:
+    needs: [prepare,render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: call-chunk-*
+          merge-multiple: true
+          path: work/call/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: call-inspection
+          path: work/call
+      - name: Use pinned media tools and review dependency
+        run: |
+          echo "$PWD/node_modules/@remotion/compositor-linux-x64-gnu" >> "$GITHUB_PATH"
+          python3 -m venv /tmp/call-tools
+          /tmp/call-tools/bin/pip install pillow==11.3.0
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          python3 scripts/call/assemble.py "$MODE"
+          /tmp/call-tools/bin/python scripts/call/contact-sheet.py "$MODE"
+          /tmp/call-tools/bin/python scripts/call/dense-review.py "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: call-action-review-${{ needs.prepare.outputs.mode }}
+          path: |
+            work/call/action-review-${{ needs.prepare.outputs.mode }}/
+            work/call/review-${{ needs.prepare.outputs.mode }}/
+          retention-days: 30
+      - name: Check actual final playback and package editable source
+        if: needs.prepare.outputs.mode == 'final'
+        run: |
+          ffmpeg -v error -y -i work/call/deliverables/the-last-wing-ep01-who-called-wangdoo-final.mp4 -vf scale=540:960 -c:v libx264 -crf 21 -c:a copy -movflags +faststart work/call/deliverables/the-last-wing-ep01-who-called-wangdoo-final-preview.mp4
+          python3 -m http.server 8097 --directory work/call/deliverables --bind 127.0.0.1 > /tmp/call-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/call/playback.mjs
+          CHROME_PATH=$(command -v google-chrome) node scripts/call/continuous-playback.mjs
+          python3 scripts/call/check-audio.py
+          python3 scripts/call/package.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Episode1-Who-Called-Wangdoo-${{ needs.prepare.outputs.mode }}
+          path: work/call/deliverables/
+          compression-level: 0
+          retention-days: 30
+      - name: Publish verified film and editable source
+        if: needs.prepare.outputs.mode == 'final'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="who-called-wangdoo-${GITHUB_SHA:0:8}"
+          gh release create "$TAG" --target "$GITHUB_SHA" --title "The Last Wing — Episode 1: Who Called Wangdoo" --notes-file work/call/deliverables/quality-control-report.txt work/call/deliverables/the-last-wing-ep01-who-called-wangdoo-final.mp4 work/call/deliverables/the-last-wing-ep01-who-called-wangdoo-final-preview.mp4 work/call/deliverables/the-last-wing-ep01-who-called-wangdoo-editable-source.zip work/call/deliverables/wangdoo-coherent-model-and-wings.zip work/call/deliverables/wangdoo-coherent.glb work/call/deliverables/wangdoo-coherent.blend work/call/deliverables/wangdoo-coherent-eight-views.jpg work/call/deliverables/episode1-contact-sheet-final.jpg work/call/deliverables/quality-control-report.txt work/call/deliverables/quality-control-report.json work/call/deliverables/narration.srt work/call/deliverables/narration-script.txt work/call/deliverables/reference-comparison.md work/call/deliverables/scout-transformation.mp4 work/call/deliverables/instagram-caption.txt work/call/deliverables/pinned-comment.txt work/call/deliverables/MANIFEST.json

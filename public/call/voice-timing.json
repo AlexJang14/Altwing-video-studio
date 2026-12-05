@@ -1,0 +1,74 @@
+[
+  {
+    "at": 0.3,
+    "end": 3.239333,
+    "duration": 2.9393333333333334,
+    "text": "Someone in space is calling your penguin's name.",
+    "file": "call/voice/00-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 4.6,
+    "end": 6.9205,
+    "duration": 2.3205,
+    "text": "The signal came from an abandoned station.",
+    "file": "call/voice/01-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 7.1005,
+    "end": 9.063167,
+    "duration": 1.9626666666666666,
+    "text": "But Wangdoo has never been there.",
+    "file": "call/voice/01-01.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 11.35,
+    "end": 15.282542,
+    "duration": 3.932541666666667,
+    "text": "Wangdoo has always been your little exploration companion.",
+    "file": "call/voice/02-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 23.0,
+    "end": 25.410542,
+    "duration": 2.4105416666666666,
+    "text": "His Wing helps you find what you can't see.",
+    "file": "call/voice/03-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 44.1,
+    "end": 46.407292,
+    "duration": 2.3072916666666665,
+    "text": "You finally find who sent the message.",
+    "file": "call/voice/04-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 49.35,
+    "end": 50.718875,
+    "duration": 1.368875,
+    "text": "It's another Wangdoo.",
+    "file": "call/voice/05-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 53.0,
+    "end": 54.39275,
+    "duration": 1.39275,
+    "text": "There's another Wangdoo.",
+    "file": "call/voice/06-00.wav",
+    "synthesisSpeed": 0.99
+  },
+  {
+    "at": 56.1,
+    "end": 58.330458,
+    "duration": 2.2304583333333334,
+    "text": "And the one you brought... isn't the first.",
+    "file": "call/voice/06-01.wav",
+    "synthesisSpeed": 0.99
+  }
+]

@@ -1,0 +1,3 @@
+# Episode 2 continuity notes — no Episode 2 produced
+
+Episode 1 ends before the astronaut chooses. Keep both penguins' anatomy identical. WANGDOO 01 is slightly worn; the familiar companion is WANGDOO 02. The distress source and shared three-note signature are established, but origins and motivations are deliberately unresolved. The private 420ms two-tap greeting is the final mystery. The security unit responds to the active Scout system. A means opening the chamber while the exit seals; B means returning to the ship and leaving 01 behind. Do not silently select either branch in future continuity. Scout is the only clearly activated Wing in Episode 1; no unlimited powers, simultaneous Wings or new monster is implied.

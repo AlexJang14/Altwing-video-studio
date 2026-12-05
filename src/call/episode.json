@@ -1,0 +1,13 @@
+{
+ "title":"THE LAST WING — EPISODE 1: WHO CALLED WANGDOO?",
+ "seconds":70,"fps":30,
+ "narration":[
+  {"at":0.30,"until":3.95,"phrases":["Someone in space is calling your penguin's name."]},
+  {"at":4.60,"until":10.8,"phrases":["The signal came from an abandoned station.","But Wangdoo has never been there."]},
+  {"at":11.35,"until":15.8,"phrases":["Wangdoo has always been your little exploration companion."]},
+  {"at":23.0,"until":27.8,"phrases":["His Wing helps you find what you can't see."]},
+  {"at":44.1,"until":47.2,"phrases":["You finally find who sent the message."]},
+  {"at":49.35,"until":51.7,"phrases":["It's another Wangdoo."]},
+  {"at":53.0,"until":60.6,"phrases":["There's another Wangdoo.","And the one you brought... isn't the first."],"phraseTimes":[53.0,56.1]}
+ ]
+}
