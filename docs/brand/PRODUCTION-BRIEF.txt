@@ -1,0 +1,428 @@
+# THE LAST WING — EPISODE 1
+## ALTWING BRAND INTEGRATION & AUDIENCE CONVERSION UPGRADE
+
+You are the creative director, brand storyteller, short-form video marketing specialist, motion designer, and senior Remotion engineer for THE LAST WING.
+
+I have reviewed the latest completed episode:
+
+`the-last-wing-ep01-who-called-wangdoo-final.mp4`
+
+The episode has improved considerably.
+
+**The main story, Wangdoo's appearance, the second-Wangdoo reveal, and the final emotional cliffhanger should be preserved.**
+
+However, the connection to AltWing is too weak.
+
+The audience may remember Wangdoo and the mystery without remembering the name AltWing, understanding what AltWing offers, or having a reason to visit the real website.
+
+Your task is to fix that problem without sacrificing entertainment quality.
+
+## 1. Project
+
+Video repository:
+
+`AlexJang14/Altwing-video-studio`
+
+Official platform:
+
+https://altwing.org
+
+Existing final episode:
+
+`the-last-wing-ep01-who-called-wangdoo-final.mp4`
+
+Use the existing functioning source code, character assets, animation, sound effects, and narration.
+
+Preserve the current episode before editing.
+
+Do not restart the project.
+
+Do not redesign Wangdoo.
+
+Do not rewrite the story.
+
+Do not modify the live AltWing website.
+
+## 2. Marketing objective
+
+The video must accomplish three things:
+
+1. Make viewers remember the name AltWing.
+2. Make viewers associate Wangdoo with AltWing.
+3. Make viewers understand why they should visit AltWing.org.
+
+The real AltWing platform helps students:
+
+- Explore engineering interests.
+- Discover possible engineering directions through Find My Wing.
+- Experience interactive engineering labs.
+- Test ideas through practical projects.
+- Develop their own paths.
+
+The fictional Wing powers belong to THE LAST WING universe.
+
+Never imply those supernatural or futuristic powers are actual gameplay features on AltWing.org.
+
+The brand relationship should be:
+
+Wangdoo guides the astronaut through unfamiliar situations.
+
+AltWing guides students as they explore engineering possibilities.
+
+The message is about discovering your own capabilities and direction.
+
+## 3. Preserve the successful narrative
+
+Keep the existing main story:
+
+- Someone calls Wangdoo by name.
+- Wangdoo and the astronaut investigate.
+- Scout Wing helps them navigate the abandoned station.
+- The security system detects the Wing.
+- They discover a second Wangdoo.
+- The two Wangdoos have matching technology.
+- The story ends with the mysterious matching greeting.
+
+Do not introduce new monsters, alternate dimensions, additional Wing powers, or unrelated plot twists.
+
+Do not weaken the final revelation.
+
+The purpose of this revision is better branding and conversion, not another story rewrite.
+
+## 4. Branding moment one — opening
+
+Time: 0–3 seconds.
+
+Keep the opening mystery immediately visible.
+
+Improve the existing AltWing Original identifier.
+
+Use a clean official wordmark or approved logo.
+
+Display:
+
+"AN ALTWING ORIGINAL"
+
+The brand mark must be readable on a phone without dominating the frame.
+
+Use professional cinematic placement.
+
+Do not create a lengthy production-logo introduction.
+
+Do not delay the initial mystery.
+
+The opening should remain entertaining from the first second.
+
+## 5. Branding moment two — Wangdoo's introduction
+
+Time: approximately 11–16 seconds.
+
+This is the most important emotional brand connection.
+
+When Wangdoo is introduced, add a brief character-identification treatment.
+
+Display:
+
+"WANGDOO"
+
+"YOUR ALTWING GUIDE"
+
+Use a refined lower-third graphic that complements the established science-fiction aesthetic.
+
+The text should feel like a character introduction, not an intrusive advertisement.
+
+Give the title enough screen time to be read.
+
+Keep Wangdoo's face unobstructed.
+
+Use authentic AltWing identity colors where appropriate.
+
+Do not change the existing affectionate interaction between Wangdoo and the astronaut.
+
+This scene should teach the audience that Wangdoo is associated with AltWing while making them like the character.
+
+## 6. Wing activation — subtle brand reinforcement
+
+Time: approximately 19–28 seconds.
+
+Preserve the existing Scout Wing deployment.
+
+This is the moment when Wangdoo demonstrates his special abilities.
+
+Keep the clear "SCOUT WING" identification.
+
+Ensure the visual terminology, Wing iconography, and brand identity are consistent with the AltWing creative system.
+
+Avoid covering the mechanical transformation with marketing text.
+
+The audience should enjoy the action first.
+
+Do not introduce fictional website functionality.
+
+## 7. Main conversion moment — audience decision
+
+Time: approximately 60–65 seconds.
+
+The existing A/B choice should remain the primary interaction.
+
+Preserve:
+
+A — OPEN THE CHAMBER
+
+B — RETURN TO THE SHIP
+
+"COMMENT A OR B"
+
+"YOU DECIDE EPISODE 2"
+
+However, the existing AltWing website reference is too small and vague.
+
+Redesign the decision overlay to make the brand more memorable.
+
+Use this supporting message:
+
+"WANGDOO HAS HIS WINGS."
+
+"WHAT COULD YOURS BE?"
+
+Then a concise actual product invitation:
+
+"FIND MY WING — ALTWING.ORG"
+
+Do not overwhelm the A/B options.
+
+Treat the story choice as primary and the brand invitation as secondary.
+
+Make both readable on an actual phone screen.
+
+Avoid placing the website address in the lowest portion of the frame where social-media interface controls may obscure it.
+
+Use the correct official AltWing logo and consistent typography.
+
+## 8. Keep the final mystery intact
+
+Time: approximately 65–70 seconds.
+
+The last scene is one of the strongest elements of the episode.
+
+The second Wangdoo repeats the familiar private greeting.
+
+Our Wangdoo reacts.
+
+The matching gesture creates a mysterious emotional connection between the characters.
+
+Do not interrupt this reveal with narration about the website.
+
+Do not cover either character with a large logo.
+
+Do not replace the ending with a generic advertisement.
+
+Keep the cinematic impact of the matching gesture.
+
+If the film needs an additional brand reminder, use a very brief, restrained end signature that does not overpower the final mystery.
+
+The last story event must remain memorable.
+
+## 9. Create a separate conversion-focused promotional Reel
+
+In addition to the revised full Episode 1, produce a SECOND VIDEO using existing assets.
+
+Title:
+
+"MEET WANGDOO — DISCOVER YOUR WING"
+
+Target duration: 15–20 seconds.
+
+Format:
+
+1080 × 1920, 30 FPS, MP4.
+
+This should be an actual AltWing advertisement, not another Episode 1.
+
+Use the following structure.
+
+### 0–3 seconds
+
+Show an attractive close-up of Wangdoo.
+
+His eyes brighten.
+
+Text:
+
+"WHAT IF YOU HAVEN'T FOUND YOUR WING YET?"
+
+### 3–7 seconds
+
+Wangdoo turns around.
+
+His beautiful cybernetic Wings unfold.
+
+Use the existing high-quality transformation footage.
+
+Narrator:
+
+"Wangdoo has his Wings."
+
+### 7–11 seconds
+
+Transition from the cinematic Wing imagery to authentic AltWing website footage.
+
+Show the real homepage and Find My Wing feature.
+
+Narrator:
+
+"What could yours be?"
+
+### 11–16 seconds
+
+Show a genuine, functioning engineering activity or aerospace lab from the real site.
+
+Use an actual authorized browser recording or local application capture.
+
+Narrator:
+
+"Explore engineering. Try real challenges. Discover what interests you."
+
+### 16–20 seconds
+
+Show the official AltWing identity.
+
+Large readable text:
+
+"ALTWING"
+
+"Everyone has their own wings."
+
+"Find My Wing"
+
+"ALTWING.ORG"
+
+"LINK IN BIO"
+
+Use an attractive but simple ending.
+
+Avoid excessive text.
+
+Do not fabricate website features, interactions, results, or testimonials.
+
+## 10. Actual website capture
+
+Inspect the current AltWing production source to verify the available features.
+
+Use the public website in an ordinary visitor session if it renders correctly.
+
+If the public site cannot be captured reliably, use an authorized local build of the actual production frontend and clearly document the source.
+
+Do not substitute fictional or AI-generated screenshots for real product footage.
+
+Only demonstrate features that exist.
+
+Do not access, record, or expose administrator dashboards, private user responses, or personal analytics.
+
+Avoid generating unnecessary real submissions or contaminating production analytics during testing.
+
+Do not change website code or deploy anything.
+
+## 11. Mobile readability and branding
+
+Ensure:
+
+- The official brand is visually recognizable.
+- Website text is readable.
+- The call to action is understandable.
+- The brand does not overpower Wangdoo.
+- Story captions do not overlap promotional text.
+- The A/B voting options remain readable.
+- The website address is clearly displayed.
+- Instagram and YouTube overlay regions are considered.
+
+Use consistent typography, colors, visual hierarchy, and motion.
+
+Do not use tiny promotional footers that disappear on mobile.
+
+Do not fill the video with logos.
+
+A few well-placed brand exposures are more effective than constant decorative watermarks.
+
+## 12. Minimal-change implementation
+
+I have limited Codex usage.
+
+Do not re-render expensive 3D sequences unnecessarily.
+
+Reuse the already rendered scenes and source footage.
+
+Make targeted changes to:
+
+- Brand overlays.
+- Character-identification graphic.
+- Voting layout.
+- Short promotional narration, if needed.
+- CTA clarity.
+- Authentic product footage in the separate promotional cut.
+
+Preserve the existing narrative pacing and successful visuals.
+
+Use FFmpeg or Remotion composition tools where appropriate to add graphics without rebuilding unchanged 3D scenes.
+
+Render the revised full episode and the separate promotional Reel.
+
+Inspect the actual exported MP4 files.
+
+## 13. Quality checks
+
+Before completion, verify that:
+
+1. AltWing is recognizable in the opening.
+2. Viewers can identify Wangdoo as the AltWing guide.
+3. The story remains entertaining independently of the advertising.
+4. The final plot twist remains intact.
+5. The audience understands the A/B choice.
+6. The main video visibly shows AltWing.org.
+7. The promotional Reel demonstrates at least one real AltWing feature.
+8. The real educational platform is not misrepresented as the fictional survival game.
+9. Text is readable on a mobile device.
+10. Both final videos play with properly synchronized audio.
+
+Do not report a completed render unless the actual file exists and has been verified.
+
+## 14. Deliverables
+
+Deliver:
+
+1. `the-last-wing-ep01-altwing-branded-final.mp4`
+2. `meet-wangdoo-discover-your-wing-promo.mp4`
+3. Editable source changes.
+4. Actual authentic website capture used.
+5. A revised Episode 1 contact sheet.
+6. A short marketing-quality review.
+7. An Instagram caption and pinned comment linking to the real AltWing experience.
+8. An overview of all changes made.
+
+Preserve the previous full episode.
+
+Do not create Episode 2.
+
+Do not modify the live AltWing website.
+
+## FINAL DIRECTOR'S REQUIREMENT
+
+The audience should finish the main episode thinking:
+
+"I love Wangdoo."
+
+"I want to know why there are two Wangdoos."
+
+"I want to see Episode 2."
+
+And they should also remember:
+
+"Wangdoo is from AltWing."
+
+"AltWing helps me discover my own interests and skills."
+
+"I can visit AltWing.org and try something for myself."
+
+The promotional short should make this connection even more explicit.
+
+**Keep the mystery. Keep Wangdoo. Strengthen AltWing. Make both videos complete and ready for publication.**

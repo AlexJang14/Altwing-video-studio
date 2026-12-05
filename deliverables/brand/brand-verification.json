@@ -1,0 +1,312 @@
+{
+  "status": "PASS for technical integrity, preservation, capture safety and listed sampled visual checks",
+  "files": [
+    {
+      "file": "the-last-wing-ep01-altwing-branded-final.mp4",
+      "status": "PASS",
+      "duration": 70.0,
+      "frames": 2100,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "codec": "H.264 yuv420p",
+      "audio": "Stereo AAC 48 kHz",
+      "allFramesDecoded": true,
+      "bytes": 24564845,
+      "sha256": "e6780fb9c2e70eb094aaa94d36345dc147183525ad1b655a633dff761a5059e8",
+      "audioMeter": {
+        "input_i": "-19.58",
+        "input_tp": "-2.81",
+        "input_lra": "15.30",
+        "input_thresh": "-31.69",
+        "output_i": "-17.94",
+        "output_tp": "-2.00",
+        "output_lra": "8.60",
+        "output_thresh": "-29.46",
+        "normalization_type": "dynamic",
+        "target_offset": "0.94"
+      }
+    },
+    {
+      "file": "meet-wangdoo-discover-your-wing-promo.mp4",
+      "status": "PASS",
+      "duration": 20.0,
+      "frames": 600,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "codec": "H.264 yuv420p",
+      "audio": "Stereo AAC 48 kHz",
+      "allFramesDecoded": true,
+      "bytes": 3233081,
+      "sha256": "36679cc238a9b7be3989dd2b615d64eb2cf1f29abc3a3f52da282769ed392597",
+      "audioMeter": {
+        "input_i": "-18.27",
+        "input_tp": "-1.89",
+        "input_lra": "4.80",
+        "input_thresh": "-30.22",
+        "output_i": "-17.69",
+        "output_tp": "-2.00",
+        "output_lra": "4.40",
+        "output_thresh": "-29.15",
+        "normalization_type": "dynamic",
+        "target_offset": "0.69"
+      }
+    }
+  ],
+  "humanAudioAudition": false,
+  "visualInspection": {
+    "status": "PASS for listed sampled checks",
+    "method": "Direct inspection of actual exported MP4 frame sheets and Chromium-decoded phone-size frames, not standalone mockups",
+    "episodeExportFrames": 16,
+    "promoExportFrames": 12,
+    "browserDecodedPhoneFrames": 17,
+    "phoneWidthPixels": 360,
+    "openingBrandReadable": true,
+    "guideLabelAvoidsFaceAndSubtitles": true,
+    "scoutTransformationPreserved": true,
+    "twoWangdooRevealPreserved": true,
+    "votingAndURLReadable": true,
+    "finalMatchingGreetingNotCovered": true,
+    "authenticHomepageMatchAndLabObserved": true,
+    "humanAudioAudition": false,
+    "physicalPhoneOrSocialAppUITest": false
+  },
+  "tests": [
+    {
+      "id": "B01",
+      "status": "PASS",
+      "check": "Main episode decoded PCM audio exactly matches original; narration, sound and subtitle timing preserved",
+      "originalPCMHash": "SHA256=f0fece1163029e2376dbc7fb3c5cf2ce3ddb226ee22afb3bad4a3305961d8a50",
+      "editedPCMHash": "SHA256=f0fece1163029e2376dbc7fb3c5cf2ce3ddb226ee22afb3bad4a3305961d8a50"
+    },
+    {
+      "id": "B02",
+      "status": "PASS",
+      "check": "All 120 final-greeting frames retain the original imagery, with no new overlays, narration or end advertisement; one H.264 recompression",
+      "endingSSIM": 0.998882,
+      "range": [
+        66,
+        70
+      ]
+    },
+    {
+      "id": "B03",
+      "status": "PASS",
+      "check": "Authentic production frontend homepage, WingMatch prologue/first scenario and responsive Lost Sensor controls captured; real estimate changes; zero production API requests or writes",
+      "sourceCommitReviewed": "2a0f99bfe2eeaf592a53f90b441d5ef87e9de296",
+      "captureMethod": "Unmodified published production HTML/assets served through a loopback-only TLS-verifying read-through capture mirror; no DOM or stylesheet substitutions",
+      "scenes": [
+        "public/brand-integration/altwing-homepage-capture.mp4",
+        "public/brand-integration/altwing-find-my-wing-capture.mp4",
+        "public/brand-integration/altwing-lost-sensor-capture.mp4"
+      ]
+    },
+    {
+      "id": "B04",
+      "status": "PASS",
+      "check": "Actual trimmed promotional WAV timings fit the four corresponding picture sections",
+      "timing": [
+        {
+          "file": "promo-voice-wings.wav",
+          "start": 3.2,
+          "end": 4.666875,
+          "text": "Wangdoo has his Wings.",
+          "sampleRate": 24000,
+          "sha256": "807dc245f0e973c85a4a3e203e5e7feb3a82535021ed22a09257f42327af3e10"
+        },
+        {
+          "file": "promo-voice-question.wav",
+          "start": 7.2,
+          "end": 8.553416666666667,
+          "text": "What could yours be?",
+          "sampleRate": 24000,
+          "sha256": "7e03892b8a54b0a096a31340be7ac084f794382488a3d17c166507e41941ed6a"
+        },
+        {
+          "file": "promo-voice-explore.wav",
+          "start": 11.05,
+          "end": 15.66375,
+          "text": "Explore engineering. Try real challenges. Discover what interests you.",
+          "sampleRate": 24000,
+          "sha256": "27c9915a678aca157604f43def0d48ff17a72e9df3030513bd43247f7a490274"
+        },
+        {
+          "file": "promo-voice-cta.wav",
+          "start": 16.35,
+          "end": 18.754458333333336,
+          "text": "Find My Wing at Alt Wing dot org.",
+          "sampleRate": 24000,
+          "sha256": "c468e716f223528681546a1038e906e73bcd73989b478f86896ce023717fc303"
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "status": "PASS within measured scope",
+      "check": "Primary vote and website CTA bounds stay above bottom 300 px and left of the right-hand social rail; other platform chrome varies",
+      "text": [
+        {
+          "text": "A",
+          "bounds": [
+            88,
+            1382,
+            135,
+            1426
+          ],
+          "fontPixels": 60,
+          "role": "vote",
+          "phoneEquivalentAt360px": 20.0
+        },
+        {
+          "text": "OPEN THE",
+          "bounds": [
+            152,
+            1388,
+            356,
+            1414
+          ],
+          "fontPixels": 36,
+          "role": "vote",
+          "phoneEquivalentAt360px": 12.0
+        },
+        {
+          "text": "CHAMBER",
+          "bounds": [
+            152,
+            1434,
+            352,
+            1460
+          ],
+          "fontPixels": 36,
+          "role": "vote",
+          "phoneEquivalentAt360px": 12.0
+        },
+        {
+          "text": "B",
+          "bounds": [
+            543,
+            1382,
+            589,
+            1426
+          ],
+          "fontPixels": 60,
+          "role": "vote",
+          "phoneEquivalentAt360px": 20.0
+        },
+        {
+          "text": "RETURN TO",
+          "bounds": [
+            609,
+            1388,
+            841,
+            1414
+          ],
+          "fontPixels": 36,
+          "role": "vote",
+          "phoneEquivalentAt360px": 12.0
+        },
+        {
+          "text": "THE SHIP",
+          "bounds": [
+            609,
+            1434,
+            797,
+            1460
+          ],
+          "fontPixels": 36,
+          "role": "vote",
+          "phoneEquivalentAt360px": 12.0
+        },
+        {
+          "text": "COMMENT A OR B",
+          "bounds": [
+            268,
+            1503,
+            747,
+            1540
+          ],
+          "fontPixels": 48,
+          "role": "primary interaction",
+          "phoneEquivalentAt360px": 16.0
+        },
+        {
+          "text": "YOU DECIDE EPISODE 2",
+          "bounds": [
+            322,
+            1566,
+            690,
+            1586
+          ],
+          "fontPixels": 28,
+          "role": "vote",
+          "phoneEquivalentAt360px": 9.333333333333334
+        },
+        {
+          "text": "FIND MY WING \u2014 ALTWING.ORG",
+          "bounds": [
+            89,
+            514,
+            714,
+            540
+          ],
+          "fontPixels": 35,
+          "role": "main website CTA",
+          "phoneEquivalentAt360px": 11.666666666666666
+        },
+        {
+          "text": "Find My Wing",
+          "bounds": [
+            386,
+            939,
+            693,
+            978
+          ],
+          "fontPixels": 40,
+          "role": "promo CTA",
+          "phoneEquivalentAt360px": 13.333333333333334
+        },
+        {
+          "text": "ALTWING.ORG",
+          "bounds": [
+            217,
+            1104,
+            863,
+            1166
+          ],
+          "fontPixels": 82,
+          "role": "promo URL",
+          "phoneEquivalentAt360px": 27.333333333333332
+        }
+      ]
+    }
+  ],
+  "browserPlaybackSummary": [
+    {
+      "file": "the-last-wing-ep01-altwing-branded-final.mp4",
+      "status": "PASS",
+      "browser": "156.0.8078.79",
+      "frames": 2100,
+      "droppedVideoFrames": 0,
+      "consoleErrors": [],
+      "externalRequests": []
+    },
+    {
+      "file": "meet-wangdoo-discover-your-wing-promo.mp4",
+      "status": "PASS",
+      "browser": "156.0.8078.79",
+      "frames": 600,
+      "droppedVideoFrames": 2,
+      "consoleErrors": [],
+      "externalRequests": []
+    }
+  ],
+  "limitations": [
+    "No human audio audition was performed; voice timings, main audio identity and decoded loudness/true peak were checked.",
+    "Phone readability was inspected at 360 px through actual exported/Chromium-decoded frames, not a physical phone or every social-media interface.",
+    "The promo completed headless playback with two dropped display frames out of 600 under concurrent checking; all 600 encoded frames fully decoded.",
+    "Audience recall, entertainment and conversion outcomes have not been measured.",
+    "Website footage uses unchanged production assets through a TLS-verifying loopback mirror, rather than direct browser navigation with an untrusted certificate.",
+    "The existing model/reference-fidelity and mascot rights limitations are preserved; no new clearance or exclusive copyright is claimed."
+  ]
+}

@@ -1,0 +1,430 @@
+{
+  "canvas": [
+    1080,
+    1920
+  ],
+  "importantTextBottomLimit": 1620,
+  "mainWordmarkSource": "Actual production SiteHeader Brand component screenshot",
+  "introTiming": [
+    14,
+    16.7
+  ],
+  "decisionTiming": [
+    61,
+    66
+  ],
+  "mainEndingUnchanged": [
+    66,
+    70
+  ],
+  "text": [
+    {
+      "text": "AN ALTWING ORIGINAL",
+      "bounds": [
+        82,
+        185,
+        402,
+        203
+      ],
+      "fontPixels": 25,
+      "role": "opening identity",
+      "phoneEquivalentAt360px": 8.333333333333334
+    },
+    {
+      "text": "WANGDOO",
+      "bounds": [
+        96,
+        1354,
+        469,
+        1401
+      ],
+      "fontPixels": 62,
+      "role": "character identity",
+      "phoneEquivalentAt360px": 20.666666666666668
+    },
+    {
+      "text": "YOUR ALTWING GUIDE",
+      "bounds": [
+        98,
+        1435,
+        496,
+        1458
+      ],
+      "fontPixels": 32,
+      "role": "character relationship",
+      "phoneEquivalentAt360px": 10.666666666666666
+    },
+    {
+      "text": "A",
+      "bounds": [
+        88,
+        1382,
+        135,
+        1426
+      ],
+      "fontPixels": 60,
+      "role": "vote",
+      "phoneEquivalentAt360px": 20.0
+    },
+    {
+      "text": "OPEN THE",
+      "bounds": [
+        152,
+        1388,
+        356,
+        1414
+      ],
+      "fontPixels": 36,
+      "role": "vote",
+      "phoneEquivalentAt360px": 12.0
+    },
+    {
+      "text": "CHAMBER",
+      "bounds": [
+        152,
+        1434,
+        352,
+        1460
+      ],
+      "fontPixels": 36,
+      "role": "vote",
+      "phoneEquivalentAt360px": 12.0
+    },
+    {
+      "text": "B",
+      "bounds": [
+        543,
+        1382,
+        589,
+        1426
+      ],
+      "fontPixels": 60,
+      "role": "vote",
+      "phoneEquivalentAt360px": 20.0
+    },
+    {
+      "text": "RETURN TO",
+      "bounds": [
+        609,
+        1388,
+        841,
+        1414
+      ],
+      "fontPixels": 36,
+      "role": "vote",
+      "phoneEquivalentAt360px": 12.0
+    },
+    {
+      "text": "THE SHIP",
+      "bounds": [
+        609,
+        1434,
+        797,
+        1460
+      ],
+      "fontPixels": 36,
+      "role": "vote",
+      "phoneEquivalentAt360px": 12.0
+    },
+    {
+      "text": "COMMENT A OR B",
+      "bounds": [
+        268,
+        1503,
+        747,
+        1540
+      ],
+      "fontPixels": 48,
+      "role": "primary interaction",
+      "phoneEquivalentAt360px": 16.0
+    },
+    {
+      "text": "YOU DECIDE EPISODE 2",
+      "bounds": [
+        322,
+        1566,
+        690,
+        1586
+      ],
+      "fontPixels": 28,
+      "role": "vote",
+      "phoneEquivalentAt360px": 9.333333333333334
+    },
+    {
+      "text": "WANGDOO HAS HIS WINGS.",
+      "bounds": [
+        89,
+        384,
+        571,
+        407
+      ],
+      "fontPixels": 31,
+      "role": "brand connection",
+      "phoneEquivalentAt360px": 10.333333333333334
+    },
+    {
+      "text": "WHAT COULD YOURS BE?",
+      "bounds": [
+        88,
+        431,
+        680,
+        463
+      ],
+      "fontPixels": 42,
+      "role": "brand connection",
+      "phoneEquivalentAt360px": 14.0
+    },
+    {
+      "text": "FIND MY WING \u2014 ALTWING.ORG",
+      "bounds": [
+        89,
+        514,
+        714,
+        540
+      ],
+      "fontPixels": 35,
+      "role": "main website CTA",
+      "phoneEquivalentAt360px": 11.666666666666666
+    },
+    {
+      "text": "MEET WANGDOO",
+      "bounds": [
+        394,
+        141,
+        686,
+        164
+      ],
+      "fontPixels": 31,
+      "role": "support",
+      "phoneEquivalentAt360px": 10.333333333333334
+    },
+    {
+      "text": "WHAT IF YOU HAVEN\u2019T",
+      "bounds": [
+        210,
+        224,
+        869,
+        264
+      ],
+      "fontPixels": 52,
+      "role": "support",
+      "phoneEquivalentAt360px": 17.333333333333332
+    },
+    {
+      "text": "FOUND YOUR WING YET?",
+      "bounds": [
+        176,
+        290,
+        903,
+        330
+      ],
+      "fontPixels": 52,
+      "role": "support",
+      "phoneEquivalentAt360px": 17.333333333333332
+    },
+    {
+      "text": "YOUR ALTWING GUIDE",
+      "bounds": [
+        303,
+        1547,
+        775,
+        1576
+      ],
+      "fontPixels": 38,
+      "role": "support",
+      "phoneEquivalentAt360px": 12.666666666666666
+    },
+    {
+      "text": "THE LAST WING \u00b7 A CINEMATIC STORY",
+      "bounds": [
+        301,
+        1666,
+        776,
+        1684
+      ],
+      "fontPixels": 25,
+      "role": "support",
+      "phoneEquivalentAt360px": 8.333333333333334
+    },
+    {
+      "text": "WANGDOO HAS HIS WINGS.",
+      "bounds": [
+        206,
+        1540,
+        875,
+        1572
+      ],
+      "fontPixels": 43,
+      "role": "support",
+      "phoneEquivalentAt360px": 14.333333333333334
+    },
+    {
+      "text": "THE LAST WING \u00b7 A CINEMATIC STORY",
+      "bounds": [
+        301,
+        1666,
+        776,
+        1684
+      ],
+      "fontPixels": 25,
+      "role": "support",
+      "phoneEquivalentAt360px": 8.333333333333334
+    },
+    {
+      "text": "WHAT COULD YOURS BE?",
+      "bounds": [
+        202,
+        133,
+        879,
+        170
+      ],
+      "fontPixels": 48,
+      "role": "support",
+      "phoneEquivalentAt360px": 16.0
+    },
+    {
+      "text": "ACTUAL ALTWING WEBSITE",
+      "bounds": [
+        370,
+        1736,
+        709,
+        1754
+      ],
+      "fontPixels": 25,
+      "role": "support",
+      "phoneEquivalentAt360px": 8.333333333333334
+    },
+    {
+      "text": "EXPLORE ENGINEERING.",
+      "bounds": [
+        222,
+        189,
+        858,
+        225
+      ],
+      "fontPixels": 47,
+      "role": "support",
+      "phoneEquivalentAt360px": 15.666666666666666
+    },
+    {
+      "text": "TRY REAL CHALLENGES.",
+      "bounds": [
+        252,
+        258,
+        829,
+        290
+      ],
+      "fontPixels": 43,
+      "role": "support",
+      "phoneEquivalentAt360px": 14.333333333333334
+    },
+    {
+      "text": "THE LOST SENSOR LAB",
+      "bounds": [
+        322,
+        491,
+        759,
+        516
+      ],
+      "fontPixels": 34,
+      "role": "support",
+      "phoneEquivalentAt360px": 11.333333333333334
+    },
+    {
+      "text": "Discover what interests you.",
+      "bounds": [
+        262,
+        1517,
+        819,
+        1555
+      ],
+      "fontPixels": 39,
+      "role": "support",
+      "phoneEquivalentAt360px": 13.0
+    },
+    {
+      "text": "ACTUAL INTERACTIVE LAB CAPTURE",
+      "bounds": [
+        314,
+        1646,
+        765,
+        1664
+      ],
+      "fontPixels": 25,
+      "role": "support",
+      "phoneEquivalentAt360px": 8.333333333333334
+    },
+    {
+      "text": "Website activities are educational simulations.",
+      "bounds": [
+        238,
+        1717,
+        843,
+        1737
+      ],
+      "fontPixels": 26,
+      "role": "support",
+      "phoneEquivalentAt360px": 8.666666666666666
+    },
+    {
+      "text": "Everyone has their own wings.",
+      "bounds": [
+        272,
+        744,
+        809,
+        778
+      ],
+      "fontPixels": 35,
+      "role": "support",
+      "phoneEquivalentAt360px": 11.666666666666666
+    },
+    {
+      "text": "Find My Wing",
+      "bounds": [
+        386,
+        939,
+        693,
+        978
+      ],
+      "fontPixels": 40,
+      "role": "promo CTA",
+      "phoneEquivalentAt360px": 13.333333333333334
+    },
+    {
+      "text": "ALTWING.ORG",
+      "bounds": [
+        217,
+        1104,
+        863,
+        1166
+      ],
+      "fontPixels": 82,
+      "role": "promo URL",
+      "phoneEquivalentAt360px": 27.333333333333332
+    },
+    {
+      "text": "LINK IN BIO",
+      "bounds": [
+        442,
+        1228,
+        637,
+        1250
+      ],
+      "fontPixels": 30,
+      "role": "support",
+      "phoneEquivalentAt360px": 10.0
+    },
+    {
+      "text": "Story Wings are fictional; they are not website abilities.",
+      "bounds": [
+        194,
+        1685,
+        887,
+        1709
+      ],
+      "fontPixels": 25,
+      "role": "support",
+      "phoneEquivalentAt360px": 8.333333333333334
+    }
+  ]
+}

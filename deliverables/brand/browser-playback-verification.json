@@ -1,0 +1,162 @@
+{
+  "status": "PASS",
+  "method": "Complete real-time playback of both actual exports plus requested seeks and phone-sized decoded-frame images in headless Chromium; no human audio audition",
+  "results": [
+    {
+      "file": "the-last-wing-ep01-altwing-branded-final.mp4",
+      "mediaSHA256": "e6780fb9c2e70eb094aaa94d36345dc147183525ad1b655a633dff761a5059e8",
+      "browser": "156.0.8078.79",
+      "viewport": {
+        "width": 360,
+        "height": 640
+      },
+      "humanAudioAudition": false,
+      "consoleErrors": [],
+      "externalRequests": [],
+      "screenshots": [
+        {
+          "file": "phone-episode-0.7.png",
+          "requestedTime": 0.7,
+          "actualTime": 0.7,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-episode-2.png",
+          "requestedTime": 2,
+          "actualTime": 2,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-episode-14.5.png",
+          "requestedTime": 14.5,
+          "actualTime": 14.5,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-episode-16.png",
+          "requestedTime": 16,
+          "actualTime": 16,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-episode-22.png",
+          "requestedTime": 22,
+          "actualTime": 22,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-episode-49.5.png",
+          "requestedTime": 49.5,
+          "actualTime": 49.5,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-episode-55.png",
+          "requestedTime": 55,
+          "actualTime": 55,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-episode-57.png",
+          "requestedTime": 57,
+          "actualTime": 57,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-episode-63.5.png",
+          "requestedTime": 63.5,
+          "actualTime": 63.5,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-episode-67.52.png",
+          "requestedTime": 67.52,
+          "actualTime": 67.52,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-episode-69.9.png",
+          "requestedTime": 69.9,
+          "actualTime": 69.9,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        }
+      ],
+      "status": "PASS",
+      "playback": {
+        "ended": true,
+        "duration": 70,
+        "width": 1080,
+        "height": 1920,
+        "currentTime": 70,
+        "elapsedSeconds": 70.36420000001789,
+        "totalVideoFrames": 2100,
+        "droppedVideoFrames": 0,
+        "presentedCallbacks": 2099,
+        "error": null
+      }
+    },
+    {
+      "file": "meet-wangdoo-discover-your-wing-promo.mp4",
+      "mediaSHA256": "36679cc238a9b7be3989dd2b615d64eb2cf1f29abc3a3f52da282769ed392597",
+      "browser": "156.0.8078.79",
+      "viewport": {
+        "width": 360,
+        "height": 640
+      },
+      "humanAudioAudition": false,
+      "consoleErrors": [],
+      "externalRequests": [],
+      "screenshots": [
+        {
+          "file": "phone-promo-0.7.png",
+          "requestedTime": 0.7,
+          "actualTime": 0.7,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-promo-4.5.png",
+          "requestedTime": 4.5,
+          "actualTime": 4.5,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-promo-7.8.png",
+          "requestedTime": 7.8,
+          "actualTime": 7.8,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-promo-9.8.png",
+          "requestedTime": 9.8,
+          "actualTime": 9.8,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-promo-13.5.png",
+          "requestedTime": 13.5,
+          "actualTime": 13.5,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        },
+        {
+          "file": "phone-promo-18.5.png",
+          "requestedTime": 18.5,
+          "actualTime": 18.5,
+          "method": "Actual Chromium-decoded video frame read through Canvas at 360 x 640; avoids stale headless compositor screenshots"
+        }
+      ],
+      "status": "PASS",
+      "playback": {
+        "ended": true,
+        "duration": 20,
+        "width": 1080,
+        "height": 1920,
+        "currentTime": 20,
+        "elapsedSeconds": 20.4355,
+        "totalVideoFrames": 600,
+        "droppedVideoFrames": 2,
+        "presentedCallbacks": 596,
+        "error": null
+      }
+    }
+  ]
+}

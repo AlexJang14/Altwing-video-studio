@@ -1,0 +1,28 @@
+name: Publish inspected AltWing brand edit and promotional Reel
+on:
+  push:
+    branches: [codex/ep01-altwing-brand-conversion]
+    paths: [docs/brand/PUBLISH-REQUEST.json]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Verify exact inspected media and publish delivery without rerendering
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/brand/publish.py --publish
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: AltWing-brand-edit-publication-receipt
+          path: |
+            work/brand/publication-verification.json
+            work/brand/publication/MANIFEST.json
+            work/brand/publication/source-integrity-verification.json
+          retention-days: 30

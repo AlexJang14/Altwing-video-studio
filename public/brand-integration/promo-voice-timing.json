@@ -1,0 +1,40 @@
+{
+  "voice": "Licensed stock Kokoro am_michael, same narrator as the main episode; no identity cloning",
+  "modelLicense": "Apache-2.0",
+  "runtimeLicense": "MIT",
+  "humanAudioAudition": false,
+  "lines": [
+    {
+      "file": "promo-voice-wings.wav",
+      "start": 3.2,
+      "end": 4.666875,
+      "text": "Wangdoo has his Wings.",
+      "sampleRate": 24000,
+      "sha256": "807dc245f0e973c85a4a3e203e5e7feb3a82535021ed22a09257f42327af3e10"
+    },
+    {
+      "file": "promo-voice-question.wav",
+      "start": 7.2,
+      "end": 8.553416666666667,
+      "text": "What could yours be?",
+      "sampleRate": 24000,
+      "sha256": "7e03892b8a54b0a096a31340be7ac084f794382488a3d17c166507e41941ed6a"
+    },
+    {
+      "file": "promo-voice-explore.wav",
+      "start": 11.05,
+      "end": 15.66375,
+      "text": "Explore engineering. Try real challenges. Discover what interests you.",
+      "sampleRate": 24000,
+      "sha256": "27c9915a678aca157604f43def0d48ff17a72e9df3030513bd43247f7a490274"
+    },
+    {
+      "file": "promo-voice-cta.wav",
+      "start": 16.35,
+      "end": 18.754458333333336,
+      "text": "Find My Wing at Alt Wing dot org.",
+      "sampleRate": 24000,
+      "sha256": "c468e716f223528681546a1038e906e73bcd73989b478f86896ce023717fc303"
+    }
+  ]
+}

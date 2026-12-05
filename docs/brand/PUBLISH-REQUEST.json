@@ -1,0 +1,26 @@
+{
+  "baseFilmCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+  "baseMP4_SHA256": "a912370fcaf7f9ed0d53a772e737b051e5c2e3867f7319e0b1a746aee8bc5c49",
+  "preservedSourceBaseline": "194ea2a",
+  "releaseType": "Targeted brand overlays and separate genuine-product promotional Reel; no 3D rerender",
+  "films": [
+    {
+      "file": "the-last-wing-ep01-altwing-branded-final.mp4",
+      "sha256": "e6780fb9c2e70eb094aaa94d36345dc147183525ad1b655a633dff761a5059e8",
+      "bytes": 24564845,
+      "duration": 70.0
+    },
+    {
+      "file": "meet-wangdoo-discover-your-wing-promo.mp4",
+      "sha256": "36679cc238a9b7be3989dd2b615d64eb2cf1f29abc3a3f52da282769ed392597",
+      "bytes": 3233081,
+      "duration": 20.0
+    }
+  ],
+  "technicalChecks": "PASS",
+  "sampledVisualChecks": "PASS for listed checks",
+  "humanAudioAudition": "UNVERIFIED",
+  "liveWebsiteChanges": false,
+  "episode2Produced": false,
+  "previousVersionsPreserved": true
+}

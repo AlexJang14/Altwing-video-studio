@@ -1,0 +1,35 @@
+1
+00:00:00,300 --> 00:00:03,239
+Someone in space is calling your penguin's name.
+
+2
+00:00:04,600 --> 00:00:06,920
+The signal came from an abandoned station.
+
+3
+00:00:07,100 --> 00:00:09,063
+But Wangdoo has never been there.
+
+4
+00:00:11,350 --> 00:00:15,283
+Wangdoo has always been your little exploration companion.
+
+5
+00:00:23,000 --> 00:00:25,411
+His Wing helps you find what you can't see.
+
+6
+00:00:44,100 --> 00:00:46,407
+You finally find who sent the message.
+
+7
+00:00:49,350 --> 00:00:50,719
+It's another Wangdoo.
+
+8
+00:00:53,000 --> 00:00:54,393
+There's another Wangdoo.
+
+9
+00:00:56,100 --> 00:00:58,330
+And the one you brought... isn't the first.
