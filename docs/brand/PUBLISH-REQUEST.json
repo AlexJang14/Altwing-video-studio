@@ -23,5 +23,5 @@
   "liveWebsiteChanges": false,
   "episode2Produced": false,
   "previousVersionsPreserved": true,
-  "publicationRetry": "Use the create/PATCH response directly instead of immediately looking up a newly created draft in the releases list. Only an empty unpublished draft may follow this publication-only correction; inspected media is unchanged."
+  "publicationRetry": "Address this task's unpublished draft by fixed release ID 470471922, explicitly retain tag_name in updates, and upload by release ID. GitHub changed the pending tag to an untagged value after a target-only PATCH. Only an empty draft may follow a publication-only correction. The ZIP uses reproducible commit timestamps. Inspected media is unchanged."
 }

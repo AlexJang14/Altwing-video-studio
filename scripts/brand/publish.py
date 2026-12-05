@@ -1,8 +1,10 @@
 """Publish the exact inspected edits. Packages source; never rerenders film or touches Sites."""
 from pathlib import Path
 from urllib.request import Request,urlopen
-import subprocess,json,hashlib,zipfile,shutil,argparse
+import subprocess,json,hashlib,zipfile,shutil,argparse,datetime
+from urllib.parse import quote
 R=Path(__file__).resolve().parents[2];REPO='AlexJang14/Altwing-video-studio';TAG='ep01-altwing-brand-integration-v1'
+RELEASE_ID=470471922  # This task's verified empty draft; no previous published release is edited.
 NATIVE_SHA='a912370fcaf7f9ed0d53a772e737b051e5c2e3867f7319e0b1a746aee8bc5c49';NATIVE_NAME='the-last-wing-ep01-who-called-wangdoo-final.mp4'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def command(*args):return subprocess.check_output(list(args),cwd=R,text=True)
@@ -30,11 +32,15 @@ def prepare():
  assert sha(native)==NATIVE_SHA,'Stop: native input differs'
  source=out/'altwing-brand-integration-editable-source.zip'
  selected=[n for n in tracked if n.startswith(('scripts/brand/','docs/brand/','public/brand-integration/'))or n in ['public/fonts/DejaVuSans.ttf','public/fonts/DejaVuSans-Bold.ttf','public/fonts/LICENSE.txt','docs/call/LICENSES.md']]
+ stamp=tuple(datetime.datetime.fromtimestamp(int(command('git','show','-s','--format=%ct','HEAD').strip()),datetime.timezone.utc).timetuple())[:6]
  with zipfile.ZipFile(source,'w',zipfile.ZIP_DEFLATED,compresslevel=6)as z:
+  def add(name,data):
+   entry=zipfile.ZipInfo('AltWing-brand-integration/'+name,date_time=stamp);entry.create_system=3;entry.external_attr=0o100644<<16
+   z.writestr(entry,data,compress_type=zipfile.ZIP_DEFLATED,compresslevel=6)
   for n in selected:
-   assert not Path(n).name.startswith('.env');z.write(R/n,'AltWing-brand-integration/'+n)
-  z.write(native,'AltWing-brand-integration/input/'+NATIVE_NAME)
-  z.writestr('AltWing-brand-integration/SOURCE-REVISION.json',json.dumps({'sourceCommit':commit,'nativeRenderCommit':'5ba43e446bac94e503bf54b9830c8c03a8f32e23','baseFilmSHA256':NATIVE_SHA,'completeEarlier3DSource':'https://github.com/'+REPO+'/releases/tag/who-called-wangdoo-5ba43e44','scope':'Complete editable 2D changes, product captures, voice assets and exact encoded base film; previous 3D project preserved separately'},indent=2)+'\n')
+   assert not Path(n).name.startswith('.env');add(n,(R/n).read_bytes())
+  add('input/'+NATIVE_NAME,native.read_bytes())
+  add('SOURCE-REVISION.json',(json.dumps({'sourceCommit':commit,'nativeRenderCommit':'5ba43e446bac94e503bf54b9830c8c03a8f32e23','baseFilmSHA256':NATIVE_SHA,'completeEarlier3DSource':'https://github.com/'+REPO+'/releases/tag/who-called-wangdoo-5ba43e44','scope':'Complete editable 2D changes, product captures, voice assets and exact encoded base film; previous 3D project preserved separately'},indent=2)+'\n').encode())
  with zipfile.ZipFile(source)as z:
   assert z.testzip()is None
   for n in selected:assert z.read('AltWing-brand-integration/'+n)==(R/n).read_bytes(),n
@@ -44,14 +50,12 @@ def prepare():
  manifest={'sourceCommit':commit,'nativeBaseSHA256':NATIVE_SHA,'files':[{'name':p.name,'bytes':p.stat().st_size,'sha256':sha(p)}for p in sorted(out.iterdir())if p.is_file()and p.name!='MANIFEST.json']}
  (out/'MANIFEST.json').write_text(json.dumps(manifest,indent=2)+'\n');return out,manifest
 def publish(out,m):
- releases=api(f'repos/{REPO}/releases?per_page=100&release_check={m["sourceCommit"]}');release=next((r for r in releases if r['tag_name']==TAG),None)
- if release is None:
-  release=json.loads(command('gh','api','--method','POST',f'repos/{REPO}/releases','-f','tag_name='+TAG,'-f','target_commitish='+m['sourceCommit'],'-F','draft=true','-f','name=Episode 1 — AltWing Branded Edition + Meet Wangdoo Promo','-f','body=Verified asset upload in progress.'))
+ release=api(f'repos/{REPO}/releases/{RELEASE_ID}')
+ assert release['name']=='Episode 1 — AltWing Branded Edition + Meet Wangdoo Promo','Stop on an unexpected release identity'
  assert release['draft'],'Stop: release is already public'
- if release['target_commitish']!=m['sourceCommit']:
+ if release['target_commitish']!=m['sourceCommit']or release['tag_name']!=TAG:
   assert not release['assets'],'Stop: a different source revision already has uploaded assets'
-  # An empty unpublished draft may follow the corrected publication-only revision.
-  release=json.loads(command('gh','api','--method','PATCH',f'repos/{REPO}/releases/{release["id"]}','-f','target_commitish='+m['sourceCommit']))
+  release=json.loads(command('gh','api','--method','PATCH',f'repos/{REPO}/releases/{RELEASE_ID}','-f','tag_name='+TAG,'-f','target_commitish='+m['sourceCommit']))
  assert release['draft']and release['target_commitish']==m['sourceCommit'],'Stop on an unexpected existing release state'
  base=f'https://github.com/{REPO}/releases/download/{TAG}/'
  notes=f'''[Download the full 70-second branded episode]({base}the-last-wing-ep01-altwing-branded-final.mp4)
@@ -70,18 +74,22 @@ Source commit: `{m['sourceCommit']}`. Previous films and their complete 3D sourc
 
 [Changes and reproduction]({base}changes-and-reproduction.md) · [Verification]({base}brand-verification.json) · [Browser results]({base}browser-playback-verification.json) · [Checksums]({base}MANIFEST.json)
 '''
- notes_path=out.parent/'release-notes.md';notes_path.write_text(notes);command('gh','release','edit',TAG,'--notes-file',str(notes_path))
+ notes_path=out.parent/'release-notes.md';notes_path.write_text(notes)
+ payload_path=out.parent/'release-payload.json';payload={'tag_name':TAG,'target_commitish':m['sourceCommit'],'name':release['name'],'body':notes,'draft':True,'prerelease':False};payload_path.write_text(json.dumps(payload))
+ release=json.loads(command('gh','api','--method','PATCH',f'repos/{REPO}/releases/{RELEASE_ID}','--input',str(payload_path)))
+ assert release['tag_name']==TAG and release['draft']
  expected=m['files']+[{'name':'MANIFEST.json','bytes':(out/'MANIFEST.json').stat().st_size,'sha256':sha(out/'MANIFEST.json')}];existing={a['name']:a for a in release['assets']};missing=[]
  for f in expected:
   if f['name']in existing:
    a=existing[f['name']];assert a['size']==f['bytes']and a.get('digest')=='sha256:'+f['sha256'],'Existing asset mismatch'
   else:missing.append(str(out/f['name']))
- if missing:command('gh','release','upload',TAG,*missing)
+ for file in missing:
+  command('gh','api','--hostname','uploads.github.com','--method','POST',f'repos/{REPO}/releases/{RELEASE_ID}/assets?name='+quote(Path(file).name),'-H','Content-Type: application/octet-stream','--input',file)
  actual=api(f'repos/{REPO}/releases/{release["id"]}');assets={x['name']:x for x in actual['assets']};assert len(assets)==len(expected)
  for f in expected:
   a=assets[f['name']];assert a['size']==f['bytes']
   if a.get('digest'):assert a['digest']=='sha256:'+f['sha256']
- command('gh','release','edit',TAG,'--draft=false','--latest');actual=api(f'repos/{REPO}/releases/{release["id"]}');assert not actual['draft']
+ payload.update({'draft':False,'make_latest':'true'});payload_path.write_text(json.dumps(payload));actual=json.loads(command('gh','api','--method','PATCH',f'repos/{REPO}/releases/{RELEASE_ID}','--input',str(payload_path)));assert not actual['draft']and actual['tag_name']==TAG
  receipt={'status':'PASS','sourceCommit':m['sourceCommit'],'releaseURL':actual['html_url'],'releaseID':actual['id'],'assets':len(expected),'assetSizesVerified':True,'providedServerDigestsVerified':True,'noRenderingDuringPublication':True,'liveAltWingChanges':False}
  (out.parent/'publication-verification.json').write_text(json.dumps(receipt,indent=2)+'\n');print(json.dumps(receipt),flush=True)
 if __name__=='__main__':
