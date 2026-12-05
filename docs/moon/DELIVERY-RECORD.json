@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "publicReleaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/ep01-the-moon-opened-v1",
+  "sourceCommit": "ca1f35ce9b7bf6f92d1e0625e17a5569a1e07208",
+  "publicGETs": [
+    {
+      "file": "the-last-wing-ep01-the-moon-opened-final.mp4",
+      "HTTP": 200,
+      "bytes": 44190511,
+      "sha256": "62bc4919ee78f18a952276115998fb9bc7901c32db243bb43abeeffa523b35b5",
+      "matchesPublishedManifest": true,
+      "authentication": false
+    },
+    {
+      "file": "the-moon-opened-complete-editable-source.zip",
+      "HTTP": 200,
+      "bytes": 275471873,
+      "sha256": "4e73157498220b4d5757d2270d38ea2ec0db5f2ad7fe509414cf3519e91f75d4",
+      "matchesPublishedManifest": true,
+      "authentication": false
+    },
+    {
+      "file": "meet-wangdoo-moon-opened-altwing-promo.mp4",
+      "HTTP": 200,
+      "bytes": 4496969,
+      "sha256": "22b46449aae2b594f53dbae3ddaaf879f8863cd6fb3844cb83b8a0c4a85413b7",
+      "matchesPublishedManifest": true,
+      "authentication": false
+    }
+  ],
+  "downloadedSourceZIP": {
+    "CRC": "PASS",
+    "entries": 1105,
+    "sourceCommit": "ca1f35ce9b7bf6f92d1e0625e17a5569a1e07208",
+    "renderCommit": "4889b57cac7c9d6ab5839106e768d4424ec5cdb8",
+    "finalModelHashVerified": true
+  },
+  "publishedSourceIntegrity": {
+    "status": "PASS",
+    "sourceCommit": "ca1f35ce9b7bf6f92d1e0625e17a5569a1e07208",
+    "trackedFilesCompared": 1104,
+    "ZIP_CRC": "PASS",
+    "sourceZIP_SHA256": "4e73157498220b4d5757d2270d38ea2ec0db5f2ad7fe509414cf3519e91f75d4",
+    "renderingDuringPublication": false
+  },
+  "publicHEADs": [
+    {
+      "file": "episode1-moon-contact-sheet-final.jpg",
+      "HTTP": 200,
+      "ContentLength": "1189794"
+    },
+    {
+      "file": "quality-control-report.md",
+      "HTTP": 200,
+      "ContentLength": "2663"
+    },
+    {
+      "file": "wangdoo-model-and-reference-availability.jpg",
+      "HTTP": 200,
+      "ContentLength": "154295"
+    },
+    {
+      "file": "instagram-caption.txt",
+      "HTTP": 200,
+      "ContentLength": "583"
+    },
+    {
+      "file": "pinned-comment.txt",
+      "HTTP": 200,
+      "ContentLength": "189"
+    },
+    {
+      "file": "episode1-narration.srt",
+      "HTTP": 200,
+      "ContentLength": "673"
+    },
+    {
+      "file": "wangdoo-moon-hero.blend",
+      "HTTP": 200,
+      "ContentLength": "26250528"
+    },
+    {
+      "file": "wangdoo-moon-hero.glb",
+      "HTTP": 200,
+      "ContentLength": "48036952"
+    }
+  ],
+  "initialReadFailure": "One transient 502 on first manifest GET; subsequent anonymous browser-UA requests and actual complete downloads succeeded",
+  "credentialsUsedForPublicDownloads": false,
+  "releaseID": 470565485,
+  "tag": "ep01-the-moon-opened-v1",
+  "renderedCommit": "4889b57cac7c9d6ab5839106e768d4424ec5cdb8",
+  "finishingCommit": "c1a381627cb03c70b09b6eab50b508cd638d5319",
+  "publicationCommit": "ca1f35ce9b7bf6f92d1e0625e17a5569a1e07208",
+  "finishingRun": {
+    "id": 47572337399,
+    "conclusion": "success"
+  },
+  "publicationRun": {
+    "id": 47572916756,
+    "conclusion": "success"
+  },
+  "allWorkingSourceChangesCommitted": true,
+  "productionWebsiteOrDatabaseChanged": false,
+  "episode2Produced": false,
+  "note": "This delivery record is post-publication metadata only; the published source ZIP and tag identify the exact source/publication commit."
+}
