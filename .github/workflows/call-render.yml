@@ -120,6 +120,7 @@ jobs:
           CHROME_PATH=$(command -v google-chrome) node scripts/call/playback.mjs
           CHROME_PATH=$(command -v google-chrome) node scripts/call/continuous-playback.mjs
           python3 scripts/call/check-audio.py
+          python3 scripts/call/promo.py
           python3 scripts/call/package.py
       - uses: actions/upload-artifact@v4
         if: always()
@@ -128,10 +129,3 @@ jobs:
           path: work/call/deliverables/
           compression-level: 0
           retention-days: 30
-      - name: Publish verified film and editable source
-        if: needs.prepare.outputs.mode == 'final'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          TAG="who-called-wangdoo-${GITHUB_SHA:0:8}"
-          gh release create "$TAG" --target "$GITHUB_SHA" --title "The Last Wing — Episode 1: Who Called Wangdoo" --notes-file work/call/deliverables/quality-control-report.txt work/call/deliverables/the-last-wing-ep01-who-called-wangdoo-final.mp4 work/call/deliverables/the-last-wing-ep01-who-called-wangdoo-final-preview.mp4 work/call/deliverables/the-last-wing-ep01-who-called-wangdoo-editable-source.zip work/call/deliverables/wangdoo-coherent-model-and-wings.zip work/call/deliverables/wangdoo-coherent.glb work/call/deliverables/wangdoo-coherent.blend work/call/deliverables/wangdoo-coherent-eight-views.jpg work/call/deliverables/episode1-contact-sheet-final.jpg work/call/deliverables/quality-control-report.txt work/call/deliverables/quality-control-report.json work/call/deliverables/narration.srt work/call/deliverables/narration-script.txt work/call/deliverables/reference-comparison.md work/call/deliverables/scout-transformation.mp4 work/call/deliverables/instagram-caption.txt work/call/deliverables/pinned-comment.txt work/call/deliverables/MANIFEST.json

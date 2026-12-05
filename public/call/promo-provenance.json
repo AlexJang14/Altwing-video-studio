@@ -1,0 +1,12 @@
+{
+  "duration": 12,
+  "voice": "Licensed stock Kokoro am_michael; no cloning",
+  "spokenText": "Try the Lost Sensor Lab. Explore engineering, and find your own wing at Alt Wing dot org.",
+  "voiceDuration": 6.083916666666667,
+  "websiteCapture": "public/empty-room/altwing-lost-sensor.mp4",
+  "captureProvenance": "public/empty-room/product-provenance.json",
+  "capturedAtUTC": "2026-11-25T21:37:19.767Z",
+  "newProductionRequests": 0,
+  "newProductionWrites": 0,
+  "fictionalWingsClaimedPlayable": false
+}
