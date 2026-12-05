@@ -23,5 +23,5 @@
   "liveWebsiteChanges": false,
   "episode2Produced": false,
   "previousVersionsPreserved": true,
-  "publicationRetry": "Address this task's unpublished draft by fixed release ID 470471922, explicitly retain tag_name in updates, and upload by release ID. GitHub changed the pending tag to an untagged value after a target-only PATCH. Only an empty draft may follow a publication-only correction. The ZIP uses reproducible commit timestamps. Inspected media is unchanged."
+  "publicationRetry": "Address this task's unpublished draft by fixed release ID 470471922, explicitly retain tag_name in updates, and POST assets to the exact uploads.github.com URL with the existing Actions job token. No credential values are logged or redirected. gh api --hostname incorrectly targeted api.uploads.github.com. Only an empty draft may follow a publication-only correction. ZIP timestamps are reproducible. Inspected media is unchanged."
 }

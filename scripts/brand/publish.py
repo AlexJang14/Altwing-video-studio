@@ -1,7 +1,7 @@
 """Publish the exact inspected edits. Packages source; never rerenders film or touches Sites."""
 from pathlib import Path
-from urllib.request import Request,urlopen
-import subprocess,json,hashlib,zipfile,shutil,argparse,datetime
+from urllib.request import Request,urlopen,build_opener,HTTPRedirectHandler
+import subprocess,json,hashlib,zipfile,shutil,argparse,datetime,os
 from urllib.parse import quote
 R=Path(__file__).resolve().parents[2];REPO='AlexJang14/Altwing-video-studio';TAG='ep01-altwing-brand-integration-v1'
 RELEASE_ID=470471922  # This task's verified empty draft; no previous published release is edited.
@@ -84,7 +84,15 @@ Source commit: `{m['sourceCommit']}`. Previous films and their complete 3D sourc
    a=existing[f['name']];assert a['size']==f['bytes']and a.get('digest')=='sha256:'+f['sha256'],'Existing asset mismatch'
   else:missing.append(str(out/f['name']))
  for file in missing:
-  command('gh','api','--hostname','uploads.github.com','--method','POST',f'repos/{REPO}/releases/{RELEASE_ID}/assets?name='+quote(Path(file).name),'-H','Content-Type: application/octet-stream','--input',file)
+  # gh api --hostname prepends api. to this special upload host; use its exact REST URL.
+  class NoRedirect(HTTPRedirectHandler):
+   def redirect_request(self,*args,**kwargs):return None
+  endpoint=f'https://uploads.github.com/repos/{REPO}/releases/{RELEASE_ID}/assets?name='+quote(Path(file).name)
+  request=Request(endpoint,data=Path(file).read_bytes(),headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/octet-stream','Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'AltWing-Verified-Delivery'},method='POST')
+  with build_opener(NoRedirect).open(request,timeout=180)as response:asset=json.load(response)
+  assert asset['size']==Path(file).stat().st_size
+  if asset.get('digest'):assert asset['digest']=='sha256:'+sha(Path(file))
+  print('Uploaded and verified',Path(file).name,flush=True)
  actual=api(f'repos/{REPO}/releases/{release["id"]}');assets={x['name']:x for x in actual['assets']};assert len(assets)==len(expected)
  for f in expected:
   a=assets[f['name']];assert a['size']==f['bytes']
