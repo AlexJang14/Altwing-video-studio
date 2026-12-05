@@ -77,7 +77,7 @@ export function camera(t:number):Shot{
  if(t<10.5)return{p:blendV([18,13,-56],[13,10,-45],ramp(t,7.4,10.5)),look:[0,4,-15],fov:63};
  if(t<12.4)return{p:[.10,1.16,3.85],look:[-.1,.82,1.5],fov:59};
  if(t<14.6)return{p:[-.52,1.16,2.75],look:[-.32,.78,1.39],fov:49};
- if(t<20.9){const u=ramp(t,14.6,20.9),ang=t<18.3?Math.PI*ramp(t,14.6,18.3):Math.PI+(2*Math.PI-1.05-Math.PI)*ramp(t,18.3,20.9);return{p:[w.p[0]+Math.sin(ang)*2.45,1.12,w.p[2]+Math.cos(ang)*2.45],look:[w.p[0],.51,w.p[2]],fov:74};}
+ if(t<20.9){const u=ramp(t,14.6,20.9),ang=t<18.3?-Math.PI*ramp(t,14.6,18.3):-Math.PI+(Math.PI-1.05)*ramp(t,18.3,20.9);return{p:[w.p[0]+Math.sin(ang)*1.85,1.12,w.p[2]+Math.cos(ang)*2.45],look:[w.p[0],.51,w.p[2]],fov:74};}
  if(t<23.2)return{p:[-.30,1.40,4.5],look:[.1,.85,-.7],fov:74};
  if(t<25.5)return{p:[-1.70,1.25,1.70],look:[.30,.85,-.45],fov:72};
  if(t<27.5)return{p:[1.95,1.30,.12],look:[1.08,1.12,-1.02],fov:50};

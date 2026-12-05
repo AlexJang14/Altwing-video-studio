@@ -96,6 +96,12 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - name: Require completed successful source preview before reusing sections
+        if: needs.prepare.outputs.reuse != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REUSE_RUN: ${{ needs.prepare.outputs.reuse }}
+        run: gh run watch "$REUSE_RUN" --exit-status --interval 20
       - if: needs.prepare.outputs.reuse != ''
         uses: actions/download-artifact@v4
         with:
@@ -135,6 +141,7 @@ jobs:
           CHROME_PATH=$(command -v google-chrome) node scripts/signal/playback.mjs "$MODE"
           CHROME_PATH=$(command -v google-chrome) node scripts/signal/continuous-playback.mjs "$MODE"
           python3 scripts/signal/audio-check.py "$MODE"
+          python3 scripts/signal/black-check.py "$MODE"
           cp work/signal/model-motion-validation.json work/signal/deliverables/
           cp -r work/signal/characters work/signal/deliverables/characters
       - uses: actions/upload-artifact@v4
