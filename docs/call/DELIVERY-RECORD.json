@@ -1,0 +1,117 @@
+{
+  "status": "DELIVERED \u2014 public main MP4 downloaded and checksum verified without authentication",
+  "releaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/who-called-wangdoo-5ba43e44",
+  "filmURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/download/who-called-wangdoo-5ba43e44/the-last-wing-ep01-who-called-wangdoo-final.mp4",
+  "nativeRenderCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+  "editableSourceArchiveCommit": "7e98021689e1a4efac0236c4462b36aa6fdd052b",
+  "nativeRunURL": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47492489555",
+  "nativeRunJobsSucceeded": 19,
+  "publicationRunURL": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47495807328",
+  "publicationRunConclusion": "success",
+  "publicationReceipt": {
+    "status": "PASS",
+    "releaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/who-called-wangdoo-5ba43e44",
+    "tag": "who-called-wangdoo-5ba43e44",
+    "releaseID": 470123503,
+    "renderSourceCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+    "sourceArchiveCommit": "7e98021689e1a4efac0236c4462b36aa6fdd052b",
+    "assetsUploaded": 36,
+    "allAssetSizesVerified": true,
+    "providedServerDigestsVerified": true,
+    "mainMP4SHA256": "a912370fcaf7f9ed0d53a772e737b051e5c2e3867f7319e0b1a746aee8bc5c49",
+    "nativeRun": 47492489555,
+    "sourceFilesCompared": 986,
+    "productionAltWingChanges": false
+  },
+  "publicDeliveryVerification": {
+    "status": "PASS",
+    "releaseURL": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/who-called-wangdoo-5ba43e44",
+    "renderSourceCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+    "sourceArchiveCommit": "7e98021689e1a4efac0236c4462b36aa6fdd052b",
+    "publicRequestsAuthenticated": false,
+    "checks": [
+      {
+        "file": "the-last-wing-ep01-who-called-wangdoo-final.mp4",
+        "status": "PASS",
+        "anonymousHTTP": 200,
+        "fullDownloadBytes": 20952423,
+        "sha256": "a912370fcaf7f9ed0d53a772e737b051e5c2e3867f7319e0b1a746aee8bc5c49"
+      },
+      {
+        "file": "the-last-wing-ep01-who-called-wangdoo-editable-source.zip",
+        "status": "PASS for public accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 181668976,
+        "manifestBytes": 181668976
+      },
+      {
+        "file": "the-last-wing-ep01-who-called-wangdoo-final-preview.mp4",
+        "status": "PASS for public accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 5544864,
+        "manifestBytes": 5544864
+      },
+      {
+        "file": "wangdoo-coherent-model-and-wings.zip",
+        "status": "PASS for public accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 9481501,
+        "manifestBytes": 9481501
+      },
+      {
+        "file": "altwing-who-called-wangdoo-product-promo.mp4",
+        "status": "PASS for public accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 985507,
+        "manifestBytes": 985507
+      },
+      {
+        "file": "episode1-contact-sheet-final.jpg",
+        "status": "PASS for public accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 824533,
+        "manifestBytes": 824533
+      },
+      {
+        "file": "quality-control-report.txt",
+        "status": "PASS for public accessibility",
+        "anonymousHTTP": 200,
+        "contentLength": 2077,
+        "manifestBytes": 2077
+      }
+    ],
+    "sourceIntegrity": {
+      "status": "PASS",
+      "renderSourceCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+      "sourceArchiveCommit": "7e98021689e1a4efac0236c4462b36aa6fdd052b",
+      "trackedFilesCompared": 986,
+      "mismatches": [],
+      "sourceZIP_CRC": "PASS",
+      "method": "Clean committed checkout; every archived tracked file compared byte-for-byte to that checkout",
+      "renderingCodeAndAssetsChangedSinceNativeRender": false,
+      "archiveSHA256": "a4ed7d3087e36aaedec1f71fc4fb1b5cb00fc7db4980cd4ee57307443fb4934b"
+    }
+  },
+  "media": {
+    "durationSeconds": 70,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 2100,
+    "videoCodec": "H.264 yuv420p",
+    "audioCodec": "AAC stereo 48 kHz",
+    "fullDecode": "PASS",
+    "continuousChromiumPlayback": "PASS, 2,100 frames, zero dropped frames"
+  },
+  "inspectionReference": "docs/call/NATIVE-REVIEW.json",
+  "sourceArchiveNote": "986 committed files verified byte-for-byte. This later delivery-record document is not inside that frozen archive. Rendering code and assets remain unchanged from the native render commit.",
+  "limitations": [
+    "Exact reference-image fidelity is not certified; original inline reference binary was unavailable.",
+    "Runtime-weighted organic skin and articulated Scout vanes; shoulder mantle is body-mounted. No conventional Blender armature is claimed.",
+    "No human audio audition or exhaustive mesh-collision guarantee is claimed.",
+    "The A/B ending is a viewer-comment choice, not clickable MP4 branching."
+  ],
+  "previousVersionsPreserved": true,
+  "episode2Produced": false,
+  "liveAltWingWebsiteOrDatabaseChanged": false
+}
