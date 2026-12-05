@@ -5,11 +5,11 @@ from fingerprint import inputs
 R=Path(__file__).resolve().parents[2];P=R/'work/call/deliverables';commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=R,text=True).strip()
 verification=json.loads((P/'verification-final.json').read_text());assert verification['decodedAllFrames']and verification['frames']==2100
 checks={}
-for n in ['face-validation','motion-validation','preservation-validation','contact-measurements','environment-validation']:
+for n in ['face-validation','motion-validation','preservation-validation','contact-measurements','environment-validation','framing-validation']:
  x=json.loads((R/f'work/call/{n}.json').read_text());assert x['status']=='PASS',(n,x);checks[n]=x
 for n in ['playback-verification','continuous-playback-verification','audio-meter','promo-verification']:
  x=json.loads((P/f'{n}.json').read_text());assert x['status']=='PASS',(n,x);checks[n]=x
-review=json.loads((R/'docs/call/PREVIEW-REVIEW.json').read_text());assert review['fullEpisodeInspected'];fingerprint=inputs();assert fingerprint['sha256']==review['renderInputFingerprint']['sha256'],'Render inputs changed after inspected full preview'
+review=json.loads((R/'docs/call/PREVIEW-REVIEW.json').read_text());assert review['fullEpisodeInspected'];fingerprint=inputs();assert fingerprint['sha256']==review['approvedFinalInputs']['sha256'],'Render inputs changed after complete preview and focused correction review'
 for name in ['wangdoo-coherent.glb','wangdoo-coherent.blend','model-contract.json','narration.srt','narration-script.txt','sound-provenance.json','three-note-signal.wav','two-tap-greeting.wav']:
  shutil.copy2(R/'public/call'/name,P/name)
 shutil.copy2(R/'docs/call/REFERENCE-COMPARISON.md',P/'reference-comparison.md');shutil.copy2(R/'docs/call/CONTINUITY.md',P/'episode2-continuity-notes.md');shutil.copy2(R/'docs/call/LICENSES.md',P/'licenses.md')
@@ -20,7 +20,7 @@ tracked=subprocess.check_output(['git','ls-files','-z'],cwd=R).split(b'\0');sour
 for name in tracked:assert not(name.startswith(('.git/','.aws/','node_modules/'))or Path(name).name.startswith('.env')),name
 with zipfile.ZipFile(source,'w',zipfile.ZIP_DEFLATED,compresslevel=6)as z:
  for name in tracked:z.write(R/name,'AltWing-video-studio/'+name)
- for name in ['face-validation','motion-validation','preservation-validation','contact-measurements','environment-validation']:
+ for name in ['face-validation','motion-validation','preservation-validation','contact-measurements','environment-validation','framing-validation']:
   z.write(R/f'work/call/{name}.json','AltWing-video-studio/verification/'+name+'.json')
  for p in (R/'work/call/characters').glob('*.png'):z.write(p,'AltWing-video-studio/verification/model-views/'+p.name)
  for name in ['playback-verification','continuous-playback-verification','audio-meter','verification-final','promo-verification']:

@@ -4,7 +4,7 @@ import {humanWalk,plushWalk,travel} from '../fakeSOS/motion';
 import {restGripWorld,turnPerson,turnPenguin,localToWorld,type Person} from '../reset/rig';
 import type {Plush} from './face';
 import type {WingState} from './Characters';
-export const CUTS=[0,1.45,4,7.8,11,12.4,14,16.1,19,20.8,22.1,24.3,26.2,28.1,29,30.2,32.1,34.6,36.2,38.5,39.1,39.9,41,44,47,49.2,52,54.0,56.0,58.3,61,63.0,66,67.7,68.9,69.8];
+export const CUTS=[0,1.45,2.7,4,7.8,11,12.4,14,16.1,19,20.8,22.1,24.3,26.2,28.1,29,30.2,32.1,34.6,36.2,38.5,39.1,39.9,41,44,47,49.2,52,54.0,56.0,58.3,61,63.0,66,67.7,68.9,69.8];
 export const SIGNALS=[1.25,8.25,42.6,47.4];
 export const GREETINGS=[12.8,14.2,67.1];
 export const taps=(t:number,at:number)=>between(t,at-.13,at+.13,.12)+between(t,at+.42-.13,at+.42+.13,.12);
@@ -57,7 +57,7 @@ export function blocking(t:number):Blocking{
   }
  }
  const signal=Math.max(...SIGNALS.map(at=>between(t,at-.10,at+.85,.10))),deploy=ramp(t,21.7,23.15)*(1-ramp(t,40.0,41.2))*(1-.75*between(t,29.2,34.75,.5));
- const wing:WingState={deploy,energy:Math.max(deploy,signal*.8),core:Math.max(signal,ramp(t,20.8,21.3)*(1-ramp(t,40,41.3))*.7)};
+ const wing:WingState={deploy,energy:Math.max(deploy,signal*.8),core:Math.max(signal,between(t,2.85,3.75,.12),ramp(t,20.8,21.3)*(1-ramp(t,40,41.3))*.7)};
  const otherWing={deploy:0,energy:t>=49.2?.10:0,core:t>=68.6?ramp(t,68.6,69.15):t>=49.2?.25:0};
  return {a,w,other,contact,ship,exterior,lab,wing,otherWing};
 }

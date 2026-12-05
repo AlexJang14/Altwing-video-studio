@@ -1,0 +1,88 @@
+{
+  "status": "PASS for listed actual rendered frames",
+  "method": "Direct visual inspection of actual Remotion/Three.js half-size frames, not a mockup. Temporal/full-episode inspection is recorded separately.",
+  "changes": [
+    "Opening rear-core response is visibly framed",
+    "Establishing shot outside measured station bounds with original baked planet",
+    "Two-subject framing fits the observation window",
+    "High-contrast essential identifiers",
+    "A/B panel placed below feet",
+    "One-flipper glass gesture and front reaction visible"
+  ],
+  "frames": [
+    {
+      "at": 3.3,
+      "path": "docs/call/correction-renders/3.30.jpg",
+      "renderedPNG_SHA256": "af28b9321d246fe125020bdb5d6b2ab74cef57cf25aca2373d3d62c28fd63116",
+      "storedJPEG_SHA256": "29702212534a244d7d8810d03207542a8fbe47cc9010c7dc62803a39cb320d3f",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "at": 5.8,
+      "path": "docs/call/correction-renders/5.80.jpg",
+      "renderedPNG_SHA256": "67caf3c9f8a9d053d51f985de09f5dd1b50e7b05377d0857ef06b5e8f0c2561c",
+      "storedJPEG_SHA256": "3367736c3e358843d23572a504d170b545583bf027a617046b5a69042712c132",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "at": 49.3,
+      "path": "docs/call/correction-renders/49.30.jpg",
+      "renderedPNG_SHA256": "3ce2b2ba4e658156e2a740dd4bc72d04c9ec9d7c9dbad775e2dac859f54e24f4",
+      "storedJPEG_SHA256": "7127060db5c7e6f745ed8262813c9d4243c70a6ddc864c1c868a4d8fb3a042cf",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "at": 52.5,
+      "path": "docs/call/correction-renders/52.50.jpg",
+      "renderedPNG_SHA256": "de0fa3b57f25b713bf62b403f4e082639ee0906aecae92d4553de4e6ad4a2929",
+      "storedJPEG_SHA256": "cc6e95dc874643fce8a491b45a6bff307c96111f9215ab3c1e9034c609b7288d",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "at": 54.8,
+      "path": "docs/call/correction-renders/54.80.jpg",
+      "renderedPNG_SHA256": "b1ad9e1befa31f723cbf1573db59fdf31cdab177e368a007f00bb6651969327a",
+      "storedJPEG_SHA256": "ca0c46e69bb13bc2b6c711d610c64ccbb3bb5a4641472ab18ca836f7c20a0303",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "at": 57.0,
+      "path": "docs/call/correction-renders/57.00.jpg",
+      "renderedPNG_SHA256": "9242718573efaf1f8da48d77f9d0585b4f7065e8d9305de41ef66bf7b352eff9",
+      "storedJPEG_SHA256": "98b920954c03eb431392536d2f84b78004215e08a143c7ceb2eb54217128e97a",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "at": 63.5,
+      "path": "docs/call/correction-renders/63.50.jpg",
+      "renderedPNG_SHA256": "213b963855edca3c5d869393b0c9aefbe4324f1ba6ac52961fd28c96338b6930",
+      "storedJPEG_SHA256": "afce97716767c6d2b5d1ccd1a2475cd136b47abe36e03fb8ef1ec10940003c06",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "at": 67.1,
+      "path": "docs/call/correction-renders/67.10.jpg",
+      "renderedPNG_SHA256": "a52a1d41ebd8b30b4a61e13dbc5eba0911cb70d5e65fe07f3856f6a4f5d331f7",
+      "storedJPEG_SHA256": "e9733dd01ba0a16916317daf99ebb561cdbf45c8fcf2a9a95708364b6a22383c",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "at": 68.3,
+      "path": "docs/call/correction-renders/68.30.jpg",
+      "renderedPNG_SHA256": "dcc1704afdc014edd9a49d5527fa38fc33e1baaeced26db91ea65f00930f25a9",
+      "storedJPEG_SHA256": "e83bbc5282c562d69302b306a9dc2a340f8d34194e329b889ffa2274ed7d5959",
+      "width": 540,
+      "height": 960
+    }
+  ],
+  "referenceBinaryAvailable": false,
+  "exactReferenceFidelityCertified": false
+}

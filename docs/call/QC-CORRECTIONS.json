@@ -1,0 +1,16 @@
+{
+ "preservedBaseline":"f073850",
+ "previousMovie":"It Knows Wangdoo, release it-knows-wangdoo-ff705164",
+ "observedAndCorrected":[
+  {"issue":"First sculpt's core light was hidden behind its inner iris","correction":"Recessed light surfaces repositioned inside the conforming cowl","evidence":"Actual eight model-view renders"},
+  {"issue":"First shoulder mantles were too far behind the natural flippers","correction":"Mantle centerlines conform to fused organic flippers; segmented vanes nest into the same shoulder assembly","evidence":"Front, side, rear-three-quarter and glow-off renders"},
+  {"issue":"Crossing central body routes and discontinuous foot setup","correction":"Separate cover/escape routes and explicit turn/replant stances","evidence":"Every-frame motion checks: no reported violations, maximum consecutive planted-foot displacement below 1 mm"},
+  {"issue":"Equipment-check target and manual-release grip were unreachable","correction":"Wangdoo turns toward the astronaut; human release position moved closer","evidence":"Actual exported GLB grip targets now within 0.008m threshold"},
+  {"issue":"Scout camera crossed the interior side wall; Wangdoo route clipped cover equipment","correction":"Bounded orbital camera and narrower cover footprint, vanes retract while ducking","evidence":"Every-frame authored environment checks"},
+  {"issue":"Observation support and astronaut obscured required reveal/identity views","correction":"Remove near vertical support from sightline; place astronaut behind the penguins; wider reveal camera","evidence":"Actual revised reveal/01/02 renders"},
+  {"issue":"A/B overlay reached feet and identity text crossed light surfaces","correction":"Choice panel lowered; high-contrast identity backing","evidence":"Actual revised 63.5s and 54.8/57.0s renders plus conservative projected envelopes"},
+  {"issue":"Station establishing camera was too close to pipework","correction":"Move outside measured 28.6m-wide station bounds, bake original planetary albedo for efficient background rendering","evidence":"Actual exterior render; no external stock planetary image"},
+  {"issue":"Final tap did not initially reach the glass","correction":"Longer organic flipper and adjusted stance/pitch; one near flipper taps","evidence":"Actual GLB surface within 0.008m of glass at both peaks, no sampled penetration below -0.003m"}
+ ],
+ "notClaimed":["Exact source-image match","Studio-quality equivalence","Human audio audition","Exhaustive arbitrary mesh collision proof"]
+}

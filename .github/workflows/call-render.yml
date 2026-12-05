@@ -32,6 +32,16 @@ jobs:
       - run: npx tsx scripts/call/check-contacts.ts
       - run: npx tsx scripts/call/check-motion.ts
       - run: npx tsx scripts/call/check-environment.ts
+      - run: npx tsx scripts/call/check-framing.ts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: call-validation
+          path: |
+            work/call/*validation.json
+            work/call/contact-measurements.json
+            work/call/footsteps.json
+          retention-days: 30
   inspection:
     needs: prepare
     runs-on: ubuntu-24.04
@@ -104,6 +114,10 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: call-inspection
+          path: work/call
+      - uses: actions/download-artifact@v4
+        with:
+          name: call-validation
           path: work/call
       - name: Use pinned media tools and review dependency
         run: |

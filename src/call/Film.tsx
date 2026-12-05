@@ -13,10 +13,10 @@ export const CallFilm:React.FC=()=>{
  {t>=19.4&&t<24.2&&<div style={{position:'absolute',left:62,top:145,...label,color:cyan}}>SCOUT WING</div>}
  {t>=29.35&&t<31.7&&<div style={{position:'absolute',left:62,right:62,top:160,fontSize:38,fontWeight:700,color:'#ffc8ae',textAlign:'center'}}>UNKNOWN WING DETECTED</div>}
  {t>=49.2&&t<52&&<div style={{position:'absolute',left:62,right:62,top:175,...label,color:gold,textAlign:'center'}}>THE SAME FACE. THE SAME WING.</div>}
- {t>=54&&t<58.3&&<div style={{position:'absolute',left:62,right:62,top:200,textAlign:'center'}}><div style={{...label,color:gold}}>{t<56?'INSIDE THE CHAMBER':'YOUR COMPANION'}</div><div style={{fontSize:86,fontWeight:700,marginTop:12}}>WANGDOO {t<56?'01':'02'}</div></div>}
+ {t>=54&&t<58.3&&<div style={{position:'absolute',left:62,right:62,top:170,textAlign:'center',background:'#071018d9',padding:'18px 0'}}><div style={{...label,color:gold}}>{t<56?'INSIDE THE CHAMBER':'YOUR COMPANION'}</div><div style={{fontSize:86,fontWeight:700,marginTop:12}}>WANGDOO {t<56?'01':'02'}</div></div>}
  {t>=61&&t<66&&<>
  <div style={{position:'absolute',left:62,right:62,top:152,...label,color:'#ffc89e',textAlign:'center'}}>LOCKDOWN · THE EXIT IS CLOSING</div>
- <div style={{position:'absolute',left:62,right:62,top:1300,background:'#071019df',padding:'20px 25px'}}>
+ <div style={{position:'absolute',left:62,right:62,top:1360,background:'#071019df',padding:'20px 25px'}}>
   <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:30}}><div style={{borderTop:`2px solid ${cyan}`,paddingTop:15}}><span style={{fontSize:48,fontWeight:700,color:cyan}}>A</span><div style={{fontSize:34,lineHeight:1.12,fontWeight:700,marginTop:10}}>OPEN THE<br/>CHAMBER</div><div style={{fontSize:25,marginTop:10}}>Rescue him. Risk the exit.</div></div><div style={{borderTop:`2px solid ${gold}`,paddingTop:15}}><span style={{fontSize:48,fontWeight:700,color:gold}}>B</span><div style={{fontSize:34,lineHeight:1.12,fontWeight:700,marginTop:10}}>RETURN TO<br/>THE SHIP</div><div style={{fontSize:25,marginTop:10}}>Escape. Leave him behind.</div></div></div>
   <div style={{fontSize:43,fontWeight:700,textAlign:'center',marginTop:23,color:gold}}>COMMENT A OR B</div><div style={{fontSize:26,letterSpacing:1.5,textAlign:'center',marginTop:7}}>YOU DECIDE EPISODE 2</div>
  </div>
