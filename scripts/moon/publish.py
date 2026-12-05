@@ -17,6 +17,7 @@ def main():
  for file in src.iterdir():
   if file.is_file() and file.suffix in ['.mp4','.jpg','.png','.json','.srt']:shutil.copy2(file,out/file.name)
  for source,target in [('public/moon/narration.srt','episode1-narration.srt'),('docs/moon/FINAL-REVIEW.json','quality-control-report.json'),('docs/moon/README.md','reproduction-and-limitations.md'),('docs/moon/LICENSES.md','credits-and-licenses.md'),('docs/moon/instagram-caption.txt','instagram-caption.txt'),('docs/moon/pinned-comment.txt','pinned-comment.txt'),('docs/moon/episode2-continuity.md','episode2-branch-notes.md'),('public/moon/wangdoo-moon-hero.glb','wangdoo-moon-hero.glb'),('public/moon/wangdoo-moon-hero.blend','wangdoo-moon-hero.blend'),('public/brand-integration/capture-provenance.json','product-capture-provenance.json')]:shutil.copy2(R/source,out/target)
+ for source,target in [('docs/moon/CHARACTER-REFERENCE-REVIEW.md','character-reference-review.md'),('docs/moon/QUALITY-CONTROL.md','quality-control-report.md')]:shutil.copy2(R/source,out/target)
  # Complete tracked editable studio, including all transitive model/asset inputs.
  # Exclude old encoded deliveries, not source, notices, references or new assets.
  files=[n for n in command('git','ls-files').splitlines() if not n.startswith('deliverables/')]
@@ -33,7 +34,7 @@ def main():
   for name in files:assert archive.read('AltWing-video-studio/'+name)==(R/name).read_bytes(),name
  integrity={'status':'PASS','sourceCommit':commit,'trackedFilesCompared':len(files),'ZIP_CRC':'PASS','sourceZIP_SHA256':sha(source),'renderingDuringPublication':False}
  (out/'source-integrity-verification.json').write_text(json.dumps(integrity,indent=2)+'\n')
- manifest={'sourceCommit':commit,'renderCommit':request['renderCommit'],'renderRun':request['renderRun'],'files':[{'name':p.name,'bytes':p.stat().st_size,'sha256':sha(p)} for p in sorted(out.iterdir()) if p.is_file() and p.name!='MANIFEST.json']}
+ manifest={'sourceCommit':commit,'renderCommit':request['renderCommit'],'renderRun':request['renderRun'],'finishingRun':request.get('sourceArtifactRun'),'files':[{'name':p.name,'bytes':p.stat().st_size,'sha256':sha(p)} for p in sorted(out.iterdir()) if p.is_file() and p.name!='MANIFEST.json']}
  (out/'MANIFEST.json').write_text(json.dumps(manifest,indent=2)+'\n')
  release=api(f'repos/{REPO}/releases/{request["releaseID"]}');assert release['draft'] and release['name']=='Episode 1 — The Moon Opened','Unexpected release state'
  base=f'https://github.com/{REPO}/releases/download/{TAG}/'
@@ -48,6 +49,8 @@ New conventional skinned character, recessed core and physically articulated Sco
 The named original reference WebP was unavailable as a binary. No literal side-by-side, exact fidelity or studio-equivalent CGI claim is made. Neutral model views and actual whole-film/action samples were inspected; finite-frame/marker checks are not exhaustive mesh-collision proof. Full-file decoding and continuous Chromium playback are recorded separately from visual judgment and unperformed human audio audition. Previous episodes/releases are preserved; Episode 2 was not produced.
 
 Render commit `{request['renderCommit']}` · Source/publication commit `{commit}` · [Actual render run](https://github.com/{REPO}/actions/runs/{request['renderRun']}).
+
+All thirty native sections and the main film's decode/playback/audio checks completed. That run then failed at its separate promo step because the reduced FFmpeg build lacked editing filters. [The corrective finishing run](https://github.com/{REPO}/actions/runs/{request.get('sourceArtifactRun',request['renderRun'])}) uses full FFmpeg for the promo and preserves the main film byte for byte; no 3D rerender is hidden by the recovery.
 
 [Quality report]({base}quality-control-report.json) · [Reproduction and limits]({base}reproduction-and-limitations.md) · [Credits]({base}credits-and-licenses.md) · [SHA-256 manifest]({base}MANIFEST.json)
 '''

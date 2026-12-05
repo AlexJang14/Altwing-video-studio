@@ -1,0 +1,6 @@
+{
+  "renderRun": 47556442685,
+  "renderCommit": "4889b57cac7c9d6ab5839106e768d4424ec5cdb8",
+  "mainSHA256": "62bc4919ee78f18a952276115998fb9bc7901c32db243bb43abeeffa523b35b5",
+  "reason": "Preserve completed 74s native film and its successful main checks; finish optional 20s promotional edit with full FFmpeg and verify its real playback. No 3D rerender."
+}

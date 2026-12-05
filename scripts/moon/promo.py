@@ -1,12 +1,17 @@
 """Separate 20s edit of the completed new film plus verified real product capture."""
 from pathlib import Path
-import subprocess,json,hashlib,shutil
+import subprocess,json,hashlib,shutil,os
 R=Path(__file__).resolve().parents[2];W=R/'work/moon';O=W/'deliverables';P=R/'public/brand-integration'
 F=O/'the-last-wing-ep01-the-moon-opened-final.mp4';assert F.exists(),'Complete the new episode first'
+# Remotion's minimal compositor FFmpeg omits setpts/pad/overlay/fps. Use the
+# full system build for this separate 2D edit, even when PATH prefers Remotion.
+FFMPEG=os.environ.get('ALTWING_PROMO_FFMPEG','/usr/bin/ffmpeg' if Path('/usr/bin/ffmpeg').exists() else 'ffmpeg')
+filters=subprocess.check_output([FFMPEG,'-hide_banner','-filters'],stderr=subprocess.STDOUT,text=True)
+for required in ['setpts','crop','pad','overlay','fps','fade']:assert any(line.split()[1:2]==[required] for line in filters.splitlines()),'Full FFmpeg missing filter '+required
 proof=json.loads((P/'capture-provenance.json').read_text());assert proof['status']=='PASS' and proof['productionWrites']==0
 parts=[]
 def ff(args,name):
- with (W/name).open('w') as log:subprocess.run(['ffmpeg','-v','warning','-y',*map(str,args)],stdout=log,stderr=subprocess.STDOUT,check=True)
+ with (W/name).open('w') as log:subprocess.run([FFMPEG,'-v','warning','-y',*map(str,args)],stdout=log,stderr=subprocess.STDOUT,check=True)
 # 0-3 affection, 3-5 Scout articulation, 5-7 actual tethered Boost flight.
 # Cropping/reframing removes the story's burned-in subtitles and lower thirds;
 # it does not replace the character with generated marketing stills.
@@ -26,6 +31,6 @@ file=O/'meet-wangdoo-moon-opened-altwing-promo.mp4'
 ff(['-f','concat','-safe','0','-i',listing,'-i',P/'promo-final-mix.m4a','-map','0:v','-map','1:a','-c','copy','-t','20','-movflags','+faststart',file],'promo-final.log')
 probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-count_frames','-show_streams','-show_format','-of','json',str(file)]));v=next(s for s in probe['streams'] if s['codec_type']=='video')
 assert int(v['nb_read_frames'])==600 and v['width']==1080 and v['height']==1920 and v['r_frame_rate']=='30/1'
-subprocess.run(['ffmpeg','-v','error','-i',str(file),'-f','null','-'],check=True)
-result={'file':file.name,'seconds':20,'frames':600,'size':[1080,1920],'fps':30,'decodedAllFrames':True,'sha256':hashlib.sha256(file.read_bytes()).hexdigest(),'cinematicSource':F.name,'productSource':'Existing verified public AltWing capture; see capture-provenance.json','productionRequestsDuringEdit':0,'syntheticStudentRecords':False,'humanAudioAudition':False}
+subprocess.run([FFMPEG,'-v','error','-i',str(file),'-f','null','-'],check=True)
+result={'file':file.name,'seconds':20,'frames':600,'size':[1080,1920],'fps':30,'decodedAllFrames':True,'sha256':hashlib.sha256(file.read_bytes()).hexdigest(),'cinematicSource':F.name,'cinematicSHA256':hashlib.sha256(F.read_bytes()).hexdigest(),'ffmpeg':subprocess.check_output([FFMPEG,'-version'],text=True).splitlines()[0],'productSource':'Existing verified public AltWing capture; see capture-provenance.json','productionRequestsDuringEdit':0,'syntheticStudentRecords':False,'humanAudioAudition':False}
 (O/'promo-verification.json').write_text(json.dumps(result,indent=2)+'\n');shutil.copy2(P/'promo-narration.srt',O/'promo-narration.srt');print(json.dumps(result))

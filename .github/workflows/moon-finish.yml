@@ -1,0 +1,55 @@
+name: Finish The Moon Opened delivery — reuse verified native film
+on:
+  push:
+    branches: [codex/ep01-the-moon-opened]
+    paths: [docs/moon/FINISH-REQUEST.json]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  finish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - id: request
+        run: |
+          RENDER_RUN=$(node -p "JSON.parse(require('fs').readFileSync('docs/moon/FINISH-REQUEST.json')).renderRun")
+          echo "run_id=$RENDER_RUN" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: Episode1-The-Moon-Opened-final
+          run-id: ${{ steps.request.outputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/moon/deliverables
+      - name: Verify preservation of the exact completed main film
+        run: python3 scripts/moon/verify-frozen-film.py
+      - name: Use full FFmpeg for the separate promotional edit
+        run: |
+          if [ ! -x /usr/bin/ffmpeg ]; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
+          ALTWING_PROMO_FFMPEG=/usr/bin/ffmpeg python3 scripts/moon/promo.py
+          python3 -m venv /tmp/moon-finishing-tools
+          /tmp/moon-finishing-tools/bin/pip install pillow==11.3.0
+          /tmp/moon-finishing-tools/bin/python scripts/moon/promo-contact-sheet.py
+      - name: Play the actual complete promotional MP4
+        run: |
+          python3 -m http.server 8128 --directory work/moon/deliverables --bind 127.0.0.1 > /tmp/moon-promo-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/moon/promo-playback.mjs
+          python3 scripts/moon/verify-frozen-film.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Episode1-The-Moon-Opened-complete
+          path: work/moon/deliverables/
+          compression-level: 0
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: moon-promo-finishing-diagnostics
+          path: work/moon/promo-*.log

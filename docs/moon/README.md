@@ -67,3 +67,9 @@ The optional promotional edit uses genuine previously captured AltWing homepage,
 WingMatch and responsive Lost Sensor Lab footage with its existing provenance.
 No new production interaction is needed. Fictional Wings are not advertised as
 website superpowers. NASA does not endorse this fictional lunar-prison story.
+
+The separate 2D promo requires full FFmpeg (`setpts`, `pad`, `overlay`, `fps`),
+not Remotion's reduced compositor binary. `promo.py` prefers `/usr/bin/ffmpeg`;
+set `ALTWING_PROMO_FFMPEG` for another full installation. The finish-only workflow
+can recover the optional edit from the exact verified native artifact, without
+rendering any 3D frames again. It verifies the movie's SHA-256 before and after.
