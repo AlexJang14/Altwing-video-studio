@@ -1,0 +1,210 @@
+{
+  "status": "PASS within sampled/analytic scope",
+  "framesChecked": 2220,
+  "conventionalSkinnedMeshes": 38,
+  "embeddedClips": [
+    {
+      "name": "BoostWingDeploy",
+      "duration": 3,
+      "tracks": 36
+    },
+    {
+      "name": "ScoutWingDeploy",
+      "duration": 3,
+      "tracks": 36
+    }
+  ],
+  "modelSHA256": "b41dffec7a871134a891d0d322cd7e4f1ca4b5fd426652d14a8ac9fbba78c164",
+  "maxRootStepMetres": 0.11256924154781055,
+  "maxRootRotationRadians": 0.3089139258229219,
+  "maxActualGripContactErrorMetres": 2.6069959858047603e-8,
+  "maxActualTetherAnchorErrorMetres": 9.610961180117907e-9,
+  "maxDirectTetherSpanMetres": 2.9087204295814155,
+  "measurements": [
+    {
+      "t": 41.2,
+      "actualTip": [
+        4.260000005960466,
+        2.4799999746485786,
+        2.049999998807907
+      ],
+      "connectorNeck": [
+        4.26,
+        2.48,
+        2.05
+      ],
+      "error": 2.6069959837740875e-8
+    },
+    {
+      "t": 41.4,
+      "actualTip": [
+        4.260000005960466,
+        2.4799999746485786,
+        2.049999998807907
+      ],
+      "connectorNeck": [
+        4.26,
+        2.48,
+        2.05
+      ],
+      "error": 2.6069959837740875e-8
+    },
+    {
+      "t": 41.6,
+      "actualTip": [
+        4.260000005960466,
+        2.4799999746485786,
+        2.049999998807907
+      ],
+      "connectorNeck": [
+        4.26,
+        2.48,
+        2.05
+      ],
+      "error": 2.6069959837740875e-8
+    },
+    {
+      "t": 41.8,
+      "actualTip": [
+        4.260000005960466,
+        2.4799999746485786,
+        2.049999998807907
+      ],
+      "connectorNeck": [
+        4.26,
+        2.48,
+        2.05
+      ],
+      "error": 2.6069959837740875e-8
+    },
+    {
+      "t": 42,
+      "actualTip": [
+        4.260000005960466,
+        2.4799999746485786,
+        2.049999998807907
+      ],
+      "connectorNeck": [
+        4.26,
+        2.48,
+        2.05
+      ],
+      "error": 2.6069959837740875e-8
+    },
+    {
+      "t": 42.2,
+      "actualTip": [
+        4.260000005960466,
+        2.4799999746485786,
+        2.049999998807907
+      ],
+      "connectorNeck": [
+        4.26,
+        2.48,
+        2.05
+      ],
+      "error": 2.6069959837740875e-8
+    },
+    {
+      "t": 42.4,
+      "actualTip": [
+        4.2431895603983065,
+        2.473887085353248,
+        2.0461794429983255
+      ],
+      "connectorNeck": [
+        4.243189554437841,
+        2.4738871107046694,
+        2.046179444190418
+      ],
+      "error": 2.6069959837740875e-8
+    },
+    {
+      "t": 42.6,
+      "actualTip": [
+        4.172728756659038,
+        2.4482649749026053,
+        2.030165623966674
+      ],
+      "connectorNeck": [
+        4.172728750698572,
+        2.4482650002540263,
+        2.0301656251587668
+      ],
+      "error": 2.6069959405891622e-8
+    },
+    {
+      "t": 42.8,
+      "actualTip": [
+        4.08617284546664,
+        2.4167900981053694,
+        2.0104938259684015
+      ],
+      "connectorNeck": [
+        4.086172839506174,
+        2.416790123456791,
+        2.010493827160494
+      ],
+      "error": 2.6069959837740875e-8
+    },
+    {
+      "t": 43,
+      "actualTip": [
+        4.042537220815925,
+        2.400922598232382,
+        2.000576638547784
+      ],
+      "connectorNeck": [
+        4.042537214855459,
+        2.4009226235838033,
+        2.000576639739877
+      ],
+      "error": 2.6069959858047603e-8
+    },
+    {
+      "t": 43.2,
+      "actualTip": [
+        4.040000005960466,
+        2.3999999746485785,
+        1.9999999988079071
+      ],
+      "connectorNeck": [
+        4.04,
+        2.4,
+        2
+      ],
+      "error": 2.606995984789424e-8
+    },
+    {
+      "t": 43.4,
+      "actualTip": [
+        4.040000005960466,
+        2.3999999746485785,
+        1.9999999988079071
+      ],
+      "connectorNeck": [
+        4.04,
+        2.4,
+        2
+      ],
+      "error": 2.606995984789424e-8
+    },
+    {
+      "t": 43.6,
+      "actualTip": [
+        4.040000005960466,
+        2.3999999746485785,
+        1.9999999988079071
+      ],
+      "connectorNeck": [
+        4.04,
+        2.4,
+        2
+      ],
+      "error": 2.606995984789424e-8
+    }
+  ],
+  "faults": [],
+  "scope": "Finite camera/actor inputs at all frames, one Wing mode at a time, actual exported marker motion and repair contact, finite movement continuity. This is not an exhaustive arbitrary-mesh collision or visible-foot-slip proof; those require rendered-frame review.",
+  "referenceBinaryAvailable": false
+}

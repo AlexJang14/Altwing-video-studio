@@ -1,0 +1,33 @@
+{
+  "heightMetres": 1.274,
+  "front": "+Z",
+  "conventionalArmature": true,
+  "skinBoneCount": 12,
+  "embeddedAnimationClips": [
+    "ScoutWingDeploy",
+    "BoostWingDeploy"
+  ],
+  "flipperArmorUsesSameSkeleton": true,
+  "wingPanels": 6,
+  "wingDeployment": "Joint rotation; never opacity",
+  "activeWings": "Scout OR Boost, never both",
+  "beak": "Two rounded sculpted bill lobes",
+  "core": "Conforming recessed annular well within body envelope",
+  "headPatContact": [
+    0,
+    1.274,
+    -0.012
+  ],
+  "tetherSocket": [
+    0,
+    0.47,
+    -0.365
+  ],
+  "gripperTipAtFullExtension": [
+    0.47,
+    0.47,
+    0.385
+  ],
+  "referenceBinaryAvailable": false,
+  "notClaimed": "No certification of exact illustration fidelity, reference-image rights clearance, or studio-equivalent quality."
+}

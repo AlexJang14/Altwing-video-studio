@@ -1,0 +1,90 @@
+[
+  {
+    "at": 0.4,
+    "end": 1.883916666666667,
+    "text": "The Moon just opened.",
+    "file": "voice/00.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 4.35,
+    "end": 6.4948749999999995,
+    "text": "You were only supposed to map the Moon.",
+    "file": "voice/01.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 8.1,
+    "end": 9.97425,
+    "text": "And Wangdoo was here to help.",
+    "file": "voice/02.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 16.65,
+    "end": 18.15008333333333,
+    "text": "The scan found something.",
+    "file": "voice/03.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 19.35,
+    "end": 20.710125,
+    "text": "And something answered.",
+    "file": "voice/04.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 47.0,
+    "end": 48.36729166666667,
+    "text": "That wasn't a crater.",
+    "file": "voice/05.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 50.0,
+    "end": 51.09316666666667,
+    "text": "It was a lock.",
+    "file": "voice/06.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 56.5,
+    "end": 58.38220833333333,
+    "text": "Wait. It wasn't keeping us out.",
+    "file": "voice/07.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 60.25,
+    "end": 61.846041666666665,
+    "text": "It was keeping something IN.",
+    "file": "voice/08.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 63.4,
+    "end": 65.23983333333334,
+    "text": "Do you cut Wangdoo's connection...",
+    "file": "voice/09.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  },
+  {
+    "at": 66.55,
+    "end": 68.55870833333333,
+    "text": "or go inside and try to close it?",
+    "file": "voice/10.wav",
+    "voice": "am_michael",
+    "speed": 0.99
+  }
+]

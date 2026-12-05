@@ -1,0 +1,42 @@
+{
+  "planetarySources": [
+    {
+      "asset": "moon-color.jpg",
+      "sourceURL": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/lroc_color_poles_4k.tif",
+      "sourcePage": "https://svs.gsfc.nasa.gov/4720/",
+      "credit": "NASA Scientific Visualization Studio / Ernie Wright; LRO camera data",
+      "originalSHA256": "918649a7f8ed2f1329b2cd95bb0d25483befdcb60ae1a66db681a637cc21344f",
+      "deliveredSHA256": "3383715d32e04a1ed8122160a403cdc38103d423603229c88deeca6b7d7ae314",
+      "transform": "Format conversion / original normal-map derivation; no new claims about lunar geology",
+      "rightsBasis": "NASA media policy for credited government imagery; no NASA logos or endorsement claimed",
+      "policy": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "asset": "moon-height.png",
+      "sourceURL": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/ldem_4_uint.tif",
+      "sourcePage": "https://svs.gsfc.nasa.gov/4720/",
+      "credit": "NASA / LRO LOLA instrument team",
+      "originalSHA256": "e6668bec27fc9b8fbb02d198c7ddfb08eedeeb790167b494f95e6b34201da05e",
+      "deliveredSHA256": "beccdedf7822369f9e570b6ad7348c6ab7ad59b953ae2bf4df98033ff189f90a",
+      "transform": "Format conversion / original normal-map derivation; no new claims about lunar geology",
+      "rightsBasis": "NASA media policy for credited government imagery; no NASA logos or endorsement claimed",
+      "policy": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "asset": "earth-color.jpg",
+      "sourceURL": "https://assets.science.nasa.gov/content/dam/science/esd/eo/content-feature/bluemarble/images/land_ocean_ice_cloud_2048.jpg",
+      "sourcePage": "https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/",
+      "credit": "NASA Earth Observatory / Blue Marble / Reto St\u00f6ckli and Robert Simmon",
+      "originalSHA256": "fb67ac030214c1891994c8f976e7f6c9cd5b0f21586aba8567250781a4fe708e",
+      "deliveredSHA256": "8cb1e2aa42329b85b6f1fe5be8af372499dc88603c3f325831b156f0fcf55e04",
+      "transform": "Format conversion / original normal-map derivation; no new claims about lunar geology",
+      "rightsBasis": "NASA media policy for credited government imagery; no NASA logos or endorsement claimed",
+      "policy": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    }
+  ],
+  "titaniumTexture": "Original seeded NumPy/Pillow panel and grain construction",
+  "existingBrandAssets": "Reuses the verified production wordmark and December 5 product captures from public/brand-integration",
+  "referenceImage": "Earlier four-view illustration visible in conversation. No original WebP binary found in the attached files; do not fabricate a literal reference/model comparison.",
+  "mascotRights": "Existing project grant/release-policy exception applies; no new third-party clearance or exclusive copyright claimed",
+  "fiction": "The lunar opening/prison and Wing abilities are fictional. NASA imagery does not endorse the story or AltWing."
+}

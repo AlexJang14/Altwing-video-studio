@@ -1,0 +1,951 @@
+# THE LAST WING — EPISODE 1: THE MOON OPENED
+## Premium Character Rebuild + Cinematic Science-Fiction Series Relaunch
+
+You are the executive creative director, premium 3D character designer, cinematic animation director, science-fiction screenwriter, visual effects supervisor, sound designer, and expert Remotion/Blender/Three.js engineer.
+
+Your assignment is to create a fundamentally better first episode of THE LAST WING.
+
+The latest completed video is:
+
+`the-last-wing-ep01-altwing-branded-final.mp4`
+
+I am attaching this video and the original four-view `Altwing Wangdoo.webp` reference image.
+
+The previous episode is not satisfactory.
+
+The character still does not resemble the reference closely enough, the mechanical components feel disconnected from the penguin's body, and the storyline has become repetitive and predictable.
+
+**Stop creating small corridor mysteries involving missing astronauts, duplicate Wangdoos, mysterious knocks, and generic enemies.**
+
+The new series must feel like a large-scale cinematic space adventure.
+
+Create one completely finished Episode 1.
+
+Do not generate Episode 2.
+
+# 1. PROJECT AND PRIORITIES
+
+Repository:
+
+`AlexJang14/Altwing-video-studio`
+
+Actual platform:
+
+https://altwing.org
+
+Primary character reference:
+
+`Altwing Wangdoo.webp`
+
+Preserve previous work on separate Git branches.
+
+Reuse working audio, rendering infrastructure, Remotion configuration, and animation utilities.
+
+Do not automatically reuse the old story, old environments, or unsuitable character geometry.
+
+Priorities in order:
+
+1. A genuinely beautiful and coherent Wangdoo character.
+2. A spectacular and immediately understandable story.
+3. Strong physical action and cinematic scale.
+4. Meaningful Wing abilities.
+5. A clear and surprising climax.
+6. An effective emotional connection with Wangdoo.
+7. Authentic AltWing branding and product conversion.
+8. Reliable final rendering.
+
+Do not interpret "complete" as merely achieving successful code compilation.
+
+The actual rendered video must look good.
+
+# 2. FUNDAMENTALLY REDESIGN WANGDOO
+
+The current design is still too simplistic.
+
+Its body resembles a basic white sphere.
+
+The facial features are insufficiently sculpted.
+
+The mechanical flippers look like separate attachments.
+
+The back assembly resembles a large circular object glued onto the body.
+
+This must change.
+
+## Use the supplied four-view reference as the visual authority
+
+The original artwork shows:
+
+- A large, beautifully rounded gray-lavender head.
+- Sculpted white facial patches.
+- Soft, rounded cheeks.
+- Prominent curved smiling eyes.
+- A small, smooth yellow beak.
+- A generously rounded white belly.
+- Short, rounded yellow feet.
+- Streamlined dark-blue cybernetic surfaces.
+- Thin integrated cyan energy lines.
+- Warm orange illumination.
+- An elegant circular rear propulsion system.
+- A consistent silhouette in standing, walking, rear, and flying poses.
+
+Reconstruct the character to match those proportions and surface relationships.
+
+Do not merely recolor or rescale the existing model.
+
+## Critical geometry requirement
+
+The organic penguin body and the mechanical outer surfaces must be designed together.
+
+The body must not look like a white sphere with separate navy-colored arms.
+
+Create a continuous and deliberate silhouette from:
+
+Head → shoulders → flippers → side panels → back shell → propulsion core.
+
+The cybernetic surfaces should conform to the natural curvature of the penguin.
+
+Use rounded, smoothly sculpted armor panels.
+
+Preserve the natural softness of the belly and face.
+
+Ensure mechanical components have believable attachment points but remain visually elegant.
+
+## Front view
+
+From the front, Wangdoo is extremely adorable.
+
+The face is the priority.
+
+Keep:
+
+- Attractive gray-lavender head.
+- Beautiful white facial markings.
+- Large, well-proportioned smiling eyes.
+- Soft cheeks.
+- Small rounded beak.
+- Plump white belly.
+- Small yellow feet.
+
+Mechanical elements should frame the penguin rather than obscure him.
+
+## Rear view
+
+From behind, Wangdoo reveals a sophisticated cybernetic identity.
+
+Create:
+
+- A recessed circular propulsion core.
+- Curved mechanical protective housing.
+- Elegant aerodynamic Wing roots.
+- Articulated Wing sections.
+- Cyan energy channels running through the assembly.
+- Carefully restrained warm-orange illuminated edges.
+- Layered mechanical surfaces with consistent design language.
+
+The mechanical core must appear to be part of the character's constructed anatomy, not a detachable wheel.
+
+## Side view
+
+This is the critical failure point in previous versions.
+
+The side profile must demonstrate that the body, flippers, mechanical Wings, and back assembly belong to the SAME character.
+
+Avoid abrupt intersections between soft and hard surfaces.
+
+Avoid thin robot arms.
+
+Avoid floating panels.
+
+Avoid an oversized backpack silhouette.
+
+## Material standard
+
+Use:
+
+- Smooth organic sculpting.
+- Professional surface normals.
+- Appropriate subdivision geometry.
+- Soft, carefully controlled highlights.
+- High-quality material roughness.
+- Believable depth at mechanical seams.
+- Cinematic shading.
+
+Do not use low-poly faceted geometry.
+
+Do not attempt to conceal poor mesh construction with excessive glow or dark lighting.
+
+The character should look beautiful under neutral studio lighting.
+
+# 3. WANGDOO'S CHARACTER AND PERSONALITY
+
+Wangdoo is adorable, intelligent, curious, brave, and slightly playful.
+
+He is an AI exploration companion.
+
+He cannot speak.
+
+He communicates through:
+
+- Expressive eyes.
+- Head tilts.
+- Happy bounces.
+- Small flipper gestures.
+- Natural walking.
+- Startled reactions.
+- Fearful body posture.
+- Focused determination.
+- Warm interaction with the astronaut.
+
+Use facial expressions rather than a permanently smiling face.
+
+Maintain a strong emotional contrast:
+
+The universe is enormous and intimidating.
+
+Wangdoo is small and lovable.
+
+Yet his engineering abilities can make a meaningful difference.
+
+The audience should care about him because of his actions and personality, not because narration tells them to.
+
+# 4. SIGNATURE CYBERNETIC TRANSFORMATION
+
+Create one exceptionally polished, reusable Wing activation animation.
+
+This should be the signature visual moment of the series.
+
+Start with Wangdoo's adorable front-facing expression.
+
+As he notices a signal, he turns slightly.
+
+The camera moves to a three-quarter rear angle.
+
+Show the mechanical propulsion core embedded in his back.
+
+The central ring illuminates.
+
+Cyan energy travels along the curved Wing roots.
+
+Mechanical locking joints release.
+
+Large streamlined Wing panels articulate outward.
+
+The Wings form an attractive aerodynamic silhouette.
+
+The camera then moves to a three-quarter composition where both Wangdoo's face and the deployed Wing system remain recognizable.
+
+Do not hide the transformation behind excessive cuts.
+
+Do not use Wings that suddenly appear through opacity changes.
+
+Do not use detached rods.
+
+The transformation must be an actual coordinated mechanical animation.
+
+# 5. NEW STORY WORLD
+
+Title:
+
+THE LAST WING
+
+Episode 1:
+
+THE MOON OPENED
+
+Genre:
+
+Cinematic space adventure, cosmic mystery, survival thriller.
+
+Target duration:
+
+Approximately 72–75 seconds.
+
+The scope of the story is no longer a single abandoned corridor.
+
+The main environment is lunar orbit, with Earth visible in the background.
+
+The visual scale must include:
+
+- A beautiful realistic Moon.
+- The small exploration spacecraft.
+- The distant Earth.
+- The enormous lunar surface.
+- Opening sections of the Moon's crust.
+- Fractured rocks and floating debris.
+- A colossal hidden artificial structure.
+- A small vulnerable spacecraft navigating the catastrophe.
+- Wangdoo flying in open space with his cybernetic Wings.
+
+The story is fictional speculative science fiction.
+
+Avoid presenting the Moon's actual scientific structure as a real hollow mechanical construction.
+
+Do not copy existing copyrighted science-fiction properties or famous scenes.
+
+# 6. CENTRAL PREMISE
+
+The astronaut and Wangdoo are completing a routine lunar mapping mission.
+
+Wangdoo's Scout Wing scans an unusual crater.
+
+Instead of merely receiving information, the signal activates something buried beneath the Moon's surface.
+
+A huge ancient mechanical lock begins opening.
+
+Moon debris threatens their small spacecraft.
+
+Wangdoo uses his Wings to help the astronaut survive and restore a damaged external communication system.
+
+The pair discover that the enormous structure was designed to keep something trapped inside the Moon.
+
+Wangdoo's Wing was able to activate its unlocking sequence.
+
+The opening is now threatening Earth.
+
+The episode ends with an urgent decision about what to do next.
+
+Use one clear cause-and-effect chain.
+
+Do not add unexplained unrelated events.
+
+# 7. COMPLETE EPISODE TIMELINE
+
+## 0:00–0:04 — THE HOOK
+
+Show an extraordinary wide shot of the Moon.
+
+A thin, perfectly circular line of cyan light suddenly appears across its surface.
+
+The lunar crust begins separating along the illuminated seam.
+
+Massive sections move apart.
+
+The small spacecraft is visible near the surface.
+
+Narration:
+
+"The Moon just opened."
+
+Show the scale immediately.
+
+No long title sequence.
+
+Add a restrained "AN ALTWING ORIGINAL" identifier.
+
+The visual should make viewers stop scrolling.
+
+## 0:04–0:12 — THE MISSION AND WANGDOO
+
+Inside the small spacecraft, show the astronaut and Wangdoo.
+
+Display a simple mission context:
+
+"LUNAR MAPPING MISSION"
+
+The astronaut is examining an unusual crater.
+
+Wangdoo happily responds to the astronaut's familiar affectionate gesture.
+
+Show a beautiful close-up of Wangdoo's face.
+
+Then show his attractive cybernetic side and rear design.
+
+Narration:
+
+"You were only supposed to map the Moon. And Wangdoo was here to help."
+
+Avoid complicated backstory.
+
+Make the reason for their presence clear.
+
+## 0:12–0:22 — THE WING ACTIVATES THE LOCK
+
+Show Wangdoo activating Scout Wing to investigate the crater.
+
+Use the full signature transformation.
+
+A cyan scan travels from the Wing toward the lunar surface.
+
+The scan moves across the crater.
+
+A concealed geometric pattern underneath the rock begins glowing.
+
+The pattern follows the shape of the scanning wave.
+
+The spacecraft receives a simple response:
+
+"SIGNAL ACCEPTED"
+
+The surface begins opening.
+
+The astronaut immediately shuts down the scan.
+
+But the lunar mechanism continues moving independently.
+
+Narration:
+
+"The scan found something. And something answered."
+
+The audience must understand the connection.
+
+Wangdoo's signal activated the buried mechanism.
+
+Do not suggest Wangdoo intentionally caused the catastrophe.
+
+## 0:22–0:34 — THE CATASTROPHE
+
+The hidden mechanism begins moving enormous sections of the Moon's crust.
+
+Rocks separate from the opening surfaces.
+
+Some pieces drift dangerously near the ship.
+
+The astronaut maneuvers around the debris.
+
+Show three clear action beats:
+
+1. A large fragment crosses in front of the spacecraft.
+2. The astronaut rolls the ship to avoid a collision.
+3. A smaller fragment strikes the external communications antenna.
+
+The radio connection to Earth fails.
+
+Display:
+
+"EARTH SIGNAL LOST"
+
+Show the damaged antenna clearly.
+
+Do not add another unrelated emergency.
+
+The ship is still controllable, but external communication is broken.
+
+## 0:34–0:46 — WANGDOO'S BIG HERO MOMENT
+
+Wangdoo notices the damaged antenna.
+
+The astronaut positions the ship near a relatively clear region outside the expanding debris field.
+
+Wangdoo prepares for an external repair.
+
+Show the astronaut checking and securing Wangdoo's safety tether.
+
+Wangdoo activates Boost Wing.
+
+The propulsion core illuminates orange.
+
+The Wings extend into the beautiful flight configuration shown in the attached reference.
+
+Wangdoo launches from the ship's service hatch.
+
+Show an impressive exterior flight shot.
+
+Wangdoo maneuvers around a passing fragment.
+
+He reaches the damaged antenna.
+
+He uses a small mechanical gripper to reconnect the displaced connector and secure it.
+
+The communication system reactivates.
+
+Show a simple green signal confirmation.
+
+Wangdoo returns toward the ship.
+
+The astronaut and Wangdoo have clearly collaborated.
+
+This is a practical, visually understandable use of the Wing system.
+
+No random falling.
+
+No impossible rescue.
+
+No character teleportation.
+
+Make this one of the episode's most memorable action sequences.
+
+## 0:46–0:56 — THE TRUE SCALE
+
+The camera pulls away from the spacecraft.
+
+Show the Moon from an extraordinary wide perspective.
+
+The surface has opened into enormous curved sections.
+
+Inside is an artificial structure of staggering scale.
+
+It has geometric mechanical surfaces and a large sealed central chamber.
+
+Earth is visible beyond the Moon.
+
+The spacecraft appears tiny.
+
+The astronaut and Wangdoo realize that this cannot be an ordinary lunar geological event.
+
+Narration:
+
+"That wasn't a crater."
+
+Pause.
+
+"It was a lock."
+
+Do not overload the screen with technical exposition.
+
+Let the visual reveal carry the moment.
+
+## 0:56–1:03 — THE REAL PLOT TWIST
+
+A massive internal mechanism starts moving.
+
+For a moment, it appears as if the structure is simply opening an entrance.
+
+Then something huge pushes against the inside of the sealed chamber.
+
+A colossal shadow moves behind the opening.
+
+The enormous internal barrier bends outward.
+
+The astronaut understands the danger.
+
+The structure was not designed to let visitors inside.
+
+It was designed to keep something from escaping.
+
+Narration:
+
+"Wait. It wasn't keeping us out."
+
+Pause.
+
+"It was keeping something IN."
+
+The visible movement must make this revelation immediately understandable.
+
+Do not reveal the complete entity.
+
+Do not use a generic small monster.
+
+The audience should recognize a truly enormous unknown presence.
+
+## 1:03–1:10 — THE DECISION
+
+The lunar lock is continuing to open.
+
+Earth is visible beyond the widening structure.
+
+The ship receives a warning that additional debris could threaten Earth.
+
+The astronaut has two options.
+
+A — CUT THE WING LINK
+
+Disconnect Wangdoo's active core connection and attempt to stop the unlocking process.
+
+Risk:
+
+Wangdoo may lose access to his Wing system, and it is uncertain whether disabling the connection will reverse the opening.
+
+B — ENTER THE MOON
+
+Use Wangdoo's Wing to locate the mechanism controlling the lock and attempt to close it.
+
+Risk:
+
+They may become trapped inside the enormous structure.
+
+Show these choices in short, clear language.
+
+Narration:
+
+"Do you cut Wangdoo's connection... or go inside and try to close it?"
+
+Display:
+
+"A — CUT THE LINK"
+
+"B — GO INSIDE"
+
+"COMMENT A OR B"
+
+"YOUR CHOICE DECIDES EPISODE 2"
+
+Show the actual danger continuing in the background.
+
+Do not freeze the story for a static voting card.
+
+## 1:10–1:14 — FINAL CLIFFHANGER
+
+The huge internal barrier moves again.
+
+A colossal dark hand-like structure or mechanical appendage pushes through the opening.
+
+The lunar plates separate further.
+
+The camera reveals Earth beyond the opening.
+
+Wangdoo's propulsion core flashes in response.
+
+The astronaut turns toward Wangdoo.
+
+Before either can act, the structure begins forcing its way out.
+
+Cut to black.
+
+No additional exposition.
+
+Do not resolve the audience choice.
+
+Do not add a second unrelated twist.
+
+The audience should want to know whether the opening can be stopped and why Wangdoo's Wing activated it.
+
+# 8. VISUAL SCALE AND PRODUCTION STRATEGY
+
+The existing corridor-based episodes suffered because their scenes looked like simple Three.js demonstrations.
+
+This new episode must not have the same visual limitations.
+
+Create a small number of spectacular, reusable environments rather than many basic rooms.
+
+Required environments:
+
+1. Exploration spacecraft cockpit.
+2. Exterior spacecraft in lunar orbit.
+3. Lunar surface with the hidden mechanical seam.
+4. Exterior ship hull and damaged antenna.
+5. Immense lunar mechanical interior.
+
+Use high-quality original or appropriately licensed space imagery, lunar textures, physically based materials, matte painting, depth layers, procedural geometry, Blender assets, and compositing where appropriate.
+
+A hybrid cinematic rendering approach is acceptable.
+
+For very large environmental shots, use high-resolution layered matte environments with genuine camera parallax and well-animated spacecraft rather than huge low-quality primitive constructions.
+
+For close-up character shots, use the actual consistent 3D Wangdoo model.
+
+Do not create a slideshow.
+
+Do not use fake still images for moving character interaction.
+
+For the Moon-opening shot, make the deformation and separation of the lunar sections unmistakably animated.
+
+The opening mechanism must be visible through actual motion.
+
+Prioritize scale, depth, lighting, composition, and visual continuity.
+
+If asset-generation tools are available, use only appropriately authorized resources and services.
+
+Do not spend money on external APIs without permission.
+
+Do not pretend a basic geometric construction is premium cinematic CGI.
+
+# 9. CINEMATOGRAPHY
+
+The visual story must alternate between:
+
+- Intimate Wangdoo close-ups.
+- Functional Wing action.
+- Wide lunar catastrophe shots.
+- Tight spacecraft danger shots.
+- Monumental cosmic reveals.
+
+Use the size contrast intentionally.
+
+Wangdoo is very small.
+
+The Moon is enormous.
+
+That contrast makes his actions emotionally significant.
+
+Use believable spacecraft movement.
+
+Keep exterior space scenes free from unrealistic atmospheric fog and wind.
+
+Use sound design through the spacecraft structure, radio, character equipment, and cinematic score rather than implying sound naturally propagates through the vacuum of space.
+
+Maintain spatial continuity.
+
+The audience must always understand where the spacecraft, Moon, Earth, and characters are located.
+
+# 10. SHORT-FORM RETENTION
+
+The first frame must show something extraordinary.
+
+No slow establishing shot before the hook.
+
+Create meaningful progression every few seconds.
+
+Do not add empty narration explaining things already visible.
+
+The central escalation should be:
+
+A routine mission.
+
+An impossible lunar response.
+
+A spacecraft emergency.
+
+Wangdoo's heroic repair.
+
+The discovery of a colossal hidden structure.
+
+The revelation that it is a prison.
+
+A difficult choice.
+
+An immediate escape threat.
+
+Each event should cause or explain the next.
+
+Do not introduce unrelated villains, additional duplicates of Wangdoo, or unexplained distress signals.
+
+## Visual comprehension test
+
+A ten-year-old viewer should be able to answer:
+
+1. Why were they near the Moon?
+2. What did Wangdoo's Wing do?
+3. Why did the Moon begin opening?
+4. What damaged the spacecraft?
+5. How did Wangdoo help?
+6. What was discovered inside the Moon?
+7. Why is Earth in danger?
+8. What are the two possible decisions?
+
+If any answer is unclear, correct the visuals before adding more narration.
+
+# 11. VOICE AND SOUND DESIGN
+
+Use one properly licensed, natural American English narrator.
+
+Conversational, immersive, and suspenseful.
+
+No exaggerated trailer voice.
+
+Keep sentences short and understandable.
+
+Wangdoo remains nonverbal.
+
+Use:
+
+- Low spaceship ambience.
+- A distinct Scout Wing activation sound.
+- The Moon's mechanism engaging.
+- Structural vibrations transmitted through the ship.
+- Warning alarms.
+- Debris impacts.
+- Propulsion activation.
+- Radio failure and recovery.
+- Low, enormous mechanical movement sounds during the lunar reveal.
+- A recognizable short signal from Wangdoo's rear core.
+
+Use silence before the major lunar-prison revelation.
+
+The soundtrack should build in intensity rather than remain at maximum volume throughout.
+
+# 12. ALTWING BRAND INTEGRATION
+
+This episode is an original promotional series for:
+
+https://altwing.org
+
+AltWing is a real platform that helps students discover engineering interests, explore fields, and try hands-on challenges.
+
+The fictional cybernetic Wings are not actual playable superpowers on the website.
+
+Use subtle and understandable brand placements.
+
+Opening:
+
+"AN ALTWING ORIGINAL"
+
+Wangdoo's introduction:
+
+"WANGDOO — YOUR ALTWING GUIDE"
+
+During the final choice:
+
+"WANGDOO HAS HIS WINGS."
+
+"WHAT COULD YOURS BE?"
+
+"EXPLORE ENGINEERING AT ALTWING.ORG"
+
+Keep the CTA readable.
+
+Do not obscure the climax with a full-screen advertisement.
+
+Use verified real AltWing assets.
+
+Create a separate optional 15–20-second promotional edit from the completed episode, combining Wangdoo's Wing transformation and flight with an authentic demonstration of the actual AltWing aerospace labs.
+
+The main episode must remain entertaining even without the marketing component.
+
+Do not edit or deploy the production website.
+
+# 13. MANDATORY QUALITY INSPECTION
+
+The previous episodes repeatedly suffered from:
+
+- Unattractive procedural character geometry.
+- Poor integration of mechanical parts.
+- Stiff movement.
+- Weak environmental detail.
+- Repetitive shots.
+- Low-quality large-scale effects.
+- Confusing plot transitions.
+- Excessive text overlays.
+
+Do not repeat these mistakes.
+
+## Character inspection
+
+Compare the real rendered character against the supplied four-view reference.
+
+Inspect:
+
+- Front.
+- Side.
+- Rear.
+- Three-quarter.
+- Wing activation.
+- Flight.
+
+The new Wangdoo must genuinely resemble the artwork.
+
+If the current geometry cannot achieve that, replace it.
+
+## Story inspection
+
+Check the full continuity.
+
+There must be no unexplained transitions between locations or actions.
+
+## Motion inspection
+
+Check:
+
+- Foot contact.
+- Wing deformation.
+- Mechanical attachment.
+- Tether behavior.
+- Propulsion direction.
+- Spacecraft motion.
+- Debris movement.
+- Antenna repair contact.
+- Camera movement.
+- Character interactions.
+
+No accidental geometry intersections.
+
+No disconnected Wing components.
+
+No visually impossible physical actions.
+
+## Visual inspection
+
+Inspect actual rendered frames.
+
+Do not claim cinematic quality because all technical tests pass.
+
+Evaluate framing, surface design, atmosphere, scale, action clarity, and character attractiveness.
+
+# 14. PRODUCTION WORKFLOW
+
+Complete this entire Episode 1 in one assignment.
+
+Do not stop at a written plan or incomplete character preview.
+
+Use the existing studio's technical foundations.
+
+Preserve previous work.
+
+Create a separate production branch.
+
+Internally complete the following:
+
+1. Audit existing assets and renderer limitations.
+2. Rebuild the Wangdoo model to the supplied reference.
+3. Produce and inspect actual six-view character renders.
+4. Build the spacecraft, Moon, and mechanical environments.
+5. Create the opening lunar-mechanism sequence.
+6. Implement the Wing transformation.
+7. Implement the spacecraft emergency.
+8. Implement Wangdoo's external flight and repair.
+9. Create the monumental Moon-opening reveal.
+10. Implement the final decision and cliffhanger.
+11. Integrate authentic AltWing branding.
+12. Add narration, sound effects, and subtitles.
+13. Render one complete low-resolution preview.
+14. Inspect and fix significant issues.
+15. Render the complete final 1080 × 1920 MP4.
+16. Verify video duration, playback, audio, and visual continuity.
+17. Commit the editable source code and provide the final outputs.
+
+Avoid repeated expensive full-resolution renders.
+
+Do not use external paid services without authorization.
+
+If premium cinematic assets cannot be produced in the available environment, accurately disclose the remaining limitation rather than claiming a reference-level result.
+
+# 15. FINAL DELIVERABLES
+
+Deliver:
+
+- `the-last-wing-ep01-the-moon-opened-final.mp4`
+- Complete editable source project.
+- New premium Wangdoo model.
+- Integrated cybernetic Wing system.
+- Reference-versus-model comparison sheet.
+- Cinematic Moon environment and mechanical assets.
+- Reusable Scout and Boost Wing animations.
+- Complete narration and subtitles.
+- Audio and sound effects.
+- Episode contact sheet.
+- Quality-control report.
+- Instagram caption and pinned promotional comment.
+- Short Episode 2 branch continuity notes.
+
+Do not produce Episode 2.
+
+Do not alter the live AltWing website.
+
+The final video must actually exist and be playable before claiming completion.
+
+# FINAL DIRECTOR'S VISION
+
+The previous episodes were too small and repetitive.
+
+This episode must feel like the beginning of a much larger science-fiction universe.
+
+Make Wangdoo beautiful enough that people want to follow him.
+
+Make his cybernetic back and Wings visually extraordinary.
+
+Make the Moon-opening event surprising and spectacular.
+
+Make the spacecraft emergency physically exciting.
+
+Make Wangdoo's flight a true hero moment.
+
+Make the final discovery change everything the audience believed about the Moon.
+
+Make the audience worry about Wangdoo and the people on Earth.
+
+Make the final choice meaningful.
+
+Make AltWing memorable without turning the episode into an advertisement.
+
+The central dramatic idea is simple:
+
+**A tiny penguin with extraordinary Wings accidentally unlocks something enormous beneath the Moon.**
+
+Now he and the astronaut must discover how to stop it.
+
+Create one exceptional Episode 1.
+
+Do not produce another ordinary 3D prototype.
+
+Complete and render the finished film.

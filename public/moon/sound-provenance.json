@@ -1,0 +1,18 @@
+{
+  "duration": 74,
+  "stockVoice": "Kokoro am_michael; Apache-2.0 model / MIT runtime; no cloned identity",
+  "originalMusicAndFoley": "Original NumPy synthesis, deterministic seed 1274",
+  "WangdooSpeech": false,
+  "signalReusedAtSeconds": [
+    12.8,
+    19.35,
+    73.05
+  ],
+  "signalSHA256": "8c6ccb30b325fc47371cd5bd9f17bc1362a8e5deb8d46a56152e5c19f964ecc8",
+  "vacuumSoundTreatment": "Non-diegetic score and structural/equipment/radio conduction; no assertion of airborne sound in exterior vacuum",
+  "nearSilentRevealWindow": [
+    55.6,
+    56.4
+  ],
+  "humanAudioAudition": false
+}

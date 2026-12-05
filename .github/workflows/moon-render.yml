@@ -1,0 +1,157 @@
+name: Render complete Episode 1 — The Moon Opened
+on:
+  push:
+    branches: [codex/ep01-the-moon-opened]
+    paths: [docs/moon/RENDER-REQUEST.json]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs:
+      mode: ${{ steps.request.outputs.mode }}
+      chunks: ${{ steps.request.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - id: request
+        run: |
+          MODE=$(node -p "JSON.parse(require('fs').readFileSync('docs/moon/RENDER-REQUEST.json')).mode")
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          if [ "$MODE" = final ]; then echo 'chunks=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]' >> "$GITHUB_OUTPUT"; else echo 'chunks=[0,1,2,3,4,5,6,7]' >> "$GITHUB_OUTPUT"; fi
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npx tsx scripts/moon/checks.ts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: moon-validation
+          path: |
+            work/moon/*validation.json
+            work/moon/contact-measurements.json
+            work/moon/footsteps.json
+          retention-days: 30
+  inspection:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: CHROME_PATH=$(command -v google-chrome) node scripts/moon/render.mjs characters
+      - if: needs.prepare.outputs.mode == 'preview'
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/moon/render.mjs qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: moon-inspection
+          path: |
+            work/moon/qa/
+            work/moon/characters/
+            work/moon/*validation.json
+            work/moon/footsteps.json
+          retention-days: 30
+  render:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.prepare.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+          CHUNK: ${{ matrix.chunk }}
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/moon/render.mjs "$MODE" "$CHUNK"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: moon-chunk-${{ matrix.chunk }}
+          path: work/moon/renders/*.mp4
+          compression-level: 0
+          retention-days: 30
+  finish:
+    needs: [prepare,render,inspection]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: moon-chunk-*
+          merge-multiple: true
+          path: work/moon/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: moon-inspection
+          path: work/moon
+      - uses: actions/download-artifact@v4
+        with:
+          name: moon-validation
+          path: work/moon
+      - name: Use pinned media tools and review dependency
+        run: |
+          echo "$PWD/node_modules/@remotion/compositor-linux-x64-gnu" >> "$GITHUB_PATH"
+          if [ ! -x /usr/bin/ffmpeg ]; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
+          python3 -m venv /tmp/moon-tools
+          /tmp/moon-tools/bin/pip install pillow==11.3.0
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          python3 scripts/moon/assemble.py "$MODE"
+          /tmp/moon-tools/bin/python scripts/moon/contact-sheet.py "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: moon-action-review-${{ needs.prepare.outputs.mode }}
+          path: |
+            work/moon/action-review-${{ needs.prepare.outputs.mode }}/
+            work/moon/review-${{ needs.prepare.outputs.mode }}/
+          retention-days: 30
+      - name: Check actual final playback and package editable source
+        if: needs.prepare.outputs.mode == 'final'
+        run: |
+          ffmpeg -v error -y -i work/moon/deliverables/the-last-wing-ep01-the-moon-opened-final.mp4 -vf scale=540:960 -c:v libx264 -crf 21 -c:a copy -movflags +faststart work/moon/deliverables/the-last-wing-ep01-the-moon-opened-final-preview.mp4
+          python3 -m http.server 8097 --directory work/moon/deliverables --bind 127.0.0.1 > /tmp/moon-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/moon/playback.mjs
+          CHROME_PATH=$(command -v google-chrome) node scripts/moon/continuous-playback.mjs
+          python3 scripts/moon/audio-check.py
+      - name: Verify continuous preview playback
+        if: needs.prepare.outputs.mode == 'preview'
+        run: |
+          python3 -m http.server 8097 --directory work/moon/deliverables --bind 127.0.0.1 > /tmp/moon-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/moon/playback.mjs preview
+          CHROME_PATH=$(command -v google-chrome) node scripts/moon/continuous-playback.mjs preview
+          python3 scripts/moon/audio-check.py preview
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Episode1-The-Moon-Opened-${{ needs.prepare.outputs.mode }}
+          path: work/moon/deliverables/
+          compression-level: 0
+          retention-days: 30
