@@ -1,0 +1,36 @@
+name: Publish inspected Episode 1 — The Signal
+on:
+  push:
+    branches: [codex/ep01-the-signal-back-wings]
+    paths: [docs/signal/PUBLISH-REQUEST.json]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - id: request
+        run: |
+          RENDER_RUN=$(node -p "JSON.parse(require('fs').readFileSync('docs/signal/PUBLISH-REQUEST.json')).renderRun")
+          echo "run_id=$RENDER_RUN" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: Episode1-The-Signal-final
+          run-id: ${{ steps.request.outputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/signal/deliverables
+      - name: Package and publish exact inspected film
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/signal/publish.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: The-Signal-publication-receipt
+          path: |
+            work/signal/publication-verification.json
+            work/signal/publication/MANIFEST.json
+            work/signal/publication/source-integrity-verification.json

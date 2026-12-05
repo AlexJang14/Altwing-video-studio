@@ -12,6 +12,7 @@ jobs:
     outputs:
       mode: ${{ steps.request.outputs.mode }}
       chunks: ${{ steps.request.outputs.chunks }}
+      reuse: ${{ steps.request.outputs.reuse }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -22,10 +23,11 @@ jobs:
           cache: npm
       - id: request
         run: |
-          node -e "const fs=require('fs'),r=JSON.parse(fs.readFileSync('docs/signal/RENDER-REQUEST.json'));fs.appendFileSync(process.env.GITHUB_OUTPUT,'mode='+r.mode+'\nchunks='+JSON.stringify(r.chunks||Array.from({length:r.mode==='final'?28:14},(_,i)=>i))+'\n')"
+          node -e "const fs=require('fs'),r=JSON.parse(fs.readFileSync('docs/signal/RENDER-REQUEST.json'));fs.appendFileSync(process.env.GITHUB_OUTPUT,'mode='+r.mode+'\nreuse='+(r.reusePreviewRun||'')+'\nchunks='+JSON.stringify(r.chunks||Array.from({length:r.mode==='final'?28:14},(_,i)=>i))+'\n')"
       - run: npm ci --no-audit --no-fund
       - run: npm run typecheck
       - run: npx tsx scripts/signal/checks.ts
+      - run: npx tsx scripts/signal/preview-reuse-check.ts
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -84,6 +86,9 @@ jobs:
     needs: [prepare,render,inspection]
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -91,6 +96,14 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - if: needs.prepare.outputs.reuse != ''
+        uses: actions/download-artifact@v4
+        with:
+          pattern: signal-chunk-*
+          merge-multiple: true
+          run-id: ${{ needs.prepare.outputs.reuse }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/signal/segments-${{ needs.prepare.outputs.mode }}
       - uses: actions/download-artifact@v4
         with:
           pattern: signal-chunk-*
@@ -122,6 +135,8 @@ jobs:
           CHROME_PATH=$(command -v google-chrome) node scripts/signal/playback.mjs "$MODE"
           CHROME_PATH=$(command -v google-chrome) node scripts/signal/continuous-playback.mjs "$MODE"
           python3 scripts/signal/audio-check.py "$MODE"
+          cp work/signal/model-motion-validation.json work/signal/deliverables/
+          cp -r work/signal/characters work/signal/deliverables/characters
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -132,8 +147,6 @@ jobs:
         if: always()
         with:
           name: Episode1-The-Signal-${{ needs.prepare.outputs.mode }}
-          path: |
-            work/signal/deliverables/
-            work/signal/model-motion-validation.json
+          path: work/signal/deliverables/
           compression-level: 0
           retention-days: 30
