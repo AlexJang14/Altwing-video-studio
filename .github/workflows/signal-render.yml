@@ -102,14 +102,21 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REUSE_RUN: ${{ needs.prepare.outputs.reuse }}
         run: gh run watch "$REUSE_RUN" --exit-status --interval 20
+      - name: Full media tools and image review dependency
+        run: |
+          if [ ! -x /usr/bin/ffmpeg ]; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
+          python3 -m venv /tmp/signal-tools
+          /tmp/signal-tools/bin/pip install pillow==11.3.0
       - if: needs.prepare.outputs.reuse != ''
         uses: actions/download-artifact@v4
         with:
-          pattern: signal-chunk-*
-          merge-multiple: true
+          name: Episode1-The-Signal-preview
           run-id: ${{ needs.prepare.outputs.reuse }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          path: work/signal/segments-${{ needs.prepare.outputs.mode }}
+          path: work/signal/reuse-input
+      - name: Preserve all inherited video frames before replacing changed sections
+        if: needs.prepare.outputs.reuse != ''
+        run: python3 scripts/signal/split-preview.py work/signal/reuse-input/the-last-wing-ep01-the-signal-final-preview.mp4 work/signal/segments-preview
       - uses: actions/download-artifact@v4
         with:
           pattern: signal-chunk-*
@@ -123,11 +130,6 @@ jobs:
         with:
           name: signal-validation
           path: work/signal
-      - name: Full media tools and image review dependency
-        run: |
-          if [ ! -x /usr/bin/ffmpeg ]; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
-          python3 -m venv /tmp/signal-tools
-          /tmp/signal-tools/bin/pip install pillow==11.3.0
       - env:
           MODE: ${{ needs.prepare.outputs.mode }}
         run: |

@@ -1,0 +1,243 @@
+{
+  "preferredCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+  "preferredSHA256": "29a15da7f864548e85d9d0749780fceb0f0ac007611f8e9247745c19aa2ae003",
+  "bodyAndFlippers": "Exact original buffers/material definitions; identical sampled deformed organic positions and flipper quaternions",
+  "invariant": [
+    {
+      "t": 0,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    },
+    {
+      "t": 13.1,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    },
+    {
+      "t": 13.52,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    },
+    {
+      "t": 16,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    },
+    {
+      "t": 18,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    },
+    {
+      "t": 23.6,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    },
+    {
+      "t": 24.8,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    },
+    {
+      "t": 38.2,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    },
+    {
+      "t": 39.5,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    },
+    {
+      "t": 57.1,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    },
+    {
+      "t": 57.52,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    },
+    {
+      "t": 59,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    },
+    {
+      "t": 68.7,
+      "allOrganicVertexPositionsByteEqual": true,
+      "flipperControlQuaternionsIdentical": true,
+      "backDeploymentDidNotModifyOrganicGeometry": true
+    }
+  ],
+  "contacts": [
+    {
+      "t": 13.1,
+      "kind": "two-tap-head-greeting",
+      "error": 3.2123786666464755e-8,
+      "target": [
+        -0.4,
+        0.9299999999999999,
+        1.39
+      ],
+      "actual": [
+        -0.39999999565899885,
+        0.929999968577815,
+        1.3900000050734278
+      ]
+    },
+    {
+      "t": 13.52,
+      "kind": "two-tap-head-greeting",
+      "error": 3.2123786666464755e-8,
+      "target": [
+        -0.4,
+        0.9299999999999999,
+        1.39
+      ],
+      "actual": [
+        -0.39999999565899885,
+        0.929999968577815,
+        1.3900000050734278
+      ]
+    },
+    {
+      "t": 26.8,
+      "kind": "manual-emergency-release",
+      "error": 3.582957338550042e-8,
+      "target": [
+        1.2,
+        1.08,
+        -1.1
+      ],
+      "actual": [
+        1.2000000001070386,
+        1.079999978335663,
+        -1.0999999714622466
+      ]
+    },
+    {
+      "t": 27.2,
+      "kind": "manual-emergency-release",
+      "error": 3.157156538783227e-8,
+      "target": [
+        1.2,
+        1.00938780262153,
+        -1.067516186750019
+      ],
+      "actual": [
+        1.1999999970806172,
+        1.0093877886120344,
+        -1.067516158607969
+      ]
+    },
+    {
+      "t": 57.1,
+      "organicMinimumX": 0.0017560310363774478,
+      "greetingMarker": [
+        0.0001823615049082461,
+        0.536422846027493,
+        -9.01930000782013
+      ]
+    },
+    {
+      "t": 57.52,
+      "organicMinimumX": 0.0017560310363774478,
+      "greetingMarker": [
+        0.0001823615049082461,
+        0.536422846027493,
+        -9.01930000782013
+      ]
+    }
+  ],
+  "backWingExtents": [
+    {
+      "deploy": 0,
+      "min": [
+        -0.3675949047952082,
+        0.3276508500885569,
+        -0.3854419131577015
+      ],
+      "max": [
+        0.3675949047952082,
+        0.9075654396945251,
+        -0.23499999471753863
+      ],
+      "width": 0.7351898095904164
+    },
+    {
+      "deploy": 0.25,
+      "min": [
+        -0.6042221511771407,
+        0.3401370227336884,
+        -0.3854419131577015
+      ],
+      "max": [
+        0.6042221511771407,
+        0.9677606149907862,
+        -0.23499999471753863
+      ],
+      "width": 1.2084443023542815
+    },
+    {
+      "deploy": 0.5,
+      "min": [
+        -0.7624766300759702,
+        0.3401370227336884,
+        -0.3854419131577015
+      ],
+      "max": [
+        0.7624766300759702,
+        0.9789850465838272,
+        -0.23499999471753863
+      ],
+      "width": 1.5249532601519404
+    },
+    {
+      "deploy": 0.75,
+      "min": [
+        -0.8639839325359299,
+        0.3401370227336884,
+        -0.3854419131577015
+      ],
+      "max": [
+        0.8639839325359299,
+        0.9403236337041442,
+        -0.23499999471753863
+      ],
+      "width": 1.7279678650718597
+    },
+    {
+      "deploy": 1,
+      "min": [
+        -0.9210200405139645,
+        0.3401370227336884,
+        -0.3854419131577015
+      ],
+      "max": [
+        0.9210200405139645,
+        0.8576825803367871,
+        -0.23499999471753863
+      ],
+      "width": 1.842040081027929
+    }
+  ],
+  "unexpectedRootSteps": [],
+  "closestCrewRootSeparation": {
+    "t": 44.166666666666664,
+    "distance": 0.6904963608787966
+  },
+  "scope": "Actual loaded GLB and runtime pose measurements, sampled geometry; not a continuous arbitrary-triangle collision certification"
+}

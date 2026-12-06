@@ -24,6 +24,10 @@ choice; MP4 files do not have clickable buttons.
 Use Node 22+, the locked npm dependencies, Chromium/Google Chrome, full FFmpeg
 with ffprobe, Python 3 and Pillow 11.3.0. `npm ci --no-audit --no-fund`;
 `npm run typecheck`; `npx tsx scripts/signal/checks.ts`.
+Open the actual editable timeline with `npx remotion studio src/signal/index.tsx`.
+Historical-commit assertions in the checks require a full Git clone of the linked
+video-studio repository. The source ZIP contains all baked rendering inputs and
+can render/edit without downloading Git history or regenerating speech.
 
 `CHROME_PATH=/path/to/chrome node scripts/signal/render.mjs characters` renders
 actual before/after model views. `... render.mjs qa` renders story samples.
@@ -36,7 +40,12 @@ preview and action samples before recording `docs/signal/PREVIEW-REVIEW.json`.
 `... render.mjs final N` renders 28 native 75-frame sections, N=0..27. Assemble
 from `work/signal/segments-final/` with `assemble.py final`. This validates every
 video frame and joins one uninterrupted, already supplied 70-second audio master.
-The Signal GitHub Actions workflow executes this same process in parallel.
+The Signal GitHub Actions workflow executes this same process in parallel. Native
+sections use high-quality H.264 CRF 12 intermediates; independent decoders feed
+one continuous CRF 18 final encode. This normalizes section timestamps and codec
+state, preserves all 2100 native frames, and avoids platform-incompatible CRF 0.
+Preview correction reuse checks every pose/camera frame and preserves completed
+seed frames before replacing changed sections; the final render reuses no clips.
 
 Serve deliverables with `python3 -m http.server 8097 --directory
 work/signal/deliverables --bind 127.0.0.1`, then run `playback.mjs` and

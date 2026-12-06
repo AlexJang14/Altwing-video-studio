@@ -1,13 +1,6 @@
 {
-  "mode": "preview",
-  "request": "Complete 70-second THE SIGNAL; restored preferred organic body, separate back-mounted Wings; actual full preview before native render",
-  "revision": 3,
-  "reusePreviewRun": 47583423815,
-  "reusePreviewCommit": "c8fc5427394923b70c5c2e0ec30892a4d0e5d5ff",
-  "chunks": [
-    2,
-    3,
-    4
-  ],
+  "mode": "final",
+  "revision": 4,
+  "request": "Render all 2100 native 1080x1920 frames of the inspected complete THE SIGNAL; all 28 sections freshly rendered, no section reuse",
   "productionSiteChanges": false
 }

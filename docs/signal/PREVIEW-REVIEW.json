@@ -1,0 +1,291 @@
+{
+  "fullEpisodeInspected": true,
+  "characterComparisonsInspected": true,
+  "previewSHA256": "adf882be94d69e73c9568423ed7d13e09a3ffd2aff870eede40d2a370d95e976",
+  "previewDuration": 70,
+  "previewFrames": 2100,
+  "previewFilmSourceCommit": "50f297555cff2b2871a7a4f1b38080aa6a669ca8",
+  "characterBaselineCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+  "approvedAssetSHA256": {
+    "public/call/wangdoo-coherent.glb": "29a15da7f864548e85d9d0749780fceb0f0ac007611f8e9247745c19aa2ae003",
+    "public/signal/wangdoo-preferred-organic-locked.glb": "12f04a2862b487397a0d84cf77ebdc7a174e5bdf54b1ce8e2e0f42d1b159142b",
+    "public/signal/wangdoo-back-wings.glb": "2a907935186c7689ecda66efe34ccb653cbb4fe9818c8b11a43e4ef90705842c",
+    "public/signal/master.m4a": "2cac03ff648515c202cef07baf573402389dba9b4c32f5e6f0b0fdac9bc74f09",
+    "public/signal/captions.json": "dd2aa568eb6ea1cf0c3d1c9f2aa7361d430623ac2162b43b685b0adfe451c45f",
+    "public/last-light/astronaut-tailored.glb": "06c3aeb94368a594a12807bb54f7089bbfd21a3ee3d12beb61a37eec8925ca3c",
+    "src/call/face.ts": "e6309eb896aecebab3338576c0dc4f4e91e2f7401a7d7563b9cd34ac99d14644",
+    "src/reset/rig.ts": "e3727fd3eb8f9d65bcf648cfe57d8f520b82f2142ca28e128c628f3dd4b3f6c3",
+    "src/signal/Characters.tsx": "1b7612f0e5ecd584bfb5acc1fce42a5b48f57b0d397abc52f4e33058fec9831a",
+    "src/signal/World.tsx": "b91dfc195d6db7142d2a2c811eda2278f71fb5812e34c1970bf3e445a5207be9",
+    "src/signal/motion.ts": "ea2ab285654368208d06ebc20d2cfdc6111eb1cd04c956377d5c6aa38ac20eb7",
+    "src/signal/Film.tsx": "edcc0120d6b8c9ef423a89b43f76d4774ba1208f8f450eb7d2bd3f456cec4e1f"
+  },
+  "wholeFilmVisualSampling": {
+    "actionTimesInspected": 177,
+    "sourceFramesExported": 207,
+    "method": "One sequential decode of complete encoded film; contact sheets inspected, plus individual model/hero/contact/twin frames",
+    "scope": "Sampled visual judgment, not an exhaustive continuous triangle-collision proof"
+  },
+  "technicalReports": {
+    "verification-preview.json": {
+      "file": "the-last-wing-ep01-the-signal-final-preview.mp4",
+      "mode": "preview",
+      "duration": "70.000000",
+      "frames": 2100,
+      "fps": 30,
+      "width": 540,
+      "height": 960,
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audioRate": "48000",
+      "audioChannels": 2,
+      "sha256": "adf882be94d69e73c9568423ed7d13e09a3ffd2aff870eede40d2a370d95e976",
+      "decodedAllFrames": true,
+      "segments": [
+        {
+          "file": "signal-preview-0-149.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-150-299.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-300-449.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-450-599.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-600-749.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-750-899.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-900-1049.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-1050-1199.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-1200-1349.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-1350-1499.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-1500-1649.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-1650-1799.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-1800-1949.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        },
+        {
+          "file": "signal-preview-1950-2099.mp4",
+          "frames": 150,
+          "width": 540,
+          "height": 960
+        }
+      ]
+    },
+    "playback-preview-verification.json": {
+      "fileSHA256": "adf882be94d69e73c9568423ed7d13e09a3ffd2aff870eede40d2a370d95e976",
+      "atUTC": "2026-12-06T00:05:41.921Z",
+      "audioHumanAudition": false,
+      "samples": [
+        {
+          "requested": 0.4,
+          "actual": 0.4,
+          "readyState": 4
+        },
+        {
+          "requested": 2.4,
+          "actual": 2.4,
+          "readyState": 4
+        },
+        {
+          "requested": 5.8,
+          "actual": 5.8,
+          "readyState": 4
+        },
+        {
+          "requested": 12.5,
+          "actual": 12.5,
+          "readyState": 4
+        },
+        {
+          "requested": 15.5,
+          "actual": 15.5,
+          "readyState": 4
+        },
+        {
+          "requested": 18.5,
+          "actual": 18.5,
+          "readyState": 4
+        },
+        {
+          "requested": 23.5,
+          "actual": 23.5,
+          "readyState": 4
+        },
+        {
+          "requested": 30.6,
+          "actual": 30.6,
+          "readyState": 4
+        },
+        {
+          "requested": 37.9,
+          "actual": 37.9,
+          "readyState": 4
+        },
+        {
+          "requested": 39.4,
+          "actual": 39.4,
+          "readyState": 4
+        },
+        {
+          "requested": 45.8,
+          "actual": 45.8,
+          "readyState": 4
+        },
+        {
+          "requested": 50.5,
+          "actual": 50.5,
+          "readyState": 4
+        },
+        {
+          "requested": 53,
+          "actual": 53,
+          "readyState": 4
+        },
+        {
+          "requested": 57,
+          "actual": 57,
+          "readyState": 4
+        },
+        {
+          "requested": 60.6,
+          "actual": 60.6,
+          "readyState": 4
+        },
+        {
+          "requested": 62.4,
+          "actual": 62.4,
+          "readyState": 4
+        },
+        {
+          "requested": 64.5,
+          "actual": 64.5,
+          "readyState": 4
+        },
+        {
+          "requested": 69.5,
+          "actual": 69.5,
+          "readyState": 4
+        },
+        {
+          "requested": 69.9,
+          "actual": 69.9,
+          "readyState": 4
+        }
+      ],
+      "errors": [],
+      "duration": 70,
+      "width": 540,
+      "height": 960,
+      "playedTo": 0.527842,
+      "error": null,
+      "status": "PASS"
+    },
+    "continuous-playback-preview-verification.json": {
+      "fileSHA256": "adf882be94d69e73c9568423ed7d13e09a3ffd2aff870eede40d2a370d95e976",
+      "sourceCommit": "50f297555cff2b2871a7a4f1b38080aa6a669ca8",
+      "method": "Continuous real-time playback of the actual local MP4 in headless Chromium, without seeking",
+      "audioHumanAudition": false,
+      "browserVersion": "156.0.8078.79",
+      "ended": true,
+      "currentTime": 70,
+      "duration": 70,
+      "width": 540,
+      "height": 960,
+      "elapsedSeconds": 70.19469999998807,
+      "totalVideoFrames": 2100,
+      "droppedVideoFrames": 0,
+      "presentedCallbacks": 2099,
+      "error": null,
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+      "status": "PASS"
+    },
+    "audio-meter-preview.json": {
+      "file": "the-last-wing-ep01-the-signal-final-preview.mp4",
+      "integratedLUFS": -15.86,
+      "truePeakDBTP": -1.78,
+      "loudnessRangeLU": 23.4,
+      "humanAudioAudition": false,
+      "method": "Analysis of the decoded delivered AAC track",
+      "status": "PASS"
+    },
+    "black-intervals-preview.json": {
+      "status": "PASS",
+      "file": "the-last-wing-ep01-the-signal-final-preview.mp4",
+      "method": "Full decoded video, FFmpeg blackdetect: >99% of pixels near black for >=100ms; intended cut at 69.82s excluded",
+      "intervals": [
+        {
+          "start": 69.833333,
+          "end": 69.966667,
+          "duration": 0.133333
+        }
+      ],
+      "unexpected": [],
+      "scope": "Technical near-black check, separate from actual sampled visual inspection"
+    }
+  },
+  "previewAssemblyRecovery": {
+    "firstRun": 47582323653,
+    "stagingCorrectionRun": 47583423815,
+    "heroCorrectionRun": 47584327910,
+    "note": "Hero correction render jobs passed. Its finisher could not find sections inherited through an earlier partial run. Completed preview was seeded from the prior complete film, copied without changing any of 2100 decoded seed frames, overlaid with the three corrected sections, then independently decoded and re-encoded as one continuous stream. Exact 2100 frames, 70 seconds, whole-file decode, audio meter, near-black check, seeks and uninterrupted Chromium playback passed locally. No partial preview is represented as a final film."
+  },
+  "humanAudioAudition": false
+}
