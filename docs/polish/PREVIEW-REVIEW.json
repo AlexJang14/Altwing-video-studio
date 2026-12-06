@@ -12,14 +12,15 @@
     "Focused expression starts before deployment; actual 13.3-second frame inspected.",
     "Final question ends before the black cut; 61.9-second actual render verified uniform [2,4,7].",
     "Suit curve tessellation reduced while preserving original 18 joint transforms; front, three-quarter and crouch comparison renders inspected.",
-    "Embedded rigid-joint Wing clips and editable folded Blender rest state now match the compact runtime attachment positions. Visible hero geometry retained."
+    "Embedded rigid-joint Wing clips and editable folded Blender rest state now match the compact runtime attachment positions. Visible hero geometry retained.",
+    "Critical staging correction: 45.5\u201347.1 seconds now holds on the real clamp closure instead of the already-established wingless captive. Open/closing/closed actual frames checked at 45.55, 46.2 and 46.85. Radial slides connect the moving jaws to their frame. Original plot, timing, actors and dialogue are unchanged."
   ],
   "approvedAssetSHA256": {
     "src/signal/Film.tsx": "9aa029ebc92511c3dde4057c6c325963108bd0b52ce5dffde976a32875052e8e",
     "src/signal/World.tsx": "62029d87006bbcf26b41ecf7948e87fcd5ae09a7007acc5cffa93d0fd7bd561d",
     "src/signal/Characters.tsx": "11c4d1730d187c29f52b4cb81e964ca2803201d654b0bee01ac13bf0037a116d",
-    "src/signal/Retrieval.tsx": "aca734b950fb62cd422a994c1e7a0b58a94bc05f8d1871dddd462d0f141b01d0",
-    "src/signal/motion.ts": "1d8bb66c3a796c3c0d3ddcdfc59f0ba371492236f39760e3a0e405ba6dcd80e4",
+    "src/signal/Retrieval.tsx": "84f6ab87a7135e3ba5a0ef7a88f63cd80e72330bf2cce9ca893eafae4c686224",
+    "src/signal/motion.ts": "f20a9eea90eca3fba51e001620eff7b4fd1dcfcc9bfb57e6ff6bb1d2c44a1dde",
     "src/signal/SignalBaseline.ts": "ea2ab285654368208d06ebc20d2cfdc6111eb1cd04c956377d5c6aa38ac20eb7",
     "src/signal/Promo.tsx": "b6f9a6f5a7c7258cbdcdcdc6033a87f6833e7852d5dd5466e4e67b82cbb4f88d",
     "src/call/face.ts": "e6309eb896aecebab3338576c0dc4f4e91e2f7401a7d7563b9cd34ac99d14644",
@@ -37,5 +38,6 @@
     "Mac/iOS/Safari playback not performed",
     "Finite contact checks are not exhaustive triangle collision certification"
   ],
-  "nativeRenderPermitted": true
+  "nativeRenderPermitted": true,
+  "cancelledEarlyNativeAttempt": 47620081754
 }

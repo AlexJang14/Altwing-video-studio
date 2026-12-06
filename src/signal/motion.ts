@@ -89,7 +89,7 @@ export function camera(raw:number):Shot{
  if(raw<42)return{p:[-.36,1.14,-8.13],look:[.64,.81,CHAMBER_Z],fov:54};
  if(raw<44.1)return{p:[-1.85,1.68,-7.0],look:[-.60,1.19,CHAMBER_Z],fov:72};
  if(raw<45.5)return{p:[-.10,1.36,-7.42],look:[-.80,.86,CHAMBER_Z],fov:66};
- if(raw<47.1)return{p:[1.94,1.10,-7.95],look:[.70,.55,CHAMBER_Z],fov:49};
+ if(raw<47.1)return{p:[-2.10,1.25,-10.25],look:[-1.00,.73,CHAMBER_Z],fov:58};
  if(raw<48.3)return{p:[-2.00,1.17,-10.20],look:[-1.00,.64,CHAMBER_Z],fov:60};
  if(raw<49.6)return{p:[.65,.87,-8.57],look:[-.62,.66,CHAMBER_Z],fov:43};
  if(raw<51)return{p:[-2.02,1.15,-7.43],look:[-.90,.75,CHAMBER_Z],fov:67};

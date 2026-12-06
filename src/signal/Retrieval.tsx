@@ -30,7 +30,7 @@ export function RetrievalMechanism({time,rig}:{time:number;rig:THREE.Group|null}
   <group ref={lower}><Box s={[.084,1,.085]} color="#8c999b" metal={.8}/><Box p={[-.06,0,0]} s={[.045,.9,.05]} color={dark}/></group>
   <group ref={claw} name="RetrievalClaw">
    <Ring radius={.179} tube={.017} color={dark}/><Ring p={[0,0,-.025]} radius={.183} tube={.005} color={amber} glow={.65}/>
-   {[0,1,2].map(i=>{const a=i*Math.PI*2/3+Math.PI/2,r=THREE.MathUtils.lerp(.28,.165,closing);return <group key={i} position={[Math.cos(a)*r,Math.sin(a)*r,0]} rotation={[0,0,a-Math.PI/2]}><Box p={[0,.018,.042]} s={[.060,.10,.13]} color={steel} metal={.65}/><Box p={[0,-.025,.105]} s={[.068,.037,.065]} color={dark}/><Box p={[0,.04,.10]} s={[.025,.024,.012]} color={amber} emissive="#b35c34" glow={.5}/></group>;})}
+   {[0,1,2].map(i=>{const a=i*Math.PI*2/3+Math.PI/2,r=THREE.MathUtils.lerp(.28,.165,closing);return <group key={i} position={[Math.cos(a)*r,Math.sin(a)*r,0]} rotation={[0,0,a-Math.PI/2]}><Box name="ConnectedRadialClawSlide" p={[0,(.17-r)/2,-.003]} s={[.027,Math.abs(r-.17)+.065,.025]} color={steel} metal={.75}/><Box p={[0,.018,.042]} s={[.060,.10,.13]} color={steel} metal={.65}/><Box p={[0,-.025,.105]} s={[.068,.037,.065]} color={dark}/><Box p={[0,.04,.10]} s={[.025,.024,.012]} color={amber} emissive="#b35c34" glow={.5}/></group>;})}
   </group>
   <pointLight position={[-1.25,1.22,CHAMBER_Z-.30]} color="#ed9b70" intensity={.7+.7*Math.sin(t*7)**2} distance={2.1}/>
  </group>;

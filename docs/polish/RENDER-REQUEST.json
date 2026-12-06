@@ -4,5 +4,8 @@
   "previewReviewed": true,
   "nativeScale": 1,
   "sections": 25,
-  "scope": "Complete native director\u2019s cut plus native matching Reel; previous release preserved"
+  "scope": "Complete native director\u2019s cut plus native matching Reel; previous release preserved",
+  "requestRevision": 2,
+  "supersedesCancelledRun": 47620081754,
+  "reason": "Show physical clamp closure on camera; connect radial jaw slides. Full preview evidence retained; targeted revised frames inspected before native export."
 }
