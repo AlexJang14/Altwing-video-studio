@@ -1,0 +1,521 @@
+{
+  "title": "THE LAST WING \u2014 Episode 1: THE WING TRAP + AltWing conversion Reel",
+  "fullFilmExists": true,
+  "technicalAndSampledVisualReviewComplete": true,
+  "completePromoInspected": true,
+  "renderCommit": "dee133ee4c985bd80077093208c623e9cd15e29a",
+  "renderRun": 47611620586,
+  "renderRunURL": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47611620586",
+  "jobs": {
+    "total": 28,
+    "successful": 28,
+    "failed": 0,
+    "freshNativeEpisodeSections": 25
+  },
+  "files": [
+    {
+      "file": "altwing-find-your-wing-promo-15s.mp4",
+      "bytes": 5436732,
+      "sha256": "062809c2ce205f03bb58a22985822c3e9500df3615ff3c4e0d9343810b9d8a53"
+    },
+    {
+      "file": "altwing-promo-contact-sheet.jpg",
+      "bytes": 318839,
+      "sha256": "13e2afbb41193383904146a2b62cc8801fa006d7d789825fa8a218913ef69bee"
+    },
+    {
+      "file": "episode-browser-playback.jpg",
+      "bytes": 41625,
+      "sha256": "543f5a9f94c00803f892811af2b121924c112404931e47b491c6e9dfb7ef5adc"
+    },
+    {
+      "file": "episode1-wing-trap-contact-sheet-final.jpg",
+      "bytes": 1042586,
+      "sha256": "e41caf0d8a56112b1a9fc6bc1c23b0b8b48d0f2783f817e14af8f945998796d4"
+    },
+    {
+      "file": "media-verification-final.json",
+      "bytes": 1174,
+      "sha256": "a74153b21440d36f29c78b33adc126b9c20ad123ae942a4a0c7af04d4e5fc13b"
+    },
+    {
+      "file": "model-motion-validation.json",
+      "bytes": 3129,
+      "sha256": "48666eff5c64249ed58fc1960f4affec535822c671a6e217ab513ec587320d25"
+    },
+    {
+      "file": "playback-final.json",
+      "bytes": 3572,
+      "sha256": "2ea6ecd8a893fe19c46716a96e4cb10f6e723dc26cda67b06acf60e3c8c58374"
+    },
+    {
+      "file": "post-preview-contact-check.json",
+      "bytes": 638,
+      "sha256": "63a2967491edd493fbeae6bbd6e0c2333252b08b963e0ad9d3be72b65fceaeb2"
+    },
+    {
+      "file": "promo-browser-playback.jpg",
+      "bytes": 27219,
+      "sha256": "f87c4a786586d5f449dc57d67d9d4221c1f0e25ba7e960ce9a23ddf78ea0a141"
+    },
+    {
+      "file": "the-last-wing-ep01-the-wing-trap-final.mp4",
+      "bytes": 27202372,
+      "sha256": "74515c44ba497436151fe417b36ec0f39d7cb5d6af75f739e801237cd71663ff"
+    },
+    {
+      "file": "verification-final.json",
+      "bytes": 3434,
+      "sha256": "af160a65a25132cdacd5279cb5737849d44959cebdae0dd3956cc403430ac032"
+    }
+  ],
+  "mediaVerification": {
+    "reports": [
+      {
+        "file": "the-last-wing-ep01-the-wing-trap-final.mp4",
+        "sha256": "74515c44ba497436151fe417b36ec0f39d7cb5d6af75f739e801237cd71663ff",
+        "bytes": 27202372,
+        "duration": 62.0,
+        "frames": 1860,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264",
+        "pixelFormat": "yuv420p",
+        "audioCodec": "aac",
+        "audioRate": "48000",
+        "audioChannels": 2,
+        "decodedAllFrames": true,
+        "integratedLUFS": -19.12,
+        "truePeakDBTP": -1.83,
+        "humanAudioAudition": false,
+        "status": "PASS"
+      },
+      {
+        "file": "altwing-find-your-wing-promo-15s.mp4",
+        "sha256": "062809c2ce205f03bb58a22985822c3e9500df3615ff3c4e0d9343810b9d8a53",
+        "bytes": 5436732,
+        "duration": 15.019,
+        "frames": 450,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "videoCodec": "h264",
+        "pixelFormat": "yuv420p",
+        "audioCodec": "aac",
+        "audioRate": "48000",
+        "audioChannels": 2,
+        "decodedAllFrames": true,
+        "integratedLUFS": -18.1,
+        "truePeakDBTP": -2.0,
+        "humanAudioAudition": false,
+        "status": "PASS"
+      }
+    ]
+  },
+  "actualBrowserPlayback": {
+    "sourceCommit": "dee133ee4c985bd80077093208c623e9cd15e29a",
+    "reports": [
+      {
+        "file": "the-last-wing-ep01-the-wing-trap-final.mp4",
+        "fileSHA256": "74515c44ba497436151fe417b36ec0f39d7cb5d6af75f739e801237cd71663ff",
+        "browser": "158.0.8127.88",
+        "method": "Actual full MP4 fetched into a browser Blob, continuous headless Chromium playback and asserted decoded seeks; byte-range HTTP server support is not assumed",
+        "audioHumanAudition": false,
+        "ended": true,
+        "duration": 62,
+        "currentTime": 62,
+        "width": 1080,
+        "height": 1920,
+        "elapsedSeconds": 62.128,
+        "totalVideoFrames": 1860,
+        "droppedVideoFrames": 0,
+        "presentedCallbacks": 1860,
+        "error": null,
+        "seeks": [
+          {
+            "requested": 0.6,
+            "actual": 0.6,
+            "readyState": 4
+          },
+          {
+            "requested": 1.9,
+            "actual": 1.9,
+            "readyState": 4
+          },
+          {
+            "requested": 10,
+            "actual": 10,
+            "readyState": 4
+          },
+          {
+            "requested": 14.3,
+            "actual": 14.3,
+            "readyState": 4
+          },
+          {
+            "requested": 18.5,
+            "actual": 18.5,
+            "readyState": 4
+          },
+          {
+            "requested": 22.5,
+            "actual": 22.5,
+            "readyState": 4
+          },
+          {
+            "requested": 27.1,
+            "actual": 27.1,
+            "readyState": 4
+          },
+          {
+            "requested": 29.8,
+            "actual": 29.8,
+            "readyState": 4
+          },
+          {
+            "requested": 37.5,
+            "actual": 37.5,
+            "readyState": 4
+          },
+          {
+            "requested": 47.6,
+            "actual": 47.6,
+            "readyState": 4
+          },
+          {
+            "requested": 53,
+            "actual": 53,
+            "readyState": 4
+          },
+          {
+            "requested": 59.2,
+            "actual": 59.2,
+            "readyState": 4
+          },
+          {
+            "requested": 61.6,
+            "actual": 61.6,
+            "readyState": 4
+          }
+        ],
+        "errors": [],
+        "status": "PASS"
+      },
+      {
+        "file": "altwing-find-your-wing-promo-15s.mp4",
+        "fileSHA256": "062809c2ce205f03bb58a22985822c3e9500df3615ff3c4e0d9343810b9d8a53",
+        "browser": "158.0.8127.88",
+        "method": "Actual full MP4 fetched into a browser Blob, continuous headless Chromium playback and asserted decoded seeks; byte-range HTTP server support is not assumed",
+        "audioHumanAudition": false,
+        "ended": true,
+        "duration": 15.019,
+        "currentTime": 15.019,
+        "width": 1080,
+        "height": 1920,
+        "elapsedSeconds": 15.109,
+        "totalVideoFrames": 450,
+        "droppedVideoFrames": 0,
+        "presentedCallbacks": 450,
+        "error": null,
+        "seeks": [
+          {
+            "requested": 0.5,
+            "actual": 0.5,
+            "readyState": 4
+          },
+          {
+            "requested": 2.5,
+            "actual": 2.5,
+            "readyState": 4
+          },
+          {
+            "requested": 4.5,
+            "actual": 4.5,
+            "readyState": 4
+          },
+          {
+            "requested": 6.5,
+            "actual": 6.5,
+            "readyState": 4
+          },
+          {
+            "requested": 8.7,
+            "actual": 8.7,
+            "readyState": 4
+          },
+          {
+            "requested": 12.5,
+            "actual": 12.5,
+            "readyState": 4
+          },
+          {
+            "requested": 14.5,
+            "actual": 14.5,
+            "readyState": 4
+          }
+        ],
+        "errors": [],
+        "status": "PASS"
+      }
+    ]
+  },
+  "modelMotionValidation": {
+    "sourceCommit": "dee133ee4c985bd80077093208c623e9cd15e29a",
+    "workingMotionSHA256": "c421d11355f9818386b68c509ff844b56705117f67b0d5f2ad738401231be506",
+    "duration": 62,
+    "frames": 1860,
+    "lockedAssets": "Exact prior film asset and organic animation hashes retained",
+    "invariance": [
+      {
+        "t": 0.6,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 10,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 13.4,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 18.3,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 29.5,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 37.5,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 46.8,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 52.4,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 60.8,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      }
+    ],
+    "winglessVariant": "Both mechanical shoulder trees hidden; original anatomy untouched",
+    "contacts": [
+      {
+        "t": 9.9,
+        "kind": "two-tap-head-greeting",
+        "error": 3.195039800257948e-08
+      },
+      {
+        "t": 10.3,
+        "kind": "two-tap-head-greeting",
+        "error": 3.212151695184769e-08
+      },
+      {
+        "t": 21.2,
+        "kind": "manual-emergency-release",
+        "error": 3.582957338550042e-08
+      },
+      {
+        "t": 21.65,
+        "kind": "manual-emergency-release",
+        "error": 3.7610854684256606e-08
+      },
+      {
+        "t": 45.2,
+        "kind": "astronaut-protective-grip",
+        "error": 3.6933585622263565e-08
+      },
+      {
+        "t": 48.7,
+        "kind": "astronaut-protective-grip",
+        "error": 4.4880321802537184e-08
+      },
+      {
+        "t": 54,
+        "kind": "astronaut-protective-grip",
+        "error": 4.612183560431467e-08
+      }
+    ],
+    "minCrewRootSeparation": {
+      "t": 8.2,
+      "distance": 0.72595493041908
+    },
+    "unexpectedRootSteps": [],
+    "productCapture": {
+      "status": "PASS",
+      "browser": "156.0.8078.79",
+      "productionWrites": 0,
+      "allowedAnalyticsOrAPIRequests": 0,
+      "actualEstimateChanged": true
+    },
+    "scope": "Actual GLB/runtime and finite sampled pose checks, distinct from rendered-frame visual inspection; not exhaustive mesh collision certification"
+  },
+  "postPreviewContactCorrection": {
+    "status": "PASS",
+    "reviewedPreviewSource": "49b5b0ff5d36c57712d3020ca5a5107e634d382e",
+    "framesCompared": 1860,
+    "onlyChangedChannel": "Astronaut protective right-hand target, moved outward to meet the actual plush surface",
+    "largestTargetDisplacementMeters": 0.07000000000000028,
+    "changedFrames": 618,
+    "firstChangedFrame": 0,
+    "lastChangedFrame": 1859,
+    "affectedPreviewChunks": [
+      0,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "allCamerasAndOtherPerformanceChannelsIdentical": true,
+    "scope": "Full-frame deterministic pose/camera comparison, complemented by actual corrected stills and full native final render"
+  },
+  "visualReview": {
+    "scope": "Actual encoded final film: complete 32-frame story contact sheet, three dense finale sheets covering 50.0\u201361.9 seconds, complete nine-frame Reel contact sheet, and full-resolution opening, final face, final clamp and encoded 52.4s choice samples. Earlier complete preview and dense scan/attack/door samples are preserved separately. This is sampled visual inspection, not a claim of human frame-by-frame viewing.",
+    "mainFileSHA256": "74515c44ba497436151fe417b36ec0f39d7cb5d6af75f739e801237cd71663ff",
+    "reelFileSHA256": "062809c2ce205f03bb58a22985822c3e9500df3615ff3c4e0d9343810b9d8a53",
+    "nativeEncodedChoiceFrame": 1572,
+    "observations": [
+      {
+        "id": "C01",
+        "criterion": "Opening danger",
+        "status": "OBSERVED",
+        "evidence": "Actual encoded opening and native 0.6/1.9s shots show a gripped back module, frightened face and protective reach."
+      },
+      {
+        "id": "C02",
+        "criterion": "Purpose of entry",
+        "status": "OBSERVED",
+        "evidence": "Distress message names Wangdoo; brief station exterior and entry accompany simple English narration/captions."
+      },
+      {
+        "id": "C03",
+        "criterion": "Organic flippers unchanged",
+        "status": "PASS",
+        "evidence": "Original body/rig asset hashes and nine actual GLB pose checks retain identical organic deformed positions and flipper controls."
+      },
+      {
+        "id": "C04",
+        "criterion": "Independent back equipment",
+        "status": "PASS",
+        "evidence": "Back roots are children of WangBody; ancestry checks exclude organic flipper controls. Actual deployment and rear shots inspected."
+      },
+      {
+        "id": "C05",
+        "criterion": "Scout action",
+        "status": "OBSERVED",
+        "evidence": "Moving cyan scan crosses the door, reveals the release, and the astronaut operates the lever before the door opens."
+      },
+      {
+        "id": "C06",
+        "criterion": "Physical security attack",
+        "status": "OBSERVED",
+        "evidence": "Drone tracks the Wing; a visible pulse strikes the wall; the crew evades and Wangdoo boosts behind cover."
+      },
+      {
+        "id": "C07",
+        "criterion": "Two penguins differ",
+        "status": "OBSERVED",
+        "evidence": "Both appear together; the captive turns to show empty connectors and no mechanical Wing panels."
+      },
+      {
+        "id": "C08",
+        "criterion": "Wing theft attempt",
+        "status": "OBSERVED",
+        "evidence": "Retrieval arm descends and clamps the separate back assembly; the empty captive mount and protective astronaut connect the threat."
+      },
+      {
+        "id": "C09",
+        "criterion": "Consequential audience choice",
+        "status": "OBSERVED",
+        "evidence": "A sacrifices the Wing to escape; B attempts a boost with capture risk. Characters and camera continue moving behind the choices."
+      },
+      {
+        "id": "C10",
+        "criterion": "Collection mystery",
+        "status": "OBSERVED",
+        "evidence": "Final camera rise reveals rows of stored modules, then returns to the worried face and tightened grip before black."
+      },
+      {
+        "id": "C11",
+        "criterion": "Readable restrained branding",
+        "status": "OBSERVED",
+        "evidence": "Opening mark, guide label, brief authentic inset and supplementary choice CTA remain separate from the final reveal."
+      },
+      {
+        "id": "C12",
+        "criterion": "Accurate real product",
+        "status": "PASS",
+        "evidence": "Actual public Find My Wing option selection and Lost Sensor input/estimate changes were captured in anonymous opt-out contexts. No permitted production API writes."
+      },
+      {
+        "id": "C13",
+        "criterion": "Animated rather than static demonstrations",
+        "status": "OBSERVED",
+        "evidence": "Sampled encoded action sequences show walking, deployment, scan sweep, cover/flight, captive turn/warning, retrieval movement and a continuous collection reveal."
+      },
+      {
+        "id": "C14",
+        "criterion": "Complete playable audiovisual exports",
+        "status": "TECHNICAL PASS / HUMAN LISTENING UNVERIFIED",
+        "evidence": "Both complete files decode and play through; all twenty asserted seeks pass. Audio metering passes; narration/caption cue timings are supplied. Human listening was not performed."
+      }
+    ]
+  },
+  "productCapture": {
+    "record": "public/wing-trap/product/capture-provenance.json",
+    "authenticated": false,
+    "privatePagesVisited": false,
+    "productionWrites": 0,
+    "method": "Unmodified official public production HTML/assets, anonymous browser, opt-out/DNT/GPC, TLS-verifying loopback capture mirror after direct Chromium trust failure. Telemetry and APIs blocked. Only local choice preview and sensor controls changed."
+  },
+  "earlierEvidence": {
+    "completePreviewRun": 47608989935,
+    "renderSectionsPassed": 13,
+    "finisherFailure": "Invalid bt629 assembly setting; corrected to bt709, same sections assembled and fully checked locally before native rendering.",
+    "fullPreviewReview": "docs/wing-trap/PREVIEW-REVIEW.json",
+    "initialSeekEvidence": "Initial plain HTTP seek results were invalid because the test server did not support byte ranges. Those results were retained and superseded by asserted full-file Blob seeks. Both actual final files now reach every requested time."
+  },
+  "limitations": [
+    "Human audio audition was not performed; decoded loudness/peak checks and actual playback passed.",
+    "Linux Chromium 158 was executed; Mac/iOS/Safari playback was not executed.",
+    "Finite sampled contact/path checks do not certify absence of every arbitrary mesh intersection.",
+    "Sampled image review does not establish audience-retention results or guaranteed artistic success.",
+    "The 15-second Reel contains exactly 450 video frames; its container duration is 15.019 seconds due to AAC padding.",
+    "A/B choices invite audience comments; MP4 files do not contain clickable voting controls.",
+    "Existing reference-image provenance uncertainty and recorded release exception remain; no new claim of exclusive copyright or verified unknown third-party permission."
+  ],
+  "preservation": {
+    "characterAssetRedesigned": false,
+    "naturalArmsReplacedOrRecolored": false,
+    "earlierFilmsAndSourcePreserved": true,
+    "liveAltWingChanged": false,
+    "studentRecordsAccessed": false,
+    "paidServicesPurchased": false,
+    "additionalEpisodesCreated": false
+  }
+}
