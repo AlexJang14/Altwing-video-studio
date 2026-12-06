@@ -1,0 +1,125 @@
+name: Render Episode 1 The Wing Trap and AltWing Reel
+on:
+  push:
+    branches: [codex/ep01-the-wing-trap]
+    paths: [docs/wing-trap/RENDER-REQUEST.json]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      mode: ${{ steps.request.outputs.mode }}
+      chunks: ${{ steps.request.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - id: request
+        run: node -e "const fs=require('fs'),r=JSON.parse(fs.readFileSync('docs/wing-trap/RENDER-REQUEST.json'));fs.appendFileSync(process.env.GITHUB_OUTPUT,'mode='+r.mode+'\nchunks='+JSON.stringify(Array.from({length:r.mode==='final'?25:13},(_,i)=>i))+'\n')"
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npx tsx scripts/wing-trap/checks.ts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wing-trap-validation
+          path: work/wing-trap/model-motion-validation.json
+  inspection:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: CHROME_PATH=$(command -v google-chrome) QA_TIMES='[0.6,1.9,18.5,37.5,52.4,59.2]' node scripts/wing-trap/render.mjs qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wing-trap-inspection
+          path: work/wing-trap/qa/
+  render:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.prepare.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+          CHUNK: ${{ matrix.chunk }}
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/wing-trap/render.mjs "$MODE" "$CHUNK"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wing-trap-chunk-${{ matrix.chunk }}
+          path: work/wing-trap/renders/*.mp4
+          compression-level: 0
+  finish:
+    needs: [prepare,inspection,render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Media and contact sheet tools
+        run: |
+          if [ ! -x /usr/bin/ffmpeg ]; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
+          python3 -m venv /tmp/wing-trap-tools
+          /tmp/wing-trap-tools/bin/pip install pillow==11.3.0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: wing-trap-chunk-*
+          merge-multiple: true
+          path: work/wing-trap/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: wing-trap-validation
+          path: work/wing-trap
+      - uses: actions/download-artifact@v4
+        with:
+          name: wing-trap-inspection
+          path: work/wing-trap/qa
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          python3 scripts/wing-trap/assemble.py "$MODE"
+          /tmp/wing-trap-tools/bin/python scripts/wing-trap/contact-sheet.py "$MODE"
+          CHROME_PATH=$(command -v google-chrome) node scripts/wing-trap/render.mjs promo
+          python3 scripts/wing-trap/media-check.py "$MODE"
+          python3 -m http.server 8150 --directory work/wing-trap/deliverables --bind 127.0.0.1 > /tmp/wing-trap-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/wing-trap/playback.mjs "$MODE"
+          cp work/wing-trap/model-motion-validation.json work/wing-trap/deliverables/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wing-trap-action-review-${{ needs.prepare.outputs.mode }}
+          path: work/wing-trap/action-review-${{ needs.prepare.outputs.mode }}/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Episode1-The-Wing-Trap-${{ needs.prepare.outputs.mode }}
+          path: work/wing-trap/deliverables/
+          compression-level: 0

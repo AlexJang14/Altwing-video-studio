@@ -1,0 +1,580 @@
+# THE LAST WING — EPISODE 1: THE WING TRAP
+## High-Retention Story & AltWing Brand Conversion Rebuild
+
+You are the lead cinematic director, suspense screenwriter, short-form marketing director, 3D animation specialist, and senior Remotion engineer.
+
+I reviewed the finished 70-second film:
+
+`the-last-wing-ep01-the-signal-final.mp4`
+
+The film still fails in two major areas:
+
+1. The narrative loses momentum and fails to build enough suspense.
+2. AltWing is promoted through text overlays, but viewers are not shown a compelling reason to visit the actual website.
+
+This revision must correct both problems simultaneously.
+
+**Do not produce another slow 70-second corridor mystery with an advertisement pasted over the ending.**
+
+Build and render one complete, significantly improved Episode 1.
+
+## 1. Existing production
+
+Repository:
+
+`AlexJang14/Altwing-video-studio`
+
+Working branch:
+
+`codex/ep01-the-signal-back-wings`
+
+Important current files:
+
+- `src/signal/Film.tsx`
+- `src/signal/World.tsx`
+- `src/signal/motion.ts`
+- `src/signal/Characters.tsx`
+- `docs/signal/README.md`
+
+Existing character assets:
+
+- `public/signal/wangdoo-preferred-organic-locked.glb`
+- `public/signal/wangdoo-back-wings.glb`
+
+Use the current functional project as the starting point.
+
+Preserve all previous films and source code.
+
+Do not change the production AltWing website.
+
+## 2. CHARACTER DESIGN IS LOCKED
+
+Do not redesign Wangdoo during this revision.
+
+Keep:
+
+- Original head.
+- Original facial proportions.
+- Original eyes.
+- Original beak.
+- Original body.
+- Original feet.
+- Original natural flippers.
+- Original facial rig.
+
+His mechanical Wings are separate components mounted exclusively on his back.
+
+Do not create robotic arms.
+
+Do not recolor his natural flippers.
+
+Do not merge the mechanical Wings with his organic arms.
+
+Only improve existing Wing deployment, physical effects, emotional animation, and camera framing when necessary.
+
+The story and marketing are the main tasks.
+
+## 3. NEW CORE STORY
+
+Title:
+
+**THE LAST WING — EPISODE 1: THE WING TRAP**
+
+An astronaut and Wangdoo receive a distress call from an abandoned space station.
+
+The message specifically calls Wangdoo by name.
+
+They investigate.
+
+Inside, they discover another penguin who looks almost exactly like Wangdoo.
+
+But there is one disturbing difference.
+
+The second penguin's Wing has been removed.
+
+Before the astronaut can free him, the station activates a mechanical system that begins pulling Wangdoo's own Wing from his back.
+
+The station is collecting Wings.
+
+The astronaut and Wangdoo have seconds to choose between escaping without the Wing or risking capture to keep it.
+
+This is the central story.
+
+Do not introduce unrelated monsters, new planets, secret organizations, or additional complex lore.
+
+## 4. TOTAL DURATION: 60–62 SECONDS
+
+Remove unnecessary pauses.
+
+Prioritize meaningful action.
+
+### 0:00–0:03 — THE HOOK
+
+Open with an intense close-up.
+
+A mechanical retrieval arm is pulling Wangdoo's back-mounted Wing.
+
+The Wing strains against its mounting assembly.
+
+Wangdoo's eyes widen in fear.
+
+The astronaut reaches toward him.
+
+Display:
+
+"IT'S TAKING HIS WING!"
+
+Cut immediately to:
+
+"45 SECONDS EARLIER."
+
+This is the only flashback transition.
+
+Use one powerful sound effect.
+
+Do not begin with a static station exterior or a long title sequence.
+
+Place a small, readable "ALTWING ORIGINAL" brand mark without obscuring the action.
+
+### 0:03–0:09 — WHY THEY ARE HERE
+
+Show the distress message:
+
+"HELP ME, WANGDOO."
+
+A very brief exterior shot establishes the abandoned station.
+
+The astronaut and Wangdoo enter to investigate.
+
+Narrator:
+
+"Someone called Wangdoo for help. But they had no idea what was waiting inside."
+
+Do not repeat similar exterior shots.
+
+### 0:09–0:15 — WANGDOO AND ALTWING
+
+Show an appealing close-up of Wangdoo.
+
+He shares a brief, warm interaction with the astronaut.
+
+Show his natural flippers and adorable face.
+
+Then reveal his back-mounted Wing system.
+
+Introduce him with a concise character label:
+
+"WANGDOO"
+
+"YOUR ALTWING GUIDE"
+
+Narrator:
+
+"Wangdoo has a Wing for exploring the unknown."
+
+Make this a character moment, not a long advertisement.
+
+### 0:15–0:24 — SCOUT WING ACTION
+
+A large locked security door blocks their path.
+
+Wangdoo deploys Scout Wing.
+
+Show the mechanical Wings opening from his BACK.
+
+A cyan scan physically travels across the locked structure.
+
+The scan reveals a hidden emergency release.
+
+The astronaut uses the discovered release.
+
+The door opens.
+
+This action should take approximately nine seconds and must remain visually satisfying.
+
+Do not replace the actual scanning action with static interface graphics.
+
+#### Authentic AltWing connection
+
+At the moment Wangdoo uses Scout Wing, briefly show a professionally integrated, clearly identified picture-in-picture of the REAL AltWing Lost Sensor Lab.
+
+Label:
+
+"REAL ENGINEERING CHALLENGE"
+
+"LOST SENSOR LAB · ALTWING.ORG"
+
+Use actual authorized website footage.
+
+The inset must be limited to approximately 1.5–2 seconds, must not hide Wangdoo's action, and must visually distinguish the real educational lab from the fictional superpower.
+
+If the website capture cannot be obtained reliably, omit this inset and prioritize the separate promotional Reel. Do not fabricate the website interface.
+
+### 0:24–0:34 — THE SECURITY ATTACK
+
+A security drone identifies Wangdoo's Wing.
+
+Display:
+
+"WING DETECTED."
+
+The drone changes direction and aims toward Wangdoo.
+
+A laser pulse strikes the wall behind him.
+
+The astronaut and Wangdoo run toward a nearby opening.
+
+Use three clear action shots:
+
+1. The drone locks onto Wangdoo.
+2. The characters evade an actual shot.
+3. Wangdoo uses a short burst of propulsion from his back Wing to reach cover.
+
+The danger must physically occur.
+
+Do not use repeated walking shots.
+
+### 0:34–0:42 — THE OTHER WANGDOO
+
+The astronaut and Wangdoo enter a large observation room.
+
+Inside a locked chamber is another Wangdoo.
+
+Show both penguins clearly in the same composition.
+
+Our Wangdoo has his Wings.
+
+The other Wangdoo has a clearly visible EMPTY mounting system on his back.
+
+The other penguin turns to reveal the missing Wing.
+
+The audience must immediately notice the difference.
+
+Narrator:
+
+"There's another Wangdoo. But someone took his Wing."
+
+Show the second penguin urgently warning them through the glass.
+
+An existing emergency display reads:
+
+"DON'T LET IT TAKE YOURS!"
+
+The audience now understands why the warning matters.
+
+### 0:42–0:51 — THE TRAP
+
+The same security system that removed the second penguin's Wing recognizes our Wangdoo.
+
+An overhead mechanical retrieval assembly activates.
+
+It reaches toward the Wing on his back.
+
+The astronaut attempts to pull Wangdoo away.
+
+The mechanism grips the Wing assembly.
+
+Wangdoo struggles.
+
+Do not harm or change his organic arms.
+
+Use close-ups of:
+
+- Wangdoo's frightened face.
+- The retrieval mechanism gripping his Wing.
+- The astronaut trying to protect him.
+- The empty Wing mount on the trapped penguin.
+
+Make the connection unmistakable.
+
+The audience must understand that the station is attempting to remove Wangdoo's Wing.
+
+### 0:51–0:57 — THE CHOICE
+
+The astronaut finds two possible emergency responses.
+
+A — DETACH THE WING
+
+Release the Wing module to distract the machine and escape with Wangdoo.
+
+Consequence: Wangdoo loses his Wing.
+
+B — BOOST THROUGH
+
+Use the Wing's remaining power to attempt to break free and escape with the Wing still attached.
+
+Consequence: The retrieval machine may capture them.
+
+Display:
+
+"COMMENT A OR B."
+
+Keep Wangdoo and the machine visibly moving behind the decision interface.
+
+Do not use a completely static choice card.
+
+The choice must feel urgent and consequential.
+
+### 0:57–1:02 — THE FINAL REVEAL
+
+The retrieval mechanism begins pulling Wangdoo's Wing upward.
+
+For a brief moment, the camera follows the mechanism.
+
+A huge overhead storage chamber is revealed.
+
+Inside are rows upon rows of collected mechanical Wings.
+
+Some are damaged.
+
+Some have different designs.
+
+There are far more than two.
+
+The camera pulls back just enough to reveal the scale.
+
+Then cut to Wangdoo's frightened face.
+
+The retrieval mechanism tightens its grip.
+
+Cut to black before the audience's choice is resolved.
+
+Do not explain who built the collection system.
+
+Do not insert another advertising screen.
+
+End with a direct unresolved question:
+
+"WHY IS IT COLLECTING WINGS?"
+
+## 5. MAKE THE STORY FAST AND CLEAR
+
+Remove the repetitive patterns found in the previous episode:
+
+- Long exterior establishing shots.
+- Repeated empty corridors.
+- Several shots of characters standing still.
+- Slow character turns without consequences.
+- Multiple static security screens.
+- Long text explanations.
+- An A/B overlay that dominates the climax.
+
+Every shot must either:
+
+- Advance the mission.
+- Reveal something important.
+- Increase danger.
+- Show Wangdoo's personality.
+- Demonstrate a Wing ability.
+- Develop the final dilemma.
+
+Remove shots that accomplish none of these.
+
+Do not use fast cuts merely for their own sake.
+
+The viewer must always understand where the characters are and what they are trying to do.
+
+## 6. BRANDING STRATEGY
+
+The video must promote the real educational platform:
+
+https://altwing.org
+
+The primary marketing message is:
+
+"EVERYONE HAS THEIR OWN WINGS."
+
+Wangdoo represents an exploration guide.
+
+His fictional Wings represent different ways of solving problems.
+
+The real AltWing platform helps students discover engineering interests and try engineering challenges.
+
+### Mandatory brand placements
+
+Opening:
+"AN ALTWING ORIGINAL"
+
+Wangdoo introduction:
+"WANGDOO — YOUR ALTWING GUIDE"
+
+During Scout Wing:
+An authentic, clearly labeled real AltWing Lost Sensor Lab visual if it can be captured without compromising the story.
+
+During the final choice:
+A concise supplementary CTA:
+
+"DISCOVER YOUR OWN WING"
+
+"FIND MY WING · ALTWING.ORG"
+
+The primary A/B decision must remain readable.
+
+Do not claim that the fictional Wings can be activated or equipped on the real site.
+
+Do not portray the real AltWing website as the fictional space station control system.
+
+The real site's Find My Wing and Aerospace Labs must be represented accurately.
+
+## 7. CREATE A SEPARATE 15-SECOND CONVERSION REEL
+
+Produce a second video specifically for converting interest into visits.
+
+Use existing rendered Wangdoo clips and authentic AltWing footage.
+
+0–3 seconds:
+Wangdoo's most adorable close-up followed by Wing deployment.
+
+Text:
+"WANGDOO HAS HIS WING."
+
+3–6 seconds:
+An exciting Wing action shot.
+
+Text:
+"WHAT COULD YOURS BE?"
+
+6–11 seconds:
+Real Find My Wing and Aerospace Lab footage from AltWing.org.
+
+Text:
+"EXPLORE ENGINEERING."
+
+"TRY REAL CHALLENGES."
+
+11–15 seconds:
+Clear AltWing branding and a direct invitation.
+
+"EVERYONE HAS THEIR OWN WINGS."
+
+"START AT ALTWING.ORG"
+
+"FREE TO EXPLORE"
+
+Ensure the call to action is readable on Instagram and YouTube.
+
+Use only authentic, public product features.
+
+## 8. VISUAL AND SOUND REQUIREMENTS
+
+Use a cinematic but readable style.
+
+The current model should not be reconstructed.
+
+Focus on:
+
+- More expressive close-ups.
+- Clear physical Wing effects.
+- An actual moving security threat.
+- Strong shot-to-shot continuity.
+- Interesting scale contrasts.
+- Short action sequences.
+- Meaningful sound design.
+- Natural English narration.
+- Consistent character models.
+- Readable mobile typography.
+
+Avoid unnecessary technical language.
+
+Use properly licensed narration and sound.
+
+Do not clone an unauthorized voice.
+
+Make the first three seconds and final five seconds the highest-priority editing moments.
+
+## 9. PRODUCTION EFFICIENCY
+
+I have limited Codex usage.
+
+Do not start a new software application.
+
+Do not rebuild Wangdoo.
+
+Do not redesign the current back-mounted Wing model unless a functional change is essential to the story.
+
+Reuse existing shots wherever they are good enough.
+
+Remove weak scenes.
+
+Create only the new scenes required for the Wing retrieval system, the wingless second penguin, the physical threat, and the final overhead Wing collection reveal.
+
+Use the existing Remotion and Three.js pipeline.
+
+Edit the actual `src/signal/` project.
+
+Create a dedicated new Git branch.
+
+Render one complete low-resolution preview.
+
+Inspect the opening, action, reveal, marketing content, and ending.
+
+Correct significant problems.
+
+Then render the complete final 1080×1920 MP4.
+
+Do not stop after a preview.
+
+## 10. FINAL QUALITY TEST
+
+The episode must pass the following tests:
+
+1. The first three seconds contain visible danger.
+2. The viewer understands why the astronaut and Wangdoo entered the station.
+3. Wangdoo's original organic arms remain unchanged.
+4. The Wings are visibly independent back-mounted components.
+5. Scout Wing performs a meaningful action.
+6. The security drone visibly attacks.
+7. The difference between the two Wangdoos is obvious.
+8. The station's attempt to steal Wings is unmistakable.
+9. The A/B options have clear consequences.
+10. The final Wing collection creates a larger mystery.
+11. AltWing branding is readable but does not obstruct the story.
+12. The real platform is demonstrated accurately.
+13. The video is dynamic rather than a sequence of static 3D poses.
+14. The full MP4 plays correctly and includes synchronized audio.
+
+Do not claim cinematic success based only on compiling, exporting, or passing automated geometry checks.
+
+Inspect the rendered video.
+
+## 11. DELIVERABLES
+
+Produce:
+
+- `the-last-wing-ep01-the-wing-trap-final.mp4`
+- `altwing-find-your-wing-promo-15s.mp4`
+- Editable Remotion source.
+- Updated animation and effects assets.
+- An authentic AltWing product capture.
+- Episode contact sheet.
+- Quality-control report.
+- Instagram caption.
+- Pinned promotional comment.
+
+Do not create Episode 2.
+
+Do not modify the live AltWing website.
+
+Do not use paid external services without authorization.
+
+Preserve previous work.
+
+**THE FINAL CREATIVE GOAL**
+
+Make people love Wangdoo.
+
+Make them understand what his Wing does.
+
+Make them fear that he might lose it.
+
+Make the last discovery expand the world.
+
+Make them want to vote on what happens next.
+
+Make them remember AltWing.
+
+And make them understand that AltWing.org is a real place where they can discover their own interests through engineering.
+
+**STOP MAKING GENERIC SPACE STORIES WITH A LOGO ATTACHED. MAKE ALTWING'S CENTRAL IDEA DRIVE THE STORY ITSELF.**
+
+Complete and render the entire episode and promotional Reel.

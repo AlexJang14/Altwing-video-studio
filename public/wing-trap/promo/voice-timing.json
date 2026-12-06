@@ -1,0 +1,34 @@
+[
+  {
+    "at": 0.2,
+    "end": 1.5947083333333334,
+    "text": "Wangdoo has his Wing.",
+    "file": "voice/00.wav",
+    "voice": "am_michael",
+    "speed": 1.04
+  },
+  {
+    "at": 3.15,
+    "end": 4.428625,
+    "text": "What could yours be?",
+    "file": "voice/01.wav",
+    "voice": "am_michael",
+    "speed": 1.04
+  },
+  {
+    "at": 6.2,
+    "end": 9.158708333333333,
+    "text": "Explore engineering. Try real challenges.",
+    "file": "voice/02.wav",
+    "voice": "am_michael",
+    "speed": 1.04
+  },
+  {
+    "at": 11.25,
+    "end": 13.15025,
+    "text": "Start at AltWing dot org.",
+    "file": "voice/03.wav",
+    "voice": "am_michael",
+    "speed": 1.04
+  }
+]

@@ -1,0 +1,1117 @@
+{
+  "capturedAtUTC": "2026-12-06T04:14:08.735Z",
+  "origin": "https://altwing.org",
+  "captureHost": "http://127.0.0.1:8140",
+  "source": "Unmodified published production HTML/assets served through a loopback-only TLS-verifying read-through capture mirror; no DOM or stylesheet substitutions",
+  "directBrowserAttempt": "page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://altwing.org/",
+  "productionSourceReviewedCommit": null,
+  "authenticated": false,
+  "privatePagesVisited": false,
+  "consent": "no",
+  "DNT": true,
+  "GPC": true,
+  "productionWrites": 0,
+  "requests": [
+    {
+      "url": "http://127.0.0.1:8140/",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/index-CORbFOna.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/index-DPk25_Do.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/brand/altwing-penguin.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/spacegrotesk-latin-BhU9QXUp.woff2",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/orbital-horizon-C7wXWfIU.webp",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/manrope-latin-B6Sd7_ZV.woff2",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/brand/altwing-penguin.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/favicon.svg",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/EngineeringMatch-B2Bti9ig.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/motion-B1YbXatd.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/projectRecommendations-DayaEg7M.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/useDialogFocus-Ckr-GnxI.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/projectRecommendations-CIvK7Wf2.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/PackReadyBanner-B1O3UqWc.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/CosmicPackVault-mUQWWbW1.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/CosmicPackVault-C1_Sw8Ah.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/PackReadyBanner-CCDz8We6.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/EngineeringMatch-jqKXml_A.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/brand/altwing-penguin.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/brand/altwing-penguin.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/favicon.svg",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/BuildEngine-Do2ct6pm.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/BuildEngine-C9zEHvzj.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/brand/altwing-penguin.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/brand/altwing-penguin.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/favicon.svg",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/brand/altwing-penguin.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/index-CORbFOna.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/index-DPk25_Do.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/brand/altwing-penguin.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/spacegrotesk-latin-BhU9QXUp.woff2",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/EngineeringMatch-B2Bti9ig.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/motion-B1YbXatd.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/projectRecommendations-DayaEg7M.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/useDialogFocus-Ckr-GnxI.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/projectRecommendations-CIvK7Wf2.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/PackReadyBanner-B1O3UqWc.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/CosmicPackVault-mUQWWbW1.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/CosmicPackVault-C1_Sw8Ah.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/PackReadyBanner-CCDz8We6.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/EngineeringMatch-jqKXml_A.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/manrope-latin-B6Sd7_ZV.woff2",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/brand/altwing-penguin.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/favicon.svg",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/index-CORbFOna.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/index-DPk25_Do.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/brand/altwing-penguin.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/spacegrotesk-latin-BhU9QXUp.woff2",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/BuildEngine-Do2ct6pm.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/motion-B1YbXatd.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/CosmicPackVault-mUQWWbW1.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/useDialogFocus-Ckr-GnxI.js",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/CosmicPackVault-C1_Sw8Ah.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/BuildEngine-C9zEHvzj.css",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/assets/manrope-latin-B6Sd7_ZV.woff2",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/brand/altwing-penguin.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/brand/altwing-penguin.png",
+      "method": "GET",
+      "allowed": true
+    },
+    {
+      "url": "http://127.0.0.1:8140/favicon.svg",
+      "method": "GET",
+      "allowed": true
+    }
+  ],
+  "scenes": [
+    {
+      "name": "homepage",
+      "file": "public/wing-trap/product/altwing-homepage-capture.mp4",
+      "framesCaptured": 24,
+      "captureFPS": 12,
+      "outputFPS": 30,
+      "clip": null,
+      "sha256": "3bf899129a7dc3c883ebfd949f108c4d9dce86b60de37462c0790b745f223fcd"
+    },
+    {
+      "name": "find-my-wing",
+      "file": "public/wing-trap/product/altwing-find-my-wing-capture.mp4",
+      "framesCaptured": 24,
+      "captureFPS": 12,
+      "outputFPS": 30,
+      "clip": null,
+      "sha256": "032f36f2a0caf0a1b0f94ba0c353597ebf463c284c5d1791b6e5d73a8d48ec69"
+    },
+    {
+      "name": "find-my-wing-scenario",
+      "file": "public/wing-trap/product/altwing-find-my-wing-scenario-capture.mp4",
+      "framesCaptured": 42,
+      "captureFPS": 12,
+      "outputFPS": 30,
+      "clip": null,
+      "sha256": "5e3e9dcafaa1d7c54a9de20b59f81551bbec96dfc27bd72e20081c90a4e6b479"
+    },
+    {
+      "name": "find-my-wing-local-choice-preview",
+      "file": "public/wing-trap/product/altwing-find-my-wing-action.mp4",
+      "framesCaptured": 42,
+      "captureFPS": 12,
+      "outputFPS": 30,
+      "sha256": "500ae467e7b4ec57bb6af2531bb8bdc61dc7c02fa6997b55eb8eff4802469e26"
+    },
+    {
+      "name": "lost-sensor",
+      "file": "public/wing-trap/product/altwing-lost-sensor-capture.mp4",
+      "framesCaptured": 60,
+      "captureFPS": 12,
+      "outputFPS": 30,
+      "clip": {
+        "x": 37,
+        "y": 335,
+        "width": 466,
+        "height": 432
+      },
+      "sha256": "9625d9f73de031277448e70f489520e6c4bf100033e09450db4d456e5e68576a"
+    }
+  ],
+  "errors": [],
+  "browser": "156.0.8078.79",
+  "homeTitle": "AltWing · Your path. Your pace.",
+  "homeHeading": "Everyone has\ntheir own wings.",
+  "matchPrologue": "01 · FIND MY WING\nDiscover How You Think.\nEvery decision reveals a possibility.\n\nStep into an interactive engineering mission, make your own decisions, and discover engineering fields that match how you approach problems.\n\nNo timer. Your decisions save in this browser so you can pause and return. Scenario clocks are fictional mission context.\n\n01\nNo major names\nThe choices are intentionally mixed so you cannot reverse-engineer the result.\n02\nNo right answer\nChoose the move you genuinely want to make first.\n03\nOne connected shift\nEach incident reveals another way you approach engineering problems.\nLaunch WingMatch\n01\nDRONE\n02\nCOLD CHAIN\n03\nFACTORY\n04\nWATER\n05\nORBIT\n06\nENERGY\n07\nMEDICAL\n08\nGRID",
+  "matchQuestion": "SCENARIO 01 · STORM RELAY\nA storm has cut off a clinic. Your autonomous delivery drone has one battery cycle left. What do you do first?\n\nGPS is intermittent, one bridge may be damaged, and the medicine has to arrive within 28 minutes. There is no perfect answer—choose the move you would actually make.",
+  "labText": "ARES-9 · DESCENT NAVIGATION\nThree estimates. One spacecraft.\n\nSeconds before a descent maneuver, the spacecraft's altitude sources disagree. Decide how much confidence to give each source.\n\nSIMPLIFIED LEARNING MODEL\n\nThis is a fictional sensor-fusion exercise, not a NASA flight navigation algorithm or Kalman filter. It demonstrates the idea of combining multiple uncertain navigation inputs.\n\nRADAR\n1,420 m\n\nDirect altitude measurement, but dust and terrain can affect observations.\n\nINERTIAL\n1,670 m\n\nMotion-based estimate. Small accumulated errors can grow over time.\n\nTRAJECTORY MODEL\n1,510 m\n\nWhere the spacecraft was predicted to be before the disagreement appeared.\n\nTRUST RADAR\n50\nTRUST INERTIAL\n20\nTRUST MODEL\n30\nYOUR CURRENT ESTIMATE\n1497 m\nRUN NAVIGATION ESTIMATE →",
+  "labViewport": {
+    "width": 540,
+    "height": 1400
+  },
+  "labInteraction": [
+    {
+      "frame": 0,
+      "weights": [
+        "48",
+        "20",
+        "30"
+      ],
+      "estimate": "1499 m"
+    },
+    {
+      "frame": 1,
+      "weights": [
+        "48",
+        "20",
+        "30"
+      ],
+      "estimate": "1499 m"
+    },
+    {
+      "frame": 2,
+      "weights": [
+        "46",
+        "20",
+        "30"
+      ],
+      "estimate": "1500 m"
+    },
+    {
+      "frame": 3,
+      "weights": [
+        "46",
+        "20",
+        "30"
+      ],
+      "estimate": "1500 m"
+    },
+    {
+      "frame": 4,
+      "weights": [
+        "44",
+        "20",
+        "30"
+      ],
+      "estimate": "1502 m"
+    },
+    {
+      "frame": 5,
+      "weights": [
+        "44",
+        "20",
+        "30"
+      ],
+      "estimate": "1502 m"
+    },
+    {
+      "frame": 6,
+      "weights": [
+        "42",
+        "20",
+        "30"
+      ],
+      "estimate": "1504 m"
+    },
+    {
+      "frame": 7,
+      "weights": [
+        "42",
+        "20",
+        "30"
+      ],
+      "estimate": "1504 m"
+    },
+    {
+      "frame": 8,
+      "weights": [
+        "40",
+        "20",
+        "30"
+      ],
+      "estimate": "1506 m"
+    },
+    {
+      "frame": 9,
+      "weights": [
+        "40",
+        "20",
+        "30"
+      ],
+      "estimate": "1506 m"
+    },
+    {
+      "frame": 10,
+      "weights": [
+        "38",
+        "20",
+        "30"
+      ],
+      "estimate": "1508 m"
+    },
+    {
+      "frame": 11,
+      "weights": [
+        "38",
+        "20",
+        "30"
+      ],
+      "estimate": "1508 m"
+    },
+    {
+      "frame": 12,
+      "weights": [
+        "36",
+        "20",
+        "30"
+      ],
+      "estimate": "1510 m"
+    },
+    {
+      "frame": 13,
+      "weights": [
+        "36",
+        "20",
+        "30"
+      ],
+      "estimate": "1510 m"
+    },
+    {
+      "frame": 14,
+      "weights": [
+        "34",
+        "20",
+        "30"
+      ],
+      "estimate": "1512 m"
+    },
+    {
+      "frame": 15,
+      "weights": [
+        "34",
+        "20",
+        "30"
+      ],
+      "estimate": "1512 m"
+    },
+    {
+      "frame": 16,
+      "weights": [
+        "32",
+        "20",
+        "30"
+      ],
+      "estimate": "1514 m"
+    },
+    {
+      "frame": 17,
+      "weights": [
+        "32",
+        "20",
+        "30"
+      ],
+      "estimate": "1514 m"
+    },
+    {
+      "frame": 18,
+      "weights": [
+        "30",
+        "20",
+        "30"
+      ],
+      "estimate": "1516 m"
+    },
+    {
+      "frame": 19,
+      "weights": [
+        "30",
+        "20",
+        "30"
+      ],
+      "estimate": "1516 m"
+    },
+    {
+      "frame": 20,
+      "weights": [
+        "28",
+        "20",
+        "30"
+      ],
+      "estimate": "1519 m"
+    },
+    {
+      "frame": 21,
+      "weights": [
+        "28",
+        "20",
+        "30"
+      ],
+      "estimate": "1519 m"
+    },
+    {
+      "frame": 22,
+      "weights": [
+        "26",
+        "20",
+        "30"
+      ],
+      "estimate": "1521 m"
+    },
+    {
+      "frame": 23,
+      "weights": [
+        "26",
+        "20",
+        "30"
+      ],
+      "estimate": "1521 m"
+    },
+    {
+      "frame": 24,
+      "weights": [
+        "24",
+        "20",
+        "30"
+      ],
+      "estimate": "1524 m"
+    },
+    {
+      "frame": 25,
+      "weights": [
+        "24",
+        "20",
+        "30"
+      ],
+      "estimate": "1524 m"
+    },
+    {
+      "frame": 26,
+      "weights": [
+        "22",
+        "20",
+        "30"
+      ],
+      "estimate": "1527 m"
+    },
+    {
+      "frame": 27,
+      "weights": [
+        "22",
+        "20",
+        "30"
+      ],
+      "estimate": "1527 m"
+    },
+    {
+      "frame": 28,
+      "weights": [
+        "22",
+        "20",
+        "30"
+      ],
+      "estimate": "1527 m"
+    },
+    {
+      "frame": 29,
+      "weights": [
+        "22",
+        "20",
+        "30"
+      ],
+      "estimate": "1527 m"
+    },
+    {
+      "frame": 30,
+      "weights": [
+        "22",
+        "22",
+        "30"
+      ],
+      "estimate": "1531 m"
+    },
+    {
+      "frame": 31,
+      "weights": [
+        "22",
+        "22",
+        "30"
+      ],
+      "estimate": "1531 m"
+    },
+    {
+      "frame": 32,
+      "weights": [
+        "22",
+        "24",
+        "30"
+      ],
+      "estimate": "1534 m"
+    },
+    {
+      "frame": 33,
+      "weights": [
+        "22",
+        "24",
+        "30"
+      ],
+      "estimate": "1534 m"
+    },
+    {
+      "frame": 34,
+      "weights": [
+        "22",
+        "26",
+        "30"
+      ],
+      "estimate": "1538 m"
+    },
+    {
+      "frame": 35,
+      "weights": [
+        "22",
+        "26",
+        "30"
+      ],
+      "estimate": "1538 m"
+    },
+    {
+      "frame": 36,
+      "weights": [
+        "22",
+        "28",
+        "30"
+      ],
+      "estimate": "1541 m"
+    },
+    {
+      "frame": 37,
+      "weights": [
+        "22",
+        "28",
+        "30"
+      ],
+      "estimate": "1541 m"
+    },
+    {
+      "frame": 38,
+      "weights": [
+        "22",
+        "30",
+        "30"
+      ],
+      "estimate": "1544 m"
+    },
+    {
+      "frame": 39,
+      "weights": [
+        "22",
+        "30",
+        "30"
+      ],
+      "estimate": "1544 m"
+    },
+    {
+      "frame": 40,
+      "weights": [
+        "22",
+        "32",
+        "30"
+      ],
+      "estimate": "1547 m"
+    },
+    {
+      "frame": 41,
+      "weights": [
+        "22",
+        "32",
+        "30"
+      ],
+      "estimate": "1547 m"
+    },
+    {
+      "frame": 42,
+      "weights": [
+        "22",
+        "34",
+        "30"
+      ],
+      "estimate": "1550 m"
+    },
+    {
+      "frame": 43,
+      "weights": [
+        "22",
+        "34",
+        "30"
+      ],
+      "estimate": "1550 m"
+    },
+    {
+      "frame": 44,
+      "weights": [
+        "22",
+        "36",
+        "30"
+      ],
+      "estimate": "1553 m"
+    },
+    {
+      "frame": 45,
+      "weights": [
+        "22",
+        "36",
+        "30"
+      ],
+      "estimate": "1553 m"
+    },
+    {
+      "frame": 46,
+      "weights": [
+        "22",
+        "38",
+        "30"
+      ],
+      "estimate": "1556 m"
+    },
+    {
+      "frame": 47,
+      "weights": [
+        "22",
+        "38",
+        "30"
+      ],
+      "estimate": "1556 m"
+    },
+    {
+      "frame": 48,
+      "weights": [
+        "22",
+        "40",
+        "30"
+      ],
+      "estimate": "1558 m"
+    },
+    {
+      "frame": 49,
+      "weights": [
+        "22",
+        "40",
+        "30"
+      ],
+      "estimate": "1558 m"
+    },
+    {
+      "frame": 50,
+      "weights": [
+        "22",
+        "42",
+        "30"
+      ],
+      "estimate": "1560 m"
+    },
+    {
+      "frame": 51,
+      "weights": [
+        "22",
+        "42",
+        "30"
+      ],
+      "estimate": "1560 m"
+    },
+    {
+      "frame": 52,
+      "weights": [
+        "22",
+        "44",
+        "30"
+      ],
+      "estimate": "1563 m"
+    },
+    {
+      "frame": 53,
+      "weights": [
+        "22",
+        "44",
+        "30"
+      ],
+      "estimate": "1563 m"
+    },
+    {
+      "frame": 54,
+      "weights": [
+        "22",
+        "46",
+        "30"
+      ],
+      "estimate": "1565 m"
+    },
+    {
+      "frame": 55,
+      "weights": [
+        "22",
+        "46",
+        "30"
+      ],
+      "estimate": "1565 m"
+    },
+    {
+      "frame": 56,
+      "weights": [
+        "22",
+        "46",
+        "30"
+      ],
+      "estimate": "1565 m"
+    },
+    {
+      "frame": 57,
+      "weights": [
+        "22",
+        "46",
+        "30"
+      ],
+      "estimate": "1565 m"
+    },
+    {
+      "frame": 58,
+      "weights": [
+        "22",
+        "46",
+        "30"
+      ],
+      "estimate": "1565 m"
+    },
+    {
+      "frame": 59,
+      "weights": [
+        "22",
+        "46",
+        "30"
+      ],
+      "estimate": "1565 m"
+    }
+  ],
+  "allowedNonGETRequests": 0,
+  "publicAssetManifest": [
+    {
+      "path": "/",
+      "url": "https://altwing.org/",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "sha256": "6e8059b65271acaebd65c13540d75f77411ff71c7af14c7744c12a4d987bc50a",
+      "bytes": 2446,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/index-DPk25_Do.css",
+      "url": "https://altwing.org/assets/index-DPk25_Do.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "sha256": "54f15d280a8475a0c90f99613d9b9d5be0d42cf73bf26257e358c982c45bad0a",
+      "bytes": 220953,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/index-CORbFOna.js",
+      "url": "https://altwing.org/assets/index-CORbFOna.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "sha256": "91c70e725625e0bdb717f47c332ea6bdf07ebf97e3bbf51b020183ff4b8a3265",
+      "bytes": 277875,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/orbital-horizon-C7wXWfIU.webp",
+      "url": "https://altwing.org/assets/orbital-horizon-C7wXWfIU.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "sha256": "2b1f4627af6a7228f3b650e3cedc5682850d6d032ded0eda7c59f193c07b598a",
+      "bytes": 106704,
+      "TLSVerification": true
+    },
+    {
+      "path": "/brand/altwing-penguin.png",
+      "url": "https://altwing.org/brand/altwing-penguin.png",
+      "status": 200,
+      "contentType": "image/png",
+      "sha256": "ba5278a01945231847b44295d56e0617bf8a7b922c5bd26c00e685fcab76b975",
+      "bytes": 1257413,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/spacegrotesk-latin-BhU9QXUp.woff2",
+      "url": "https://altwing.org/assets/spacegrotesk-latin-BhU9QXUp.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d",
+      "bytes": 22288,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/manrope-latin-B6Sd7_ZV.woff2",
+      "url": "https://altwing.org/assets/manrope-latin-B6Sd7_ZV.woff2",
+      "status": 200,
+      "contentType": "font/woff2",
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+      "bytes": 24532,
+      "TLSVerification": true
+    },
+    {
+      "path": "/favicon.svg",
+      "url": "https://altwing.org/favicon.svg",
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "sha256": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+      "bytes": 9522,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/useDialogFocus-Ckr-GnxI.js",
+      "url": "https://altwing.org/assets/useDialogFocus-Ckr-GnxI.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "sha256": "003b40be5fceb7e1d6b1acff1aa34e2c60900810e7a7f11162f06502c27fc518",
+      "bytes": 11608,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/projectRecommendations-CIvK7Wf2.css",
+      "url": "https://altwing.org/assets/projectRecommendations-CIvK7Wf2.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "sha256": "4c1b75497c50ff751894b01b85c78fc99c8abada4d8d693525e80d3f3f8d9976",
+      "bytes": 8713,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/CosmicPackVault-C1_Sw8Ah.css",
+      "url": "https://altwing.org/assets/CosmicPackVault-C1_Sw8Ah.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "sha256": "2417d51cab6ca15144f688ef72d8ef498c02552b1fc1773d3e191311d1221f77",
+      "bytes": 10520,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/motion-B1YbXatd.js",
+      "url": "https://altwing.org/assets/motion-B1YbXatd.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "sha256": "be48f9052547426872ffc1be2fd486f58396dd87b9ec632f5fdec2cecdaf806a",
+      "bytes": 470,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/PackReadyBanner-CCDz8We6.css",
+      "url": "https://altwing.org/assets/PackReadyBanner-CCDz8We6.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "sha256": "e816c28871ddcdcf629353b5dc3fa144ee919de18efe90e8f3fd2bf492bf8562",
+      "bytes": 2099,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/projectRecommendations-DayaEg7M.js",
+      "url": "https://altwing.org/assets/projectRecommendations-DayaEg7M.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "sha256": "0fbf152fe3992e63b21b3c99bd27ad7ad03ff37fd7f5a895110d19e4f66cc765",
+      "bytes": 14810,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/PackReadyBanner-B1O3UqWc.js",
+      "url": "https://altwing.org/assets/PackReadyBanner-B1O3UqWc.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "sha256": "f0fe497b71f7228a0901fb48cea1613fe775b97465e95995488f20ff3d90ddd0",
+      "bytes": 1464,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/EngineeringMatch-B2Bti9ig.js",
+      "url": "https://altwing.org/assets/EngineeringMatch-B2Bti9ig.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "sha256": "83a8ba533e6cfe72b626c339386db56934dcf0c2f46701e46756acd971036b70",
+      "bytes": 57384,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/CosmicPackVault-mUQWWbW1.js",
+      "url": "https://altwing.org/assets/CosmicPackVault-mUQWWbW1.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "sha256": "ff89c332822806a7073da947b2a364a4de0e6e31da8f940d3f0372affa5212c8",
+      "bytes": 9646,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/EngineeringMatch-jqKXml_A.css",
+      "url": "https://altwing.org/assets/EngineeringMatch-jqKXml_A.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "sha256": "bcfa3098b88ceafd9d75901bc357a93d0523cf3fae1cd88b61e06177c3270f9c",
+      "bytes": 8747,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/BuildEngine-Do2ct6pm.js",
+      "url": "https://altwing.org/assets/BuildEngine-Do2ct6pm.js",
+      "status": 200,
+      "contentType": "application/javascript; charset=utf-8",
+      "sha256": "ac584bdb949b7f00c1faf955dcc8112ccf77edd584825d27428419ac20e12490",
+      "bytes": 59378,
+      "TLSVerification": true
+    },
+    {
+      "path": "/assets/BuildEngine-C9zEHvzj.css",
+      "url": "https://altwing.org/assets/BuildEngine-C9zEHvzj.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "sha256": "af24a62178d7351114be54e68019623dd7f303e928fd76979da54c213877ee0a",
+      "bytes": 35210,
+      "TLSVerification": true
+    }
+  ],
+  "status": "PASS",
+  "actualScenarioButtons": [
+    "01Spend two minutes mapping before committing.Trade a little battery for a clearer picture of obstacles, wind, and access points.CHOOSE",
+    "02Treat ground access as the biggest unknown.Recalculate around the damaged bridge and use the safest reachable handoff point.CHOOSE",
+    "03Build a local navigation fix from the signals you still trust.Fuse onboard sensing with temporary beacons instead of waiting for GPS to recover.CHOOSE",
+    "04Repack the mission around what absolutely must arrive.Reduce payload, preserve reserve power, and sequence the delivery around the clinic's highest-priority need.CHOOSE"
+  ],
+  "localOnlyInteraction": "One first-scenario option selected to show the genuine system preview. No mission completion, feedback submission or account action.",
+  "productionSourceCommitReportedByGitHub": "2a0f99bfe2eeaf592a53f90b441d5ef87e9de296"
+}

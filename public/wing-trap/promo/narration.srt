@@ -1,0 +1,15 @@
+1
+00:00:00,200 --> 00:00:01,725
+Wangdoo has his Wing.
+
+2
+00:00:03,150 --> 00:00:04,559
+What could yours be?
+
+3
+00:00:06,200 --> 00:00:09,289
+Explore engineering. Try real challenges.
+
+4
+00:00:11,250 --> 00:00:13,280
+Start at AltWing dot org.
