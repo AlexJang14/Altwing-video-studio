@@ -40,7 +40,7 @@ export function blocking(raw:number):Blocking{
   w.expression='afraid';w.pose.headRoll=.025+.06*Math.sin(t*6)*struggle;w.pose.headYaw=-.25*ramp(t,43.2,44.1);w.pose.wingL=.025+.13*struggle;w.pose.wingR=.025+.10*struggle;w.bodyPitch=.025*Math.sin(t*7)*struggle;
   a=humanWalk(t,[[-1.36,0,-8.55],[-1.18,0,-8.70]],43.0,44.0,'run');a.yaw=Math.PI/2;a.pose.headPitch=.3;
   a.pose.crouch=.93*ramp(t,43.75,44.55);const hold=ramp(t,44.0,45.1);
-  const target:V3=[w.p[0]-.02,.73+w.p[1],w.p[2]+.25];a.pose.rightTarget=blendV(restGripWorld(a,1),target,hold);a.pose.rightPole=[-1.75,.30,-8.9];
+  const target:V3=[w.p[0]-.02,.73+w.p[1],w.p[2]+.32];a.pose.rightTarget=blendV(restGripWorld(a,1),target,hold);a.pose.rightPole=[-1.75,.30,-8.9];
   a.pose.leftTarget=blendV(restGripWorld(a,-1),[w.p[0]-.26,.62+w.p[1],w.p[2]+.60],hold*.85);a.pose.leftPole=[-1.6,.65,-9.0];
   a.pose.headYaw=.11*Math.sin(t*4);
   return{a,w,other,wing:{deploy:.30-.09*pull,power:.55-.34*pull,core:.25+.2*Math.sin(t*7)**2,pull:.13*pull+.006*Math.sin(t*30)*struggle,strain:struggle},otherWing:{deploy:0,power:0,core:0,missing:true}};

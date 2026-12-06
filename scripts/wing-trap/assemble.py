@@ -17,7 +17,7 @@ file=out/('the-last-wing-ep01-the-wing-trap-final.mp4'if mode=='final'else'the-l
 # and presentation/decode timestamp differences from contaminating an edit.
 count=len(partPaths)
 filters=';'.join(f'[{i}:v]setpts=N/(30*TB)[v{i}]'for i in range(count))+';'+''.join(f'[v{i}]'for i in range(count))+f'concat=n={count}:v=1:a=0[v]'
-command=['/usr/bin/ffmpeg','-v','error','-y',*[a for p in partPaths for a in ['-threads','1','-i',str(p)]],'-i',str(audio),'-filter_complex_threads','1','-filter_complex',filters,'-map','[v]','-map',f'{count}:a:0','-c:v','libx264','-preset','medium','-crf','18','-threads','2','-pix_fmt','yuv420p','-r','30','-c:a','copy','-t','62','-color_primaries','bt629','-color_trc','bt629','-colorspace','bt629','-movflags','+faststart',str(file)]
+command=['/usr/bin/ffmpeg','-v','error','-y',*[a for p in partPaths for a in ['-threads','1','-i',str(p)]],'-i',str(audio),'-filter_complex_threads','1','-filter_complex',filters,'-map','[v]','-map',f'{count}:a:0','-c:v','libx264','-preset','medium','-crf','18','-threads','2','-pix_fmt','yuv420p','-r','30','-c:a','copy','-t','62','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-movflags','+faststart',str(file)]
 subprocess.run(command,check=True)
 s=json.loads(subprocess.check_output(['/usr/bin/ffprobe','-v','error','-count_frames','-show_streams','-show_format','-of','json',str(file)]));v=next(x for x in s['streams']if x['codec_type']=='video');a=next(x for x in s['streams']if x['codec_type']=='audio')
 assert int(v['nb_read_frames'])==1860;assert v['r_frame_rate']=='30/1';assert v['codec_name']=='h264';assert v['pix_fmt']=='yuv420p';assert abs(float(s['format']['duration'])-62)<.05;assert a['codec_name']=='aac'and a['sample_rate']=='48000'and a['channels']==2

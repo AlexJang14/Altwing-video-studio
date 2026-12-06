@@ -14,6 +14,8 @@ jobs:
       chunks: ${{ steps.request.outputs.chunks }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -23,11 +25,14 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm run typecheck
       - run: npx tsx scripts/wing-trap/checks.ts
+      - run: npx tsx scripts/wing-trap/contact-correction-check.ts
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: wing-trap-validation
-          path: work/wing-trap/model-motion-validation.json
+          path: |
+            work/wing-trap/model-motion-validation.json
+            work/wing-trap/post-preview-contact-check.json
   inspection:
     needs: prepare
     runs-on: ubuntu-24.04
@@ -108,10 +113,12 @@ jobs:
           python3 scripts/wing-trap/assemble.py "$MODE"
           /tmp/wing-trap-tools/bin/python scripts/wing-trap/contact-sheet.py "$MODE"
           CHROME_PATH=$(command -v google-chrome) node scripts/wing-trap/render.mjs promo
+          /tmp/wing-trap-tools/bin/python scripts/wing-trap/promo-contact.py
           python3 scripts/wing-trap/media-check.py "$MODE"
           python3 -m http.server 8150 --directory work/wing-trap/deliverables --bind 127.0.0.1 > /tmp/wing-trap-http.log 2>&1 &
           CHROME_PATH=$(command -v google-chrome) node scripts/wing-trap/playback.mjs "$MODE"
           cp work/wing-trap/model-motion-validation.json work/wing-trap/deliverables/
+          cp work/wing-trap/post-preview-contact-check.json work/wing-trap/deliverables/
       - uses: actions/upload-artifact@v4
         if: always()
         with:

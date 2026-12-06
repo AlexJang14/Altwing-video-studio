@@ -1,8 +1,10 @@
 {
-  "mode": "preview",
+  "mode": "final",
   "duration": 62,
   "nativeFrames": 1860,
-  "revision": "wing-trap-complete-v1",
-  "characterAssetsLocked": true,
-  "productCapture": "public/wing-trap/product/capture-provenance.json"
+  "revision": "wing-trap-native-complete-v1",
+  "nativeSections": 25,
+  "previewReview": "docs/wing-trap/PREVIEW-REVIEW.json",
+  "sourceCharacterAssetsUnchanged": true,
+  "noUpscaledPreviewSections": true
 }
