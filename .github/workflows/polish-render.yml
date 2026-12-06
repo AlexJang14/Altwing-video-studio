@@ -1,0 +1,132 @@
+name: Render Wing Trap Directors Cut and character-matched Reel
+on:
+  push:
+    branches: [codex/ep01-wing-trap-directors-polish]
+    paths: [docs/polish/RENDER-REQUEST.json]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      mode: ${{ steps.request.outputs.mode }}
+      chunks: ${{ steps.request.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - id: request
+        run: node -e "const fs=require('fs'),r=JSON.parse(fs.readFileSync('docs/polish/RENDER-REQUEST.json'));fs.appendFileSync(process.env.GITHUB_OUTPUT,'mode='+r.mode+'\nchunks='+JSON.stringify(Array.from({length:r.mode==='final'?25:13},(_,i)=>i))+'\n')"
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npx tsx scripts/polish/checks.ts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: polish-validation
+          path: |
+            work/polish/model-motion-validation.json
+  inspection:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: CHROME_PATH=$(command -v google-chrome) QA_TIMES='[0.6,1.9,16.2,37.5,52.4,58.9,59.8,60.4,61.4]' node scripts/polish/render.mjs qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: polish-inspection
+          path: work/polish/qa/
+  render:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.prepare.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+          CHUNK: ${{ matrix.chunk }}
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/polish/render.mjs "$MODE" "$CHUNK"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: polish-chunk-${{ matrix.chunk }}
+          path: work/polish/renders/*.mp4
+          compression-level: 0
+  finish:
+    needs: [prepare,inspection,render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Media and contact sheet tools
+        run: |
+          if [ ! -x /usr/bin/ffmpeg ]; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
+          python3 -m venv /tmp/polish-tools
+          /tmp/polish-tools/bin/pip install pillow==11.3.0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: polish-chunk-*
+          merge-multiple: true
+          path: work/polish/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: polish-validation
+          path: work/polish
+      - uses: actions/download-artifact@v4
+        with:
+          name: polish-inspection
+          path: work/polish/qa
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          python3 scripts/polish/assemble.py "$MODE"
+          /tmp/polish-tools/bin/python scripts/polish/contact-sheet.py "$MODE"
+          python3 scripts/polish/refresh-promo.py "$MODE"
+          CHROME_PATH=$(command -v google-chrome) node scripts/polish/render.mjs promo
+          /tmp/polish-tools/bin/python scripts/polish/promo-contact.py
+          python3 scripts/polish/media-check.py "$MODE"
+          python3 -m http.server 8150 --directory work/polish/deliverables --bind 127.0.0.1 > /tmp/polish-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/polish/playback.mjs "$MODE"
+          cp work/polish/model-motion-validation.json work/polish/deliverables/
+          cp public/polish/promo-wangdoo-6s.mp4 work/polish/deliverables/
+          cp -r work/polish/qa work/polish/deliverables/qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: polish-action-review-${{ needs.prepare.outputs.mode }}
+          path: work/polish/action-review-${{ needs.prepare.outputs.mode }}/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Episode1-Wing-Trap-Directors-Cut-${{ needs.prepare.outputs.mode }}
+          path: work/polish/deliverables/
+          compression-level: 0

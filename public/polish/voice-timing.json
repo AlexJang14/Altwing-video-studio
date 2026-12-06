@@ -1,0 +1,34 @@
+[
+  {
+    "at": 3.08,
+    "end": 8.008,
+    "text": "Someone called Wangdoo for help. But they had no idea what was waiting inside.",
+    "file": "voice/00.wav",
+    "voice": "am_michael",
+    "speed": 1.04
+  },
+  {
+    "at": 9.72,
+    "end": 12.119666666666667,
+    "text": "Wangdoo is learning what his Wing can do.",
+    "file": "voice/01.wav",
+    "voice": "am_michael",
+    "speed": 1.04
+  },
+  {
+    "at": 34.55,
+    "end": 37.449083333333334,
+    "text": "There's another Wangdoo. But someone took his Wing.",
+    "file": "voice/02.wav",
+    "voice": "am_michael",
+    "speed": 1.04
+  },
+  {
+    "at": 51.2,
+    "end": 54.461875000000006,
+    "text": "Detach the Wing... or try a boost he hasn't mastered?",
+    "file": "voice/03.wav",
+    "voice": "am_michael",
+    "speed": 1.04
+  }
+]

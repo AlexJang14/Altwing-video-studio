@@ -1,0 +1,11 @@
+{
+  "baselineCommit": "cfa9ec643ee8b63e3617ae23d8dc6075bccff7be",
+  "baselineRelease": "ep01-the-wing-trap-v1",
+  "scope": "Episode 1 director polish only; no live AltWing or backend operations",
+  "unchangedSHA256": {
+    "public/signal/wangdoo-preferred-organic-locked.glb": "12f04a2862b487397a0d84cf77ebdc7a174e5bdf54b1ce8e2e0f42d1b159142b",
+    "src/call/face.ts": "e6309eb896aecebab3338576c0dc4f4e91e2f7401a7d7563b9cd34ac99d14644",
+    "src/reset/rig.ts": "e3727fd3eb8f9d65bcf648cfe57d8f520b82f2142ca28e128c628f3dd4b3f6c3",
+    "public/wing-trap/product/capture-provenance.json": "b1b24ca6bdaafc0ff246682ff8d71be7b9db503f9cb966dbff934c0156130855"
+  }
+}

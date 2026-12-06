@@ -1,0 +1,11 @@
+{
+  "duration": 62,
+  "stockVoice": "Kokoro am_michael; Apache-2.0 model / MIT runtime; no cloned identity",
+  "originalMusicAndFoley": "Original deterministic NumPy synthesis, seed 20261206; existing original greeting reused",
+  "WangdooSpeech": false,
+  "greetingAtSeconds": 9.827,
+  "greetingSHA256": "720e6a739f1336e0ef321f58377257026e19a2ab70609857a81050036d50f249",
+  "singleDronePulse": 27.01,
+  "singleWallStrike": 27.08,
+  "humanAudioAudition": false
+}

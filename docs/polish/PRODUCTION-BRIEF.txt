@@ -1,0 +1,822 @@
+# THE LAST WING — EPISODE 1: THE WING TRAP
+## FINAL CINEMATIC POLISH — Character, Wings, Suspense & Progression
+
+You are the lead cinematic director, senior 3D character artist, astronaut costume designer, character animator, suspense editor, sound designer, and senior Remotion/Three.js engineer.
+
+I reviewed the completed film:
+
+`the-last-wing-ep01-the-wing-trap-final.mp4`
+
+**We are very close to the final creative direction.**
+
+The story is now significantly better, and I want to KEEP IT.
+
+This is NOT a complete screenplay rewrite.
+
+The remaining priorities are:
+
+1. Make Wangdoo's back-mounted Wings more beautiful, elegant, and appropriate for his adorable appearance.
+2. Upgrade the black astronaut into a visually impressive futuristic space explorer.
+3. Make the existing danger genuinely suspenseful through stronger action, camera work, character reactions, and sound.
+4. Establish that Wangdoo will discover and learn new Wing abilities throughout the series.
+5. Preserve and strengthen the AltWing brand connection.
+6. Deliver one complete, professionally polished Episode 1.
+
+Do not introduce new major plotlines, monsters, duplicate revelations, or unrelated mysteries.
+
+## 1. EXISTING PROJECT
+
+Repository:
+
+`AlexJang14/Altwing-video-studio`
+
+Current production branch:
+
+`codex/ep01-the-wing-trap`
+
+Existing code includes:
+
+- `src/signal/Film.tsx`
+- `src/signal/Characters.tsx`
+- `src/signal/World.tsx`
+- `src/signal/motion.ts`
+- `src/signal/Retrieval.tsx`
+- `docs/wing-trap/README.md`
+
+Current character assets:
+
+- `public/signal/wangdoo-preferred-organic-locked.glb`
+- `public/signal/wangdoo-back-wings.glb`
+
+Preserve the previous completed film and commit history.
+
+Create a new revision branch for this final polish.
+
+Use the existing Remotion and Three.js production pipeline.
+
+Do not modify the live AltWing website.
+
+Do not produce Episode 2.
+
+---
+
+# 2. ABSOLUTE RULE: PRESERVE WANGDOO'S BODY
+
+The current Wangdoo's face and natural body are approved.
+
+DO NOT redesign:
+
+- Head.
+- Eyes.
+- Face.
+- Beak.
+- Belly.
+- Feet.
+- Natural flippers.
+- Body proportions.
+- Existing organic character rig.
+
+Do not recolor his flippers.
+
+Do not attach armor to his natural arms.
+
+Do not transform his arms into mechanical Wings.
+
+Do not replace his organic body with a robotic design.
+
+Preserve the existing approved body model.
+
+Use the original four-view Wangdoo reference for aesthetic guidance, but prioritize my explicit instruction:
+
+**THE WINGS MUST BE MOUNTED ONLY ON HIS BACK.**
+
+Modify the independent back-mounted Wing assembly rather than Wangdoo's body.
+
+---
+
+# 3. REDESIGN THE WINGS — CUTE BUT EXTRAORDINARY
+
+The current Wings are too large, stiff, and fan-like.
+
+They do not harmonize naturally with Wangdoo's round body.
+
+They look more like separate mechanical equipment than something designed specifically for him.
+
+Create a more beautiful and distinctive design.
+
+## A. Core design philosophy
+
+Imagine an adorable baby penguin carrying a miniature piece of extraordinary aerospace engineering.
+
+The Wing system should look:
+
+- Elegant.
+- Compact.
+- Smooth.
+- Aerodynamic.
+- Sophisticated.
+- Slightly magical but mechanically believable.
+- Beautiful even when deactivated.
+
+It should complement Wangdoo's rounded proportions.
+
+Not overpower them.
+
+## B. Folded mode
+
+When deactivated, the Wings fold neatly along the upper back.
+
+Create a compact, curved navy-blue shell with subtle cyan lines.
+
+The central propulsion core should be recessed into this rear assembly.
+
+The system should look like a small, beautifully engineered flight pack.
+
+Avoid exaggerated protrusions.
+
+From the front, Wangdoo's natural face and body remain dominant.
+
+From a rear three-quarter angle, viewers can notice the hidden technology.
+
+## C. Deployed mode
+
+The Wings unfold from the back through synchronized articulated joints.
+
+Use broad, rounded, tapered panels resembling elegant aerodynamic feathers.
+
+Each panel should flow smoothly into the next.
+
+Avoid:
+
+- Fan-like radial spikes.
+- Sharp mechanical claws.
+- Thin rods.
+- Flat rectangular plates.
+- Excessively pointed shapes.
+- Detached mechanical pieces.
+- Huge structures that hide the penguin.
+
+The deployed Wings should form a graceful, curved silhouette.
+
+As an initial proportion guide, try a total deployed wingspan around 1.7–2.0 times the natural character's body width, then adjust through visual comparison.
+
+They must feel appropriately sized for Wangdoo.
+
+## D. Color and lighting
+
+Use:
+
+Primary mechanical color:
+Deep navy blue.
+
+Secondary mechanical color:
+Dark graphite.
+
+Energy lines:
+Soft cyan.
+
+Propulsion center:
+Warm orange.
+
+Accents:
+Small, restrained gold highlights.
+
+Avoid excessive bright neon.
+
+The cyan illumination should follow the actual Wing geometry.
+
+The orange glow should originate from the propulsion system.
+
+The overall design should be sophisticated rather than toy-like.
+
+## E. Wing deployment sequence
+
+Build a reusable premium transformation sequence:
+
+1. Wangdoo notices a problem.
+2. His eyes become focused.
+3. His rear propulsion core illuminates.
+4. Mechanical locks disengage.
+5. Curved Wing panels unfold one after another.
+6. Cyan energy flows along the panels.
+7. The two Wings settle into a symmetrical flight or scanning configuration.
+8. Wangdoo reacts with subtle physical anticipation.
+9. The Wing produces a real effect in the environment.
+
+Keep the transformation short enough for the story's pacing.
+
+Use both a close-up of the mechanism and a three-quarter shot showing Wangdoo's adorable face.
+
+The audience must clearly recognize that the Wings come from his BACK.
+
+His organic arms must remain unchanged.
+
+---
+
+# 4. REDESIGN THE ASTRONAUT — PREMIUM BLACK SPACE EXPLORER
+
+The existing astronaut looks too much like a dark, simplified mannequin.
+
+I want a much more impressive protagonist.
+
+The astronaut should feel mysterious, capable, athletic, and technologically advanced.
+
+## Character identity
+
+Create a sleek matte-black futuristic astronaut wearing a fully enclosed spacesuit.
+
+His face must never be visible.
+
+He should look like a real space explorer, not a humanoid robot.
+
+## Helmet
+
+- Fully enclosed helmet.
+- Smooth aerodynamic shape.
+- Deep black reflective visor.
+- Completely opaque faceplate.
+- Subtle cyan illuminated visor rim.
+- Detailed neck seal.
+- Realistic helmet mounting structure.
+- Attractive reflective highlights.
+
+No visible human eyes, skin, or facial features.
+
+## Spacesuit
+
+Use:
+
+- Matte black technical fabric.
+- Dark graphite protective armor.
+- Articulated shoulder and knee sections.
+- Detailed gloves and boots.
+- Life-support backpack.
+- Subtle illuminated connectors.
+- Carefully designed chest equipment.
+- Small warm-gold or cyan accents.
+
+The body should look like it is wearing a functional spacesuit.
+
+Not generic black armor.
+
+Not a featureless mannequin.
+
+Not an aggressive combat robot.
+
+## Signature detail
+
+Add a small, authentic AltWing insignia or an approved AltWing explorer patch on the suit's shoulder or chest.
+
+Keep it elegant and believable.
+
+This helps connect the astronaut to AltWing without interrupting the story with another advertisement.
+
+## Physical movement
+
+Improve the astronaut's performance.
+
+He must:
+
+- Walk with believable body weight.
+- Run with urgency.
+- Turn naturally toward threats.
+- Protect Wangdoo.
+- Use tools convincingly.
+- React immediately to danger.
+- Show emotion through posture and helmet direction.
+- Physically struggle when the retrieval mechanism grabs Wangdoo.
+
+The astronaut should look powerful but not invincible.
+
+Wangdoo remains his small, lovable companion.
+
+Their contrasting silhouettes must look great together.
+
+---
+
+# 5. PRESERVE THE APPROVED STORY
+
+Title:
+
+THE LAST WING — THE WING TRAP
+
+The approved story remains:
+
+An astronaut and Wangdoo receive a distress message.
+
+They investigate an abandoned station.
+
+Wangdoo uses Scout Wing to find a way inside.
+
+A security system detects his Wing.
+
+They discover another Wangdoo whose Wing has been removed.
+
+The station attempts to take our Wangdoo's Wing.
+
+The astronaut must decide whether to sacrifice the Wing to escape or risk everything by using it.
+
+The final reveal shows that the station has collected an enormous number of Wings.
+
+**Do not replace this storyline.**
+
+The plot is approved.
+
+Improve the execution.
+
+---
+
+# 6. MAKE THE CURRENT EPISODE MUCH MORE SUSPENSEFUL
+
+The existing video contains too many moments when the characters stand relatively still.
+
+Tension should come from visible danger, not dramatic captions alone.
+
+## Opening — 0–3 seconds
+
+Keep the existing hook:
+
+"IT'S TAKING HIS WING!"
+
+But substantially improve the visible action.
+
+Show:
+
+- The mechanical retrieval device gripping Wangdoo's back-mounted Wing.
+- The Wing straining against the mechanism.
+- A clear mechanical pulling motion.
+- Wangdoo's frightened eyes.
+- The astronaut urgently reaching toward him.
+
+The viewers should understand the danger without reading the words.
+
+The mechanical gripper must attach to the Wing structure, NEVER Wangdoo's organic flippers.
+
+Use a powerful mechanical impact sound.
+
+Then transition to the earlier events as the current story already does.
+
+## Wangdoo introduction — 9–15 seconds
+
+Preserve the affectionate interaction.
+
+Show the upgraded astronaut and adorable Wangdoo together.
+
+Use a strong cinematic two-character composition.
+
+The astronaut's gloved hand gently interacts with Wangdoo.
+
+Wangdoo responds with a happy, expressive reaction.
+
+The moment should establish why the astronaut cares so much about him.
+
+## Scout Wing — 15–24 seconds
+
+Make the Wing deployment more elegant.
+
+Show the actual scanner beam originating from the new curved back-mounted Wings.
+
+The scan finds a hidden release mechanism.
+
+The astronaut operates the mechanism.
+
+The door opens.
+
+This establishes:
+
+Wangdoo discovers possibilities.
+
+The astronaut takes action.
+
+Briefly show that Wangdoo has successfully learned to control this scanning function.
+
+Do not use a long tutorial or distracting interface.
+
+## Security attack — 24–34 seconds
+
+Make the drone genuinely threatening.
+
+It should:
+
+- Rotate toward Wangdoo's Wing signal.
+- Acquire a visible targeting lock.
+- Accelerate toward the protagonists.
+- Fire a pulse that narrowly misses them.
+- Cause sparks and debris when the shot strikes a nearby structure.
+
+The astronaut must react immediately.
+
+Wangdoo narrowly avoids the attack.
+
+Use fast, deliberate tracking shots.
+
+The audience should feel the distance between the characters and the drone decreasing.
+
+Do not reuse the same corridor angle repeatedly.
+
+Do not rely on camera shake alone.
+
+## Second Wangdoo reveal — 34–42 seconds
+
+Keep the discovery.
+
+Make the difference unmistakable.
+
+OUR WANGDOO:
+Has beautiful back-mounted Wings.
+
+THE CAPTIVE WANGDOO:
+Has the same natural body but an empty Wing attachment point.
+
+Show a short close-up of the missing Wing connection.
+
+Then show our Wangdoo reacting.
+
+This should be a disturbing realization.
+
+The audience must understand that the station is taking Wings from characters like Wangdoo.
+
+## The trap — 42–51 seconds
+
+This should be the most physically tense scene.
+
+Build the danger in stages.
+
+Stage 1:
+The ceiling retrieval mechanism detects Wangdoo.
+
+Stage 2:
+The mechanical arm accelerates downward.
+
+Stage 3:
+The astronaut tries to pull Wangdoo away.
+
+Stage 4:
+The gripper catches the rear Wing assembly.
+
+Stage 5:
+The system starts pulling the Wing upward.
+
+Stage 6:
+The Wing's mounting structure strains, and the propulsion core flashes an overload warning.
+
+Stage 7:
+Wangdoo desperately looks toward the astronaut.
+
+Stage 8:
+The astronaut attempts to operate the emergency release.
+
+Each stage must be visually understandable.
+
+Use close-ups to show emotional reactions and wider shots to establish the spatial action.
+
+Do not introduce random moving parts or unexplained obstacles.
+
+The mechanical claw must clearly be trying to remove the Wing.
+
+The astronaut's actions must have a visible purpose.
+
+Do not freeze the characters while the mechanism moves.
+
+## Audience decision — 51–57 seconds
+
+Keep the two existing choices.
+
+A — DETACH
+
+Save Wangdoo by releasing the Wing.
+
+B — BOOST
+
+Attempt to escape with the Wing still attached.
+
+The Boost action is dangerous because Wangdoo has not fully learned to control it.
+
+This creates an important story-based limitation.
+
+The Wing is not a magical device that automatically solves the problem.
+
+Show a very short visual indication of the unstable propulsion function.
+
+The options must have clear consequences.
+
+Avoid a large static full-screen voting card.
+
+Keep Wangdoo and the retrieval mechanism moving behind the choices.
+
+Display:
+
+"COMMENT A OR B"
+
+Include a concise AltWing reminder.
+
+## Final reveal — 57–62 seconds
+
+Make this significantly more powerful.
+
+The mechanical arm continues pulling Wangdoo's Wing upward.
+
+The camera tracks the assembly into a previously hidden overhead storage chamber.
+
+Reveal hundreds of different collected Wing modules arranged in enormous racks.
+
+Some are damaged.
+
+Some are partially active.
+
+Different Wing silhouettes suggest different abilities.
+
+Show the sheer scale with a real wide shot.
+
+The audience must immediately understand that Wangdoo is not the first victim.
+
+Then show one empty storage cradle activating.
+
+Its shape matches Wangdoo's Wing.
+
+The retrieval mechanism tightens.
+
+Cut to Wangdoo's frightened face.
+
+BLACK SCREEN.
+
+Do not introduce another plot twist.
+
+Do not resolve the audience choice.
+
+Do not show another advertisement after the cliffhanger.
+
+The ending question is:
+
+"WHY IS THE STATION COLLECTING WINGS?"
+
+---
+
+# 7. NEW SERIES RULE — WANGDOO LEARNS HIS ABILITIES
+
+This is an important creative direction for the entire series.
+
+Wangdoo should NOT begin with every possible Wing ability already mastered.
+
+He learns progressively.
+
+Each Wing has:
+
+1. A physical module or configuration.
+2. A specific engineering capability.
+3. An activation method.
+4. A limitation.
+5. A learning process.
+6. A meaningful story consequence.
+
+## Episode 1
+
+Wangdoo has learned basic Scout Wing scanning.
+
+He can use it to reveal hidden information and assist the astronaut.
+
+However, his propulsion function is not yet fully mastered.
+
+During the final dilemma, attempting Boost is risky.
+
+Do not suddenly give him unlimited control over new powers.
+
+## Future episodes
+
+Wangdoo may discover new Wing modules through the station's collection system and later adventures.
+
+Each newly discovered ability should follow this process:
+
+DISCOVER → TRY → FAIL OR STRUGGLE → LEARN → MASTER
+
+Abilities must not appear without explanation.
+
+Different Wing modules should eventually support different problem-solving approaches.
+
+Examples for future continuity:
+
+Scout Wing:
+Observation and exploration.
+
+Boost Wing:
+Mobility and propulsion.
+
+Shield Wing:
+Protection and risk management.
+
+Builder Wing:
+Repair and creative construction.
+
+Echo Wing:
+Signals and communication.
+
+Do not activate or introduce all these modules in Episode 1.
+
+Their existence can be suggested through different silhouettes in the final collection chamber.
+
+The current episode should only establish the progression system.
+
+## Growth theme
+
+Wangdoo represents the idea that abilities are discovered and developed through exploration and experience.
+
+The astronaut learns alongside him.
+
+As the series continues, the characters gradually gain confidence, discover their strengths, and solve increasingly difficult problems.
+
+This is one of the series' central connections to AltWing.
+
+---
+
+# 8. ALTWING BRAND INTEGRATION
+
+The actual website is:
+
+https://altwing.org
+
+AltWing helps students explore engineering interests, try real challenges, and discover paths that fit them.
+
+Wangdoo's fictional Wings symbolize different abilities.
+
+Do not present the fictional Wing system as a real gameplay feature on the website.
+
+Keep these existing brand moments:
+
+- "AN ALTWING ORIGINAL" during the opening.
+- "WANGDOO — YOUR ALTWING GUIDE" during the character introduction.
+- "FIND YOUR OWN WING" during the audience choice.
+- "ALTWING.ORG" in a readable position.
+
+Add only restrained, meaningful branding.
+
+Use the astronaut's authentic AltWing insignia as an additional natural brand touchpoint.
+
+The story must remain the main experience.
+
+Do not insert a separate advertisement after the suspenseful ending.
+
+Preserve the existing 15-second AltWing promotional Reel unless actual character or branding changes require a targeted update.
+
+Keep the story and real educational platform clearly distinguished.
+
+---
+
+# 9. CINEMATIC PRODUCTION QUALITY
+
+The main goal is to make the same story look substantially more impressive.
+
+Prioritize:
+
+- Better 3D Wing geometry.
+- More convincing astronaut materials.
+- Beautiful character silhouettes.
+- Stronger emotional reactions.
+- More physical action.
+- Better coordinated character movement.
+- Clearer spatial geography.
+- Dynamic camera compositions.
+- Stronger sound design.
+- Meaningful lighting changes.
+- A genuinely impressive final Wing collection chamber.
+
+Avoid:
+
+- Stiff walking.
+- Floating characters.
+- Sliding feet.
+- Intersecting characters.
+- Disconnected Wing parts.
+- Static action scenes.
+- Excessive diagnostic text.
+- Repeated camera angles.
+- Overly dark scenes with unreadable silhouettes.
+- Random shaky camera movements.
+
+Use purposeful cinematic framing.
+
+The audience should always understand what is happening.
+
+---
+
+# 10. TECHNICAL CONSTRAINTS
+
+Keep Wangdoo's organic model locked.
+
+Any necessary model modifications must affect only the separate Wing assembly.
+
+Preserve existing rigging and facial animation.
+
+For the astronaut, inspect the existing rig and rebuild or refine the actual spacesuit geometry and materials as necessary.
+
+Retain compatibility with existing animation paths.
+
+Use reusable models and components.
+
+Ensure the Wing remains physically connected to the back anchor throughout all animations.
+
+Prevent the retrieval mechanism from gripping Wangdoo's body or natural flippers.
+
+Check actual rendered frames rather than relying on automated collision tests alone.
+
+Do not generate unrelated extra episodes.
+
+Do not call paid external AI services without authorization.
+
+Do not modify the production AltWing website.
+
+---
+
+# 11. PRODUCTION AND DELIVERY
+
+This is a complete implementation task.
+
+Do not stop after writing a plan.
+
+Do not stop after a character preview.
+
+Perform the revision in the existing project.
+
+Preserve the previous version.
+
+Create a reviewable revision branch.
+
+Work in this order:
+
+1. Inspect the current production files.
+2. Lock the approved Wangdoo body and organic flippers.
+3. Redesign only the back-mounted Wing assembly.
+4. Produce actual front, side, rear, deployed, and flight model renders.
+5. Improve the black astronaut model.
+6. Verify the astronaut model in the existing animation rig.
+7. Improve the security drone attack.
+8. Rebuild the physical Wing retrieval action.
+9. Improve Wangdoo's emotional reactions.
+10. Implement the much more impressive Wing collection reveal.
+11. Establish the Scout-learned/Boost-untrained progression rule.
+12. Preserve and refine AltWing branding.
+13. Render a complete low-resolution preview.
+14. Inspect the actual story and motion.
+15. Correct significant problems.
+16. Render the complete final MP4.
+17. Verify playback, audio, captions, and output specifications.
+18. Commit the editable source changes.
+
+### Final output target
+
+- 1080 × 1920.
+- 9:16 vertical.
+- 30 FPS.
+- H.264 MP4.
+- Approximately 62 seconds.
+- Natural English narration.
+- Synchronized subtitles.
+- Cinematic sound design.
+
+### Deliverables
+
+- `the-last-wing-ep01-the-wing-trap-directors-cut.mp4`
+- Updated back-mounted Wing model.
+- Improved matte-black astronaut model.
+- Actual character comparison renders.
+- Enhanced threat and retrieval animation.
+- Improved Wing collection environment.
+- Editable Remotion source.
+- Quality-control report.
+- Updated series Wing progression bible.
+- Instagram caption and pinned comment.
+
+Do not create Episode 2.
+
+Do not modify AltWing.org.
+
+Do not claim completion without verifying the actual final video.
+
+---
+
+# FINAL CREATIVE DIRECTION
+
+We have finally found a story worth keeping.
+
+Do not replace it.
+
+Focus on making the existing episode significantly more beautiful, suspenseful, and emotionally compelling.
+
+Wangdoo must remain irresistibly adorable.
+
+His Wings must be elegant, independent, back-mounted engineering marvels.
+
+The astronaut must be a mysterious, impressive black-suited explorer.
+
+The retrieval system must create real, visible danger.
+
+The final collection chamber must make the audience realize the mystery is much larger than they expected.
+
+And most importantly:
+
+**Wangdoo's abilities are not simply given to him. He discovers them, struggles with them, and gradually learns to use them.**
+
+That journey of discovery is the heart of THE LAST WING and the natural connection to AltWing.
+
+**KEEP THE STORY. IMPROVE THE CINEMA. MAKE WANGDOO'S GROWTH THE REASON PEOPLE RETURN FOR THE NEXT EPISODE.**
+
+Complete and render the final polished Episode 1.

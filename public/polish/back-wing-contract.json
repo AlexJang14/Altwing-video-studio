@@ -1,0 +1,30 @@
+{
+  "root": "WangdooBackWingRoot",
+  "parent": "WangBody",
+  "anchor": [
+    0,
+    0.55,
+    -0.245
+  ],
+  "naturalFlipperDependencies": [],
+  "jointNames": [
+    "BackShoulderL",
+    "BackElbowL",
+    "BackFeatherL0",
+    "BackFeatherL1",
+    "BackFeatherL2",
+    "BackFeatherL3",
+    "BackShoulderR",
+    "BackElbowR",
+    "BackFeatherR0",
+    "BackFeatherR1",
+    "BackFeatherR2",
+    "BackFeatherR3"
+  ],
+  "clips": [
+    "ScoutBackWingDeploy",
+    "PropulsionBackWingDeploy"
+  ],
+  "bodyGeometryLoadedDuringBuild": false,
+  "design": "Compact sculpted housing with rounded overlapping swept feathers. Parallel layered contours, recessed warm core, cyan embedded channels, gold emergency release. No body or natural-flipper edits."
+}
