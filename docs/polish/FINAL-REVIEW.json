@@ -1,0 +1,436 @@
+{
+  "fullFilmExists": true,
+  "technicalAndSampledVisualReviewComplete": true,
+  "completePromoInspected": true,
+  "renderCommit": "c0e81bf93fe3f3cccfe3bc531c97ca1718a149a1",
+  "renderRun": 47620537008,
+  "renderURL": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47620537008",
+  "successfulNativeJobs": 28,
+  "nativeSections": 25,
+  "files": [
+    {
+      "file": "the-last-wing-ep01-the-wing-trap-directors-cut.mp4",
+      "bytes": 31014260,
+      "sha256": "038aeabe7d2434c131d0a4b3adae773f26a3a03fb423d81ad24fe86af54117bc"
+    },
+    {
+      "file": "altwing-find-your-wing-directors-cut-15s.mp4",
+      "bytes": 7554808,
+      "sha256": "99d5db6c8beb8f32d7faaa765721ea62e19908bd2d08d38bfdee6e5d3483b8f3"
+    }
+  ],
+  "nativeReelCharacterInput": {
+    "file": "public/polish/promo-wangdoo-6s.mp4",
+    "sha256": "3f92598d6c20f3cb6b80ba5a4f07ac158725edc17321d65854f5e30a4bdc29cb",
+    "frames": 180,
+    "width": 1080,
+    "height": 1920,
+    "origin": "Extracted from this exact native complete film; distinct from the preview character input."
+  },
+  "media": [
+    {
+      "file": "the-last-wing-ep01-the-wing-trap-directors-cut.mp4",
+      "sha256": "038aeabe7d2434c131d0a4b3adae773f26a3a03fb423d81ad24fe86af54117bc",
+      "bytes": 31014260,
+      "duration": 62.0,
+      "frames": 1860,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audioRate": "48000",
+      "audioChannels": 2,
+      "decodedAllFrames": true,
+      "integratedLUFS": -19.25,
+      "truePeakDBTP": -1.98,
+      "humanAudioAudition": false,
+      "status": "PASS"
+    },
+    {
+      "file": "altwing-find-your-wing-directors-cut-15s.mp4",
+      "sha256": "99d5db6c8beb8f32d7faaa765721ea62e19908bd2d08d38bfdee6e5d3483b8f3",
+      "bytes": 7554808,
+      "duration": 15.019,
+      "frames": 450,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audioRate": "48000",
+      "audioChannels": 2,
+      "decodedAllFrames": true,
+      "integratedLUFS": -18.1,
+      "truePeakDBTP": -2.0,
+      "humanAudioAudition": false,
+      "status": "PASS"
+    }
+  ],
+  "playback": [
+    {
+      "file": "the-last-wing-ep01-the-wing-trap-directors-cut.mp4",
+      "fileSHA256": "038aeabe7d2434c131d0a4b3adae773f26a3a03fb423d81ad24fe86af54117bc",
+      "browser": "158.0.8127.88",
+      "method": "Actual full MP4 fetched into a browser Blob, continuous headless Chromium playback and asserted decoded seeks; byte-range HTTP server support is not assumed",
+      "audioHumanAudition": false,
+      "ended": true,
+      "duration": 62,
+      "currentTime": 62,
+      "width": 1080,
+      "height": 1920,
+      "elapsedSeconds": 62.101300000000045,
+      "totalVideoFrames": 1860,
+      "droppedVideoFrames": 0,
+      "presentedCallbacks": 1860,
+      "error": null,
+      "seeks": [
+        {
+          "requested": 0.6,
+          "actual": 0.6,
+          "readyState": 4
+        },
+        {
+          "requested": 1.9,
+          "actual": 1.9,
+          "readyState": 4
+        },
+        {
+          "requested": 10,
+          "actual": 10,
+          "readyState": 4
+        },
+        {
+          "requested": 14.3,
+          "actual": 14.3,
+          "readyState": 4
+        },
+        {
+          "requested": 18.5,
+          "actual": 18.5,
+          "readyState": 4
+        },
+        {
+          "requested": 22.5,
+          "actual": 22.5,
+          "readyState": 4
+        },
+        {
+          "requested": 27.1,
+          "actual": 27.1,
+          "readyState": 4
+        },
+        {
+          "requested": 29.8,
+          "actual": 29.8,
+          "readyState": 4
+        },
+        {
+          "requested": 37.5,
+          "actual": 37.5,
+          "readyState": 4
+        },
+        {
+          "requested": 47.6,
+          "actual": 47.6,
+          "readyState": 4
+        },
+        {
+          "requested": 53,
+          "actual": 53,
+          "readyState": 4
+        },
+        {
+          "requested": 59.2,
+          "actual": 59.2,
+          "readyState": 4
+        },
+        {
+          "requested": 61.6,
+          "actual": 61.6,
+          "readyState": 4
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "file": "altwing-find-your-wing-directors-cut-15s.mp4",
+      "fileSHA256": "99d5db6c8beb8f32d7faaa765721ea62e19908bd2d08d38bfdee6e5d3483b8f3",
+      "browser": "158.0.8127.88",
+      "method": "Actual full MP4 fetched into a browser Blob, continuous headless Chromium playback and asserted decoded seeks; byte-range HTTP server support is not assumed",
+      "audioHumanAudition": false,
+      "ended": true,
+      "duration": 15.019,
+      "currentTime": 15.019,
+      "width": 1080,
+      "height": 1920,
+      "elapsedSeconds": 15.092399999999966,
+      "totalVideoFrames": 450,
+      "droppedVideoFrames": 0,
+      "presentedCallbacks": 450,
+      "error": null,
+      "seeks": [
+        {
+          "requested": 0.5,
+          "actual": 0.5,
+          "readyState": 4
+        },
+        {
+          "requested": 2.5,
+          "actual": 2.5,
+          "readyState": 4
+        },
+        {
+          "requested": 4.5,
+          "actual": 4.5,
+          "readyState": 4
+        },
+        {
+          "requested": 6.5,
+          "actual": 6.5,
+          "readyState": 4
+        },
+        {
+          "requested": 8.7,
+          "actual": 8.7,
+          "readyState": 4
+        },
+        {
+          "requested": 12.5,
+          "actual": 12.5,
+          "readyState": 4
+        },
+        {
+          "requested": 14.5,
+          "actual": 14.5,
+          "readyState": 4
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "characterAndRigChecks": {
+    "detachContacts": [
+      {
+        "t": 51,
+        "kind": "actual-back-module-emergency-release",
+        "error": 9.345025244276163e-08
+      },
+      {
+        "t": 52.4,
+        "kind": "actual-back-module-emergency-release",
+        "error": 9.50849022851768e-08
+      },
+      {
+        "t": 55.2,
+        "kind": "actual-back-module-emergency-release",
+        "error": 9.851814458730521e-08
+      },
+      {
+        "t": 60.4,
+        "kind": "actual-back-module-emergency-release",
+        "error": 9.141886937955728e-08
+      }
+    ],
+    "astronautJointRestTransformsPreserved": [
+      "AstroBody",
+      "AstroHead",
+      "AstroThighL",
+      "AstroShinL",
+      "AstroFootL",
+      "AstroSoleL",
+      "AstroThighR",
+      "AstroShinR",
+      "AstroFootR",
+      "AstroSoleR",
+      "AstroUpperArmL",
+      "AstroForearmL",
+      "AstroGripL",
+      "AstroHandL",
+      "AstroUpperArmR",
+      "AstroForearmR",
+      "AstroGripR",
+      "AstroHandR"
+    ],
+    "wingSpanMetres": {
+      "0": {
+        "width": 0.7521180010495818,
+        "height": 0.6028090538918294
+      },
+      "1": {
+        "width": 1.550577472660156,
+        "height": 0.485468641549036
+      }
+    },
+    "deployedWingToOrganicWidthRatio": 1.7977709827943837,
+    "collectionModules": 420,
+    "sourceCommit": "c0e81bf93fe3f3cccfe3bc531c97ca1718a149a1",
+    "workingMotionSHA256": "f20a9eea90eca3fba51e001620eff7b4fd1dcfcc9bfb57e6ff6bb1d2c44a1dde",
+    "duration": 62,
+    "frames": 1860,
+    "lockedAssets": "Exact prior film asset and organic animation hashes retained",
+    "invariance": [
+      {
+        "t": 0.6,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 10,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 13.4,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 18.3,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 29.5,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 37.5,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 46.8,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 52.4,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      },
+      {
+        "t": 60.8,
+        "organicVerticesIdentical": true,
+        "naturalFlipperRigIdentical": true,
+        "deployingAndPullingNewKitDoesNotDeformBody": true
+      }
+    ],
+    "winglessVariant": "Both mechanical shoulder trees hidden; original anatomy untouched",
+    "contacts": [
+      {
+        "t": 9.9,
+        "kind": "two-tap-head-greeting",
+        "error": 3.195039800257948e-08
+      },
+      {
+        "t": 10.3,
+        "kind": "two-tap-head-greeting",
+        "error": 3.212151695184769e-08
+      },
+      {
+        "t": 21.2,
+        "kind": "manual-emergency-release",
+        "error": 3.582957338550042e-08
+      },
+      {
+        "t": 21.65,
+        "kind": "manual-emergency-release",
+        "error": 3.7610854684256606e-08
+      },
+      {
+        "t": 45.2,
+        "kind": "astronaut-protective-grip",
+        "error": 3.6898468032574625e-08
+      },
+      {
+        "t": 48.7,
+        "kind": "astronaut-protective-grip",
+        "error": 3.9563722958455036e-08
+      },
+      {
+        "t": 54,
+        "kind": "astronaut-protective-grip",
+        "error": 8.916054466983332e-08
+      }
+    ],
+    "minCrewRootSeparation": {
+      "t": 52,
+      "distance": 0.7021581218956342
+    },
+    "unexpectedRootSteps": [],
+    "productCapture": {
+      "status": "PASS",
+      "browser": "156.0.8078.79",
+      "productionWrites": 0,
+      "allowedAnalyticsOrAPIRequests": 0,
+      "actualEstimateChanged": true
+    },
+    "scope": "Actual GLB/runtime and finite sampled pose checks, distinct from rendered-frame visual inspection; not exhaustive mesh collision certification"
+  },
+  "actualVisualInspection": {
+    "method": "Complete native encoded story contact sheet, targeted dense native action / closure / collection / finale sheets, complete encoded Reel contact sheet, actual full-resolution episode frames. Prior unchanged-story dense-preview evidence reused. Not an every-frame human screening.",
+    "nativeSummaryFrames": 39,
+    "denseNativeFramesAvailable": 257,
+    "denseNativeStorySheets": 15,
+    "unresizedNativeFramesExtracted": 10,
+    "unresizedNativeFrameIndices": [
+      18,
+      57,
+      486,
+      813,
+      1386,
+      1572,
+      1767,
+      1794,
+      1842,
+      1857
+    ],
+    "scenesChecked": [
+      "Cute unobstructed front and compact folded rear; original organic geometry unchanged",
+      "Independent curved Wing deployment; scan and manual release",
+      "Drone tracking / pulse / sparks / retreat / brief unstable propulsion",
+      "Captive missing its mechanical Wings with vacant sockets",
+      "Retrieval descent, on-screen connected-jaw closure, upward pull and emergency tab reach",
+      "Legible unresolved A DETACH / B BOOST vote; untrained boost risk explicit",
+      "420 varied archive module props, inactive-to-active matching empty cradle",
+      "Grip tightens, frightened face, final station question and dark cut",
+      "Genuine Find My Wing and Lost Sensor clips retained in the updated Reel"
+    ],
+    "encodedDarkCutRGBRange": [
+      1,
+      9
+    ]
+  },
+  "baselinePreserved": "cfa9ec643ee8b63e3617ae23d8dc6075bccff7be / ep01-the-wing-trap-v1",
+  "previewRun": 47618362265,
+  "cancelledEarlierNativeAttempt": {
+    "run": 47620081754,
+    "status": "CANCELLED",
+    "reason": "Stopped for targeted staging fix so actual jaw closure is on camera. Not counted as successful final evidence."
+  },
+  "limitations": {
+    "humanAudioListening": "UNVERIFIED / not performed",
+    "MacIOSAndSafariPlayback": "UNVERIFIED / not performed",
+    "exhaustiveTriangleCollisionCertification": "Not performed; finite actual rig/contact checks and sampled visuals only",
+    "audienceRetention": "Not measured or claimed",
+    "clickableMP4Branching": "Not supported; A/B is an audience-comment decision, with no extra web player",
+    "referenceImageRights": "Existing documented uncertainty and recorded release-policy exception retained; no new clearance or exclusive copyright claim"
+  },
+  "productionSiteChanged": false,
+  "additionalEpisodesCreated": false,
+  "paidServicesPurchased": false
+}
