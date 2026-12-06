@@ -1,0 +1,461 @@
+{
+  "title": "THE LAST WING \u2014 Episode 1: THE SIGNAL",
+  "fullFilmExists": true,
+  "technicalAndSampledVisualReviewComplete": true,
+  "renderCommit": "2eed9664704994d6c8cd2755c73acf68f3b3c8a4",
+  "renderRun": 47586327499,
+  "renderRunURL": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/47586327499",
+  "renderJobs": {
+    "total": 31,
+    "successful": 31,
+    "failed": 0,
+    "freshNativeSections": 28
+  },
+  "files": [
+    {
+      "file": "audio-meter-final.json",
+      "bytes": 246,
+      "sha256": "4788fd4cb58be21e3dd36421b0ac143efc74ac0c50e7cbeabbdaf449c0897d30"
+    },
+    {
+      "file": "black-intervals-final.json",
+      "bytes": 418,
+      "sha256": "b745e5bcf70c03858ca96e87e60f9ca14a6b92118deb94e64f39d57c4663a515"
+    },
+    {
+      "file": "browser-playback.jpg",
+      "bytes": 9523,
+      "sha256": "7765c0fc2fc06a0381556bfd9a4aa9e7f2c591d021425a58dfd15e66d34ab363"
+    },
+    {
+      "file": "continuous-playback-verification.json",
+      "bytes": 704,
+      "sha256": "9ddec8d16a690b1f79b9c6906c3032035fe61134c6b84db55e21cb935967e55e"
+    },
+    {
+      "file": "episode1-signal-contact-sheet-final.jpg",
+      "bytes": 982808,
+      "sha256": "1ae25399cac58acb2ca3201b62b118c24d64fa401f76e5729cd5c0e941155d49"
+    },
+    {
+      "file": "model-motion-validation.json",
+      "bytes": 6061,
+      "sha256": "7743678c457a821bb5f906024fa9f8b67b4a0c1ae04d6783499bd3dc7555e996"
+    },
+    {
+      "file": "playback-verification.json",
+      "bytes": 1849,
+      "sha256": "8c4c3c5c9dc0938a1d2dcd8bc383842fa04b59d1ba674a286990f844493fa201"
+    },
+    {
+      "file": "the-last-wing-ep01-the-signal-final.mp4",
+      "bytes": 25273883,
+      "sha256": "a814accf6f40aa9c5579d194f29ec616221d7aaef77fb78d8db5f80b0ba12228"
+    },
+    {
+      "file": "verification-final.json",
+      "bytes": 3713,
+      "sha256": "f226eb18c4937406b39b42c3798b80de03bc2c25679085b5799a120299d28ba4"
+    },
+    {
+      "file": "wangdoo-before-after-comparison.jpg",
+      "bytes": 157806,
+      "sha256": "a79f2c800518aff9d0ef5ec523ac183a905bb5363e0f0cab14e57d8ffea8eed5"
+    }
+  ],
+  "characterPreservation": {
+    "preferredCommit": "5ba43e446bac94e503bf54b9830c8c03a8f32e23",
+    "brandEditCommit": "6b3f63b1aacbdd148a300237492b0530f95be4a0",
+    "originalAsset": "public/call/wangdoo-coherent.glb",
+    "originalAssetSHA256": "29a15da7f864548e85d9d0749780fceb0f0ac007611f8e9247745c19aa2ae003",
+    "derivedAsset": "public/signal/wangdoo-preferred-organic-locked.glb",
+    "derivedAssetSHA256": "12f04a2862b487397a0d84cf77ebdc7a174e5bdf54b1ce8e2e0f42d1b159142b",
+    "restoration": "Only old mechanical cover scene links were detached once, revealing existing organic flippers. All body mesh/material definitions, binary vertex data and existing facial/flipper implementation were retained.",
+    "backAssemblyRoot": "WangdooBackWingRoot",
+    "backAssemblyParent": "WangBody",
+    "deploymentDoesNotModifyOrganicVertexPositions": true,
+    "actualComparisonViews": [
+      "original-front",
+      "new-front",
+      "side-folded",
+      "rear-folded",
+      "rear-deployed",
+      "three-quarter",
+      "flight"
+    ],
+    "baselineLabel": "original-front depicts the restored preferred organic baseline, not old mechanical sleeves",
+    "measurementEvidence": "model-motion-validation.json"
+  },
+  "encodedFilmVerification": {
+    "file": "the-last-wing-ep01-the-signal-final.mp4",
+    "mode": "final",
+    "duration": "70.000000",
+    "frames": 2100,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "audioChannels": 2,
+    "sha256": "a814accf6f40aa9c5579d194f29ec616221d7aaef77fb78d8db5f80b0ba12228",
+    "decodedAllFrames": true,
+    "segments": [
+      {
+        "file": "signal-final-0-74.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-75-149.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-150-224.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-225-299.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-300-374.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-375-449.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-450-524.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-525-599.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-600-674.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-675-749.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-750-824.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-825-899.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-900-974.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-975-1049.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1050-1124.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1125-1199.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1200-1274.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1275-1349.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1350-1424.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1425-1499.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1500-1574.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1575-1649.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1650-1724.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1725-1799.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1800-1874.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1875-1949.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-1950-2024.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "file": "signal-final-2025-2099.mp4",
+        "frames": 75,
+        "width": 1080,
+        "height": 1920
+      }
+    ]
+  },
+  "continuousBrowserPlayback": {
+    "fileSHA256": "a814accf6f40aa9c5579d194f29ec616221d7aaef77fb78d8db5f80b0ba12228",
+    "sourceCommit": "2eed9664704994d6c8cd2755c73acf68f3b3c8a4",
+    "method": "Continuous real-time playback of the actual local MP4 in headless Chromium, without seeking",
+    "audioHumanAudition": false,
+    "browserVersion": "158.0.8127.88",
+    "ended": true,
+    "currentTime": 70,
+    "duration": 70,
+    "width": 1080,
+    "height": 1920,
+    "elapsedSeconds": 70.11069999999998,
+    "totalVideoFrames": 2100,
+    "droppedVideoFrames": 0,
+    "presentedCallbacks": 2100,
+    "error": null,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "status": "PASS"
+  },
+  "seekVerification": {
+    "fileSHA256": "a814accf6f40aa9c5579d194f29ec616221d7aaef77fb78d8db5f80b0ba12228",
+    "atUTC": "2026-12-06T00:24:50.333Z",
+    "audioHumanAudition": false,
+    "samples": [
+      {
+        "requested": 0.4,
+        "actual": 0.4,
+        "readyState": 4
+      },
+      {
+        "requested": 2.4,
+        "actual": 2.4,
+        "readyState": 4
+      },
+      {
+        "requested": 5.8,
+        "actual": 5.8,
+        "readyState": 4
+      },
+      {
+        "requested": 12.5,
+        "actual": 12.5,
+        "readyState": 4
+      },
+      {
+        "requested": 15.5,
+        "actual": 15.5,
+        "readyState": 4
+      },
+      {
+        "requested": 18.5,
+        "actual": 18.5,
+        "readyState": 4
+      },
+      {
+        "requested": 23.5,
+        "actual": 23.5,
+        "readyState": 4
+      },
+      {
+        "requested": 30.6,
+        "actual": 30.6,
+        "readyState": 4
+      },
+      {
+        "requested": 37.9,
+        "actual": 37.9,
+        "readyState": 4
+      },
+      {
+        "requested": 39.4,
+        "actual": 39.4,
+        "readyState": 4
+      },
+      {
+        "requested": 45.8,
+        "actual": 45.8,
+        "readyState": 4
+      },
+      {
+        "requested": 50.5,
+        "actual": 50.5,
+        "readyState": 4
+      },
+      {
+        "requested": 53,
+        "actual": 53,
+        "readyState": 4
+      },
+      {
+        "requested": 57,
+        "actual": 57,
+        "readyState": 4
+      },
+      {
+        "requested": 60.6,
+        "actual": 60.6,
+        "readyState": 4
+      },
+      {
+        "requested": 62.4,
+        "actual": 62.4,
+        "readyState": 4
+      },
+      {
+        "requested": 64.5,
+        "actual": 64.5,
+        "readyState": 4
+      },
+      {
+        "requested": 69.5,
+        "actual": 69.5,
+        "readyState": 4
+      },
+      {
+        "requested": 69.9,
+        "actual": 69.9,
+        "readyState": 4
+      }
+    ],
+    "errors": [],
+    "duration": 70,
+    "width": 1080,
+    "height": 1920,
+    "playedTo": 0.501089,
+    "error": null,
+    "status": "PASS"
+  },
+  "audioMeter": {
+    "file": "the-last-wing-ep01-the-signal-final.mp4",
+    "integratedLUFS": -15.86,
+    "truePeakDBTP": -1.78,
+    "loudnessRangeLU": 23.4,
+    "humanAudioAudition": false,
+    "method": "Analysis of the decoded delivered AAC track",
+    "status": "PASS"
+  },
+  "nearBlackCheck": {
+    "status": "PASS",
+    "file": "the-last-wing-ep01-the-signal-final.mp4",
+    "method": "Full decoded video, FFmpeg blackdetect: >99% of pixels near black for >=100ms; intended cut at 69.82s excluded",
+    "intervals": [
+      {
+        "start": 69.8333,
+        "end": 69.9667,
+        "duration": 0.133333
+      }
+    ],
+    "unexpected": [],
+    "scope": "Technical near-black check, separate from actual sampled visual inspection"
+  },
+  "sampledVisualReview": {
+    "source": "Actual final encoded MP4, sequential frame decode",
+    "fileSHA256": "a814accf6f40aa9c5579d194f29ec616221d7aaef77fb78d8db5f80b0ba12228",
+    "summaryFrames": 32,
+    "denseActionRequestedTimes": 177,
+    "distinctDecodedFramesExported": 207,
+    "actionContactPagesInspected": 12,
+    "nativeSingleFramesInspected": [
+      "front hook 2.0s",
+      "rear deployment 17.8s",
+      "twins 55.8s",
+      "choice overlay 65.5s"
+    ],
+    "observations": [
+      "Preferred cute front and organic flippers retained; separate broad layered rear Wing deployment is readable.",
+      "Distress investigation, affectionate head tap, scan, hidden release and astronaut lever action have visible cause and effect.",
+      "One security pulse, cover and a brief back-Wing propulsion bypass lead to the twin discovery.",
+      "Two penguins remain separately framed across the glass; the repeated two-tap gesture and quiet reaction are visible.",
+      "A/B choices, restrained AltWing CTA and final matching core response appear before the intended cut to black."
+    ],
+    "scope": "Sampled actual-image inspection across the entire film, not a claim of frame-by-frame human video review"
+  },
+  "limitations": [
+    "Human audio audition was not performed. Decoded loudness/peak analysis and actual media playback passed.",
+    "Finite deformation/contact/path checks and sampled images do not prove absence of every arbitrary triangle intersection.",
+    "Playback was executed in Linux headless Chromium 158, not Mac/iOS/Safari.",
+    "The MP4 A/B ending invites audience comments; it contains no clickable controls.",
+    "Existing reference-image provenance uncertainty and the recorded rights exception remain; no exclusive copyright or unknown third-party permission is claimed."
+  ],
+  "preservation": {
+    "earlierFilmsAndSourcePreserved": true,
+    "liveAltWingChanged": false,
+    "additionalEpisodesCreated": false,
+    "paidServicesUsed": false
+  }
+}
