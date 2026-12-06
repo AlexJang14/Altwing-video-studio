@@ -1,3 +1,21 @@
+# Latest production — The Wing Trap: Director’s Cut
+
+The active Episode 1 is the complete **62-second** director’s cut, with a matching
+15-second AltWing Reel. See [the production and reproduction guide](docs/polish/README.md),
+[the modular Wing progression bible](docs/polish/WING-PROGRESSION-BIBLE.md) and
+[actual character comparisons](docs/polish/character-comparison.jpg).
+
+Open the actual current project with `npx remotion studio src/signal/index.tsx`.
+Choose `The-Wing-Trap-Episode1`, `Wangdoo-Signal-Model-Views` or
+`AltWing-Find-Your-Wing-Promo`. Rendering scripts are in `scripts/polish/`;
+current editable back-Wing and astronaut models are in `public/polish/`.
+Wangdoo’s original organic model remains locked in `public/signal/`.
+
+All older productions below are retained as historical source and are not the
+active Episode 1. No additional episode is produced in this director’s cut.
+
+---
+
 # Current production: Don't Open the Door
 
 The new **Episode 1 creative reset** is documented in [docs/reset/README.md](docs/reset/README.md).

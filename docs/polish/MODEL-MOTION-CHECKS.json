@@ -1,0 +1,170 @@
+{
+  "detachContacts": [
+    {
+      "t": 51,
+      "kind": "actual-back-module-emergency-release",
+      "error": 9.345025244276163e-08
+    },
+    {
+      "t": 52.4,
+      "kind": "actual-back-module-emergency-release",
+      "error": 9.50849022851768e-08
+    },
+    {
+      "t": 55.2,
+      "kind": "actual-back-module-emergency-release",
+      "error": 9.851814458730521e-08
+    },
+    {
+      "t": 60.4,
+      "kind": "actual-back-module-emergency-release",
+      "error": 9.141886937955728e-08
+    }
+  ],
+  "astronautJointRestTransformsPreserved": [
+    "AstroBody",
+    "AstroHead",
+    "AstroThighL",
+    "AstroShinL",
+    "AstroFootL",
+    "AstroSoleL",
+    "AstroThighR",
+    "AstroShinR",
+    "AstroFootR",
+    "AstroSoleR",
+    "AstroUpperArmL",
+    "AstroForearmL",
+    "AstroGripL",
+    "AstroHandL",
+    "AstroUpperArmR",
+    "AstroForearmR",
+    "AstroGripR",
+    "AstroHandR"
+  ],
+  "wingSpanMetres": {
+    "0": {
+      "width": 0.7521180010495818,
+      "height": 0.6028090538918294
+    },
+    "1": {
+      "width": 1.550577472660156,
+      "height": 0.485468641549036
+    }
+  },
+  "deployedWingToOrganicWidthRatio": 1.7977709827943837,
+  "collectionModules": 420,
+  "sourceCommit": "daa0f65498d1201713482faca54c781c37d721b6",
+  "workingMotionSHA256": "1d8bb66c3a796c3c0d3ddcdfc59f0ba371492236f39760e3a0e405ba6dcd80e4",
+  "duration": 62,
+  "frames": 1860,
+  "lockedAssets": "Exact prior film asset and organic animation hashes retained",
+  "invariance": [
+    {
+      "t": 0.6,
+      "organicVerticesIdentical": true,
+      "naturalFlipperRigIdentical": true,
+      "deployingAndPullingNewKitDoesNotDeformBody": true
+    },
+    {
+      "t": 10,
+      "organicVerticesIdentical": true,
+      "naturalFlipperRigIdentical": true,
+      "deployingAndPullingNewKitDoesNotDeformBody": true
+    },
+    {
+      "t": 13.4,
+      "organicVerticesIdentical": true,
+      "naturalFlipperRigIdentical": true,
+      "deployingAndPullingNewKitDoesNotDeformBody": true
+    },
+    {
+      "t": 18.3,
+      "organicVerticesIdentical": true,
+      "naturalFlipperRigIdentical": true,
+      "deployingAndPullingNewKitDoesNotDeformBody": true
+    },
+    {
+      "t": 29.5,
+      "organicVerticesIdentical": true,
+      "naturalFlipperRigIdentical": true,
+      "deployingAndPullingNewKitDoesNotDeformBody": true
+    },
+    {
+      "t": 37.5,
+      "organicVerticesIdentical": true,
+      "naturalFlipperRigIdentical": true,
+      "deployingAndPullingNewKitDoesNotDeformBody": true
+    },
+    {
+      "t": 46.8,
+      "organicVerticesIdentical": true,
+      "naturalFlipperRigIdentical": true,
+      "deployingAndPullingNewKitDoesNotDeformBody": true
+    },
+    {
+      "t": 52.4,
+      "organicVerticesIdentical": true,
+      "naturalFlipperRigIdentical": true,
+      "deployingAndPullingNewKitDoesNotDeformBody": true
+    },
+    {
+      "t": 60.8,
+      "organicVerticesIdentical": true,
+      "naturalFlipperRigIdentical": true,
+      "deployingAndPullingNewKitDoesNotDeformBody": true
+    }
+  ],
+  "winglessVariant": "Both mechanical shoulder trees hidden; original anatomy untouched",
+  "contacts": [
+    {
+      "t": 9.9,
+      "kind": "two-tap-head-greeting",
+      "error": 3.195039800257948e-08
+    },
+    {
+      "t": 10.3,
+      "kind": "two-tap-head-greeting",
+      "error": 3.212151695184769e-08
+    },
+    {
+      "t": 21.2,
+      "kind": "manual-emergency-release",
+      "error": 3.582957338550042e-08
+    },
+    {
+      "t": 21.65,
+      "kind": "manual-emergency-release",
+      "error": 3.7610854684256606e-08
+    },
+    {
+      "t": 45.2,
+      "kind": "astronaut-protective-grip",
+      "error": 3.6898468032574625e-08
+    },
+    {
+      "t": 48.7,
+      "kind": "astronaut-protective-grip",
+      "error": 3.9563722958455036e-08
+    },
+    {
+      "t": 54,
+      "kind": "astronaut-protective-grip",
+      "error": 8.916054466983332e-08
+    }
+  ],
+  "minCrewRootSeparation": {
+    "t": 52,
+    "distance": 0.7021581218956342
+  },
+  "unexpectedRootSteps": [],
+  "productCapture": {
+    "status": "PASS",
+    "browser": "156.0.8078.79",
+    "productionWrites": 0,
+    "allowedAnalyticsOrAPIRequests": 0,
+    "actualEstimateChanged": true
+  },
+  "scope": "Actual GLB/runtime and finite sampled pose checks, distinct from rendered-frame visual inspection; not exhaustive mesh collision certification",
+  "status": "PASS",
+  "workingTreeModified": true
+}

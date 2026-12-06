@@ -6,7 +6,7 @@ import type {Plush} from '../call/face';
 import type {BackControls} from './Characters';
 import {blocking as originalBlocking,camera as originalCamera,leverPoint as originalLever,gateOpen as originalGate} from './SignalBaseline';
 export const DURATION=62,FPS=30,FRAMES=DURATION*FPS,GREETING=10.0,REPEAT=39.3,CHAMBER_Z=-9.4;
-export const CUTS=[0,1.35,2.62,3,4.6,5.8,9,11.6,15,17.38,19.88,21.8,24,25.9,26.95,27.65,28.65,31.4,34,36.3,38.4,40.2,42,44.1,45.5,47.1,48.3,49.6,51,54,57,59.5,60.3,61.4,61.83];
+export const CUTS=[0,1.35,2.62,3,4.6,5.8,9,11.6,13.6,15,17.38,19.88,21.8,24,25.9,26.95,27.65,28.65,31.4,34,36.3,38.4,40.2,42,44.1,45.5,47.1,48.3,49.6,51,57,57.75,59.25,60.15,60.7,61.83];
 /** The opening is the only flashback. It previews the same later physical trap. */
 export const storyTime=(t:number)=>t<2.62?47.45+t*1.03:t;
 export function sourceTime(t:number){
@@ -31,7 +31,7 @@ export function blocking(raw:number):Blocking{
   if(raw>=11.6&&raw<24){
    const deploy=ramp(raw,14.95,17.05)*(1-ramp(raw,22.3,23.6));
    b.wing={deploy,power:deploy*.70,core:.12+.70*ramp(raw,14.55,15.10),flight:0};
-   if(raw>=14.6&&raw<16.8)b.w.expression='determined';
+   if(raw>=13.15&&raw<16.8)b.w.expression='determined';
   }
   // A pulse is followed immediately by a physical recoil and retreat.
   const duck=between(raw,26.97,27.67,.12);b.a.pose.crouch=Math.max(b.a.pose.crouch??0,.38*duck);b.a.pose.headPitch=(b.a.pose.headPitch??0)-.18*duck;
@@ -55,14 +55,15 @@ export function blocking(raw:number):Blocking{
   a.p[2]-=.25*ramp(t,48.9,50.2);a.pose.crouch=.93*ramp(t,43.3,44.15);
   const hold=ramp(t,43.5,44.5),release=ramp(t,49.65,50.7);
   const protective:V3=[w.p[0]-.02,.73+w.p[1],w.p[2]+.32];
-  const detach:V3=[w.p[0]-.305-pull*.35,.68+w.p[1]+pull,w.p[2]+.13];
+  const modulePull=pull+.004*Math.sin(t*29)*struggle;
+  const detach=new THREE.Vector3(-.13,.68+modulePull,-.305-modulePull*.35).applyEuler(new THREE.Euler(recoil,0,0)).applyAxisAngle(new THREE.Vector3(0,1,0),w.yaw).add(new THREE.Vector3(...w.p)).toArray() as V3;
   const target=blendV(protective,detach,release);
   a.pose.rightTarget=blendV(restGripWorld(a,1),target,hold);a.pose.rightPole=[-1.70,.39,-9.22];
   const left:V3=blendV([w.p[0]-.26,.62+w.p[1],w.p[2]+.60],[w.p[0]-.20,.65+w.p[1],w.p[2]+.48],release);
   a.pose.leftTarget=blendV(restGripWorld(a,-1),left,hold*.88);a.pose.leftPole=[-1.65,.54,-8.8];
   a.pose.headYaw=.11*Math.sin(t*4)-.16*release;
   const overload=between(t,47.7,49.0,.10)*(.5+.5*Math.sin(t*31)**2)+between(t,60.10,60.7,.06);
-  return{a,w,other,wing:{deploy:.35-.10*struggle,power:.46-.20*struggle,core:.26+.18*Math.sin(t*7)**2+.6*overload,pull:pull+.004*Math.sin(t*29)*struggle,strain:struggle},otherWing:{deploy:0,power:0,core:0,missing:true}};
+  return{a,w,other,wing:{deploy:.35-.10*struggle,power:.46-.20*struggle,core:.26+.18*Math.sin(t*7)**2+.6*overload,pull:modulePull,strain:struggle},otherWing:{deploy:0,power:0,core:0,missing:true}};
  }
  return{a,w,other,wing:{deploy:0,power:.07,core:.17},otherWing:{deploy:0,power:0,core:0,missing:true}};
 }
@@ -95,7 +96,7 @@ export function camera(raw:number):Shot{
  if(raw<57){const u=ramp(t,51,57);return{p:blendV([.20,1.29,-6.95],[.30,1.23,-7.05],u),look:[-.73,.72,CHAMBER_Z],fov:74};}
  if(raw<57.75){const u=ramp(raw,57,57.75);return{p:blendV([-1.65,1.25,-8.15],[-1.25,4.90,-8.45],u),look:blendV([-1.02,.90,CHAMBER_Z],[-.60,4.85,-12.0],u),fov:74};}
  if(raw<59.25){const u=ramp(raw,57.75,59.25);return{p:blendV([-1.25,4.90,-8.45],[-.65,8.7,-6.70],u),look:blendV([-.60,5.8,-14],[0,10.5,-20.8],u),fov:80};}
- if(raw<60.15){const u=ramp(raw,59.25,60.15);return{p:blendV([-.85,5.00,-9.45],[-.65,4.90,-9.65],u),look:[-.60,4.85,-11.77],fov:48};}
+ if(raw<60.15){const u=ramp(raw,59.25,60.15);return{p:blendV([-.90,5.10,-8.25],[-.80,5.00,-8.60],u),look:[-.60,4.85,-11.77],fov:66};}
  if(raw<60.7)return{p:[-2.00,1.13,-10.05],look:[-1.01,.82,CHAMBER_Z],fov:51};
  return{p:[.63,.87,-8.54],look:[w.p[0],.69,CHAMBER_Z],fov:42};
 }

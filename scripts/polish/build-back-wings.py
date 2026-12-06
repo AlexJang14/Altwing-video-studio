@@ -97,11 +97,16 @@ def add(data,kind,count,lo=None,hi=None):
  start=len(blob);blob.extend(struct.pack('<'+'f'*len(data),*data));g.setdefault('bufferViews',[]).append({'buffer':0,'byteOffset':start,'byteLength':len(data)*4});a={'bufferView':len(g['bufferViews'])-1,'componentType':5126,'count':count,'type':kind}
  if lo is not None:a['min']=lo;a['max']=hi
  g.setdefault('accessors',[]).append(a);return len(g['accessors'])-1
+def smooth(a,b,x):
+ u=max(0,min(1,(x-a)/(b-a)));return u*u*(3-2*u)
 def angle(side,kind,index,d,flight=False):
+ if kind=='shoulder':d=smooth(0,.60,d)
+ elif kind=='elbow':d=smooth(.15,.83,d)
+ else:d=smooth(.28+index*.07,.70+index*.07,d)
  if kind=='shoulder':return side*((-1.38)*(1-d)+(-.20 if flight else -.12)*d)
  if kind=='elbow':return side*(2.66*(1-d)+(.12 if flight else .04)*d)
  return side*(-.025*index*(1-d)-.024*index*d)
-times=[0,.4,1.0,1.8,2.6,3.0];input_accessor=add(times,'SCALAR',len(times),[0],[3])
+times=[0,.3,.4,.6,.8,1.0,1.2,1.4,1.6,1.8,2.0,2.2,2.4,2.6,3.0];input_accessor=add(times,'SCALAR',len(times),[0],[3])
 g['animations']=[]
 for mode in['ScoutBackWingDeploy','PropulsionBackWingDeploy']:
  anim={'name':mode,'channels':[],'samplers':[]}
@@ -112,12 +117,21 @@ for mode in['ScoutBackWingDeploy','PropulsionBackWingDeploy']:
   for t in times:
    u=max(0,min(1,(t-.4)/2.2));d=u*u*(3-2*u);a=angle(side,kind,index,d,mode.startswith('Propulsion'));values.extend([0,0,math.sin(a/2),math.cos(a/2)])
   output=add(values,'VEC4',len(times));anim['samplers'].append({'input':input_accessor,'output':output,'interpolation':'LINEAR'});anim['channels'].append({'sampler':len(anim['samplers'])-1,'target':{'node':lookup[obj.name],'path':'rotation'}})
+ # Root positions telescope into the shoulder housing in the folded state.
+ for obj,side,kind,index in joints:
+  if kind!='shoulder':continue
+  vals=[]
+  for t in times:
+   d=smooth(.4,2.6,t);vals.extend([side*(.075+.030*d),-.045+.110*d,-.055])
+  output=add(vals,'VEC3',len(times));anim['samplers'].append({'input':input_accessor,'output':output,'interpolation':'LINEAR'});anim['channels'].append({'sampler':len(anim['samplers'])-1,'target':{'node':lookup[obj.name],'path':'translation'}})
  g['animations'].append(anim)
 g['buffers'][0]['byteLength']=len(blob);data=json.dumps(g,separators=(',',':')).encode();data+=b' '*((-len(data))%4)
 while len(blob)%4:blob.append(0)
 open(path,'wb').write(struct.pack('<4sII',b'glTF',2,12+8+len(data)+8+len(blob))+struct.pack('<I4s',len(data),b'JSON')+data+struct.pack('<I4s',len(blob),b'BIN\x00')+blob)
 # The editable Blender file opens folded in the corresponding source axes.
-for obj,side,kind,index in joints:obj.rotation_euler[1]=-angle(side,kind,index,0)
+for obj,side,kind,index in joints:
+ obj.rotation_euler[1]=-angle(side,kind,index,0)
+ if kind=='shoulder':obj.location=V((side*.075,-.045,-.055))
 bpy.ops.wm.save_as_mainfile(filepath=P+'/wangdoo-curved-back-wings.blend',compress=True)
 open(P+'/back-wing-contract.json','w').write(json.dumps({'root':'WangdooBackWingRoot','parent':'WangBody','anchor':[0,.55,-.245],'naturalFlipperDependencies':[],'jointNames':[o.name for o,_,_,_ in joints],'clips':['ScoutBackWingDeploy','PropulsionBackWingDeploy'],'bodyGeometryLoadedDuringBuild':False,'design':'Compact sculpted housing with rounded overlapping swept feathers. Parallel layered contours, recessed warm core, cyan embedded channels, gold emergency release. No body or natural-flipper edits.'},indent=2)+'\n')
 print('INDEPENDENT BACK WINGS EXPORTED; BODY AND ARMS NEVER LOADED',flush=True)

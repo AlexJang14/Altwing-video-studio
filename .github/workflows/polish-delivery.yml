@@ -1,0 +1,36 @@
+name: Publish inspected Wing Trap directors cut and matching Reel
+on:
+  push:
+    branches: [codex/ep01-wing-trap-directors-polish]
+    paths: [docs/polish/PUBLISH-REQUEST.json]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - id: request
+        run: |
+          RENDER_RUN=$(node -p "JSON.parse(require('fs').readFileSync('docs/polish/PUBLISH-REQUEST.json')).renderRun")
+          echo "run_id=$RENDER_RUN" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: Episode1-Wing-Trap-Directors-Cut-final
+          run-id: ${{ steps.request.outputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/polish/deliverables
+      - name: Package and publish exact inspected film
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/polish/publish.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wing-Trap-Directors-Cut-publication-receipt
+          path: |
+            work/polish/publication-verification.json
+            work/polish/publication/MANIFEST.json
+            work/polish/publication/source-integrity-verification.json

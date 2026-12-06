@@ -1,0 +1,41 @@
+{
+  "fullEpisodeInspected": true,
+  "characterComparisonsInspected": true,
+  "completePromoInspected": true,
+  "previewRun": 47618362265,
+  "previewSourceCommit": "daa0f65498d1201713482faca54c781c37d721b6",
+  "previewFilmSHA256": "c3d777239dfcfb968c0ec684d0054bf9bca5aa20f85dfe5bdd99668be5aa876f",
+  "reviewMethod": "Actual complete 62-second encoded preview summary, all 15 dense sequential-frame story sheets, 12 actual character/suit comparisons, complete 15-second Reel contact sheet; separate real full-file Chromium play-through and asserted seeks. This is sampled visual review, not every-frame human viewing or human audio listening.",
+  "correctionsAfterPreview": [
+    "Empty cradle close-up widened; actual revised 59.8-second rendered frame inspected.",
+    "Exact emergency release target follows actual body and back-module transforms; marker/grip errors below 0.005 m in focused tests; actual 52.4-second render inspected.",
+    "Focused expression starts before deployment; actual 13.3-second frame inspected.",
+    "Final question ends before the black cut; 61.9-second actual render verified uniform [2,4,7].",
+    "Suit curve tessellation reduced while preserving original 18 joint transforms; front, three-quarter and crouch comparison renders inspected.",
+    "Embedded rigid-joint Wing clips and editable folded Blender rest state now match the compact runtime attachment positions. Visible hero geometry retained."
+  ],
+  "approvedAssetSHA256": {
+    "src/signal/Film.tsx": "9aa029ebc92511c3dde4057c6c325963108bd0b52ce5dffde976a32875052e8e",
+    "src/signal/World.tsx": "62029d87006bbcf26b41ecf7948e87fcd5ae09a7007acc5cffa93d0fd7bd561d",
+    "src/signal/Characters.tsx": "11c4d1730d187c29f52b4cb81e964ca2803201d654b0bee01ac13bf0037a116d",
+    "src/signal/Retrieval.tsx": "aca734b950fb62cd422a994c1e7a0b58a94bc05f8d1871dddd462d0f141b01d0",
+    "src/signal/motion.ts": "1d8bb66c3a796c3c0d3ddcdfc59f0ba371492236f39760e3a0e405ba6dcd80e4",
+    "src/signal/SignalBaseline.ts": "ea2ab285654368208d06ebc20d2cfdc6111eb1cd04c956377d5c6aa38ac20eb7",
+    "src/signal/Promo.tsx": "b6f9a6f5a7c7258cbdcdcdc6033a87f6833e7852d5dd5466e4e67b82cbb4f88d",
+    "src/call/face.ts": "e6309eb896aecebab3338576c0dc4f4e91e2f7401a7d7563b9cd34ac99d14644",
+    "src/reset/rig.ts": "e3727fd3eb8f9d65bcf648cfe57d8f520b82f2142ca28e128c628f3dd4b3f6c3",
+    "public/signal/wangdoo-preferred-organic-locked.glb": "12f04a2862b487397a0d84cf77ebdc7a174e5bdf54b1ce8e2e0f42d1b159142b",
+    "public/polish/wangdoo-curved-back-wings.glb": "8e2dd3a83eb7d29c6010ed46218cfeefb458427387f5a0d02092c3e408f61b74",
+    "public/polish/astronaut-explorer.glb": "b61b416f26005366c81e15ac052b7c0f86cbf63cd7692cd16f98ffb1b238ba5a",
+    "public/polish/master.m4a": "3be34baef2589b675351572ca182dec553014ef7afaacee41503af2349f67bb5",
+    "public/polish/captions.json": "a79291f83cefa9a32792c5beafc4f40c78c210a08bdc6c420915df349d503133",
+    "public/wing-trap/product/altwing-lost-sensor-capture.mp4": "9625d9f73de031277448e70f489520e6c4bf100033e09450db4d456e5e68576a",
+    "public/wing-trap/product/altwing-find-my-wing-action.mp4": "500ae467e7b4ec57bb6af2531bb8bdc61dc7c02fa6997b55eb8eff4802469e26"
+  },
+  "limitations": [
+    "Human audio audition not performed",
+    "Mac/iOS/Safari playback not performed",
+    "Finite contact checks are not exhaustive triangle collision certification"
+  ],
+  "nativeRenderPermitted": true
+}

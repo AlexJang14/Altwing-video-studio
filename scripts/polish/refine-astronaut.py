@@ -32,7 +32,7 @@ def ell(name,p,s,parent,m):
  bpy.ops.mesh.primitive_uv_sphere_add(segments=28,ring_count=16);o=bpy.context.object;o.location=V(p);o.scale=(s[0],s[2],s[1]);return finish(o,name,parent,m)
 
 def tube(name,pts,r,parent,m):
- c=bpy.data.curves.new(name,'CURVE');c.dimensions='3D';c.bevel_depth=r;c.bevel_resolution=2;s=c.splines.new('BEZIER');s.bezier_points.add(len(pts)-1)
+ c=bpy.data.curves.new(name,'CURVE');c.dimensions='3D';c.resolution_u=3;c.bevel_depth=r;c.bevel_resolution=2;s=c.splines.new('BEZIER');s.bezier_points.add(len(pts)-1)
  for b,p in zip(s.bezier_points,pts):b.co=V(p);b.handle_left_type='AUTO';b.handle_right_type='AUTO'
  o=bpy.data.objects.new(name,c);bpy.context.collection.objects.link(o);o.parent=parent;c.materials.append(m);bpy.context.view_layer.objects.active=o;o.select_set(True);bpy.ops.object.convert(target='MESH');o.select_set(False);return o
 

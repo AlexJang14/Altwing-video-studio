@@ -5,7 +5,7 @@ import subprocess,sys,json,hashlib
 R=Path(__file__).resolve().parents[2];mode=sys.argv[1]if len(sys.argv)>1 else'preview';out=R/'work/polish/deliverables';film=out/('the-last-wing-ep01-the-wing-trap-directors-cut.mp4'if mode=='final'else'the-last-wing-ep01-the-wing-trap-directors-cut-preview.mp4')
 folder=R/f'work/polish/action-review-{mode}';folder.mkdir(parents=True,exist_ok=True);font=ImageFont.truetype(str(R/'public/fonts/DejaVuSans.ttf'),14)
 times=sorted(set([round(i+.25,3)for i in range(62)]+[round(a+i*.20,3)for a,b in[(0,2.6),(11.6,15),(17.0,23.5),(26.9,31.4),(35.7,38.4),(42,50.8),(56.8,61.7)]for i in range(int((b-a)*5)+1)]+[61.9]))
-summary=[.60,1.90,2.80,3.60,5.10,7.50,9.90,12.80,14.40,16.20,18.50,20.50,22.50,24.80,26.30,27.10,28.10,29.80,32.60,34.80,37.50,39.20,41.0,42.80,44.80,46.20,47.60,48.90,50.20,53.0,59.2,60.8]
+summary=[.60,1.90,2.80,3.60,5.10,7.50,9.90,12.80,13.30,14.40,16.20,18.50,20.50,22.50,22.90,24.80,26.30,27.10,28.10,29.80,32.60,34.80,37.50,39.20,41.0,42.80,44.80,46.20,47.60,48.90,50.20,53.0,55.5,57.4,58.9,59.8,60.4,61.4,61.9]
 frames=sorted(set(round(t*30)for t in times+summary));lookup={n:i+1 for i,n in enumerate(frames)}
 def select_expression(ns):
  if len(ns)==1:return f'eq(n,{ns[0]})'
@@ -19,7 +19,7 @@ for start in range(0,len(times),16):
  for i,t in enumerate(group):
   x=i%4*220;y=i//4*408;sheet.paste(frame(t),(x,y));d.text((x+9,y+389),f'{t:05.2f}s',fill='#f7f2e6',font=font)
  sheet.save(folder/f'action-{group[0]:05.2f}-{group[-1]:05.2f}.jpg',quality=94)
-sheet=Image.new('RGB',(1096,510*8),'#101216');d=ImageDraw.Draw(sheet)
+sheet=Image.new('RGB',(1096,510*((len(summary)+3)//4)),'#101216');d=ImageDraw.Draw(sheet)
 for i,t in enumerate(summary):
  x=i%4*274;y=i//4*510;sheet.paste(frame(t,270,480),(x,y));d.text((x+9,y+487),f'{t:05.2f}s',fill='#f7f2e6',font=font)
 sheet.save(out/f'episode1-directors-cut-contact-sheet-{mode}.jpg',quality=95)
