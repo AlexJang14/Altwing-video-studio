@@ -1,0 +1,98 @@
+{
+  "checkedAtUTC": "2026-12-11T22:16:10.686289+00:00",
+  "method": "TLS-verified GET of captured public static resources only; no JavaScript execution, API or telemetry call",
+  "assets": [
+    {
+      "path": "/",
+      "status": 200,
+      "capturedSHA256": "6e8059b65271acaebd65c13540d75f77411ff71c7af14c7744c12a4d987bc50a",
+      "currentSHA256": "6e8059b65271acaebd65c13540d75f77411ff71c7af14c7744c12a4d987bc50a",
+      "unchanged": true
+    },
+    {
+      "path": "/assets/index-CORbFOna.js",
+      "status": 200,
+      "capturedSHA256": "91c70e725625e0bdb717f47c332ea6bdf07ebf97e3bbf51b020183ff4b8a3265",
+      "currentSHA256": "91c70e725625e0bdb717f47c332ea6bdf07ebf97e3bbf51b020183ff4b8a3265",
+      "unchanged": true
+    },
+    {
+      "path": "/brand/altwing-penguin.png",
+      "status": 200,
+      "capturedSHA256": "ba5278a01945231847b44295d56e0617bf8a7b922c5bd26c00e685fcab76b975",
+      "currentSHA256": "ba5278a01945231847b44295d56e0617bf8a7b922c5bd26c00e685fcab76b975",
+      "unchanged": true
+    },
+    {
+      "path": "/assets/index-DPk25_Do.css",
+      "status": 200,
+      "capturedSHA256": "54f15d280a8475a0c90f99613d9b9d5be0d42cf73bf26257e358c982c45bad0a",
+      "currentSHA256": "54f15d280a8475a0c90f99613d9b9d5be0d42cf73bf26257e358c982c45bad0a",
+      "unchanged": true
+    },
+    {
+      "path": "/assets/spacegrotesk-latin-BhU9QXUp.woff2",
+      "status": 200,
+      "capturedSHA256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d",
+      "currentSHA256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d",
+      "unchanged": true
+    },
+    {
+      "path": "/assets/BuildEngine-Do2ct6pm.js",
+      "status": 200,
+      "capturedSHA256": "ac584bdb949b7f00c1faf955dcc8112ccf77edd584825d27428419ac20e12490",
+      "currentSHA256": "ac584bdb949b7f00c1faf955dcc8112ccf77edd584825d27428419ac20e12490",
+      "unchanged": true
+    },
+    {
+      "path": "/assets/BuildEngine-C9zEHvzj.css",
+      "status": 200,
+      "capturedSHA256": "af24a62178d7351114be54e68019623dd7f303e928fd76979da54c213877ee0a",
+      "currentSHA256": "af24a62178d7351114be54e68019623dd7f303e928fd76979da54c213877ee0a",
+      "unchanged": true
+    },
+    {
+      "path": "/assets/useDialogFocus-Ckr-GnxI.js",
+      "status": 200,
+      "capturedSHA256": "003b40be5fceb7e1d6b1acff1aa34e2c60900810e7a7f11162f06502c27fc518",
+      "currentSHA256": "003b40be5fceb7e1d6b1acff1aa34e2c60900810e7a7f11162f06502c27fc518",
+      "unchanged": true
+    },
+    {
+      "path": "/assets/motion-B1YbXatd.js",
+      "status": 200,
+      "capturedSHA256": "be48f9052547426872ffc1be2fd486f58396dd87b9ec632f5fdec2cecdaf806a",
+      "currentSHA256": "be48f9052547426872ffc1be2fd486f58396dd87b9ec632f5fdec2cecdaf806a",
+      "unchanged": true
+    },
+    {
+      "path": "/assets/CosmicPackVault-mUQWWbW1.js",
+      "status": 200,
+      "capturedSHA256": "ff89c332822806a7073da947b2a364a4de0e6e31da8f940d3f0372affa5212c8",
+      "currentSHA256": "ff89c332822806a7073da947b2a364a4de0e6e31da8f940d3f0372affa5212c8",
+      "unchanged": true
+    },
+    {
+      "path": "/assets/CosmicPackVault-C1_Sw8Ah.css",
+      "status": 200,
+      "capturedSHA256": "2417d51cab6ca15144f688ef72d8ef498c02552b1fc1773d3e191311d1221f77",
+      "currentSHA256": "2417d51cab6ca15144f688ef72d8ef498c02552b1fc1773d3e191311d1221f77",
+      "unchanged": true
+    },
+    {
+      "path": "/assets/manrope-latin-B6Sd7_ZV.woff2",
+      "status": 200,
+      "capturedSHA256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+      "currentSHA256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+      "unchanged": true
+    },
+    {
+      "path": "/favicon.svg",
+      "status": 200,
+      "capturedSHA256": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+      "currentSHA256": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+      "unchanged": true
+    }
+  ],
+  "allCapturedPublicAssetsUnchanged": true
+}

@@ -25,12 +25,16 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm run typecheck
       - run: npx tsx scripts/wrong-wing/checks.ts
+      - run: npx tsx scripts/wrong-wing/replacement-clearance.ts
+      - run: npx tsx scripts/wrong-wing/crew-clearance.ts
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: wrong-wing-validation
           path: |
             work/wrong-wing/model-motion-validation.json
+            work/wrong-wing/module-clearance-validation.json
+            work/wrong-wing/crew-clearance-validation.json
   inspection:
     needs: prepare
     runs-on: ubuntu-24.04
@@ -42,7 +46,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --no-audit --no-fund
-      - run: CHROME_PATH=$(command -v google-chrome) QA_TIMES='[0.6,1.9,10.9,16.5,24.5,27.5,37.5,44.9,49.1,63.3,65.7,70.7]' node scripts/wrong-wing/render.mjs qa
+      - run: CHROME_PATH=$(command -v google-chrome) QA_TIMES='[0.6,1.9,10.9,16.5,24.5,27.5,37.5,41.3,44.9,47.7,49.1,63.3,64.8,65.7,68.8,70.7]' node scripts/wrong-wing/render.mjs qa
       - run: CHROME_PATH=$(command -v google-chrome) node scripts/wrong-wing/render.mjs characters
       - uses: actions/upload-artifact@v4
         if: always()
@@ -126,7 +130,7 @@ jobs:
           python3 scripts/wrong-wing/media-check.py "$MODE"
           python3 -m http.server 8150 --directory work/wrong-wing/deliverables --bind 127.0.0.1 > /tmp/wrong-wing-http.log 2>&1 &
           CHROME_PATH=$(command -v google-chrome) node scripts/wrong-wing/playback.mjs "$MODE"
-          cp work/wrong-wing/model-motion-validation.json work/wrong-wing/deliverables/
+          cp work/wrong-wing/model-motion-validation.json work/wrong-wing/module-clearance-validation.json work/wrong-wing/crew-clearance-validation.json work/wrong-wing/deliverables/
           cp public/wrong-wing/promo-*.mp4 work/wrong-wing/deliverables/
           cp -r work/wrong-wing/qa work/wrong-wing/deliverables/qa
           cp -r work/wrong-wing/characters work/wrong-wing/deliverables/characters

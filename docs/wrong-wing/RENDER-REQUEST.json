@@ -1,7 +1,14 @@
 {
-  "mode": "preview",
+  "mode": "final",
   "episode": "The Wrong Wing",
   "duration": 71,
   "frames": 2130,
-  "purpose": "Complete low-resolution 71-second episode plus separate authentic-product promotional cut; internal review, not publication"
+  "resolution": [
+    1080,
+    1920
+  ],
+  "FPS": 30,
+  "nativeRendering": true,
+  "previewReviewedRun": 48884976760,
+  "purpose": "Complete native 71-second final episode, genuine-product 15-second promo, all-frame decoding, browser playback and review evidence. Publication remains separately guarded."
 }

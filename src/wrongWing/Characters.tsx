@@ -12,9 +12,11 @@ export function addHarness(root:THREE.Group){
  const m=new THREE.MeshStandardMaterial({color:'#4b5962',roughness:.90,metalness:.12});
  const tube=(name:string,a:number[],b:number[],r:number)=>{const aa=new THREE.Vector3(...a),bb=new THREE.Vector3(...b),v=bb.clone().sub(aa),o=new THREE.Mesh(new THREE.CylinderGeometry(r,r,v.length(),12),m);o.name=name;o.position.copy(aa).lerp(bb,.5);o.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),v.normalize());o.castShadow=true;g.add(o);};
  for(const side of[-1,1]){tube('Rear harness anchor strap '+side,[side*.105,.52,-.255],[side*.105,.61,-.36],.008);tube('Harness pressure mount '+side,[side*.105,.52,-.255],[side*.105,.60,-.257],.009);}
- tube('Safety harness grip bar',[-.13,.61,-.36],[.13,.61,-.36],.009);
+ tube('Safety harness grip bar',[-.20,.61,-.36],[.13,.61,-.36],.009);
  for(const[n,p]of[['SafetyHarnessGripR',HARNESS_R],['SafetyHarnessGripL',HARNESS_L]]as const){const mark=new THREE.Group();mark.name=n;mark.position.set(...p);g.add(mark);}
  const receiver=new THREE.Group();receiver.name='BodyWingReceiver';receiver.position.set(...BACK_ANCHOR);g.add(receiver);
+ const plate=new THREE.Mesh(new THREE.BoxGeometry(.145,.12,.006),new THREE.MeshStandardMaterial({color:'#35434c',roughness:.74,metalness:.45}));plate.name='BodyMountedDockingPlate';receiver.add(plate);
+ for(const side of[-1,1]){const socket=new THREE.Mesh(new THREE.CircleGeometry(.010,16),new THREE.MeshStandardMaterial({color:'#070c11',roughness:.95}));socket.position.set(side*.052,0,-.0035);socket.rotation.y=Math.PI;receiver.add(socket);}
 }
 /** Only these NEW rigid joints respond to deployment. Organic rig is imported unchanged. */
 export function updateBackWings(kit:THREE.Group,c:BackControls){
