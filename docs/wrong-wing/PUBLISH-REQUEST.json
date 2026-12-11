@@ -1,0 +1,8 @@
+{
+  "renderRun": 48890186786,
+  "renderCommit": "cf04a8c6c0f420681c975e1cccbbacd9fcaae8f0",
+  "releaseID": 478940330,
+  "releaseTag": "ep01-the-wrong-wing-v1",
+  "review": "docs/wrong-wing/FINAL-REVIEW.json",
+  "purpose": "Publish the exact inspected native movies and complete editable source; no rendering or live AltWing changes"
+}

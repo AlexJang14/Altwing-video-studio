@@ -1,0 +1,335 @@
+{
+  "technicalAndSampledVisualReviewComplete": true,
+  "fullFilmExists": true,
+  "completePromoInspected": true,
+  "reviewedAtUTC": "2026-12-11T23:00:54.838179+00:00",
+  "renderCommit": "cf04a8c6c0f420681c975e1cccbbacd9fcaae8f0",
+  "renderRun": 48890186786,
+  "renderRunURL": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/48890186786",
+  "renderWorkflow": {
+    "conclusion": "success",
+    "jobsPassed": 32,
+    "totalJobs": 32
+  },
+  "files": [
+    {
+      "file": "the-last-wing-ep01-the-wrong-wing-final.mp4",
+      "sha256": "11f9eedc70fbc8d2fd7628ebcb078a8c9e37a0b17334395c353d6f369d19f4f1",
+      "bytes": 35052156
+    },
+    {
+      "file": "altwing-find-your-own-wing-horror-promo-15s.mp4",
+      "sha256": "6b1e55578a446c866ed5a21fae5325e10ef3aa5a94f71199ef9a2f8d472796a0",
+      "bytes": 5505933
+    }
+  ],
+  "mediaVerification": [
+    {
+      "file": "the-last-wing-ep01-the-wrong-wing-final.mp4",
+      "sha256": "11f9eedc70fbc8d2fd7628ebcb078a8c9e37a0b17334395c353d6f369d19f4f1",
+      "bytes": 35052156,
+      "duration": 71.0,
+      "frames": 2130,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audioRate": "48000",
+      "audioChannels": 2,
+      "decodedAllFrames": true,
+      "integratedLUFS": -18.82,
+      "truePeakDBTP": -1.78,
+      "humanAudioAudition": false,
+      "status": "PASS"
+    },
+    {
+      "file": "altwing-find-your-own-wing-horror-promo-15s.mp4",
+      "sha256": "6b1e55578a446c866ed5a21fae5325e10ef3aa5a94f71199ef9a2f8d472796a0",
+      "bytes": 5505933,
+      "duration": 15.019,
+      "frames": 450,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "audioCodec": "aac",
+      "audioRate": "48000",
+      "audioChannels": 2,
+      "decodedAllFrames": true,
+      "integratedLUFS": -17.56,
+      "truePeakDBTP": -1.64,
+      "humanAudioAudition": false,
+      "status": "PASS"
+    }
+  ],
+  "browserPlayback": [
+    {
+      "file": "the-last-wing-ep01-the-wrong-wing-final.mp4",
+      "fileSHA256": "11f9eedc70fbc8d2fd7628ebcb078a8c9e37a0b17334395c353d6f369d19f4f1",
+      "browser": "158.0.8127.88",
+      "method": "Actual full MP4 fetched into a browser Blob, continuous headless Chromium playback and asserted decoded seeks; byte-range HTTP server support is not assumed",
+      "audioHumanAudition": false,
+      "ended": true,
+      "duration": 71,
+      "currentTime": 71,
+      "width": 1080,
+      "height": 1920,
+      "elapsedSeconds": 71.098,
+      "totalVideoFrames": 2130,
+      "droppedVideoFrames": 0,
+      "presentedCallbacks": 2130,
+      "error": null,
+      "seeks": [
+        {
+          "requested": 0.6,
+          "actual": 0.6,
+          "readyState": 4
+        },
+        {
+          "requested": 1.9,
+          "actual": 1.9,
+          "readyState": 4
+        },
+        {
+          "requested": 5.8,
+          "actual": 5.8,
+          "readyState": 4
+        },
+        {
+          "requested": 10.9,
+          "actual": 10.9,
+          "readyState": 4
+        },
+        {
+          "requested": 14.3,
+          "actual": 14.3,
+          "readyState": 4
+        },
+        {
+          "requested": 18.5,
+          "actual": 18.5,
+          "readyState": 4
+        },
+        {
+          "requested": 24.5,
+          "actual": 24.5,
+          "readyState": 4
+        },
+        {
+          "requested": 27.1,
+          "actual": 27.1,
+          "readyState": 4
+        },
+        {
+          "requested": 29.8,
+          "actual": 29.8,
+          "readyState": 4
+        },
+        {
+          "requested": 37.5,
+          "actual": 37.5,
+          "readyState": 4
+        },
+        {
+          "requested": 45.3,
+          "actual": 45.3,
+          "readyState": 4
+        },
+        {
+          "requested": 49.1,
+          "actual": 49.1,
+          "readyState": 4
+        },
+        {
+          "requested": 53.8,
+          "actual": 53.8,
+          "readyState": 4
+        },
+        {
+          "requested": 60.4,
+          "actual": 60.4,
+          "readyState": 4
+        },
+        {
+          "requested": 63.3,
+          "actual": 63.3,
+          "readyState": 4
+        },
+        {
+          "requested": 65.7,
+          "actual": 65.7,
+          "readyState": 4
+        },
+        {
+          "requested": 69.8,
+          "actual": 69.8,
+          "readyState": 4
+        },
+        {
+          "requested": 70.7,
+          "actual": 70.7,
+          "readyState": 4
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    },
+    {
+      "file": "altwing-find-your-own-wing-horror-promo-15s.mp4",
+      "fileSHA256": "6b1e55578a446c866ed5a21fae5325e10ef3aa5a94f71199ef9a2f8d472796a0",
+      "browser": "158.0.8127.88",
+      "method": "Actual full MP4 fetched into a browser Blob, continuous headless Chromium playback and asserted decoded seeks; byte-range HTTP server support is not assumed",
+      "audioHumanAudition": false,
+      "ended": true,
+      "duration": 15.019,
+      "currentTime": 15.019,
+      "width": 1080,
+      "height": 1920,
+      "elapsedSeconds": 15.100800000000046,
+      "totalVideoFrames": 450,
+      "droppedVideoFrames": 0,
+      "presentedCallbacks": 450,
+      "error": null,
+      "seeks": [
+        {
+          "requested": 0.5,
+          "actual": 0.5,
+          "readyState": 4
+        },
+        {
+          "requested": 2.5,
+          "actual": 2.5,
+          "readyState": 4
+        },
+        {
+          "requested": 4.5,
+          "actual": 4.5,
+          "readyState": 4
+        },
+        {
+          "requested": 6.5,
+          "actual": 6.5,
+          "readyState": 4
+        },
+        {
+          "requested": 8.7,
+          "actual": 8.7,
+          "readyState": 4
+        },
+        {
+          "requested": 12.5,
+          "actual": 12.5,
+          "readyState": 4
+        },
+        {
+          "requested": 14.5,
+          "actual": 14.5,
+          "readyState": 4
+        }
+      ],
+      "errors": [],
+      "status": "PASS"
+    }
+  ],
+  "frozenSourceAndAssetHashesVerified": 52,
+  "protectedBaseline": "90c8db6e97666307ac3c66b892e4dda556bf1494",
+  "protectedFiles": {
+    "public/signal/wangdoo-preferred-organic-locked.glb": "12f04a2862b487397a0d84cf77ebdc7a174e5bdf54b1ce8e2e0f42d1b159142b",
+    "public/polish/wangdoo-curved-back-wings.glb": "8e2dd3a83eb7d29c6010ed46218cfeefb458427387f5a0d02092c3e408f61b74",
+    "public/polish/astronaut-explorer.glb": "b61b416f26005366c81e15ac052b7c0f86cbf63cd7692cd16f98ffb1b238ba5a",
+    "src/call/face.ts": "e6309eb896aecebab3338576c0dc4f4e91e2f7401a7d7563b9cd34ac99d14644",
+    "src/reset/rig.ts": "e3727fd3eb8f9d65bcf648cfe57d8f520b82f2142ca28e128c628f3dd4b3f6c3"
+  },
+  "visualReview": {
+    "method": "Model-assisted inspection of actual encoded movie frames and contact sheets; not human certification of every frame.",
+    "completePreview": "Whole-film 42-frame sheet, 11 source-PTS overview frames and dense critical-action sheets, plus separately recorded continuous browser playback.",
+    "nativeFinal": "Complete episode 42-frame sheet; complete promo 9-frame sheet; full-resolution frames at 0.6,65.7,70.7 seconds; native action sheet 46.25\u201348.80 seconds; final 67\u201371 second window sampled at 2 FPS.",
+    "significantFindingsResolved": [
+      "Security label and incoming module framing",
+      "Outgoing/incoming module collision and astronaut suit clearance",
+      "Actual rescue grips with a wider back-only harness and braced kneeling posture",
+      "Physical body docking plate; stop before replacement contact",
+      "Unique-to-standard conveyor transfer without duplicated finished module",
+      "Readable etched warning on transparent glass",
+      "Cropped first WingMatch line and duplicate promo heading",
+      "Final surprised reaction using the existing unmodified facial rig"
+    ],
+    "notClaimed": [
+      "Human audio audition",
+      "Exhaustive continuous per-triangle collision certification",
+      "Subjective perfection or audience engagement scores"
+    ]
+  },
+  "geometryChecks": {
+    "actualOutgoingIncomingWingTriangleEdgeSamples": 40,
+    "actualWingSuitTriangleEdgeSamples": 7,
+    "triangleEdgeSampledIntersections": 0,
+    "actualHandContactSamples": 27,
+    "maxHandTargetErrorMeters": 9.689360190648859e-08,
+    "conservativeHelmetEnvelopeSamples": 39,
+    "glassPoseSamples": 81,
+    "organicTransformInvarianceSamples": 10,
+    "rootFramesChecked": 2130,
+    "unexpectedRootJumps": 0,
+    "lastVisibleDockingDatumGapMeters": 0.007009661275390527,
+    "limitation": "Sampled contacts, triangle-edge intersections and conservative envelopes do not certify every triangle at every time."
+  },
+  "nativePromoInputs": [
+    {
+      "file": "public/wrong-wing/promo-standard-3s.mp4",
+      "sourceFilm": "the-last-wing-ep01-the-wrong-wing-final.mp4",
+      "sourceStart": 64,
+      "duration": 3,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "0afa0cc059382af032312cf1d1be67b35af473e67d866e191a3ab040c83c2fec"
+    },
+    {
+      "file": "public/wrong-wing/promo-unique-3s.mp4",
+      "sourceFilm": "the-last-wing-ep01-the-wrong-wing-final.mp4",
+      "sourceStart": 18.1,
+      "duration": 3,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "697438cbde056a291e4c70963f158a298d7afeb1151812c52cee83e38a2c2dd1"
+    },
+    {
+      "file": "public/wrong-wing/promo-brand-4s.mp4",
+      "sourceFilm": "the-last-wing-ep01-the-wrong-wing-final.mp4",
+      "sourceStart": 13.6,
+      "duration": 4,
+      "width": 1080,
+      "height": 1920,
+      "sha256": "fae74f6eef838ca423e2c586470c6069cffc84a3ea858d932833e563f004974c"
+    }
+  ],
+  "authenticProductCapture": {
+    "evidence": "public/wrong-wing/product/capture-provenance.json",
+    "freshAssetEvidence": "public/wrong-wing/product/source-consistency-verification.json",
+    "sourceProductionCommit": "2a0f99bfe2eeaf592a53f90b441d5ef87e9de296",
+    "TLSVerifiedPublicResourcesUnchanged": 13,
+    "productionWrites": 0,
+    "authenticated": false,
+    "privacy": "Anonymous capture of unchanged public product resources with DNT/GPC/opt-out, production APIs and telemetry blocked; no real student records."
+  },
+  "audio": {
+    "stockEnglishNarrator": "Kokoro am_michael",
+    "stockStationRole": "Kokoro af_sarah",
+    "clonedVoice": false,
+    "originalProceduralScoreAndFoley": true,
+    "humanListeningPerformed": false,
+    "timingAndLoudnessMeasured": true
+  },
+  "ending": "Unresolved A/B audience comment vote; MP4 choices are not clickable branching controls.",
+  "rights": "Prior account-holder grant and explicit reference-image release-policy exception retained; no new third-party clearance or exclusive AI-image copyright claimed.",
+  "scope": {
+    "liveAltWingWebsiteChanged": false,
+    "productionDataChanged": false,
+    "previousFilmsAndSourcePreserved": true,
+    "episode2Animated": false,
+    "episode2ContinuityBibleOnly": true
+  }
+}
