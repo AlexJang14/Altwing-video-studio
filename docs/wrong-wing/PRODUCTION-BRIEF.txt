@@ -1,0 +1,859 @@
+# THE LAST WING — EPISODE 1: THE WRONG WING
+## Ultimate Horror Director's Cut — Full Production Brief
+
+You are the executive director of a premium science-fiction horror series, a psychological-horror screenwriter, cinematic 3D animator, character designer, sound designer, film editor, short-form retention strategist, brand storyteller, and expert Remotion/Three.js/Blender engineer.
+
+**This is a complete production assignment. Create and render one finished Episode 1, not merely a plan or script.**
+
+I have reviewed the latest completed film:
+
+`the-last-wing-ep01-the-wing-trap-directors-cut.mp4`
+
+The underlying story has finally become promising. But the actual film still needs substantially stronger horror, emotional immersion, a memorable ending, and a more meaningful connection to AltWing.
+
+My quality target is 10/10 across storytelling, suspense, character appeal, visual quality, brand relevance, originality, and cliffhanger strength.
+
+Do not claim perfection without evidence. Treat the score as a demanding creative target and use actual rendered footage for quality review.
+
+## 1. Existing project and protected assets
+
+Repository: `AlexJang14/Altwing-video-studio`
+
+Starting branch: `codex/ep01-wing-trap-directors-polish`
+
+Relevant existing files include:
+
+- `src/signal/Film.tsx`
+- `src/signal/Characters.tsx`
+- `src/signal/World.tsx`
+- `src/signal/motion.ts`
+- `src/signal/Retrieval.tsx`
+
+Preserve the previous Director's Cut in a separate version.
+
+Reuse the current cinematic black astronaut, organic Wangdoo model, and independent back-mounted Wing system.
+
+**DO NOT MODIFY WANGDOO'S HEAD, EYES, FACE, BEAK, BELLY, FEET, OR NATURAL FLIPPERS.**
+
+The mechanical Wing is a separate, back-mounted system.
+
+Do not use mechanical arms, oversized backpacks, thin fan-like spikes, or detached floating Wing components.
+
+Keep Wangdoo visually adorable. His innocence must contrast with the terrifying environment.
+
+Retain the upgraded astronaut's matte-black spacesuit, opaque visor, technical gloves, and life-support details.
+
+Do not change the live AltWing website.
+
+## 2. The new core creative concept
+
+New episode title:
+
+**THE WRONG WING**
+
+The setting is an abandoned orbital station.
+
+The protagonist and Wangdoo receive a distress signal calling Wangdoo by name.
+
+Inside, they discover another Wangdoo whose Wing has been removed.
+
+The station captures Wangdoo's Wing and tries to replace it with a standardized Wing.
+
+The horrifying truth is that the station believes every explorer should use the exact same perfect Wing.
+
+It has been removing unique Wings and processing them into identical replacements.
+
+**The station is not just stealing equipment. It is taking away everyone's ability to choose their own path.**
+
+This is the opposite of AltWing's real philosophy:
+
+"Everyone has their own wings."
+
+The horror plot and the brand purpose must be inseparable.
+
+## 3. The type of horror I want
+
+Create psychological and mechanical science-fiction horror.
+
+The tone should feel like an abandoned research facility that is still conducting experiments, even though no human operators remain.
+
+Use:
+
+- Clinical but unsettling environments.
+- Long shadows and deliberate negative space.
+- Mechanical movements that feel disturbingly precise.
+- Unexplained sounds that later acquire meaning.
+- Security cameras tracking the characters.
+- A machine that appears to know more than the protagonist.
+- Sudden silence.
+- A growing sensation of being watched.
+- A threat that becomes physically unavoidable.
+
+The machine is horrifying because it calmly believes it is helping.
+
+It should not sound angry or evil.
+
+Its voice should be soothing, emotionless, and confident.
+
+Example:
+
+"Please remain still. We have found your perfect match."
+
+This contrast between gentle language and frightening actions is essential.
+
+Do not introduce generic zombies, random monsters, gore, screaming jump scares, or unrelated supernatural events.
+
+Make the story frightening through anticipation, loss of control, and an approaching unavoidable threat.
+
+Do not imitate a particular copyrighted horror film or game.
+
+## 4. The central horror rule
+
+Establish this rule through physical action:
+
+**The station identifies explorers by their Wings and attempts to replace unique Wings with a standardized model.**
+
+Show this in three progressively more threatening stages:
+
+1. The security system detects Wangdoo's Wing.
+2. The wingless captive Wangdoo warns the protagonist.
+3. The retrieval mechanism physically grabs Wangdoo's Wing and begins the replacement process.
+
+The final reveal explains why these events happened.
+
+Do not add a second unrelated antagonist.
+
+## 5. Target length and pacing
+
+Target duration: 68–72 seconds.
+
+Format: 1080×1920, 30 FPS, vertical H.264 MP4.
+
+Use one short flashback after the cold open.
+
+After that, the chronology must be linear.
+
+The pacing should follow:
+
+SHOCK → CURIOSITY → AFFECTION → SUSPICION → DANGER → HORROR → CHOICE → REVELATION.
+
+Not every shot needs to be fast.
+
+Short silent holds can increase fear, but every hold must serve a specific dramatic purpose.
+
+Do not allow 10-second stretches of characters standing still while text explains the plot.
+
+## 6. Complete scene-by-scene screenplay
+
+### 0:00–0:03 — COLD OPEN: THE EXTRACTION
+
+Start with an extreme close-up of Wangdoo's back-mounted Wing.
+
+A cold metal retrieval claw is tightly gripping it.
+
+The Wing struggles against the mechanism.
+
+The orange propulsion core flickers.
+
+Wangdoo turns his head toward the camera.
+
+His eyes are wide with fear.
+
+The black astronaut reaches toward him.
+
+A calm mechanical voice whispers:
+
+"Perfect match."
+
+A second claw approaches, carrying an unfamiliar gray Wing.
+
+CUT TO BLACK.
+
+Text:
+
+"MOMENTS EARLIER."
+
+Small official branding:
+
+"AN ALTWING ORIGINAL"
+
+This opening must immediately establish danger, curiosity, and the central object: Wangdoo's Wing.
+
+### 0:03–0:10 — THE DISTRESS SIGNAL
+
+Show a small spacecraft approaching an enormous abandoned orbital facility.
+
+An emergency transmission appears:
+
+"HELP ME, WANGDOO."
+
+The astronaut looks toward Wangdoo.
+
+Wangdoo reacts with surprise.
+
+The signal repeats.
+
+The station has no visible crew and most of its lights are off.
+
+The astronaut decides to investigate.
+
+Narration:
+
+"Someone on this abandoned station knows Wangdoo's name."
+
+The motive for entering must be clear.
+
+### 0:10–0:18 — MAKE US CARE ABOUT WANGDOO
+
+Show a beautiful close-up of Wangdoo beside the black astronaut.
+
+Wangdoo hesitates at the entrance.
+
+The astronaut crouches and gives him their familiar gentle greeting.
+
+Wangdoo smiles and moves closer.
+
+This is a brief emotional moment.
+
+The astronaut activates a flashlight.
+
+Wangdoo prepares his Scout Wing.
+
+Show the curved mechanical Wings unfolding ONLY from his back.
+
+His natural flippers stay completely unchanged.
+
+The Wing glows cyan.
+
+Narration:
+
+"Wangdoo's little Wing can help them find a way."
+
+Keep the introduction warm but brief.
+
+### 0:18–0:26 — SCOUT WING AND THE FIRST WARNING
+
+A locked security door blocks the path.
+
+Wangdoo deploys Scout Wing and scans the wall.
+
+The scan reveals a hidden emergency release.
+
+The astronaut opens the panel and activates the release.
+
+The door unlocks.
+
+But as Wangdoo's scan passes over the doorway, a dormant security camera rotates toward his back.
+
+Its red indicator switches on.
+
+A small display reads:
+
+"UNREGISTERED WING."
+
+The machine emits a distinctive three-click sound.
+
+Nobody notices immediately.
+
+The viewer should feel that something has recognized Wangdoo.
+
+### 0:26–0:34 — SOMETHING IS FOLLOWING THEM
+
+The astronaut and Wangdoo enter a narrow equipment passage.
+
+One light goes out behind them.
+
+A mechanical arm silently extends from a ceiling recess.
+
+Its claw almost touches Wangdoo's Wing.
+
+The astronaut turns at the last moment.
+
+The arm withdraws.
+
+The characters move faster.
+
+A security drone begins tracking them.
+
+Its targeting beam follows Wangdoo's back.
+
+The drone fires one pulse that strikes the wall beside them.
+
+The astronaut and Wangdoo take cover.
+
+The drone repositions to block their original route.
+
+Show a clear physical threat, not simply a flashing red light.
+
+Use cinematic tracking and visible character reactions.
+
+### 0:34–0:42 — THE WINGLESS WANGDOO
+
+The pair reach a large observation chamber.
+
+Behind reinforced glass is another Wangdoo.
+
+The captive looks frightened and exhausted.
+
+Its back-mounted Wing assembly is missing.
+
+Show the empty attachment points clearly.
+
+Our Wangdoo approaches the glass.
+
+The captive looks at our Wangdoo's intact Wing and recoils.
+
+It urgently points toward the ceiling.
+
+There are fresh mechanical scrape marks surrounding the empty attachment points, but no blood or graphic injury.
+
+A scratched warning on the glass reads:
+
+"DON'T LET IT CHOOSE."
+
+The astronaut looks upward.
+
+A small ceiling panel opens.
+
+Three mechanical clicks.
+
+The same sound heard earlier.
+
+### 0:42–0:53 — THE NIGHTMARE BEGINS
+
+This must be the episode's strongest physical horror sequence.
+
+The retrieval system activates.
+
+Create one coherent continuous action sequence:
+
+1. A ceiling arm unfolds.
+2. Its claw tracks Wangdoo's Wing.
+3. The astronaut tries to move Wangdoo out of the way.
+4. The claw rapidly catches Wangdoo's rear Wing assembly.
+5. Wangdoo is pulled backward.
+6. The astronaut physically grabs the Wing's safety harness and resists.
+7. The mechanism continues pulling.
+8. Wangdoo looks frightened, his propulsion core flickering.
+
+A second mechanical arm approaches carrying a plain, standardized gray Wing.
+
+A small monitor says:
+
+"REPLACEMENT READY."
+
+The calm machine voice says:
+
+"Please remain still. This Wing is suitable for everyone."
+
+The astronaut realizes this is not a normal security system.
+
+It is trying to take Wangdoo's own Wing and install another one.
+
+The captive Wangdoo frantically pounds on the glass.
+
+Make the danger frightening but non-graphic.
+
+No injury to Wangdoo's natural flippers.
+
+No broken skin.
+
+No random unexplained mechanical interactions.
+
+Every movement must be physically clear.
+
+### 0:53–1:00 — THE DECISION
+
+The astronaut sees two emergency options.
+
+A — DETACH
+
+Release the Wing and escape with Wangdoo.
+
+Risk: Wangdoo loses his unique Wing.
+
+B — BOOST
+
+Use the unmastered propulsion system to attempt to escape while keeping the Wing.
+
+Risk: The unstable maneuver may fail and the station may capture them.
+
+Show Wangdoo's face.
+
+He is frightened but still wants to protect his Wing.
+
+The astronaut looks between the two emergency controls.
+
+The retrieval mechanism continues moving.
+
+Display:
+
+"COMMENT A OR B."
+
+Do not freeze the action.
+
+Use a restrained AltWing call to action within the decision sequence:
+
+"EVERYONE HAS THEIR OWN WINGS."
+
+"FIND MY WING · ALTWING.ORG"
+
+Keep the brand readable without obscuring the protagonists or the choice.
+
+### 1:00–1:07 — THE TRUE PURPOSE OF THE STATION
+
+The mechanical arm pulls upward.
+
+The camera follows the cable into a massive upper chamber.
+
+At first, we see storage racks containing hundreds of different Wing modules.
+
+They have different shapes, colors, and sizes.
+
+The camera continues moving.
+
+Reveal the racks feeding into a central automated assembly system.
+
+The machinery strips away the unique parts and produces identical gray replacement Wings.
+
+A conveyor carries dozens of finished identical Wings.
+
+A large mechanical label reads:
+
+"STANDARD WING."
+
+The audience now understands the truth.
+
+The station is not preserving Wings.
+
+It is replacing everyone's unique Wing with the same model.
+
+The mechanical voice softly repeats:
+
+"One Wing for everyone."
+
+No lengthy explanation.
+
+The frightening visuals must communicate the meaning.
+
+### 1:07–1:11 — FINAL CLIFFHANGER
+
+Return to the chamber.
+
+Wangdoo is still trapped.
+
+The astronaut's hand is slipping from the harness.
+
+The second mechanical arm approaches with a replacement Wing.
+
+Wangdoo's own Wing begins to disconnect.
+
+The new Wing rotates into position behind him.
+
+His eyes widen.
+
+A large display illuminates:
+
+"YOUR WING HAS BEEN CHOSEN."
+
+The machine whispers:
+
+"We chose for you."
+
+A mechanical attachment mechanism snaps forward.
+
+CUT TO BLACK JUST BEFORE CONTACT.
+
+One short metallic impact.
+
+Silence.
+
+No closing narration.
+
+No explanatory advertisement.
+
+END EPISODE 1.
+
+The final unresolved question is:
+
+**Will Wangdoo lose the Wing that belongs to him?**
+
+## 7. Why this reveal must work
+
+This episode has one major revelation.
+
+The audience first believes the station is simply collecting Wings.
+
+At the end, they discover that the station removes different Wings to force everyone into an identical replacement.
+
+The captive's missing Wing, the tracking camera, the retrieval claw, and the replacement module must all foreshadow this reveal.
+
+Do not introduce additional secret identities, clones, time loops, or unrelated entities.
+
+The final revelation should make the earlier scenes more disturbing when viewers rewatch them.
+
+## 8. Make the horror cinematic, not merely dark
+
+Use a readable visual palette:
+
+- Desaturated blue-gray station interiors.
+- Cold clinical white light.
+- Red security indicators.
+- Soft cyan from Wangdoo's Wing.
+- Warm orange from Wangdoo's propulsion core.
+- Deep shadows without losing critical action.
+
+Use motivated lighting.
+
+When a security camera moves, its red indicator illuminates nearby surfaces.
+
+When a mechanical arm passes overhead, its shadow moves across Wangdoo.
+
+When the replacement Wing approaches, its shadow should cover the empty space behind his back.
+
+Show Wangdoo's reaction to the shadow BEFORE revealing the approaching object.
+
+Create dread through anticipation.
+
+Avoid rapid random jump cuts.
+
+Use sharp transitions only for meaningful moments.
+
+## 9. Wangdoo's character design remains protected
+
+The current approved organic Wangdoo is locked.
+
+Preserve his face, body, color, expressions, and flippers.
+
+The independent back-mounted Wing can receive small design improvements where necessary for action clarity.
+
+It must:
+
+- Look elegant and proportional.
+- Have smooth rounded mechanical panels.
+- Attach exclusively to the back.
+- Fold compactly.
+- Unfold naturally.
+- Remain visually distinct from organic flippers.
+- Clearly show when the retrieval machine grabs it.
+
+Do not rebuild Wangdoo from scratch.
+
+Do not make his organic arms robotic.
+
+His cuteness is a central part of the horror contrast.
+
+## 10. The astronaut must actively protect Wangdoo
+
+Preserve the improved matte-black spacesuit.
+
+The astronaut must behave like a protagonist, not a motionless observer.
+
+During the retrieval scene, show purposeful actions:
+
+- Spot the threat.
+- Move Wangdoo away.
+- Grab the harness.
+- Resist the mechanical arm.
+- Reach toward the emergency release.
+- Hesitate between sacrificing the Wing and attempting Boost.
+
+Use coherent body weight, hand placement, head movement, and physical contact.
+
+The audience must understand exactly what the astronaut is trying to accomplish.
+
+Do not fake the rescue through camera cuts that conceal impossible character motion.
+
+## 11. The long-term Wing growth system
+
+This episode should establish that discovering the appropriate Wing is an ongoing process.
+
+Do not give Wangdoo every ability immediately.
+
+### In Episode 1
+
+Wangdoo has basic control of Scout Wing.
+
+He has not yet mastered high-speed Boost.
+
+He knows only a small part of the Wing system.
+
+The station's collection contains many different Wing types that may be discovered later.
+
+### Future narrative rule
+
+Every Wing follows a learning arc:
+
+DISCOVER → EXPERIMENT → STRUGGLE → UNDERSTAND → MASTER.
+
+Different challenges require different abilities.
+
+Different characters may have different strengths.
+
+There is no universal perfect Wing.
+
+This is the deeper series theme.
+
+Do not make future abilities random magical power-ups.
+
+Do not create Episode 2 now.
+
+## 12. AltWing brand integration — this is essential
+
+The real platform is:
+
+https://altwing.org
+
+Its purpose is to help students discover their own engineering interests and paths, not to prescribe one universal answer.
+
+The actual product includes:
+
+- Find My Wing.
+- Engineering field exploration.
+- Hands-on challenges.
+- Aerospace engineering labs.
+- Student-directed learning and exploration.
+
+Use authentic website source and current product visuals.
+
+The fictional Wings are symbolic entertainment devices.
+
+Never imply the fictional powers are playable on the site.
+
+### Brand connection
+
+The station believes:
+
+"One Wing for everyone."
+
+AltWing believes:
+
+"Everyone has their own wings."
+
+This opposition is the heart of the campaign.
+
+The audience should understand the message through the story, not through an explanatory speech.
+
+### Placement
+
+Opening:
+Approved AltWing Original logo.
+
+Wangdoo introduction:
+"WANGDOO — YOUR ALTWING GUIDE."
+
+Final decision:
+"FIND YOUR OWN WING — ALTWING.ORG."
+
+The website CTA must be visibly readable on a phone.
+
+Do not add a plain commercial end card after the cliffhanger.
+
+### Separate 15-second promotional cut
+
+Also update the existing product-focused AltWing promo.
+
+Use the horror contrast:
+
+0–3 seconds:
+The station's identical gray Wings.
+
+Text:
+"WHAT IF EVERYONE HAD TO CHOOSE THE SAME PATH?"
+
+3–6 seconds:
+Wangdoo's unique Wing activating.
+
+Text:
+"BUT EVERYONE IS DIFFERENT."
+
+6–11 seconds:
+Actual AltWing Find My Wing experience and engineering exploration footage.
+
+Text:
+"EXPLORE WHAT FITS YOU."
+
+11–15 seconds:
+Official AltWing branding.
+
+"EVERYONE HAS THEIR OWN WINGS."
+
+"FIND MY WING — ALTWING.ORG"
+
+Use genuine functioning product footage rather than invented interfaces.
+
+Do not claim the site's match is a definitive assessment of aptitude or career destiny.
+
+## 13. Sound design — a major horror priority
+
+Use substantially more sophisticated sound design.
+
+The same three-click mechanical sound should recur whenever the retrieval system is nearby.
+
+The sound begins quietly and becomes increasingly recognizable.
+
+Use:
+
+- Very low ventilation noise.
+- Electrical relay clicks.
+- Distant metal scraping.
+- Soft mechanical footsteps.
+- Security camera servo rotation.
+- Sudden silence.
+- Wing activation.
+- Mechanical tension.
+- Harness strain.
+- Heavy movement from overhead machinery.
+- Subtle radio distortion.
+- A restrained, unsettling ambient score.
+
+The station voice must be calm and disturbingly reassuring.
+
+Use only original or properly licensed voice and music.
+
+Do not imitate or clone a specific copyrighted character or narrator.
+
+Do not overuse loud stingers.
+
+The scariest moments should arise from what the viewer expects is about to happen.
+
+## 14. Visual and animation quality assurance
+
+Technical correctness alone does not equal cinematic quality.
+
+Inspect actual footage for:
+
+- Emotional readability.
+- Threat visibility.
+- Character appeal.
+- Shot continuity.
+- Wing retrieval geometry.
+- Camera timing.
+- Lighting clarity.
+- Physical interaction.
+- Facial reactions.
+- Mobile readability.
+- Final reveal clarity.
+
+Do not use a generic rotating claw that appears to hover without physically connecting to Wangdoo's Wing.
+
+Use credible joints, contact points, and movement.
+
+Show the retrieval process in enough detail for viewers to understand it.
+
+Do not let the mechanical claw touch Wangdoo's natural flippers.
+
+No intersecting meshes, sliding feet, teleportation, or impossible hand contact.
+
+The final production must be suspenseful even without narration.
+
+## 15. Creative quality gates
+
+Use these as mandatory review criteria.
+
+**Story clarity:** A viewer can explain the plot after one viewing.
+
+**Suspense:** The threat grows physically closer, more capable, and harder to escape.
+
+**Horror:** The machine's calm behavior and forced replacement process create genuine unease.
+
+**Wangdoo appeal:** His facial expressions and actions inspire emotional attachment.
+
+**Wing design:** The back-mounted assembly remains elegant, independent, and consistent.
+
+**Astronaut acting:** The character actively fights to protect Wangdoo.
+
+**Reveal:** The audience clearly understands the difference between collecting Wings and forcing identical replacements.
+
+**AltWing purpose:** The brand's message about discovering your own Wing is unmistakable.
+
+**Cliffhanger:** The audience urgently wants to know whether Wangdoo will lose his own Wing.
+
+**Production:** The full film is coherent, readable, properly rendered, and has synchronized audio.
+
+Aim for 10/10 in every category.
+
+Do not self-report 10/10 without substantive justification.
+
+Where the existing technical assets cannot achieve the target, identify the actual limitation and improve the relevant assets rather than adding marketing language.
+
+## 16. Production workflow
+
+Use the existing Director's Cut project.
+
+Do not restart the entire application.
+
+Do not redesign the approved organic Wangdoo.
+
+Preserve working assets.
+
+Create a new Git branch for this horror edit.
+
+Perform the following:
+
+1. Inspect the latest Director's Cut timeline and current assets.
+2. Preserve the previous version.
+3. Lock Wangdoo's organic model.
+4. Refine the retrieval mechanism and new standardized replacement Wing.
+5. Improve the existing security and suspense sequences.
+6. Create the production-line reveal.
+7. Implement the new character reactions and physical struggle.
+8. Add the recurring mechanical sound motif.
+9. Update narration and captions.
+10. Integrate the AltWing theme and readable CTA.
+11. Render a complete low-resolution preview.
+12. Watch and inspect critical scenes.
+13. Correct storytelling, visual, and animation failures.
+14. Render the complete high-resolution MP4.
+15. Update the 15-second product promotional cut.
+16. Verify both videos and preserve editable sources.
+
+Do not generate Episode 2.
+
+Do not alter the live AltWing website.
+
+Do not spend money or call external paid generation services without authorization.
+
+Do not claim a finished film if rendering or playback verification fails.
+
+## 17. Final deliverables
+
+Deliver:
+
+- `the-last-wing-ep01-the-wrong-wing-final.mp4`
+- `altwing-find-your-own-wing-horror-promo-15s.mp4`
+- Updated editable Remotion source.
+- Updated retrieval and standardized Wing assets.
+- Storyboard/contact sheet.
+- Narration and sound assets.
+- Actual rendered model and action previews.
+- Quality-control report.
+- Instagram and YouTube Shorts captions.
+- Pinned promotional comment.
+- Episode 2 continuity bible.
+
+## FINAL DIRECTOR'S INSTRUCTION
+
+Do not simply make the image darker.
+
+Do not simply add louder music.
+
+Do not simply show more mechanical equipment.
+
+Create a horror story about a system that tries to decide everyone's future for them.
+
+Make the viewer fall in love with Wangdoo before threatening to take away his Wing.
+
+Make the astronaut desperately fight to protect him.
+
+Make the retrieval process truly frightening.
+
+Make the final revelation disturbingly easy to understand.
+
+And make the connection to AltWing feel inevitable:
+
+**THE STATION CHOOSES FOR EVERYONE. ALTWING HELPS YOU DISCOVER WHAT FITS YOU.**
+
+The final film should be memorable as a horror story, not simply as a promotional animation.
+
+Complete the entire revised Episode 1 and both final videos.

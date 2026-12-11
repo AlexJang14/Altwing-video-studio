@@ -1,0 +1,38 @@
+[
+  {
+    "at": 0.15,
+    "end": 1.9977916666666666,
+    "text": "The same path. For everyone.",
+    "voice": "am_michael",
+    "file": "voice/promo-00.wav",
+    "speed": 1.03,
+    "sha256": "ccec71ac4be828b8d2d3bded8eac59a4fb30189b841dd22958c19a83f055c916"
+  },
+  {
+    "at": 3.2,
+    "end": 4.77925,
+    "text": "But everyone is different.",
+    "voice": "am_michael",
+    "file": "voice/promo-01.wav",
+    "speed": 1.03,
+    "sha256": "499cb05b962a93355bb5c6b0d44ae9da41d2ad87c8636175252e0e7d42c73cfd"
+  },
+  {
+    "at": 6.12,
+    "end": 9.895333333333333,
+    "text": "Explore your interests. Try real engineering challenges.",
+    "voice": "am_michael",
+    "file": "voice/promo-02.wav",
+    "speed": 1.03,
+    "sha256": "44c3c6c74dcc19834e903b6ff8f934c7ba7ec2888ca2cf279be2098461e5dbbb"
+  },
+  {
+    "at": 11.15,
+    "end": 13.76325,
+    "text": "Find your own Wing at AltWing dot org.",
+    "voice": "am_michael",
+    "file": "voice/promo-03.wav",
+    "speed": 1.03,
+    "sha256": "b4946b38db0fb78097bce92268ca6469823e932762dc3046e4cacec6ea691b94"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "duration": 71,
+  "originalScoreAndFoley": "Original deterministic NumPy synthesis, seed 20261207; existing original two-tap greeting reused",
+  "voiceRoles": {
+    "narrator": "Kokoro am_michael",
+    "station": "Kokoro af_sarah"
+  },
+  "license": "Apache-2.0 model / MIT runtime; stock voices, no cloned identity, no paid service",
+  "threeClickMotifSHA256": "0279ceeb302f0475c8db698a914be3b8196ec4d9d7ee1e380acafe83f27b2820",
+  "sameMotifRepeatedAt": [
+    0.04,
+    24.1,
+    27.1,
+    41.1,
+    44.08,
+    49.65,
+    68.35
+  ],
+  "singleDronePulse": 29.34,
+  "singleWallStrike": 29.39,
+  "blackCut": 70.82,
+  "finalMetallicSnap": 70.845,
+  "silenceAfter": 70.945,
+  "humanAudioAudition": false
+}

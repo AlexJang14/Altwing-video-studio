@@ -1,0 +1,38 @@
+[
+  {
+    "at": 0.18,
+    "end": 1.2726666666666666,
+    "text": "Perfect match.",
+    "role": "station"
+  },
+  {
+    "at": 3.15,
+    "end": 6.785166666666667,
+    "text": "Someone on this abandoned station knows Wangdoo's name.",
+    "role": "narrator"
+  },
+  {
+    "at": 10.52,
+    "end": 13.508208333333332,
+    "text": "Wangdoo's little Wing can help them find a way.",
+    "role": "narrator"
+  },
+  {
+    "at": 47.95,
+    "end": 51.38933333333334,
+    "text": "Please remain still. This Wing is suitable for everyone.",
+    "role": "station"
+  },
+  {
+    "at": 64.45,
+    "end": 65.86266666666667,
+    "text": "One Wing for everyone.",
+    "role": "station"
+  },
+  {
+    "at": 69.1,
+    "end": 70.255625,
+    "text": "We chose for you.",
+    "role": "station"
+  }
+]

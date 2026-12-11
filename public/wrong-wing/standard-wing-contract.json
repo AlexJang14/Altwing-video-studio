@@ -1,0 +1,23 @@
+{
+  "root": "StandardWingRoot",
+  "dockingCarriage": "StandardDockingCarriage",
+  "dockingFace": [
+    0,
+    0,
+    0.08
+  ],
+  "snapTravel": 0.018,
+  "carrierMount": [
+    0,
+    0.2,
+    -0.12
+  ],
+  "deflectionGrip": [
+    -0.2,
+    0.3,
+    -0.06
+  ],
+  "bodyLoadedOrModified": false,
+  "span": 1.06,
+  "design": "One plain gray, two-blade standardized module, repeated identically on the output conveyors."
+}
