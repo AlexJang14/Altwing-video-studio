@@ -1,0 +1,36 @@
+name: Publish inspected Wrong Wing episode and authentic product promo
+on:
+  push:
+    branches: [codex/ep01-the-wrong-wing]
+    paths: [docs/wrong-wing/PUBLISH-REQUEST.json]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - id: request
+        run: |
+          RENDER_RUN=$(node -p "JSON.parse(require('fs').readFileSync('docs/wrong-wing/PUBLISH-REQUEST.json')).renderRun")
+          echo "run_id=$RENDER_RUN" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: Episode1-The-Wrong-Wing-final
+          run-id: ${{ steps.request.outputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/wrong-wing/deliverables
+      - name: Package and publish exact inspected film
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/wrong-wing/publish.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wrong-Wing-publication-receipt
+          path: |
+            work/wrong-wing/publication-verification.json
+            work/wrong-wing/publication/MANIFEST.json
+            work/wrong-wing/publication/source-integrity-verification.json
