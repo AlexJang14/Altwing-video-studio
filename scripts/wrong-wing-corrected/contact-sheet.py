@@ -5,7 +5,7 @@ import subprocess,sys,json,hashlib
 R=Path(__file__).resolve().parents[2];mode=sys.argv[1]if len(sys.argv)>1 else'preview';out=R/'work/wrong-wing-corrected/deliverables';film=out/('the-last-wing-ep01-the-wrong-wing-corrected.mp4'if mode=='final'else'the-last-wing-ep01-the-wrong-wing-corrected-preview.mp4')
 folder=R/f'work/wrong-wing-corrected/action-review-{mode}';folder.mkdir(parents=True,exist_ok=True);font=ImageFont.truetype(str(R/'public/fonts/DejaVuSans.ttf'),14)
 times=sorted(set([round(i+.25,3)for i in range(68)]+[round(a+i*.10,3)for a,b in[(0,2.6),(13.2,15.8),(17,27),(27,36),(40.5,52),(52,58),(58,67.8)]for i in range(int((b-a)*10)+1)]+[67.9]))
-summary=[.6,1.9,2.8,3.6,5.8,8.2,10.9,13.8,14.8,17.5,19.3,20.4,21.2,22.0,22.75,23.5,24.4,25.5,26.4,27.8,28.8,29.2,30.4,31.4,32.5,34.4,36.4,37.5,39.7,41.5,43.4,44.8,45.9,46.8,48.5,50.7,53.5,57.5,59.3,60.6,61.8,63.2,64.6,65.7,66.9,67.7,67.9]
+summary=[.6,1.9,2.8,3.6,5.8,8.2,10.9,13.8,14.8,17.5,19.3,20.4,21.2,22.0,22.75,23.5,24.4,25.5,26.4,27.8,28.8,29.2,30.4,31.4,32.5,34.4,36.4,37.5,39.7,41.5,43.4,44.8,45.9,46.8,48.5,50.7,51.4,53.5,57.5,59.3,60.6,61.8,63.2,64.6,65.7,66.9,67.7,67.9]
 frames=sorted(set(round(t*30)for t in times+summary));lookup={n:i+1 for i,n in enumerate(frames)}
 def select_expression(ns):
  if len(ns)==1:return f'eq(n,{ns[0]})'

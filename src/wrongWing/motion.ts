@@ -7,7 +7,7 @@ import {blocking as previousBlocking,camera as previousCamera} from './TrapBasel
 import {bodyPoint,HARNESS_R,type BackControls} from './rigMath';
 
 export const DURATION=68,FPS=30,FRAMES=DURATION*FPS,CHAMBER_Z=-9.4,BLACK_CUT=67.82;
-export const CUTS=[0,1.55,2.62,3,5,7,10,12.6,13.4,15.8,17,18.6,20,20.88,21.6,22.5,23.8,25,26,27,30.6,31.6,34.2,36,37,38.4,40.5,43,45.4,46.4,47.4,49,50.5,52,58,59.4,61.75,64,65,66.2,67.82];
+export const CUTS=[0,1.55,2.62,3,5,7,10,12.6,13.4,15.8,17,18.6,20,20.88,21.6,22.5,23.8,25,26,27,30.6,31.6,34.2,36,37,38.4,40.5,43,45.4,46.4,47.4,49,50.5,51.05,52,58,59.4,61.75,64,65,66.2,67.82];
 /** The cold open previews APPROACHING, never an already selected outcome. */
 export const storyTime=(raw:number)=>raw<2.62?43.05+raw*.82:raw;
 export type RetrievalState='DETECTED'|'APPROACHING'|'GRIPPED'|'EXTRACTION_ARMED'|'WAITING_FOR_DECISION';
@@ -99,7 +99,7 @@ export function blocking(raw:number):Blocking {
   const resist=ramp(t,44.7,45.5),pulse=Math.sin(t*8)*resist;
   w.p[0]+=.004*pulse;w.pose.bob=.004*Math.sin(t*8)**2*resist;w.bodyPitch=.009*pulse;w.pose.headRoll=.025*Math.sin(t*6)*resist;w.pose.headYaw=.20*between(t,47,50,.4);w.pose.wingL=.025+.08*resist;w.pose.wingR=.025+.05*resist;w.expression=t>=65?'surprised':'afraid';
   a=humanWalk(t,[[-1.37,0,-8.55],[-1.57,0,-9.30]],43,44.4);a.yaw=Math.PI/2;
-  const brace=ramp(t,43.65,44.55);a.pose.crouch=1.08*brace;a.pose.bodyY=-.115*(1-brace)-.025*brace;a.pose.lean=-.035*brace-.008*pulse;a.pose.headPitch=.25;a.pose.headYaw=.05+.14*between(t,50.4,52,.3);
+  const brace=ramp(t,43.65,44.55);a.pose.crouch=1.08*brace;a.pose.bodyY=-.115*(1-brace)-.025*brace;a.pose.lean=-.035*brace-.008*pulse;const notice=between(t,50.4,52,.3);a.pose.headPitch=.25+.30*notice;a.pose.headYaw=.05+.60*notice;
   const right=bodyPoint(w,HARNESS_R),hold=ramp(t,44.15,44.90),leftHold=ramp(t,44.25,44.90);
   a.pose.rightTarget=blendV(restGripWorld(a,1),right,hold);a.pose.leftTarget=blendV(restGripWorld(a,-1),BRACE_RAIL,leftHold);
   a.pose.rightPole=[.68,-.34,-.50];a.pose.leftPole=[-.70,-.40,.50];
@@ -127,7 +127,7 @@ export function camera(raw:number):Shot {
  if(raw<22.5)return{p:[-1.30,1.25,1.55],look:[.72,.77,-.40],fov:72};
  if(raw<23.8)return{p:[2.22,1.42,-.08],look:[1.68,1.17,-1.12],fov:72};
  if(raw<25)return{p:[-.68,1.55,1.75],look:[.38,1.15,-1.43],fov:73};
- if(raw<26)return{p:[1.67,2.55,.18],look:[1.67,2.50,-1.55],fov:63};
+ if(raw<26)return{p:[1.67,2.55,.18],look:[1.67,2.50,-1.55],fov:70};
  if(raw<27)return{p:[-1.60,1.35,1.05],look:[-.1,.74,-2.50],fov:72};
  // Uninterrupted establishing / attack / impact / refuge shot, all actors visible.
  if(raw<30.6)return{p:[2.02,2.05,.75],look:[-.30,1.00,-4.20],fov:76};
@@ -142,7 +142,8 @@ export function camera(raw:number):Shot {
  if(raw<47.4)return{p:[-2.25,.89,-9.72],look:[-1.10,.60,-9.62],fov:62};
  if(raw<49)return{p:[-2.10,1.12,-10.85],look:[-.98,.74,-9.58],fov:65};
  if(raw<50.5)return{p:[-.05,1.65,-11.90],look:[-1.22,1.09,-9.35],fov:82};
- if(raw<52)return{p:[-2.10,1.22,-10.15],look:[-1.22,.82,-9.1],fov:65};
+ if(raw<51.05)return{p:[-2.10,1.22,-10.15],look:[-1.22,.82,-9.1],fov:65};
+ if(raw<52)return{p:[-.96,1.25,-9.61],look:[-1.206,.734,-9.659],fov:50};
  if(raw<58)return{p:blendV([.32,1.24,-6.92],[.25,1.21,-7.02],ramp(raw,52,58)),look:[-.69,.72,-9.08],fov:74};
  if(raw<59.4)return{p:blendV([-1.7,1.26,-8.15],[-.65,8.7,-6.7],ramp(raw,58,59.4)),look:blendV([-1.04,1,-9.12],[0,10.5,-20.8],ramp(raw,58,59.4)),fov:80};
  if(raw<61.75)return{p:blendV([-2.8,6.55,-9.9],[-1.8,6.20,-10.2],ramp(raw,59.4,61.75)),look:blendV([-1.4,5.1,-16],[0,5.05,-16],ramp(raw,59.4,61.75)),fov:70};

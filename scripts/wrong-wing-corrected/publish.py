@@ -20,7 +20,7 @@ def zip_tree(out,folder,selected):
  with zipfile.ZipFile(out)as z:assert z.testzip()is None
 def main():
  request=json.loads((R/'docs/wrong-wing-corrected/PUBLISH-REQUEST.json').read_text());review=json.loads((R/'docs/wrong-wing-corrected/FINAL-REVIEW.json').read_text())
- assert review['technicalAndSampledVisualReviewComplete']and review['fullFilmExists']and review['completePromoInspected']
+ assert review['technicalAndSampledVisualReviewComplete']and review['fullFilmExists']and review['criticalMotionInspected']
  assert not command('git','diff','HEAD','--'),'Tracked source must be clean'
  commit=command('git','rev-parse','HEAD').strip();src=R/'work/wrong-wing-corrected/deliverables';out=R/'work/wrong-wing-corrected/publication';out.mkdir(parents=True,exist_ok=True)
  for expected in review['files']:

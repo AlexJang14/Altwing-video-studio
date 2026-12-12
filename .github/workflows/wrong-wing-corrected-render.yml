@@ -48,7 +48,7 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --no-audit --no-fund
-      - run: CHROME_PATH=$(command -v google-chrome) QA_TIMES='[0.6,1.9,10.9,14.8,19.3,20.95,22.75,23.5,25.4,28.1,29.2,30.4,32.4,37.5,39.7,44.8,45.9,46.8,49.1,53.8,57.5,60.4,62.7,65.7,67.7]' node scripts/wrong-wing-corrected/render.mjs qa
+      - run: CHROME_PATH=$(command -v google-chrome) QA_TIMES='[0.6,1.9,10.9,14.8,19.3,20.95,22.75,23.5,25.4,28.1,29.2,30.4,32.4,37.5,39.7,44.8,45.9,46.8,49.1,51.4,53.8,57.5,60.4,62.7,65.7,67.7]' node scripts/wrong-wing-corrected/render.mjs qa
       - run: CHROME_PATH=$(command -v google-chrome) node scripts/wrong-wing-corrected/render.mjs characters
       - uses: actions/upload-artifact@v4
         if: always()

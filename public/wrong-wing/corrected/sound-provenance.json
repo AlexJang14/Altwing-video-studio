@@ -32,6 +32,7 @@
   "extractionFoley": false,
   "installationFoley": false,
   "blackCut": 67.82,
-  "lastArmingRelayOnBlack": 67.845,
+  "lastArmingRelayOnBlack": null,
+  "silenceAfter": 67.76,
   "humanAudioAudition": false
 }
