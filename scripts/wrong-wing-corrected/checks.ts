@@ -1,0 +1,40 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import crypto from 'node:crypto';import {execFileSync} from 'node:child_process';
+import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {loadImage} from '@napi-rs/canvas';
+import {applyPlush} from '../../src/call/face';import {applyAstronaut,addHarness,prepareMaterials,updateBackWings} from '../../src/wrongWing/Characters';
+import {blocking,camera,storyTime,FRAMES,CUTS,retrievalState,dronePosition,droneHit,leverPoint,panelHandle,BRACE_RAIL,BOOST_SWITCH} from '../../src/wrongWing/motion';
+import {bodyPoint,BACK_ANCHOR,backKitPosition,replacementPose,HARNESS_R} from '../../src/wrongWing/rigMath';
+Object.assign(globalThis,{self:globalThis,createImageBitmap:async(b:Blob)=>loadImage(Buffer.from(await b.arrayBuffer()))});
+const hash=(b:Uint8Array)=>crypto.createHash('sha256').update(b).digest('hex');
+async function load(p:string){const b=fs.readFileSync(p);return(await new Promise<any>((r,j)=>new GLTFLoader().parse(new Uint8Array(b).buffer,'',r,j))).scene as THREE.Group;}
+const protectedFiles=['public/signal/wangdoo-preferred-organic-locked.glb','public/polish/wangdoo-curved-back-wings.glb','public/polish/astronaut-explorer.glb','src/call/face.ts','src/reset/rig.ts'];const locked:Record<string,string>={};
+for(const p of protectedFiles){const old=execFileSync('git',['show','e6d36cde15bd9b14462f523638117d7426425553:'+p],{maxBuffer:32*1024*1024});locked[p]=hash(old);assert.equal(hash(fs.readFileSync(p)),locked[p],p);}
+const body=await load(protectedFiles[0]),kit=await load(protectedFiles[1]),astronaut=await load(protectedFiles[2]),standard=await load('public/wrong-wing/standard-wing.glb');
+kit.name='WangdooBackWingRoot';body.getObjectByName('WangBody')!.add(kit);prepareMaterials(kit);addHarness(body);
+const grip=new THREE.Group();grip.name='OuterWingGrip';grip.position.set(.30,.041,-.016);kit.getObjectByName('BackFeatherR0')!.add(grip);
+const errors:any[]=[],contacts:any[]=[],mounts:any[]=[],clearances:any[]=[],jumps:any[]=[],chase:any[]=[],elbows:any[]=[],glass:any[]=[];
+let minCrew={t:0,distance:Infinity},minDrone={t:0,distance:Infinity};const states=new Set<string>();
+function pose(t:number){const b=blocking(t);applyPlush(body,b.w,storyTime(t));kit.position.set(...backKitPosition(b.wing));updateBackWings(kit,b.wing);body.updateMatrixWorld(true);applyAstronaut(astronaut,b.a);return b;}
+for(let frame=0;frame<FRAMES;frame++){
+ const t=frame/30,b=pose(t),c=camera(t);for(const actor of [b.a,b.w,b.other]){assert(actor.p.every(Number.isFinite));assert(Number.isFinite(actor.yaw));}assert(c.p.every(Number.isFinite)&&c.look.every(Number.isFinite));
+ assert.equal(b.wing.extract??0,0);assert.equal(b.wing.pull??0,0);assert.equal(b.wing.locksEngaged,true);assert.deepEqual(kit.position.toArray(),BACK_ANCHOR);
+ const anchor=body.getObjectByName('BodyWingReceiver')!.getWorldPosition(new THREE.Vector3()),mounted=kit.getWorldPosition(new THREE.Vector3());const mountError=anchor.distanceTo(mounted);assert(mountError<1e-7,'Wing leaves mounting socket at '+t);mounts.push({frame,t,state:retrievalState(storyTime(t)),offset:0,locksEngaged:true,mountError});states.add(retrievalState(storyTime(t)));
+ for(const side of ['L','R']as const){const target=b.a.pose[side==='L'?'leftTarget':'rightTarget'];if(!target)continue;const actual=astronaut.getObjectByName('ActualPalmContact'+side)!.getWorldPosition(new THREE.Vector3()),error=actual.distanceTo(new THREE.Vector3(...target));if(error>.017)errors.push({t,side,error,target,actual:actual.toArray()});
+  if(frame%3===0){const shoulder=astronaut.getObjectByName('AstroUpperArm'+side)!.getWorldPosition(new THREE.Vector3()),elbow=astronaut.getObjectByName('AstroForearm'+side)!.getWorldPosition(new THREE.Vector3()),u=shoulder.clone().sub(elbow),v=actual.clone().sub(elbow);elbows.push({t,side,angleDegrees:THREE.MathUtils.radToDeg(u.angleTo(v)),upperLength:shoulder.distanceTo(elbow),lowerLength:elbow.distanceTo(actual),targetDistance:shoulder.distanceTo(new THREE.Vector3(...target))});}
+ }
+ if(t>=7){const d=Math.hypot(b.w.p[0]-b.a.p[0],b.w.p[2]-b.a.p[2]);if(d<minCrew.distance)minCrew={t,distance:d};}
+ if(frame&&t>=7){const prev=blocking((frame-1)/30);for(const k of ['w','a']as const){const distance=new THREE.Vector3(...b[k].p).distanceTo(new THREE.Vector3(...prev[k].p));if(distance>.17&&!CUTS.some(x=>Math.abs(x-t)<.05))jumps.push({t,k,distance});}}
+ if(t>=27&&t<36){const drone=dronePosition(t);for(const actor of[b.w,b.a]){const d=new THREE.Vector3(...drone).distanceTo(new THREE.Vector3(actor.p[0],actor===b.a?1.0:.6,actor.p[2]));if(d<minDrone.distance)minDrone={t,distance:d};}chase.push({frame,t,astronaut:b.a.p,wangdoo:b.w.p,drone});}
+ if(t>=48.1){const r=replacementPose(b.w,storyTime(t));standard.position.set(...r.p);standard.quaternion.copy(r.q);standard.getObjectByName('StandardDockingCarriage')!.position.z=r.snap;standard.updateMatrixWorld(true);const distance=anchor.distanceTo(standard.getObjectByName('StandardDockingFace')!.getWorldPosition(new THREE.Vector3()));assert(distance>.55,'Replacement enters occupied mounting envelope');if(frame%3===0)clearances.push({t,distance,snap:r.snap});assert.equal(r.snap,0);}
+}
+function contact(t:number,side:'L'|'R',point:THREE.Vector3,kind:string){pose(t);const actual=astronaut.getObjectByName('ActualPalmContact'+side)!.getWorldPosition(new THREE.Vector3()),error=actual.distanceTo(point);contacts.push({t,side,kind,error});assert(error<.018,kind+' actual palm misses at '+t);}
+for(const t of[14.65,15,15.25]){const b=blocking(t);contact(t,'L',new THREE.Vector3(...bodyPoint(b.w,BOOST_SWITCH)),'boost-switch');}
+for(const t of[22.72,22.9])contact(t,'L',new THREE.Vector3(...panelHandle(t)),'moving-panel-handle');
+for(const t of[23.22,23.45,23.62])contact(t,'L',new THREE.Vector3(...leverPoint(t)),'mechanical-release');
+for(const t of[45,46,47.5,49.5,52,54.5,57.5,64.5,66.5,67.7]){const b=blocking(t);contact(t,'R',new THREE.Vector3(...bodyPoint(b.w,HARNESS_R)),'visible-safety-harness');contact(t,'L',new THREE.Vector3(...BRACE_RAIL),'fixed-support-rail');}
+for(let f=1332;f<=1554;f+=3){const t=f/30,b=blocking(t);applyPlush(body,b.other,t);body.updateMatrixWorld(true);const mesh=body.getObjectByName('WangHeroSurface')as THREE.Mesh,a=mesh.geometry.attributes.position,p=new THREE.Vector3();let x=Infinity;for(let i=0;i<a.count;i++)x=Math.min(x,p.fromBufferAttribute(a,i).applyMatrix4(mesh.matrixWorld).x);glass.push({t,minimumX:x});}
+assert.equal(new Set(mounts.filter(x=>x.t>=52).map(x=>x.state)).size,1);assert.equal(mounts.find(x=>x.t===52)!.state,'WAITING_FOR_DECISION');
+const refuge=chase.find(x=>x.t===29.2)!;assert(refuge.astronaut[2]>-4&&refuge.wangdoo[2]>-4);assert(droneHit[0]>-1.875&&droneHit[0]<-.325&&droneHit[1]>0&&droneHit[1]<1.6);
+const report={status:errors.length||jumps.length||minCrew.distance<.60||minDrone.distance<.66||glass.some(x=>x.minimumX<-.001)?'FAIL':'PASS',frames:FRAMES,duration:68,protectedBaseline:'e6d36cde15bd9b14462f523638117d7426425553',locked,allFrameMounts:mounts,allStates:[...states],unreachablePalmTargets:errors,actualObjectContacts:contacts,elbowMeasurements:elbows,unexplainedRootJumps:jumps,minCrewRootSeparation:minCrew,minDroneDistance:minDrone,coordinatedChase:chase,replacementClearances:clearances,captiveGlass:glass,scope:'Actual GLB transforms, independent palm/visible-object contact points, per-frame mount and target checks. Physical readability still requires actual encoded motion inspection; not exhaustive continuous triangle collision certification.'};
+fs.mkdirSync('work/wrong-wing-corrected',{recursive:true});fs.writeFileSync('work/wrong-wing-corrected/physical-logic-verification.json',JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({status:report.status,frames:FRAMES,mountFrames:mounts.length,contacts:contacts.length,unreachableTargets:errors.slice(0,20),unreachableCount:errors.length,jumps,minCrew,minDrone,glassMin:Math.min(...glass.map(x=>x.minimumX))},null,2));
+assert.equal(report.status,'PASS','Correct actual reach, collision or blocking failures before rendering.');

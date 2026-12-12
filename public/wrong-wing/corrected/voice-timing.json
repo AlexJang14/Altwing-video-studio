@@ -1,0 +1,62 @@
+[
+  {
+    "at": 0.18,
+    "end": 1.1826666666666665,
+    "text": "Perfect match.",
+    "role": "station",
+    "file": "voice/00-station.wav",
+    "voice": "af_sarah",
+    "speed": 0.94,
+    "sha256": "35cebf33240254693f26ea738c514c162582c8ea5582b7527dba3d1c13a460b5"
+  },
+  {
+    "at": 3.15,
+    "end": 6.695166666666667,
+    "text": "Someone on this abandoned station knows Wangdoo's name.",
+    "role": "narrator",
+    "file": "voice/01-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "7aa4aa7878f2b4eb05c67a4c9b4d190d93d75c180b2a0139a61d531d58577d6b"
+  },
+  {
+    "at": 10.52,
+    "end": 13.418208333333332,
+    "text": "Wangdoo's little Wing can help them find a way.",
+    "role": "narrator",
+    "file": "voice/02-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.02,
+    "sha256": "dbf05309b6c22955deafae062f0d9914bd823c1b140179012deab0d1aeb88e13"
+  },
+  {
+    "at": 48.4,
+    "end": 51.74933333333333,
+    "text": "Please remain still. This Wing is suitable for everyone.",
+    "role": "station",
+    "file": "voice/03-station.wav",
+    "voice": "af_sarah",
+    "speed": 0.96,
+    "sha256": "3717ef03c57615cef1acf9013a7e95aef447c0d08b8bc312830b21e2de886567"
+  },
+  {
+    "at": 62.0,
+    "end": 63.32266666666666,
+    "text": "One Wing for everyone.",
+    "role": "station",
+    "file": "voice/04-station.wav",
+    "voice": "af_sarah",
+    "speed": 0.94,
+    "sha256": "71b69de0173b558d30f34d8a48a40f4475a8e71222cf740001655c8c1ea2bbf9"
+  },
+  {
+    "at": 65.0,
+    "end": 66.39858333333333,
+    "text": "Your Wing has been chosen.",
+    "role": "station",
+    "file": "voice/05-station.wav",
+    "voice": "af_sarah",
+    "speed": 1.0,
+    "sha256": "31bae3276b02ebaf286a33e5cdd32642ce6d1ec7d5fe3b01c3729904d5a57c3f"
+  }
+]

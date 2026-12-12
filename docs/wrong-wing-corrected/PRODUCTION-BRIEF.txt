@@ -1,0 +1,714 @@
+# THE LAST WING — EPISODE 1: THE WRONG WING
+## CRITICAL DIRECTOR'S CORRECTION — STORY LOGIC, PHYSICAL ACTION AND WING DEMONSTRATION
+
+I reviewed the completed 71-second video:
+
+`the-last-wing-ep01-the-wrong-wing-final.mp4`
+
+The concept is promising, but the current implementation contains serious narrative and animation errors.
+
+This is NOT a request to invent another plot.
+
+**Preserve the existing Wrong Wing storyline, Wangdoo, the black astronaut, the captive penguin, the Wing-standardization factory, and the AltWing brand message.**
+
+Correct the actual causes of the failures.
+
+Deliver one fully revised Episode 1.
+
+## 1. Project
+
+Repository: `AlexJang14/Altwing-video-studio`
+
+Current branch: `codex/ep01-the-wrong-wing`
+
+Relevant implementation:
+
+- `src/wrongWing/motion.ts`
+- `src/wrongWing/Film.tsx`
+- `src/wrongWing/World.tsx`
+- `src/wrongWing/Characters.tsx`
+- `src/wrongWing/Mechanisms.tsx`
+- `src/wrongWing/rigMath.ts`
+
+Use the current completed video as the baseline.
+
+Preserve previous versions.
+
+Create a dedicated correction branch.
+
+Do not modify the live AltWing website.
+
+Do not produce Episode 2.
+
+---
+
+# 2. CRITICAL ERROR: THE WING IS ALREADY BEING REMOVED BEFORE THE AUDIENCE CHOOSES
+
+The current film begins extracting Wangdoo's Wing before the A/B voting screen.
+
+This destroys the entire interactive premise.
+
+In the current `motion.ts`, the extraction animation begins around 47.2 seconds.
+
+However, the audience's decision does not appear until 53 seconds.
+
+This is a story-logic bug, not merely a visual-quality problem.
+
+### Required correction
+
+Before the viewer's choice:
+
+- Wangdoo's original Wing MUST remain physically attached to his back.
+- The mounting locks must remain engaged.
+- The Wing must not visibly slide out of its socket.
+- No completed detachment or replacement may occur.
+- The standard gray replacement Wing must remain outside Wangdoo's mounting system.
+
+The retrieval claw may grab the OUTER portion of Wangdoo's Wing.
+
+However, the claw must NOT complete the extraction.
+
+Show Wangdoo resisting and the astronaut trying to protect him.
+
+The threat is imminent, not completed.
+
+### Mechanical distinction
+
+Create separate animation states:
+
+1. DETECTED
+2. APPROACHING
+3. GRIPPED
+4. EXTRACTION ARMED
+5. WAITING FOR DECISION
+6. OUTCOME A or OUTCOME B — RESERVED FOR EPISODE 2
+
+For Episode 1, never advance beyond WAITING FOR DECISION.
+
+The Wing extraction offset must remain zero until a viewer-selected outcome is implemented in a future episode.
+
+Do not advance the mechanism just because time passes during the voting sequence.
+
+The claw can tighten its grip and the mounting equipment can emit warning signals, but the Wing stays securely docked.
+
+The first shot of the episode, which uses a flash-forward, must obey the exact same rule.
+
+Do not imply the Wing has already been removed in the opening.
+
+### Acceptance test
+
+Scrub every frame from the initial claw contact until the final frame.
+
+If the Wing leaves its mounting socket before the choice is resolved, the edit FAILS.
+
+---
+
+# 3. CRITICAL ERROR: THE DRONE CHASE HAS INCOHERENT CHARACTER MOVEMENT
+
+Around 26–33 seconds, Wangdoo evades the approaching drone, but the astronaut's response is delayed or spatially inconsistent.
+
+The result looks like Wangdoo and the astronaut are participating in different scenes.
+
+This makes the danger unbelievable.
+
+### Required correction
+
+Rebuild this entire action sequence using shared spatial choreography.
+
+Do not rely on the previous reused `TrapBaseline` character movement for this sequence if it causes incompatible blocking.
+
+Create a new coordinated animation with one clearly established route.
+
+### Correct drone sequence
+
+SHOT 1 — ESTABLISH THE THREAT
+
+Show Wangdoo and the astronaut standing near each other.
+
+The drone enters from the corridor ahead.
+
+Its sensor turns toward Wangdoo's glowing Scout Wing.
+
+The sensor locks onto Wangdoo.
+
+The astronaut clearly notices the threat.
+
+SHOT 2 — FIRST ATTACK
+
+The drone charges or fires toward Wangdoo.
+
+The astronaut immediately reacts.
+
+He reaches toward Wangdoo and steps sideways with him.
+
+Wangdoo ducks or performs a short evasive movement.
+
+Both characters move to the SAME safe position behind a clearly visible piece of equipment.
+
+The drone's attack hits the wall or obstacle behind them.
+
+Show the actual impact.
+
+SHOT 3 — BLOCKED EXIT
+
+The drone moves to block the original route.
+
+The astronaut and Wangdoo see that the first route is no longer safe.
+
+They must choose another path.
+
+Wangdoo's Scout Wing identifies the alternative route.
+
+SHOT 4 — COORDINATED ESCAPE
+
+Wangdoo leads toward the new route.
+
+The astronaut follows immediately.
+
+Both characters move in the same direction.
+
+The drone pursues from a consistent position behind them.
+
+Do not show Wangdoo escaping while the astronaut remains inexplicably standing in the threat's path.
+
+Do not have the drone reach the astronaut and then ignore him without explanation.
+
+Do not teleport the drone or characters between shots.
+
+### Critical camera requirement
+
+Use at least one medium-wide uninterrupted shot showing:
+
+- The drone.
+- Wangdoo.
+- The astronaut.
+- The obstacle.
+- The intended escape direction.
+
+The audience must understand the geography without narration.
+
+Use subsequent close-ups for emotional reactions, not to conceal inconsistent movement.
+
+---
+
+# 4. CRITICAL ERROR: THE ASTRONAUT'S ARMS AND HANDS MOVE UNNATURALLY
+
+The astronaut's arms in the current film frequently appear poorly articulated.
+
+During the Wing retrieval sequence, the astronaut's hands do not clearly perform a believable physical action.
+
+Do not attempt to fix this through additional camera shake or faster cutting.
+
+Correct the actual rigged motion.
+
+### Required animation improvements
+
+Inspect the current astronaut skeleton and inverse-kinematics targets.
+
+Verify:
+
+- Shoulder rotation.
+- Upper-arm orientation.
+- Elbow bend direction.
+- Wrist alignment.
+- Hand position.
+- Glove-to-object contact.
+- Torso weight transfer.
+- Balance and foot contact.
+
+Do not allow unreachable IK targets.
+
+Use reachable targets and anatomically plausible arm bends.
+
+Where the existing IK rig produces visibly implausible results, create dedicated keyed poses or a corrected animation rig for the action.
+
+### Retrieval struggle choreography
+
+The astronaut notices the approaching claw.
+
+He steps toward Wangdoo.
+
+He grasps the emergency safety harness connected to Wangdoo's back equipment.
+
+His left hand braces against the support rail or a nearby stable surface.
+
+His right hand holds the safety harness.
+
+His body leans away from the retrieval mechanism.
+
+His knees bend to support the resisting force.
+
+The claw grabs the Wing's outer panel.
+
+The astronaut resists.
+
+The astronaut then notices the emergency controls on his wrist or on a reachable nearby panel.
+
+He prepares to choose how to escape.
+
+At every point, the position of the astronaut's hands must correspond to a visible object.
+
+No hands passing through Wangdoo.
+
+No disconnected or unnaturally extended arms.
+
+No elbows bending backward.
+
+No standing motionlessly while supposedly resisting a powerful force.
+
+### If the rig cannot support the intended motion
+
+Simplify the physical choreography.
+
+For example:
+
+The astronaut activates a floor-mounted emergency clamp that briefly holds Wangdoo safely in position.
+
+This is preferable to displaying a physically impossible rescue.
+
+Do not fake complex contact if the animation system cannot produce it.
+
+---
+
+# 5. CRITICAL ERROR: SCOUT WING'S ABILITY IS NOT CLEAR ENOUGH
+
+The current Scout Wing deploys, but the video does not make its functional contribution visually satisfying.
+
+I want viewers to understand the power without relying on narration or text.
+
+### New Scout Wing demonstration
+
+STEP 1 — THE PROBLEM
+
+Wangdoo and the astronaut face a locked door.
+
+The emergency release is hidden behind a wall panel.
+
+The astronaut cannot locate it.
+
+STEP 2 — WING DEPLOYMENT
+
+Show Wangdoo from a three-quarter angle.
+
+His organic flippers remain unchanged.
+
+His beautiful back-mounted Wing unfolds.
+
+Cyan circuits activate.
+
+The camera must show the actual mechanical deployment.
+
+STEP 3 — REAL SCANNING ACTION
+
+A focused cyan scanning wave originates from the Wing.
+
+The wave moves across the locked wall.
+
+As the scan passes over the correct location, the hidden mechanical release becomes visible through a localized transparent cutaway.
+
+The audience should recognize exactly what Wangdoo discovered.
+
+STEP 4 — WANGDOO GUIDES THE ASTRONAUT
+
+Wangdoo points or moves toward the discovered release.
+
+The astronaut follows his indication.
+
+STEP 5 — THE ASTRONAUT ACTS
+
+The astronaut opens the release panel.
+
+He presses or pulls the mechanism.
+
+The door visibly unlocks and opens.
+
+STEP 6 — A CONSEQUENCE
+
+The station's security camera notices the distinctive Scout Wing energy signal.
+
+The camera turns toward Wangdoo.
+
+A warning indicator activates.
+
+Now the audience understands that using the Wing helped them solve one problem but also exposed them to danger.
+
+### Absolutely required
+
+Wing activation → environmental scanning → hidden mechanism revealed → astronaut acts → door opens → security detects Wing.
+
+This is one continuous cause-and-effect chain.
+
+The Wing must not simply glow while a separate interface explains the result.
+
+---
+
+# 6. ESTABLISH BOOST BEFORE THE FINAL CHOICE
+
+The final B option currently asks the viewer to use an unmastered Boost ability.
+
+However, the audience has not sufficiently seen what Boost could actually do.
+
+Establish it briefly earlier in the story.
+
+During Wangdoo's introduction or immediately after the Scout sequence, show the rear propulsion core producing a short, unstable orange ignition.
+
+Wangdoo wobbles slightly.
+
+The astronaut safely switches it off.
+
+Show a concise indication:
+
+"BOOST — NOT CALIBRATED"
+
+This is a brief visual setup, not a second full Wing demonstration.
+
+The audience should understand:
+
+Scout = established scanning ability.
+
+Boost = powerful but not yet mastered.
+
+Now the final B choice has a reason to be dangerous.
+
+The existing back-mounted Wing system and organic flippers must remain unchanged.
+
+---
+
+# 7. FIX THE FINAL CHOICE
+
+The decision must occur BEFORE any irreversible action.
+
+### Option A — DETACH
+
+The astronaut triggers Wangdoo's emergency Wing quick-release.
+
+The station's claw can take the Wing module.
+
+Wangdoo escapes safely with the astronaut but loses his unique Wing.
+
+### Option B — BOOST
+
+Wangdoo attempts to ignite the experimental propulsion core while the claw grips the outer Wing panel.
+
+The aim is to break free while keeping the Wing.
+
+This maneuver is risky because Wangdoo has not mastered its propulsion control.
+
+The attempt may fail.
+
+### Important
+
+Both options are attempts, not guaranteed successful outcomes.
+
+Neither outcome happens in Episode 1.
+
+Do not preanimate A or B as an actual event.
+
+During the vote, the mechanical system must be holding position in a threatening state without removing the Wing.
+
+The decision screen should remain visible for approximately five seconds.
+
+The audience's choice is therefore genuine within the planned Episode 2 branching structure.
+
+---
+
+# 8. PRESERVE THE STRONGEST HORROR REVELATION
+
+Keep the existing central revelation:
+
+The station has collected many unique Wings and is manufacturing identical gray replacement Wings.
+
+This is the central horror concept and should not be removed.
+
+However, improve how it connects to the current danger.
+
+### Required climax
+
+The station detects Wangdoo's unique Wing.
+
+The replacement system prepares a standardized model.
+
+The audience chooses between detaching the Wing or attempting Boost.
+
+The camera reveals the factory.
+
+Different Wings are being processed into identical replacements.
+
+Then return to Wangdoo.
+
+A gray replacement Wing approaches his back.
+
+His own Wing is STILL ATTACHED.
+
+The mechanical voice says:
+
+"Your Wing has been chosen."
+
+The original Wing's mounting locks begin flashing.
+
+An imminent forced-extraction warning appears.
+
+CUT TO BLACK BEFORE THE EXTRACTION.
+
+This is where Episode 1 ends.
+
+Do not physically remove or replace the Wing.
+
+Do not make the outcome feel predetermined.
+
+The final unresolved event must be the same one that the audience voted on.
+
+---
+
+# 9. IMPROVE HORROR THROUGH PHYSICAL LOGIC
+
+Do not increase horror merely by darkening the picture.
+
+The fear should come from events that are physically happening and getting harder to stop.
+
+Use:
+
+- A claw tracking Wangdoo's Wing.
+- The astronaut noticing it before Wangdoo.
+- An attempt to escape.
+- The claw blocking the escape.
+- Another mechanical arm approaching.
+- The recognizable three-click sound.
+- The captive Wangdoo reacting in terror.
+- The machinery preparing a replacement Wing.
+- The Wing mounts indicating forced extraction is imminent.
+
+Show a clear sequence of escalating threats.
+
+The machine's voice remains gentle and disturbingly confident.
+
+Avoid random jump scares or unrelated monsters.
+
+The station should be frightening because it is calmly forcing everyone into the same Wing.
+
+The story must remain understandable.
+
+---
+
+# 10. ALTWING'S PURPOSE MUST DRIVE THE STORY
+
+Official platform:
+
+https://altwing.org
+
+AltWing helps students discover and explore engineering fields, try real challenges, and find directions that fit them.
+
+The story's philosophical conflict is:
+
+STATION:
+"One Wing for everyone."
+
+ALTWING:
+"Everyone has their own wings."
+
+This message must be present through the story, not merely decorative subtitles.
+
+Wangdoo represents a guide who helps explorers discover possibilities.
+
+His unique Wing represents a capability developed through exploration and experimentation.
+
+The station attempts to replace individual differences with a standardized answer.
+
+The audience is asked to make a meaningful choice.
+
+Keep a readable CTA:
+
+"FIND YOUR OWN WING — ALTWING.ORG"
+
+Use authentic product visuals only where appropriate.
+
+Do not imply that fictional Wing powers are playable on the real platform.
+
+Do not interrupt the final horror beat with a large advertisement.
+
+---
+
+# 11. REVISED EPISODE STRUCTURE
+
+Target: approximately 65–68 seconds.
+
+0–3 seconds:
+The retrieval claw approaches Wangdoo's Wing. Imminent danger, but no extraction.
+
+3–9 seconds:
+Distress signal, reason for entering the abandoned station.
+
+9–17 seconds:
+Wangdoo introduction and emotional connection with the astronaut. Brief indication that Boost is uncalibrated.
+
+17–27 seconds:
+Detailed Scout Wing demonstration. Scan reveals hidden release, astronaut opens the door, security system detects the Wing.
+
+27–36 seconds:
+Completely rebuilt coordinated drone attack and escape. Both characters react and move together.
+
+36–43 seconds:
+Discovery of the captive Wangdoo with no Wing. Warning about forced replacement.
+
+43–52 seconds:
+Retrieval claw captures the outer Wing panel. Astronaut performs believable physical resistance. No extraction.
+
+52–58 seconds:
+A/B choice. The Wing is still securely mounted.
+
+58–64 seconds:
+Factory revelation. Many different Wings are being converted into the same replacement model.
+
+64–68 seconds:
+Return to Wangdoo. Replacement system activates. Forced extraction is imminent, but not completed. Cut to black.
+
+Do not add an unrelated final twist.
+
+---
+
+# 12. IMPLEMENTATION REQUIREMENTS
+
+Inspect the actual existing project.
+
+Prioritize the following code corrections:
+
+### `src/wrongWing/motion.ts`
+
+Remove all extraction progress before the decision is resolved.
+
+Replace incoherent character blocking in the drone pursuit.
+
+Fix astronaut arm targets and coordinated body movement.
+
+Ensure Wangdoo's Wing remains attached throughout Episode 1.
+
+### `src/wrongWing/Mechanisms.tsx`
+
+Separate claw grip from Wing extraction.
+
+The clamp can grip without moving the Wing from its mounting socket.
+
+Animate the replacement arm approaching, not completing installation.
+
+### `src/wrongWing/World.tsx`
+
+Correct drone movement, threat geography, and character positions.
+
+Make the Wing scanner visibly interact with the hidden release mechanism.
+
+Ensure every major movement has a clear origin and destination.
+
+### `src/wrongWing/Film.tsx`
+
+Retiming and editing.
+
+Shorten static explanatory segments.
+
+Preserve A/B voting, improve legibility, and ensure it occurs before irreversible mechanical movement.
+
+Keep AltWing branding readable.
+
+### Astronaut rig
+
+Validate reachable hand targets and correct arm articulation.
+
+Use actual rendered motion for testing.
+
+Do not treat successful compile checks as proof of physical correctness.
+
+---
+
+# 13. MANDATORY QUALITY GATES
+
+Before final export, verify these conditions using actual motion footage:
+
+1. No Wing extraction occurs before the audience choice.
+2. Wangdoo and the astronaut react coherently to the drone.
+3. The astronaut never remains inexplicably stationary during immediate danger.
+4. The drone's position is spatially consistent between shots.
+5. Astronaut elbows, wrists, hands, and shoulders behave plausibly.
+6. Every hand that grabs an object visibly contacts that object.
+7. Scout Wing clearly reveals an otherwise hidden mechanism.
+8. The astronaut uses that discovered information to open the door.
+9. The security system reacts to the Wing's detectable energy signature.
+10. The Boost option has been established before the final decision.
+11. Both Wing choices remain available at the end.
+12. The standardized replacement Wing never gets installed in Episode 1.
+13. The factory revelation remains visually understandable.
+14. The final cliffhanger is physically unresolved.
+15. AltWing's purpose is communicated accurately.
+16. The exported video is coherent and playable with synchronized audio.
+
+Do not mark this work as finished if any of these requirements fail.
+
+---
+
+# 14. PRODUCTION AND DELIVERY
+
+Keep the approved organic Wangdoo model.
+
+Keep the independent back-mounted Wing system.
+
+Keep the current black astronaut design, but fix its rigging and animation.
+
+Preserve previous episodes and source branches.
+
+Render a complete low-resolution preview first.
+
+Inspect every important motion sequence, especially:
+
+- 17–27 seconds: Scout Wing.
+- 27–36 seconds: Drone pursuit.
+- 43–52 seconds: Astronaut and retrieval claw.
+- 52–68 seconds: Choice and unresolved extraction.
+
+Fix meaningful problems.
+
+Then render the complete final video.
+
+Output:
+- Vertical 9:16.
+- 1080 × 1920.
+- 30 FPS.
+- H.264 MP4.
+- Approximately 65–68 seconds.
+- Synchronized English narration, subtitles, and cinematic sound.
+
+Deliver:
+
+- `the-last-wing-ep01-the-wrong-wing-corrected.mp4`
+- Updated editable project files.
+- Corrected astronaut motion and IK.
+- Corrected drone choreography.
+- Improved Scout Wing animation.
+- Fixed extraction state machine.
+- Full-episode contact sheet.
+- Critical motion QA samples.
+- Actual final quality-control report.
+- Instagram caption and pinned AltWing comment.
+
+Do not create Episode 2.
+
+Do not modify the live AltWing website.
+
+Do not use paid external services without authorization.
+
+Do not claim the final film is complete unless the exported MP4 is verified.
+
+## FINAL DIRECTOR'S REQUIREMENT
+
+I want a physically understandable, genuinely suspenseful film.
+
+The astronaut must react like a real person protecting Wangdoo.
+
+Wangdoo must use his Wing in a way viewers can clearly understand.
+
+The drone must behave like a real threat in a consistent physical environment.
+
+The Wing must remain attached until the story's final choice is actually resolved.
+
+And the horror should come from the fact that the station is trying to force Wangdoo to accept a Wing he never chose.
+
+**THE AUDIENCE CHOOSES BEFORE THE OUTCOME. NOT AFTER.**
+
+Preserve the story. Fix the logic. Fix the movement. Show the Wing's real effect. Complete Episode 1.

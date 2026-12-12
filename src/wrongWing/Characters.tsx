@@ -5,16 +5,33 @@ import {applyPlush,type Plush,type Emotion} from '../call/face';
 import {applyPerson,type Person} from '../reset/rig';
 import {BACK_ANCHOR,backKitPosition,HARNESS_R,HARNESS_L,type BackControls} from './rigMath';
 export {BACK_ANCHOR,type BackControls} from './rigMath';
-export const Astronaut:React.FC<{actor:Person;onRig?:(r:THREE.Group)=>void}>=({actor,onRig})=>{const root=useModel('polish/astronaut-explorer.glb');useLayoutEffect(()=>{if(!root)return;prepareMaterials(root);if(!root.getObjectByName('ExplorerLampEmitter')){const lamp=new THREE.Group();lamp.name='ExplorerLampEmitter';lamp.position.set(.10,1.43,.153);root.getObjectByName('AstroBody')!.add(lamp);const shell=new THREE.Mesh(new THREE.CylinderGeometry(.020,.023,.028,16),new THREE.MeshStandardMaterial({color:'#26313a',roughness:.55,metalness:.6}));shell.rotation.x=Math.PI/2;lamp.add(shell);const lens=new THREE.Mesh(new THREE.CircleGeometry(.016,16),new THREE.MeshStandardMaterial({color:'#e5e9e8',emissive:'#dbe6e9',emissiveIntensity:.8}));lens.position.z=.015;lamp.add(lens);}applyPerson(root,actor);onRig?.(root);},[root,actor,onRig]);return root?<primitive object={root}/>:null;};
+export function applyAstronaut(root:THREE.Group,actor:Person){
+ applyPerson(root,actor);
+ // Twist around the wrist-to-palm axis, retaining the true palm contact point.
+ for(const side of ['L','R']){
+  const hand=root.getObjectByName('AstroHand'+side)!;
+  hand.quaternion.setFromAxisAngle(new THREE.Vector3(0,-.063,.015).normalize(),actor.pose.crouch&&actor.pose.crouch>1?(side==='R'?.12:-.10):0);
+  if(!hand.getObjectByName('ActualPalmContact'+side)){const p=new THREE.Group();p.name='ActualPalmContact'+side;p.position.set(0,-.063,.015);hand.add(p);}
+ }
+ let panel=root.getObjectByName('EmergencyWristOptions');
+ if(!panel){panel=new THREE.Group();panel.name='EmergencyWristOptions';panel.position.set(0,-.16,.075);const face=new THREE.Mesh(new THREE.BoxGeometry(.095,.13,.018),new THREE.MeshStandardMaterial({color:'#15222b',roughness:.5,metalness:.45}));panel.add(face);for(const side of [-1,1]){const led=new THREE.Mesh(new THREE.BoxGeometry(.025,.060,.006),new THREE.MeshStandardMaterial({color:side<0?'#45d9ff':'#e6bb65',emissive:side<0?'#45d9ff':'#e6bb65',emissiveIntensity:.5}));led.position.set(side*.023,0,.012);panel.add(led);}root.getObjectByName('AstroForearmL')!.add(panel);}
+ panel.visible=(actor.pose.crouch??0)>1;
+ root.updateMatrixWorld(true);
+}
+export const Astronaut:React.FC<{actor:Person;onRig?:(r:THREE.Group)=>void}>=({actor,onRig})=>{const root=useModel('polish/astronaut-explorer.glb');useLayoutEffect(()=>{if(!root)return;prepareMaterials(root);if(!root.getObjectByName('ExplorerLampEmitter')){const lamp=new THREE.Group();lamp.name='ExplorerLampEmitter';lamp.position.set(.10,1.43,.153);root.getObjectByName('AstroBody')!.add(lamp);const shell=new THREE.Mesh(new THREE.CylinderGeometry(.020,.023,.028,16),new THREE.MeshStandardMaterial({color:'#26313a',roughness:.55,metalness:.6}));shell.rotation.x=Math.PI/2;lamp.add(shell);const lens=new THREE.Mesh(new THREE.CircleGeometry(.016,16),new THREE.MeshStandardMaterial({color:'#e5e9e8',emissive:'#dbe6e9',emissiveIntensity:.8}));lens.position.z=.015;lamp.add(lens);}applyAstronaut(root,actor);onRig?.(root);},[root,actor,onRig]);return root?<primitive object={root}/>:null;};
 export function addHarness(root:THREE.Group){
  if(root.getObjectByName('WingSafetyHarness'))return;
  const g=new THREE.Group();g.name='WingSafetyHarness';root.getObjectByName('WangBody')!.add(g);
- const m=new THREE.MeshStandardMaterial({color:'#4b5962',roughness:.90,metalness:.12});
+ const m=new THREE.MeshStandardMaterial({color:'#8c9b9f',roughness:.80,metalness:.25});
  const tube=(name:string,a:number[],b:number[],r:number)=>{const aa=new THREE.Vector3(...a),bb=new THREE.Vector3(...b),v=bb.clone().sub(aa),o=new THREE.Mesh(new THREE.CylinderGeometry(r,r,v.length(),12),m);o.name=name;o.position.copy(aa).lerp(bb,.5);o.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),v.normalize());o.castShadow=true;g.add(o);};
- for(const side of[-1,1]){tube('Rear harness anchor strap '+side,[side*.105,.52,-.255],[side*.105,.61,-.36],.008);tube('Harness pressure mount '+side,[side*.105,.52,-.255],[side*.105,.60,-.257],.009);}
- tube('Safety harness grip bar',[-.20,.61,-.36],[.13,.61,-.36],.009);
+ for(const side of[-1,1]){tube('Rear harness anchor strap '+side,[side*.105,.52,-.255],[side*.105,.59,-.50],.008);tube('Harness pressure mount '+side,[side*.105,.52,-.255],[side*.105,.60,-.257],.009);}
+ tube('Safety harness grip bar',[-.20,.59,-.50],[.35,.59,-.50],.009);
  for(const[n,p]of[['SafetyHarnessGripR',HARNESS_R],['SafetyHarnessGripL',HARNESS_L]]as const){const mark=new THREE.Group();mark.name=n;mark.position.set(...p);g.add(mark);}
  const receiver=new THREE.Group();receiver.name='BodyWingReceiver';receiver.position.set(...BACK_ANCHOR);g.add(receiver);
+ const sw=new THREE.Mesh(new THREE.BoxGeometry(.045,.033,.025),new THREE.MeshStandardMaterial({color:'#b2a685',emissive:'#cb8c43',emissiveIntensity:.25,roughness:.6}));sw.name='BoostCalibrationSwitch';sw.position.set(.13,.68,-.54);g.add(sw);
+ tube('Calibration switch bracket',[.13,.59,-.50],[.13,.68,-.54],.006);
+ for(const side of [-1,1]){const lock=new THREE.Mesh(new THREE.BoxGeometry(.045,.024,.015),new THREE.MeshStandardMaterial({color:'#d9ad62',emissive:'#c39043',emissiveIntensity:.35,roughness:.5,metalness:.65}));lock.name='EngagedMountLock'+side;lock.position.set(side*.070,-.015,-.010);receiver.add(lock);}
+
  const plate=new THREE.Mesh(new THREE.BoxGeometry(.145,.12,.006),new THREE.MeshStandardMaterial({color:'#35434c',roughness:.74,metalness:.45}));plate.name='BodyMountedDockingPlate';receiver.add(plate);
  for(const side of[-1,1]){const socket=new THREE.Mesh(new THREE.CircleGeometry(.010,16),new THREE.MeshStandardMaterial({color:'#070c11',roughness:.95}));socket.position.set(side*.052,0,-.0035);socket.rotation.y=Math.PI;receiver.add(socket);}
 }
@@ -45,13 +62,14 @@ export const Wangdoo:React.FC<{actor:Plush;time:number;controls?:BackControls;ex
   if(!kit.getObjectByName('VacantWingSockets')){const g=new THREE.Group();g.name='VacantWingSockets';const recess=new THREE.Mesh(new THREE.CircleGeometry(.070,40),new THREE.MeshStandardMaterial({color:'#04080c',roughness:.9}));recess.position.set(0,0,-.095);recess.rotation.y=Math.PI;g.add(recess);for(let i=0;i<3;i++){const contact=new THREE.Mesh(new THREE.SphereGeometry(.005,8,6),new THREE.MeshStandardMaterial({color:'#879296',metalness:.8,roughness:.45}));contact.position.set(.035*Math.cos(i*Math.PI*2/3),.035*Math.sin(i*Math.PI*2/3),-.099);g.add(contact);}for(const side of[-1,1]){const ring=new THREE.Mesh(new THREE.TorusGeometry(.033,.006,8,24),new THREE.MeshStandardMaterial({color:'#7b8588',metalness:.75,roughness:.35}));ring.position.set(side*.105,.065,-.092);g.add(ring);const hole=new THREE.Mesh(new THREE.CircleGeometry(.026,24),new THREE.MeshStandardMaterial({color:'#04080c',roughness:.8}));hole.position.set(side*.105,.065,-.093);hole.rotation.y=Math.PI;g.add(hole);}kit.add(g);}
 
   if(!root.getObjectByName('WangdooBackWingRoot')){kit.position.set(...BACK_ANCHOR);kit.name='WangdooBackWingRoot';root.getObjectByName('WangBody')!.add(kit);}
-  if(!root.getObjectByName('MountTravelCouplers')){const travel=new THREE.Group();travel.name='MountTravelCouplers';root.getObjectByName('WangBody')!.add(travel);for(const side of[-1,1]){const rod=new THREE.Mesh(new THREE.CylinderGeometry(.006,.006,1,10),new THREE.MeshStandardMaterial({color:'#65747a',metalness:.75,roughness:.47}));rod.name='TravelRod'+side;travel.add(rod);}}
-  const travel=root.getObjectByName('MountTravelCouplers')!;travel.visible=kitVisible&&!controls.missing&&((controls.pull??0)>.003||(controls.extract??0)>.003);
-  for(const side of[-1,1]){const rod=travel.getObjectByName('TravelRod'+side)!,a=new THREE.Vector3(side*.075,.50,-.258),b=new THREE.Vector3(side*.075+backKitPosition(controls)[0],backKitPosition(controls)[1]-.05,backKitPosition(controls)[2]-.038),d=b.clone().sub(a);rod.position.copy(a).lerp(b,.5);rod.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),d.clone().normalize());rod.scale.set(1,d.length(),1);}
+  // No travel couplers or extraction translation exist in this episode.
+  if(!kit.getObjectByName('OuterWingGrip')){const mark=new THREE.Group();mark.name='OuterWingGrip';mark.position.set(.30,.041,-.016);kit.getObjectByName('BackFeatherR0')!.add(mark);}
   addHarness(root);kit.visible=kitVisible;kit.position.set(...backKitPosition(controls));
   if(controls.missing&&!kit.getObjectByName('MechanicalScrapeMarks')){const marks=new THREE.Group();marks.name='MechanicalScrapeMarks';const material=new THREE.MeshStandardMaterial({color:'#adb8ba',roughness:.93});for(let i=0;i<9;i++){const curve=new THREE.LineCurve3(new THREE.Vector3(-.105+i*.024,-.09+(i%3)*.045,-.087),new THREE.Vector3(-.092+i*.024,-.061+(i%3)*.045,-.089));const line=new THREE.Mesh(new THREE.TubeGeometry(curve,2,.0013,5,false),material);marks.add(line);}kit.add(marks);}
   root.getObjectByName('WingSafetyHarness')!.visible=!controls.missing;
-  applyPlush(root,actor,time,expression);updateBackWings(kit,controls);root.updateMatrixWorld(true);onRig?.(root);
+  applyPlush(root,actor,time,expression);updateBackWings(kit,controls);
+  for(const side of [-1,1]){const lock=root.getObjectByName('EngagedMountLock'+side)as THREE.Mesh;lock.visible=!controls.missing;const material=lock.material as THREE.MeshStandardMaterial;material.emissive.set(controls.forcedExtractionWarning?'#f35a3e':'#c39043');material.emissiveIntensity=controls.forcedExtractionWarning ? .25+1.0*Math.sin(time*15)**8 : .35;}
+  root.updateMatrixWorld(true);onRig?.(root);
  },[root,kit,actor,time,controls,expression,kitVisible,onRig]);
  return root?<primitive object={root}/>:null;
 };

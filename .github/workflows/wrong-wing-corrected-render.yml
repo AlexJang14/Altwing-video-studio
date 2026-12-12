@@ -1,0 +1,140 @@
+name: Render corrected Wrong Wing with unresolved audience decision
+on:
+  push:
+    branches: [codex/ep01-wrong-wing-directors-correction]
+    paths: [docs/wrong-wing-corrected/RENDER-REQUEST.json]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    outputs:
+      mode: ${{ steps.request.outputs.mode }}
+      chunks: ${{ steps.request.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - id: request
+        run: node -e "const fs=require('fs'),r=JSON.parse(fs.readFileSync('docs/wrong-wing-corrected/RENDER-REQUEST.json'));fs.appendFileSync(process.env.GITHUB_OUTPUT,'mode='+r.mode+'\nchunks='+JSON.stringify(Array.from({length:r.mode==='final'?28:14},(_,i)=>i))+'\n')"
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npx tsx scripts/wrong-wing-corrected/checks.ts
+      - run: npx tsx scripts/wrong-wing-corrected/module-clearance.ts
+      - run: npx tsx scripts/wrong-wing-corrected/crew-clearance.ts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wrong-wing-corrected-validation
+          path: |
+            work/wrong-wing-corrected/physical-logic-verification.json
+            work/wrong-wing-corrected/module-clearance-validation.json
+            work/wrong-wing-corrected/crew-clearance-validation.json
+  inspection:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: CHROME_PATH=$(command -v google-chrome) QA_TIMES='[0.6,1.9,10.9,14.8,19.3,20.95,22.75,23.5,25.4,28.1,29.2,30.4,32.4,37.5,39.7,44.8,45.9,46.8,49.1,53.8,57.5,60.4,62.7,65.7,67.7]' node scripts/wrong-wing-corrected/render.mjs qa
+      - run: CHROME_PATH=$(command -v google-chrome) node scripts/wrong-wing-corrected/render.mjs characters
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wrong-wing-corrected-inspection
+          path: work/wrong-wing-corrected/qa/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wrong-wing-corrected-characters
+          path: work/wrong-wing-corrected/characters/
+  render:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.prepare.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+          CHUNK: ${{ matrix.chunk }}
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/wrong-wing-corrected/render.mjs "$MODE" "$CHUNK"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wrong-wing-corrected-chunk-${{ matrix.chunk }}
+          path: work/wrong-wing-corrected/renders/*.mp4
+          compression-level: 0
+  finish:
+    needs: [prepare,inspection,render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Media and contact sheet tools
+        run: |
+          if [ ! -x /usr/bin/ffmpeg ]; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
+          python3 -m venv /tmp/corrected-wing-tools
+          /tmp/corrected-wing-tools/bin/pip install pillow==11.3.0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: wrong-wing-corrected-chunk-*
+          merge-multiple: true
+          path: work/wrong-wing-corrected/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: wrong-wing-corrected-validation
+          path: work/wrong-wing-corrected
+      - uses: actions/download-artifact@v4
+        with:
+          name: wrong-wing-corrected-inspection
+          path: work/wrong-wing-corrected/qa
+      - uses: actions/download-artifact@v4
+        with:
+          name: wrong-wing-corrected-characters
+          path: work/wrong-wing-corrected/characters
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          python3 scripts/wrong-wing-corrected/assemble.py "$MODE"
+          /tmp/corrected-wing-tools/bin/python scripts/wrong-wing-corrected/contact-sheet.py "$MODE"
+          python3 scripts/wrong-wing-corrected/media-check.py "$MODE"
+          python3 -m http.server 8150 --directory work/wrong-wing-corrected/deliverables --bind 127.0.0.1 > /tmp/corrected-wing-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/wrong-wing-corrected/playback.mjs "$MODE"
+          cp work/wrong-wing-corrected/*verification.json work/wrong-wing-corrected/*clearance-validation.json work/wrong-wing-corrected/deliverables/
+          cp -r work/wrong-wing-corrected/qa work/wrong-wing-corrected/deliverables/qa
+          cp -r work/wrong-wing-corrected/characters work/wrong-wing-corrected/deliverables/characters
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: corrected-wrong-wing-critical-motion-${{ needs.prepare.outputs.mode }}
+          path: work/wrong-wing-corrected/action-review-${{ needs.prepare.outputs.mode }}/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Episode1-The-Wrong-Wing-Corrected-${{ needs.prepare.outputs.mode }}
+          path: work/wrong-wing-corrected/deliverables/
+          compression-level: 0

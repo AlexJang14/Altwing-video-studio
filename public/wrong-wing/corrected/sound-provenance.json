@@ -1,0 +1,37 @@
+{
+  "duration": 68,
+  "score": "Original deterministic NumPy score and foley; existing exact three-click and greeting motifs",
+  "voiceRoles": {
+    "narrator": "Kokoro am_michael",
+    "station": "Kokoro af_sarah"
+  },
+  "voiceLicense": "Apache-2.0 model / MIT runtime; stock voices, no cloning or payment",
+  "motifSHA256": "0279ceeb302f0475c8db698a914be3b8196ec4d9d7ee1e380acafe83f27b2820",
+  "singleDronePulse": 29.1,
+  "coverImpact": 29.16,
+  "boostIgnition": [
+    13.25,
+    15.25
+  ],
+  "panelOpening": [
+    22.5,
+    22.98
+  ],
+  "releasePull": [
+    23.2,
+    23.65
+  ],
+  "doorOpening": [
+    23.85,
+    24.75
+  ],
+  "clawGrip": [
+    45.25,
+    45.7
+  ],
+  "extractionFoley": false,
+  "installationFoley": false,
+  "blackCut": 67.82,
+  "lastArmingRelayOnBlack": 67.845,
+  "humanAudioAudition": false
+}
