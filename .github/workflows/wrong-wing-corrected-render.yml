@@ -27,6 +27,7 @@ jobs:
       - run: npx tsx scripts/wrong-wing-corrected/checks.ts
       - run: npx tsx scripts/wrong-wing-corrected/module-clearance.ts
       - run: npx tsx scripts/wrong-wing-corrected/crew-clearance.ts
+      - run: npx tsx scripts/wrong-wing-corrected/replacement-suit-clearance.ts
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -35,6 +36,7 @@ jobs:
             work/wrong-wing-corrected/physical-logic-verification.json
             work/wrong-wing-corrected/module-clearance-validation.json
             work/wrong-wing-corrected/crew-clearance-validation.json
+            work/wrong-wing-corrected/replacement-suit-clearance-validation.json
   inspection:
     needs: prepare
     runs-on: ubuntu-24.04

@@ -18,7 +18,7 @@ export function replacementPose(w:Plush,t:number){
  // Stops beside/outside the occupied docking envelope, never installs or snaps in.
  const offset= new THREE.Vector3(...hold).lerp(new THREE.Vector3(-1.0,.55,-.55),advance);
  const p=bodyPoint(w,[offset.x,.55+offset.y,-.245+offset.z]);
- const q=bodyQuaternion(w).multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,1,0),.40*(1-advance)));
+ const q=bodyQuaternion(w).multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,1,0),-.72-.15*(1-advance)));
  const point=(v:V3)=>new THREE.Vector3(...v).applyQuaternion(q).add(new THREE.Vector3(...p)).toArray()as V3;
  return{p,q,advance,snap:0,docking:point([0,0,.08]),guard:point([-.20,.30,-.06]),carrier:point([0,.20,-.12])};
 }
