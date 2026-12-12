@@ -147,7 +147,7 @@ export function camera(raw:number):Shot {
  if(raw<59.4)return{p:blendV([-1.7,1.26,-8.15],[-.65,8.7,-6.7],ramp(raw,58,59.4)),look:blendV([-1.04,1,-9.12],[0,10.5,-20.8],ramp(raw,58,59.4)),fov:80};
  if(raw<61.75)return{p:blendV([-2.8,6.55,-9.9],[-1.8,6.20,-10.2],ramp(raw,59.4,61.75)),look:blendV([-1.4,5.1,-16],[0,5.05,-16],ramp(raw,59.4,61.75)),fov:70};
  if(raw<64)return{p:blendV([6.4,6.15,-8.2],[5.8,5.9,-8.7],ramp(raw,61.75,64)),look:[3.8,4.80,-16.2],fov:72};
- if(raw<65)return{p:blendV([-2.05,1.65,-12.0],[-2.05,1.45,-11.6],ramp(raw,64,67.82)),look:[-1.05,1.00,-9.0],fov:73};
+ if(raw<65)return{p:blendV([-2.05,1.65,-12.0],[-2.05,1.45,-11.6],ramp(raw,64,67.82)),look:[-1.05,1.00,-9.0],fov:80};
  if(raw<66.2)return{p:[.58,.94,-8.19],look:[w.p[0],.71,w.p[2]],fov:48};
- return{p:blendV([-2.05,1.65,-12.0],[-2.05,1.45,-11.6],ramp(raw,64,67.82)),look:[-1.05,1.00,-9.0],fov:73};
+ return{p:blendV([-2.05,1.65,-12.0],[-2.05,1.45,-11.6],ramp(raw,64,67.82)),look:[-1.05,1.00,-9.0],fov:80};
 }

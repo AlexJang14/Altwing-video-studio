@@ -14,9 +14,9 @@ export function kitPoint(w:Plush,c:BackControls,p:V3):V3{const k=backKitPosition
 export const HARNESS_R:V3=[.30,.59,-.50],HARNESS_L:V3=[-.18,.61,-.36];
 export function replacementPose(w:Plush,t:number){
  const arrive=ramp(t,48.1,50.2),advance=ramp(t,64,67.7);
- const hold:V3=[-1.40+.20*arrive,1.65-.50*arrive,-.75];
+ const hold:V3=[1.45-.20*arrive,1.70-.25*arrive,-.90];
  // Stops beside/outside the occupied docking envelope, never installs or snaps in.
- const offset= new THREE.Vector3(...hold).lerp(new THREE.Vector3(-1.0,.55,-.55),advance);
+ const offset= new THREE.Vector3(...hold).lerp(new THREE.Vector3(.80,.85,-.60),advance);
  const p=bodyPoint(w,[offset.x,.55+offset.y,-.245+offset.z]);
  const q=bodyQuaternion(w).multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,1,0),-.72-.15*(1-advance)));
  const point=(v:V3)=>new THREE.Vector3(...v).applyQuaternion(q).add(new THREE.Vector3(...p)).toArray()as V3;

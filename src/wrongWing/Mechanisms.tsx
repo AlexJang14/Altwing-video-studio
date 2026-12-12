@@ -43,7 +43,7 @@ export function RetrievalMechanism({time,rig}:{time:number;rig:THREE.Group|null}
 }
 export function StandardWing({time,p,q,scale=1,onRig}:{time:number;p:V3;q:THREE.Quaternion;scale?:number;onRig?:(r:THREE.Group)=>void}){const root=useModel('wrong-wing/standard-wing.glb');useLayoutEffect(()=>{if(!root)return;prepareMaterials(root);root.position.set(...p);root.quaternion.copy(q);root.scale.setScalar(scale);root.getObjectByName('StandardDockingCarriage')!.position.z=0;root.updateMatrixWorld(true);onRig?.(root);},[root,p,q,scale,time,onRig]);return root?<primitive object={root}/>:null;}
 export function ReplacementMechanism({time}:{time:number}){const t=storyTime(time),b=blocking(time),m=replacementPose(b.w,t);if(t<48.1)return null;
- const base:V3=[-.95,2.93,-10.82],joint:V3=blendV([-1.35,2.47,-10.55],[-1.65,1.65,-10.00],ramp(t,48.1,67.7)),tip=m.carrier;
+ const base:V3=[-.95,2.93,-10.82],joint:V3=blendV([-1.55,2.50,-10.90],[-1.75,2.12,-10.45],ramp(t,48.1,67.7)),tip=m.carrier;
  return <group name="ForcedReplacementArm"><ArticulatedArm base={base} joint={joint} tip={tip} orientation={m.q} name="ReplacementCarrierLink"><Box p={[0,-.15,.015]} s={[.16,.30,.055]} color={dark}/><Box p={[0,-.20,.055]} s={[.15,.045,.16]} color={steel}/></ArticulatedArm>
  <StandardWing time={t} p={m.p} q={m.q}/>
  <group position={m.p} quaternion={m.q}><Line3D points={[[0,.20,-.12],[-.20,.20,-.12],[-.20,.30,-.06]]} radius={.011} color={steel} glow={0}/><Orb p={[-.20,.30,-.06]} s={[.022,.016,.016]} color={dark}/></group>

@@ -123,6 +123,7 @@ jobs:
         run: |
           python3 scripts/wrong-wing-corrected/assemble.py "$MODE"
           /tmp/corrected-wing-tools/bin/python scripts/wrong-wing-corrected/contact-sheet.py "$MODE"
+          python3 scripts/wrong-wing-corrected/critical-motion.py "$MODE"
           python3 scripts/wrong-wing-corrected/media-check.py "$MODE"
           python3 -m http.server 8150 --directory work/wrong-wing-corrected/deliverables --bind 127.0.0.1 > /tmp/corrected-wing-http.log 2>&1 &
           CHROME_PATH=$(command -v google-chrome) node scripts/wrong-wing-corrected/playback.mjs "$MODE"
