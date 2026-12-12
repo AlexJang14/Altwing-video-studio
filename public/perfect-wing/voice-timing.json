@@ -1,0 +1,178 @@
+[
+  {
+    "at": 0.06,
+    "end": 4.526208333333333,
+    "limit": 4.97,
+    "text": "Perfect Wings for anyone. So why did everyone leave with the same one?",
+    "role": "narrator",
+    "file": "voice/00-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.04,
+    "sha256": "5f21dcebc186d2b8d3dbd5ca2b686046adf59d230534480e634e3c4d3a50cdfc"
+  },
+  {
+    "at": 5.25,
+    "end": 8.971041666666666,
+    "limit": 9.94,
+    "text": "Then Wangdoo received a message from someone who had lost theirs.",
+    "role": "narrator",
+    "file": "voice/01-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.04,
+    "sha256": "835d1017eca5bdfe88b9968fe70a89da12f74326a30f6d38385839d251703312"
+  },
+  {
+    "at": 10.17,
+    "end": 11.305583333333333,
+    "limit": 11.86,
+    "text": "They came to help.",
+    "role": "narrator",
+    "file": "voice/02-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.02,
+    "sha256": "38282b902af28bb4b08b0692218750ba6baba5f30ce9611f42ccd4dc5a0a62ae"
+  },
+  {
+    "at": 12.1,
+    "end": 14.463458333333334,
+    "limit": 15.87,
+    "text": "Luckily, he'd learned to use his Scout Wing.",
+    "role": "narrator",
+    "file": "voice/03-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.02,
+    "sha256": "6fba658f8ef5b6ac2e10bded335eba92e8d4423db36c5556ed25f12cab092624"
+  },
+  {
+    "at": 16.02,
+    "end": 18.382291666666667,
+    "limit": 19.63,
+    "text": "The scan found what the door was hiding.",
+    "role": "narrator",
+    "file": "voice/04-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.02,
+    "sha256": "2693e64c271883d2ba9f7bc77935a1aa2ddb974bc81034179970c275881ef3ed"
+  },
+  {
+    "at": 20.96,
+    "end": 23.145083333333336,
+    "limit": 24.0,
+    "text": "But the station wasn't looking for people.",
+    "role": "narrator",
+    "file": "voice/05-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.02,
+    "sha256": "89b0657a82e2a9ae2735be9ee2d72e88004e7f3dffe43fbcb8647dd743bee636"
+  },
+  {
+    "at": 24.35,
+    "end": 25.769625,
+    "limit": 26.72,
+    "text": "It was looking for Wings.",
+    "role": "narrator",
+    "file": "voice/06-narrator.wav",
+    "voice": "am_michael",
+    "speed": 0.98,
+    "sha256": "d2e8c14e26ad0e1a0b96a9b32afab54ce2d050cd3602e129ffcd8c8f0694087c"
+  },
+  {
+    "at": 30.2,
+    "end": 32.283791666666666,
+    "limit": 33.35,
+    "text": "Someone had already taken his Wing.",
+    "role": "narrator",
+    "file": "voice/07-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "298c23b0d8fbf94e8bf3c37da36d83d9ddc48b61a30b463e2795852f0567427b"
+  },
+  {
+    "at": 34.06,
+    "end": 36.62675,
+    "limit": 37.65,
+    "text": "The warning was clear. Don't let it choose.",
+    "role": "narrator",
+    "file": "voice/08-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "ba5425dd3bf6871016b523eade5b59406a69dcc1d02a3806c53eadb8b8f00a14"
+  },
+  {
+    "at": 39.08,
+    "end": 42.853375,
+    "limit": 42.94,
+    "text": "The clamp caught his Wing. His explorer reached the controls.",
+    "role": "narrator",
+    "file": "voice/09-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.03,
+    "sha256": "e06f0e6998c9ce2ccfa54ed888c95f6e94f52d43d9aa4af40c2814f0fd702154"
+  },
+  {
+    "at": 43.22,
+    "end": 44.80141666666667,
+    "limit": 45.65,
+    "text": "We've found your perfect match.",
+    "role": "station",
+    "file": "voice/10-station.wav",
+    "voice": "af_sarah",
+    "speed": 0.96,
+    "sha256": "00ef4bfdf10e4a6fb9cc279b6c74f015de910f598807c4faa68e7ad652085ea3"
+  },
+  {
+    "at": 46.14,
+    "end": 47.36375,
+    "limit": 47.58,
+    "text": "Replacement ready.",
+    "role": "station",
+    "file": "voice/11-station.wav",
+    "voice": "af_sarah",
+    "speed": 0.94,
+    "sha256": "a807ae75d5b831aa09d9b4f2b7d3188ba3cf06f89b52e465270ae99a1c458b1c"
+  },
+  {
+    "at": 49.08,
+    "end": 52.44470833333333,
+    "limit": 53.95,
+    "text": "Lose his Wing... or risk a Boost he'd never mastered?",
+    "role": "narrator",
+    "file": "voice/12-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "f733fd6812a8109d89fa43ffaa72e8d0e0db1a4d3c43f2c61f34cde5c8f242e4"
+  },
+  {
+    "at": 56.08,
+    "end": 58.867125,
+    "limit": 59.55,
+    "text": "Every unique Wing became the same gray answer.",
+    "role": "narrator",
+    "file": "voice/13-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "c5972c7b95fe663c6141a6f9d8562b63dd1cbd9c62de338bd86db7893f945df7"
+  },
+  {
+    "at": 60.72,
+    "end": 62.15558333333333,
+    "limit": 62.2,
+    "text": "A place... for Wangdoo.",
+    "role": "narrator",
+    "file": "voice/14-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.13,
+    "sha256": "d66bd2fe47e4fc1a9c99601d1f2fbf4fd169c91de5d5436fd07c642a4a283502"
+  },
+  {
+    "at": 62.3,
+    "end": 63.56295833333333,
+    "limit": 64.48,
+    "text": "We've been waiting for you.",
+    "role": "station",
+    "file": "voice/15-station.wav",
+    "voice": "af_sarah",
+    "speed": 0.94,
+    "sha256": "5c91643721dc1969abe2c4b5eb0368d0d6a9f94b1b48d6d27a87013212245855"
+  }
+]

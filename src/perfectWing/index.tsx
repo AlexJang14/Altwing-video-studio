@@ -1,0 +1,2 @@
+import React from 'react';import {registerRoot,Composition} from 'remotion';import {PerfectWingFilm}from'./Film';import {CharacterInspection}from'./Inspection';
+const Root=()=> <><Composition id="The-Perfect-Wing-Episode1" component={PerfectWingFilm} durationInFrames={1950} fps={30} width={1080} height={1920}/><Composition id="Perfect-Wing-Character-Inspection" component={CharacterInspection} durationInFrames={180} fps={30} width={1080} height={1350}/></>;registerRoot(Root);

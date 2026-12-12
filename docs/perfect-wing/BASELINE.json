@@ -1,0 +1,21 @@
+{
+  "state": "IMPLEMENTING_NEW_NARRATED_FORMAT",
+  "branch": "codex/ep01-the-perfect-wing",
+  "preservedPreviousSource": "a16c8f8c36746085d132ce60e0464ef7e33110a1",
+  "previousFilm": "work/wrong-wing-corrected/deliverables/the-last-wing-ep01-the-wrong-wing-corrected.mp4",
+  "referenceReelAvailable": false,
+  "referenceReelReviewed": false,
+  "referenceImage": "Earlier supplied four-view character artwork in conversation; organic model retained",
+  "duration": 65,
+  "frames": 1950,
+  "protectedSHA256": {
+    "public/signal/wangdoo-preferred-organic-locked.glb": "12f04a2862b487397a0d84cf77ebdc7a174e5bdf54b1ce8e2e0f42d1b159142b",
+    "public/polish/astronaut-explorer.glb": "b61b416f26005366c81e15ac052b7c0f86cbf63cd7692cd16f98ffb1b238ba5a",
+    "src/call/face.ts": "e6309eb896aecebab3338576c0dc4f4e91e2f7401a7d7563b9cd34ac99d14644",
+    "src/reset/rig.ts": "e3727fd3eb8f9d65bcf648cfe57d8f520b82f2142ca28e128c628f3dd4b3f6c3",
+    "public/polish/wangdoo-curved-back-wings.glb": "8e2dd3a83eb7d29c6010ed46218cfeefb458427387f5a0d02092c3e408f61b74"
+  },
+  "noPaidService": true,
+  "noLiveAltWingChange": true,
+  "episode2Animation": false
+}

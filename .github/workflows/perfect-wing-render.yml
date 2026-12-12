@@ -1,0 +1,135 @@
+name: Render narrated Perfect Wing episode
+on:
+  push:
+    branches: [codex/ep01-the-perfect-wing]
+    paths: [docs/perfect-wing/RENDER-REQUEST.json]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    outputs:
+      mode: ${{ steps.request.outputs.mode }}
+      chunks: ${{ steps.request.outputs.chunks }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - id: request
+        run: node -e "const fs=require('fs'),r=JSON.parse(fs.readFileSync('docs/perfect-wing/RENDER-REQUEST.json'));fs.appendFileSync(process.env.GITHUB_OUTPUT,'mode='+r.mode+'\nchunks='+JSON.stringify(Array.from({length:r.mode==='final'?26:13},(_,i)=>i))+'\n')"
+      - run: npm ci --no-audit --no-fund
+      - run: npm run typecheck
+      - run: npx tsx scripts/perfect-wing/checks.ts
+      - run: npx tsx scripts/perfect-wing/clearance.ts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perfect-wing-validation
+          path: work/perfect-wing/*verification.json
+  inspection:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: CHROME_PATH=$(command -v google-chrome) node scripts/perfect-wing/render.mjs qa
+      - run: CHROME_PATH=$(command -v google-chrome) node scripts/perfect-wing/render.mjs characters
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perfect-wing-inspection
+          path: work/perfect-wing/qa/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perfect-wing-characters
+          path: work/perfect-wing/characters/
+  render:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: ${{ fromJSON(needs.prepare.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+          CHUNK: ${{ matrix.chunk }}
+        run: CHROME_PATH=$(command -v google-chrome) node scripts/perfect-wing/render.mjs "$MODE" "$CHUNK"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: perfect-wing-chunk-${{ matrix.chunk }}
+          path: work/perfect-wing/renders/*.mp4
+          compression-level: 0
+  finish:
+    needs: [prepare,inspection,render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Media and contact sheet tools
+        run: |
+          if [ ! -x /usr/bin/ffmpeg ]; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
+          python3 -m venv /tmp/perfect-wing-tools
+          /tmp/perfect-wing-tools/bin/pip install pillow==11.3.0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: perfect-wing-chunk-*
+          merge-multiple: true
+          path: work/perfect-wing/segments-${{ needs.prepare.outputs.mode }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: perfect-wing-validation
+          path: work/perfect-wing
+      - uses: actions/download-artifact@v4
+        with:
+          name: perfect-wing-inspection
+          path: work/perfect-wing/qa
+      - uses: actions/download-artifact@v4
+        with:
+          name: perfect-wing-characters
+          path: work/perfect-wing/characters
+      - env:
+          MODE: ${{ needs.prepare.outputs.mode }}
+        run: |
+          python3 scripts/perfect-wing/assemble.py "$MODE"
+          /tmp/perfect-wing-tools/bin/python scripts/perfect-wing/contact-sheet.py "$MODE"
+          python3 scripts/perfect-wing/critical-motion.py "$MODE"
+          python3 scripts/perfect-wing/media-check.py "$MODE"
+          python3 -m http.server 8150 --directory work/perfect-wing/deliverables --bind 127.0.0.1 > /tmp/perfect-wing-http.log 2>&1 &
+          CHROME_PATH=$(command -v google-chrome) node scripts/perfect-wing/playback.mjs "$MODE"
+          cp work/perfect-wing/*verification.json work/perfect-wing/deliverables/
+          cp -r work/perfect-wing/qa work/perfect-wing/deliverables/qa
+          cp -r work/perfect-wing/characters work/perfect-wing/deliverables/characters
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Perfect-Wing-critical-motion-${{ needs.prepare.outputs.mode }}
+          path: work/perfect-wing/action-review-${{ needs.prepare.outputs.mode }}/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Episode1-The-Perfect-Wing-${{ needs.prepare.outputs.mode }}
+          path: work/perfect-wing/deliverables/
+          compression-level: 0

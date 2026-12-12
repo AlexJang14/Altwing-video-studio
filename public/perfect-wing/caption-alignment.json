@@ -1,0 +1,1013 @@
+{
+  "method": "Grammar-assisted local Vosk timestamps from the actual complete generated WAVs. Expected-cue grammar is used; this is not independent transcript validation. Unknown or missing positions would be explicitly interpolated; none were required in this run.",
+  "model": "vosk-model-small-en-us-0.15",
+  "source": "https://alphacephei.com/vosk/models",
+  "modelLicense": "Apache-2.0",
+  "humanAudioListening": false,
+  "cues": [
+    {
+      "voiceFile": "voice/00-narrator.wav",
+      "voiceSHA256": "5f21dcebc186d2b8d3dbd5ca2b686046adf59d230534480e634e3c4d3a50cdfc",
+      "expectedExpandedTokens": [
+        "perfect",
+        "wings",
+        "for",
+        "anyone",
+        "so",
+        "why",
+        "did",
+        "everyone",
+        "leave",
+        "with",
+        "the",
+        "same",
+        "one"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.48,
+          "start": 0.03,
+          "word": "perfect"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.87,
+          "start": 0.48,
+          "word": "wings"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.05,
+          "start": 0.87,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.62,
+          "start": 1.05,
+          "word": "anyone"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.19,
+          "start": 1.95,
+          "word": "so"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.49,
+          "start": 2.19,
+          "word": "why"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.67,
+          "start": 2.49,
+          "word": "did"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.18,
+          "start": 2.67,
+          "word": "everyone"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.54,
+          "start": 3.18,
+          "word": "leave"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.69,
+          "start": 3.54,
+          "word": "with"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.78,
+          "start": 3.69,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.2,
+          "start": 3.78,
+          "word": "same"
+        },
+        {
+          "conf": 1.0,
+          "end": 4.47,
+          "start": 4.2,
+          "word": "one"
+        }
+      ],
+      "matchedTokenCount": 13,
+      "expandedTokenCount": 13,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/01-narrator.wav",
+      "voiceSHA256": "835d1017eca5bdfe88b9968fe70a89da12f74326a30f6d38385839d251703312",
+      "expectedExpandedTokens": [
+        "then",
+        "one",
+        "do",
+        "received",
+        "a",
+        "message",
+        "from",
+        "someone",
+        "who",
+        "had",
+        "lost",
+        "theirs"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.0,
+          "word": "then"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.57,
+          "start": 0.27,
+          "word": "one"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.93,
+          "start": 0.63,
+          "word": "do"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.47,
+          "start": 1.02,
+          "word": "received"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 1.47,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.04,
+          "start": 1.5,
+          "word": "message"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.22,
+          "start": 2.04,
+          "word": "from"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.64,
+          "start": 2.22,
+          "word": "someone"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.76,
+          "start": 2.64,
+          "word": "who"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.88,
+          "start": 2.76,
+          "word": "had"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.27,
+          "start": 2.88,
+          "word": "lost"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.66,
+          "start": 3.27,
+          "word": "theirs"
+        }
+      ],
+      "matchedTokenCount": 12,
+      "expandedTokenCount": 12,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/02-narrator.wav",
+      "voiceSHA256": "38282b902af28bb4b08b0692218750ba6baba5f30ce9611f42ccd4dc5a0a62ae",
+      "expectedExpandedTokens": [
+        "they",
+        "came",
+        "to",
+        "help"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.21,
+          "start": 0.0,
+          "word": "they"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.54,
+          "start": 0.21,
+          "word": "came"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.54,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.08,
+          "start": 0.66,
+          "word": "help"
+        }
+      ],
+      "matchedTokenCount": 4,
+      "expandedTokenCount": 4,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/03-narrator.wav",
+      "voiceSHA256": "6fba658f8ef5b6ac2e10bded335eba92e8d4423db36c5556ed25f12cab092624",
+      "expectedExpandedTokens": [
+        "luckily",
+        "he'd",
+        "learned",
+        "to",
+        "use",
+        "his",
+        "scout",
+        "wing"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.57,
+          "start": 0.03,
+          "word": "luckily"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.84,
+          "start": 0.63,
+          "word": "he'd"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.11,
+          "start": 0.84,
+          "word": "learned"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 1.11,
+          "word": "to"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.47,
+          "start": 1.2,
+          "word": "use"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.59,
+          "start": 1.47,
+          "word": "his"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.95,
+          "start": 1.59,
+          "word": "scout"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.31,
+          "start": 1.95,
+          "word": "wing"
+        }
+      ],
+      "matchedTokenCount": 8,
+      "expandedTokenCount": 8,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/04-narrator.wav",
+      "voiceSHA256": "2693e64c271883d2ba9f7bc77935a1aa2ddb974bc81034179970c275881ef3ed",
+      "expectedExpandedTokens": [
+        "the",
+        "scan",
+        "found",
+        "what",
+        "the",
+        "door",
+        "was",
+        "hiding"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.12,
+          "start": 0.0,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.66,
+          "start": 0.12,
+          "word": "scan"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.02,
+          "start": 0.66,
+          "word": "found"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 1.02,
+          "word": "what"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.32,
+          "start": 1.2,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.68,
+          "start": 1.32,
+          "word": "door"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.86,
+          "start": 1.68,
+          "word": "was"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.34,
+          "start": 1.86,
+          "word": "hiding"
+        }
+      ],
+      "matchedTokenCount": 8,
+      "expandedTokenCount": 8,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/05-narrator.wav",
+      "voiceSHA256": "89b0657a82e2a9ae2735be9ee2d72e88004e7f3dffe43fbcb8647dd743bee636",
+      "expectedExpandedTokens": [
+        "but",
+        "the",
+        "station",
+        "wasn't",
+        "looking",
+        "for",
+        "people"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.15,
+          "start": 0.03,
+          "word": "but"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.24,
+          "start": 0.15,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.81,
+          "start": 0.24,
+          "word": "station"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 0.81,
+          "word": "wasn't"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 1.2,
+          "word": "looking"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.65,
+          "start": 1.5,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.16,
+          "start": 1.65,
+          "word": "people"
+        }
+      ],
+      "matchedTokenCount": 7,
+      "expandedTokenCount": 7,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/06-narrator.wav",
+      "voiceSHA256": "d2e8c14e26ad0e1a0b96a9b32afab54ce2d050cd3602e129ffcd8c8f0694087c",
+      "expectedExpandedTokens": [
+        "it",
+        "was",
+        "looking",
+        "for",
+        "wings"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.15,
+          "start": 0.03,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.15,
+          "word": "was"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.6,
+          "start": 0.27,
+          "word": "looking"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.78,
+          "start": 0.6,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.35,
+          "start": 0.78,
+          "word": "wings"
+        }
+      ],
+      "matchedTokenCount": 5,
+      "expandedTokenCount": 5,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/07-narrator.wav",
+      "voiceSHA256": "298c23b0d8fbf94e8bf3c37da36d83d9ddc48b61a30b463e2795852f0567427b",
+      "expectedExpandedTokens": [
+        "someone",
+        "had",
+        "already",
+        "taken",
+        "his",
+        "wing"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.48,
+          "start": 0.06,
+          "word": "someone"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.48,
+          "word": "had"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.14,
+          "start": 0.72,
+          "word": "already"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.53,
+          "start": 1.14,
+          "word": "taken"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.68,
+          "start": 1.53,
+          "word": "his"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.04,
+          "start": 1.68,
+          "word": "wing"
+        }
+      ],
+      "matchedTokenCount": 6,
+      "expandedTokenCount": 6,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/08-narrator.wav",
+      "voiceSHA256": "ba5425dd3bf6871016b523eade5b59406a69dcc1d02a3806c53eadb8b8f00a14",
+      "expectedExpandedTokens": [
+        "the",
+        "warning",
+        "was",
+        "clear",
+        "don't",
+        "let",
+        "it",
+        "choose"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.12,
+          "start": 0.0,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.57,
+          "start": 0.12,
+          "word": "warning"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.75,
+          "start": 0.57,
+          "word": "was"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.26,
+          "start": 0.75,
+          "word": "clear"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.71,
+          "start": 1.47,
+          "word": "don't"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.86,
+          "start": 1.71,
+          "word": "let"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.92,
+          "start": 1.86,
+          "word": "it"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.52,
+          "start": 1.92,
+          "word": "choose"
+        }
+      ],
+      "matchedTokenCount": 8,
+      "expandedTokenCount": 8,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/09-narrator.wav",
+      "voiceSHA256": "e06f0e6998c9ce2ccfa54ed888c95f6e94f52d43d9aa4af40c2814f0fd702154",
+      "expectedExpandedTokens": [
+        "the",
+        "clamp",
+        "caught",
+        "his",
+        "wing",
+        "his",
+        "explorer",
+        "reached",
+        "the",
+        "controls"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.12,
+          "start": 0.0,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.12,
+          "word": "clamp"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.75,
+          "start": 0.51,
+          "word": "caught"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.87,
+          "start": 0.75,
+          "word": "his"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.29,
+          "start": 0.87,
+          "word": "wing"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.83,
+          "start": 1.62,
+          "word": "his"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.52,
+          "start": 1.83,
+          "word": "explorer"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.85,
+          "start": 2.52,
+          "word": "reached"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.94,
+          "start": 2.85,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.72,
+          "start": 2.94,
+          "word": "controls"
+        }
+      ],
+      "matchedTokenCount": 10,
+      "expandedTokenCount": 10,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/10-station.wav",
+      "voiceSHA256": "00ef4bfdf10e4a6fb9cc279b6c74f015de910f598807c4faa68e7ad652085ea3",
+      "expectedExpandedTokens": [
+        "we've",
+        "found",
+        "your",
+        "perfect",
+        "match"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.27,
+          "start": 0.03,
+          "word": "we've"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.27,
+          "word": "found"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.63,
+          "start": 0.51,
+          "word": "your"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.05,
+          "start": 0.63,
+          "word": "perfect"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.53,
+          "start": 1.05,
+          "word": "match"
+        }
+      ],
+      "matchedTokenCount": 5,
+      "expandedTokenCount": 5,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/11-station.wav",
+      "voiceSHA256": "a807ae75d5b831aa09d9b4f2b7d3188ba3cf06f89b52e465270ae99a1c458b1c",
+      "expectedExpandedTokens": [
+        "replacement",
+        "ready"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.72,
+          "start": 0.03,
+          "word": "replacement"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.14,
+          "start": 0.72,
+          "word": "ready"
+        }
+      ],
+      "matchedTokenCount": 2,
+      "expandedTokenCount": 2,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/12-narrator.wav",
+      "voiceSHA256": "f733fd6812a8109d89fa43ffaa72e8d0e0db1a4d3c43f2c61f34cde5c8f242e4",
+      "expectedExpandedTokens": [
+        "lose",
+        "his",
+        "wing",
+        "or",
+        "risk",
+        "a",
+        "boost",
+        "he'd",
+        "never",
+        "mastered"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.36,
+          "start": 0.06,
+          "word": "lose"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.51,
+          "start": 0.36,
+          "word": "his"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.93,
+          "start": 0.51,
+          "word": "wing"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.47,
+          "start": 1.23,
+          "word": "or"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.8,
+          "start": 1.47,
+          "word": "risk"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.86,
+          "start": 1.8,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.28,
+          "start": 1.86,
+          "word": "boost"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.43,
+          "start": 2.28,
+          "word": "he'd"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.7,
+          "start": 2.43,
+          "word": "never"
+        },
+        {
+          "conf": 1.0,
+          "end": 3.33,
+          "start": 2.7,
+          "word": "mastered"
+        }
+      ],
+      "matchedTokenCount": 10,
+      "expandedTokenCount": 10,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/13-narrator.wav",
+      "voiceSHA256": "c5972c7b95fe663c6141a6f9d8562b63dd1cbd9c62de338bd86db7893f945df7",
+      "expectedExpandedTokens": [
+        "every",
+        "unique",
+        "wing",
+        "became",
+        "the",
+        "same",
+        "gray",
+        "answer"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.3,
+          "start": 0.03,
+          "word": "every"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.69,
+          "start": 0.3,
+          "word": "unique"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.02,
+          "start": 0.69,
+          "word": "wing"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.41,
+          "start": 1.02,
+          "word": "became"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.5,
+          "start": 1.41,
+          "word": "the"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.89,
+          "start": 1.5,
+          "word": "same"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.22,
+          "start": 1.89,
+          "word": "gray"
+        },
+        {
+          "conf": 1.0,
+          "end": 2.79,
+          "start": 2.22,
+          "word": "answer"
+        }
+      ],
+      "matchedTokenCount": 8,
+      "expandedTokenCount": 8,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/14-narrator.wav",
+      "voiceSHA256": "d66bd2fe47e4fc1a9c99601d1f2fbf4fd169c91de5d5436fd07c642a4a283502",
+      "expectedExpandedTokens": [
+        "a",
+        "place",
+        "for",
+        "one",
+        "do"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.12,
+          "start": 0.03,
+          "word": "a"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.6,
+          "start": 0.12,
+          "word": "place"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.81,
+          "start": 0.63,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.05,
+          "start": 0.81,
+          "word": "one"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.41,
+          "start": 1.11,
+          "word": "do"
+        }
+      ],
+      "matchedTokenCount": 5,
+      "expandedTokenCount": 5,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    },
+    {
+      "voiceFile": "voice/15-station.wav",
+      "voiceSHA256": "5c91643721dc1969abe2c4b5eb0368d0d6a9f94b1b48d6d27a87013212245855",
+      "expectedExpandedTokens": [
+        "we've",
+        "been",
+        "waiting",
+        "for",
+        "you"
+      ],
+      "actualASRWords": [
+        {
+          "conf": 1.0,
+          "end": 0.21,
+          "start": 0.03,
+          "word": "we've"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.36,
+          "start": 0.21,
+          "word": "been"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.75,
+          "start": 0.36,
+          "word": "waiting"
+        },
+        {
+          "conf": 1.0,
+          "end": 0.87,
+          "start": 0.75,
+          "word": "for"
+        },
+        {
+          "conf": 1.0,
+          "end": 1.2,
+          "start": 0.87,
+          "word": "you"
+        }
+      ],
+      "matchedTokenCount": 5,
+      "expandedTokenCount": 5,
+      "interpolatedTokenIndices": [],
+      "properNamePronunciationMapping": "Wangdoo alignment uses two phonetic tokens; displayed name remains Wangdoo."
+    }
+  ]
+}

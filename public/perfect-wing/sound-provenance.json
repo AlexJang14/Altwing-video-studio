@@ -1,0 +1,25 @@
+{
+  "duration": 65,
+  "score": "Original deterministic NumPy welcoming score, mechanical ambience and foley",
+  "voiceRoles": {
+    "narrator": "Kokoro am_michael",
+    "station": "Kokoro af_sarah"
+  },
+  "licensedStockVoices": true,
+  "voiceCloning": false,
+  "paidServices": false,
+  "motifSHA256": "0279ceeb302f0475c8db698a914be3b8196ec4d9d7ee1e380acafe83f27b2820",
+  "dronePulse": 23.25,
+  "coverImpact": 23.32,
+  "backOnlyMagneticClamp": [
+    39.2,
+    40.8
+  ],
+  "countdownTones": [
+    63.32,
+    64.15
+  ],
+  "silenceAfter": 64.74,
+  "blackCut": 64.82,
+  "humanAudioListening": false
+}
