@@ -1,0 +1,42 @@
+name: Publish inspected corrected Wrong Wing episode
+on:
+  push:
+    branches: [codex/ep01-wrong-wing-directors-correction]
+    paths: [docs/wrong-wing-corrected/PUBLISH-REQUEST.json]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - id: request
+        run: |
+          RENDER_RUN=$(node -p "JSON.parse(require('fs').readFileSync('docs/wrong-wing-corrected/PUBLISH-REQUEST.json')).renderRun")
+          echo "run_id=$RENDER_RUN" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: Episode1-The-Wrong-Wing-Corrected-final
+          run-id: ${{ steps.request.outputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/wrong-wing-corrected/deliverables
+      - uses: actions/download-artifact@v4
+        with:
+          name: corrected-wrong-wing-critical-motion-final
+          run-id: ${{ steps.request.outputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/wrong-wing-corrected/action-review-final
+      - name: Package and publish exact inspected corrected film
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/wrong-wing-corrected/publish.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Corrected-Wrong-Wing-publication-receipt
+          path: |
+            work/wrong-wing-corrected/publication-verification.json
+            work/wrong-wing-corrected/publication/MANIFEST.json
+            work/wrong-wing-corrected/publication/source-integrity-verification.json
