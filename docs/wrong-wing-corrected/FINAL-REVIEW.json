@@ -1,0 +1,483 @@
+{
+  "status": "PASS_WITH_DOCUMENTED_REVIEW_SCOPE",
+  "renderCommit": "920e55cefe27661714b783cd042bc79833b14bab",
+  "renderRun": 48934314041,
+  "technicalAndSampledVisualReviewComplete": true,
+  "fullFilmExists": true,
+  "criticalMotionInspected": true,
+  "previewEvidence": "docs/wrong-wing-corrected/PREVIEW-REVIEW.json",
+  "qualityGates": [
+    {
+      "id": 1,
+      "requirement": "No Wing extraction before the audience choice",
+      "status": "PASS",
+      "evidence": "All2040 actual GLB mount frames:0translation,locks engaged; opening and ending inspected in encoded film."
+    },
+    {
+      "id": 2,
+      "requirement": "Coherent shared reaction and escape from the drone",
+      "status": "PASS",
+      "evidence": "Encoded shared-cover/chase sequence27-37s and dense30.90-32.25s strip; actors react28.35s and depart30.65s."
+    },
+    {
+      "id": 3,
+      "requirement": "Astronaut moves and takes cover during immediate danger",
+      "status": "PASS",
+      "evidence": "Dense28.00-29.30s preview plus unchanged native choreography; both reach refuge before cover hit29.16s."
+    },
+    {
+      "id": 4,
+      "requirement": "Consistent drone position and blocked-route geography",
+      "status": "PASS",
+      "evidence": "Shared global drone path and uninterrupted opening chase angle; native overview and escape strip; minimum tested actor/drone distance1.249757m."
+    },
+    {
+      "id": 5,
+      "requirement": "Plausible supported astronaut articulation and reachable targets",
+      "status": "PASS",
+      "evidence": "Native45.10-46.40s supported-rescue strip,0unreachable per-frame hand targets;63sampled transformed Wing/suit/module clearance time checks."
+    },
+    {
+      "id": 6,
+      "requirement": "Gripping palms contact the depicted objects",
+      "status": "PASS",
+      "evidence": "28actual-object palm contacts; maximum measured distance0.006433395m; visible release,harness and brace rail inspected."
+    },
+    {
+      "id": 7,
+      "requirement": "Scout scan reveals an otherwise hidden release",
+      "status": "PASS",
+      "evidence": "Encoded overview19.3-21.2s and actual scan/cutaway preview; unchanged Scout mesh/cause-effect; supplied continuous17-27s clip."
+    },
+    {
+      "id": 8,
+      "requirement": "Discovered release is physically used before door opens",
+      "status": "PASS",
+      "evidence": "Native23.60-25.00s dense strip shows hand on release then door opens; before security detection."
+    },
+    {
+      "id": 9,
+      "requirement": "Security rests then detects and turns toward the Wing",
+      "status": "PASS",
+      "evidence": "Native decoded25.0,25.5,26.0,26.5s:STANDBY/rest then turn/red UNREGISTERED WING; label fully readable."
+    },
+    {
+      "id": 10,
+      "requirement": "Uncalibrated Boost established before the vote",
+      "status": "PASS",
+      "evidence": "Encoded13.8/14.8s Boost ignition warning and inspected13.4-15.6s motion; actual shutdown switch contacts tested."
+    },
+    {
+      "id": 11,
+      "requirement": "Both attempted choices remain unresolved at ending",
+      "status": "PASS",
+      "evidence": "Native52.0s frame plus53.5/57.5s overview:both attempt choices visible; state remains WAITING_FOR_DECISION without winner."
+    },
+    {
+      "id": 12,
+      "requirement": "Standard module approaches but never installs",
+      "status": "PASS",
+      "evidence": "Snap0all tested frames; minimum replacement docking-face/occupied-socket separation1.253924m;40sampled actual module-pair clearances; encoded final approach inspected."
+    },
+    {
+      "id": 13,
+      "requirement": "Distinct collected module enters standardizing factory",
+      "status": "PASS",
+      "evidence": "Native61.10-62.40s dense factory strip:separate bronze collected module under press then identical gray conveyor output; Wangdoo Wing remains mounted."
+    },
+    {
+      "id": 14,
+      "requirement": "Cliffhanger cuts before extraction with no outcome sound",
+      "status": "PASS",
+      "evidence": "Native66.90-67.90s dense strip and frame-mounted tests; blackcut67.82s; actual encoded AAC after67.84s has peak0.0; no extraction or installation foley."
+    },
+    {
+      "id": 15,
+      "requirement": "AltWing purpose and truthful brand/fiction distinction",
+      "status": "PASS",
+      "evidence": "Authentic existing wordmark, Everyone has their own wings, legible ALTWING.ORG during vote; companion caption accurately explains real engineering exploration and identifies fictional powers."
+    },
+    {
+      "id": 16,
+      "requirement": "Complete playable synchronized68second H264 episode",
+      "status": "PASS",
+      "evidence": "Actual native H264/AAC file:68s,2040decoded frames,1080x1920,30FPS; complete Chromium158 playback ended,0dropped,25asserted seeks,0page errors;6WAV/subtitle cues verified; audio-19.79LUFS/-1.76dBTP."
+    }
+  ],
+  "limitations": [
+    "Sampled decoded visual review and sampled triangle tests do not certify every continuous mesh pair.",
+    "Technical audio and subtitle timing checks do not constitute human listening.",
+    "A/B interaction means audience comments; an MP4 is not clickable branching.",
+    "Previously approved reference-image rights exception remains limited; no new third-party copyright permission is claimed."
+  ],
+  "files": [
+    {
+      "file": "crew-clearance-validation.json",
+      "bytes": 931,
+      "sha256": "a218b4aaf85b2ebe41aab0986de5f89e927f07a6a20f9de8a6098014ab588bdd"
+    },
+    {
+      "file": "episode-browser-playback.jpg",
+      "bytes": 44157,
+      "sha256": "3ca833800fb90804b136d231fdf5431b766293f33d51fe0f756eb2a5c3c68f98"
+    },
+    {
+      "file": "episode1-wrong-wing-contact-sheet-final.jpg",
+      "bytes": 1754266,
+      "sha256": "d2ff7f5b19231919ae4add026f1c1ebe4574ad5844e02617544b758327e974ee"
+    },
+    {
+      "file": "media-verification-final.json",
+      "bytes": 607,
+      "sha256": "e7359d096099c80fde2b1502b3bfd89c04b0ea87d692ddfd7e129b91c5f8ee56"
+    },
+    {
+      "file": "module-clearance-validation.json",
+      "bytes": 2189,
+      "sha256": "60bb07f97f549fb2b3868317456048bf8faaed67f876a6f78c03b2ad5fc7e9bf"
+    },
+    {
+      "file": "physical-logic-verification.json",
+      "bytes": 619880,
+      "sha256": "6d70595440df887f5f7b53189cc68e31cddd78d832ef2616dca5cc1e916a763e"
+    },
+    {
+      "file": "playback-final.json",
+      "bytes": 3383,
+      "sha256": "fb20f7d448bcf4524934060b5ec348a79bbfb8de5ee5b4fd22c812575d051aa9"
+    },
+    {
+      "file": "replacement-suit-clearance-validation.json",
+      "bytes": 615,
+      "sha256": "7ef4874ed8f2073fb0e7f19d83e86516d5ca08876c1a74bbfe245cafa4884b12"
+    },
+    {
+      "file": "the-last-wing-ep01-the-wrong-wing-corrected.mp4",
+      "bytes": 32536194,
+      "sha256": "beaa437a62ab6aa424fdeabb05f191afad5d74a7976ade1acd0b8d8e7f8667ee"
+    },
+    {
+      "file": "verification-final.json",
+      "bytes": 4113,
+      "sha256": "022c59b3bf7633a411690633c447b7342b043d0861b2e072fbceba9ebdcceb22"
+    }
+  ],
+  "renderURL": "https://github.com/AlexJang14/Altwing-video-studio/actions/runs/48934314041",
+  "workflowJobs": {
+    "total": 31,
+    "successful": 31,
+    "failed": 0
+  },
+  "actualFinalFilm": {
+    "file": "the-last-wing-ep01-the-wrong-wing-corrected.mp4",
+    "sha256": "beaa437a62ab6aa424fdeabb05f191afad5d74a7976ade1acd0b8d8e7f8667ee",
+    "bytes": 32536194,
+    "duration": 68.0,
+    "frames": 2040,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "audioChannels": 2,
+    "decodedAllFrames": true,
+    "integratedLUFS": -19.79,
+    "truePeakDBTP": -1.76,
+    "humanAudioAudition": false,
+    "status": "PASS"
+  },
+  "actualPlayback": {
+    "file": "the-last-wing-ep01-the-wrong-wing-corrected.mp4",
+    "fileSHA256": "beaa437a62ab6aa424fdeabb05f191afad5d74a7976ade1acd0b8d8e7f8667ee",
+    "browser": "158.0.8127.88",
+    "method": "Actual full MP4 fetched into a browser Blob, continuous headless Chromium playback and asserted decoded seeks; byte-range HTTP server support is not assumed",
+    "audioHumanAudition": false,
+    "ended": true,
+    "duration": 68,
+    "currentTime": 68,
+    "width": 1080,
+    "height": 1920,
+    "elapsedSeconds": 68.18179999999998,
+    "totalVideoFrames": 2040,
+    "droppedVideoFrames": 0,
+    "presentedCallbacks": 2040,
+    "error": null,
+    "seeks": [
+      {
+        "requested": 0.6,
+        "actual": 0.6,
+        "readyState": 4
+      },
+      {
+        "requested": 1.9,
+        "actual": 1.9,
+        "readyState": 4
+      },
+      {
+        "requested": 5.8,
+        "actual": 5.8,
+        "readyState": 4
+      },
+      {
+        "requested": 10.9,
+        "actual": 10.9,
+        "readyState": 4
+      },
+      {
+        "requested": 14.8,
+        "actual": 14.8,
+        "readyState": 4
+      },
+      {
+        "requested": 19.3,
+        "actual": 19.3,
+        "readyState": 4
+      },
+      {
+        "requested": 20.95,
+        "actual": 20.95,
+        "readyState": 4
+      },
+      {
+        "requested": 22.75,
+        "actual": 22.75,
+        "readyState": 4
+      },
+      {
+        "requested": 23.5,
+        "actual": 23.5,
+        "readyState": 4
+      },
+      {
+        "requested": 25.4,
+        "actual": 25.4,
+        "readyState": 4
+      },
+      {
+        "requested": 28.1,
+        "actual": 28.1,
+        "readyState": 4
+      },
+      {
+        "requested": 29.2,
+        "actual": 29.2,
+        "readyState": 4
+      },
+      {
+        "requested": 30.4,
+        "actual": 30.4,
+        "readyState": 4
+      },
+      {
+        "requested": 32.4,
+        "actual": 32.4,
+        "readyState": 4
+      },
+      {
+        "requested": 37.5,
+        "actual": 37.5,
+        "readyState": 4
+      },
+      {
+        "requested": 44.8,
+        "actual": 44.8,
+        "readyState": 4
+      },
+      {
+        "requested": 45.9,
+        "actual": 45.9,
+        "readyState": 4
+      },
+      {
+        "requested": 46.8,
+        "actual": 46.8,
+        "readyState": 4
+      },
+      {
+        "requested": 49.1,
+        "actual": 49.1,
+        "readyState": 4
+      },
+      {
+        "requested": 53.8,
+        "actual": 53.8,
+        "readyState": 4
+      },
+      {
+        "requested": 57.5,
+        "actual": 57.5,
+        "readyState": 4
+      },
+      {
+        "requested": 60.4,
+        "actual": 60.4,
+        "readyState": 4
+      },
+      {
+        "requested": 62.7,
+        "actual": 62.7,
+        "readyState": 4
+      },
+      {
+        "requested": 65.7,
+        "actual": 65.7,
+        "readyState": 4
+      },
+      {
+        "requested": 67.7,
+        "actual": 67.7,
+        "readyState": 4
+      }
+    ],
+    "errors": [],
+    "status": "PASS"
+  },
+  "nativeVisualReview": {
+    "sourceFilmSHA256": "beaa437a62ab6aa424fdeabb05f191afad5d74a7976ade1acd0b8d8e7f8667ee",
+    "wholeEpisodeContactFrames": 48,
+    "reviewedDenseStrips": [
+      "action-23.60-25.00.jpg",
+      "action-45.10-46.40.jpg",
+      "action-30.90-32.25.jpg",
+      "action-66.90-67.90.jpg",
+      "action-61.10-62.40.jpg"
+    ],
+    "decodedVideoWindowsInspected": [
+      [
+        25,
+        27
+      ],
+      [
+        50.5,
+        52.5
+      ]
+    ],
+    "criticalMotionClipsExported": [
+      {
+        "file": "scout-cause-and-effect.mp4",
+        "sourceStart": 17,
+        "duration": 10,
+        "frames": 300,
+        "width": 540,
+        "height": 960,
+        "sha256": "e8572670b60e3d5e6fd2b018d24e0ac34c4f7c1bf6f0010d245ebe5587fa2717",
+        "derivedFromActualEncodedWholeEpisode": true
+      },
+      {
+        "file": "coordinated-drone-escape.mp4",
+        "sourceStart": 27,
+        "duration": 10,
+        "frames": 300,
+        "width": 540,
+        "height": 960,
+        "sha256": "3b66689adc6068c256281ec14c66575d3100afcabd2c77975d7afef2c4fc21a5",
+        "derivedFromActualEncodedWholeEpisode": true
+      },
+      {
+        "file": "reachable-rescue-and-grip.mp4",
+        "sourceStart": 43,
+        "duration": 9,
+        "frames": 270,
+        "width": 540,
+        "height": 960,
+        "sha256": "5548557d5b835cb3b9e1ed97e746296f2af63ff0f71ec4aa3cebd9f0ec1f668e",
+        "derivedFromActualEncodedWholeEpisode": true
+      },
+      {
+        "file": "audience-choice-before-outcome.mp4",
+        "sourceStart": 52,
+        "duration": 6,
+        "frames": 180,
+        "width": 540,
+        "height": 960,
+        "sha256": "722fc9d0b6c2988c1dc6c0fa3f41344e832306092248959f612b5a5d8540b9ba",
+        "derivedFromActualEncodedWholeEpisode": true
+      },
+      {
+        "file": "factory-and-unresolved-cliffhanger.mp4",
+        "sourceStart": 58,
+        "duration": 10,
+        "frames": 300,
+        "width": 540,
+        "height": 960,
+        "sha256": "fef8b811ff7db367dd68a148c6704833d341dde2d56c269b115817fa7a6c91a2",
+        "derivedFromActualEncodedWholeEpisode": true
+      }
+    ],
+    "samplingScope": "Native encoded-film overview plus selected dense actual-motion strips and decoded video windows; full continuous browser decode/playback is separate from sampled visual inspection."
+  },
+  "protectedBaseline": "e6d36cde15bd9b14462f523638117d7426425553",
+  "protectedAssetSHA256": {
+    "public/signal/wangdoo-preferred-organic-locked.glb": "12f04a2862b487397a0d84cf77ebdc7a174e5bdf54b1ce8e2e0f42d1b159142b",
+    "public/polish/wangdoo-curved-back-wings.glb": "8e2dd3a83eb7d29c6010ed46218cfeefb458427387f5a0d02092c3e408f61b74",
+    "public/polish/astronaut-explorer.glb": "b61b416f26005366c81e15ac052b7c0f86cbf63cd7692cd16f98ffb1b238ba5a",
+    "src/call/face.ts": "e6309eb896aecebab3338576c0dc4f4e91e2f7401a7d7563b9cd34ac99d14644",
+    "src/reset/rig.ts": "e3727fd3eb8f9d65bcf648cfe57d8f520b82f2142ca28e128c628f3dd4b3f6c3"
+  },
+  "unchangedFrozenRenderingInputs": 814,
+  "voiceSubtitleTiming": {
+    "status": "PASS",
+    "method": "Actual generated WAV frame counts, hashes and subtitle cue matching; no human audio audition",
+    "cues": [
+      {
+        "text": "Perfect match.",
+        "audioDuration": 1.0026666666666666,
+        "subtitleStartsWithAudio": true,
+        "subtitleTailSeconds": 0.09,
+        "voiceSHA256": "35cebf33240254693f26ea738c514c162582c8ea5582b7527dba3d1c13a460b5"
+      },
+      {
+        "text": "Someone on this abandoned station knows Wangdoo's name.",
+        "audioDuration": 3.545166666666667,
+        "subtitleStartsWithAudio": true,
+        "subtitleTailSeconds": 0.09,
+        "voiceSHA256": "7aa4aa7878f2b4eb05c67a4c9b4d190d93d75c180b2a0139a61d531d58577d6b"
+      },
+      {
+        "text": "Wangdoo's little Wing can help them find a way.",
+        "audioDuration": 2.8982083333333333,
+        "subtitleStartsWithAudio": true,
+        "subtitleTailSeconds": 0.09,
+        "voiceSHA256": "dbf05309b6c22955deafae062f0d9914bd823c1b140179012deab0d1aeb88e13"
+      },
+      {
+        "text": "Please remain still. This Wing is suitable for everyone.",
+        "audioDuration": 3.3493333333333335,
+        "subtitleStartsWithAudio": true,
+        "subtitleTailSeconds": 0.09,
+        "voiceSHA256": "3717ef03c57615cef1acf9013a7e95aef447c0d08b8bc312830b21e2de886567"
+      },
+      {
+        "text": "One Wing for everyone.",
+        "audioDuration": 1.3226666666666667,
+        "subtitleStartsWithAudio": true,
+        "subtitleTailSeconds": 0.09,
+        "voiceSHA256": "71b69de0173b558d30f34d8a48a40f4475a8e71222cf740001655c8c1ea2bbf9"
+      },
+      {
+        "text": "Your Wing has been chosen.",
+        "audioDuration": 1.3985833333333333,
+        "subtitleStartsWithAudio": true,
+        "subtitleTailSeconds": 0.09,
+        "voiceSHA256": "31bae3276b02ebaf286a33e5cdd32642ce6d1ec7d5fe3b01c3729904d5a57c3f"
+      }
+    ]
+  },
+  "actualBlackcutAudio": {
+    "status": "PASS",
+    "file": "the-last-wing-ep01-the-wrong-wing-corrected.mp4",
+    "SHA256": "beaa437a62ab6aa424fdeabb05f191afad5d74a7976ade1acd0b8d8e7f8667ee",
+    "windowSeconds": [
+      67.84,
+      68
+    ],
+    "peakLinear": 0.0,
+    "method": "Actual final encoded AAC decoded after the blackcut",
+    "humanListening": false
+  },
+  "productionSiteChanged": false,
+  "episode2Animation": false,
+  "oldReleasesPreserved": true
+}
