@@ -1,0 +1,1 @@
+return {["visitors"]={{["p"]={-5.4,0,12},["yaw"]=0,["scale"]=0.72},{["p"]={5.4,0,12},["yaw"]=0,["scale"]=0.72},{["p"]={-5.4,0,5},["yaw"]=0,["scale"]=0.72},{["p"]={5.4,0,5},["yaw"]=0,["scale"]=0.72},{["p"]={-5.4,0,-2},["yaw"]=0,["scale"]=0.72},{["p"]={5.4,0,-2},["yaw"]=0,["scale"]=0.72}},["fictionalInventoryModules"]=199,["grayOutputProps"]=48}

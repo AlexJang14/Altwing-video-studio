@@ -1,0 +1,24 @@
+{
+  "preservedCommit": "3cd235a99fab409f3ef02696954bd0e8d838dc21",
+  "newBranch": "codex/ep01-roblox-reboot",
+  "previousCompletedRelease": "https://github.com/AlexJang14/Altwing-video-studio/releases/tag/ep01-the-perfect-wing-v1",
+  "oldFinalMovieSHA256": "5aea128f6e97820b56755bf984795d046554f0411af260f47c284a87ef642e90",
+  "oldFinalMovieBytes": 13370880,
+  "oldFinalMovieReplaced": false,
+  "sourceFiles": [
+    {
+      "originalRepositoryFile": "public/signal/wangdoo-preferred-organic-locked.glb",
+      "packagedFile": "assets/source/wangdoo-original.glb",
+      "sha256": "12f04a2862b487397a0d84cf77ebdc7a174e5bdf54b1ce8e2e0f42d1b159142b"
+    },
+    {
+      "originalRepositoryFile": "public/perfect-wing/compact-scout-wing.glb",
+      "packagedFile": "assets/source/scout-wing-original.glb",
+      "sha256": "b01c0ecf0eb7b48dbd7ea818075d8540e9c25dbc472631ecc43f3a7a7c3cbe85"
+    }
+  ],
+  "liveAltWingChanged": false,
+  "paidServicesUsed": false,
+  "episode2Started": false,
+  "newEdition": "Roblox source only; no actual Studio capture"
+}

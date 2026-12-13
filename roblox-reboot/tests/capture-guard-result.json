@@ -1,0 +1,8 @@
+{
+  "status": "PASS_MISSING_CAPTURE_REFUSED",
+  "command": "python3 scripts/mux-capture.py --input build/nonexistent-capture.mp4 --start 0",
+  "exitCode": 1,
+  "expectedError": "A real Studio video capture is required.",
+  "actualVideoEncodingExecuted": false,
+  "realStudioCaptureAvailable": false
+}

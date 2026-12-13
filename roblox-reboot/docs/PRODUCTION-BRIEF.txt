@@ -1,0 +1,406 @@
+# THE LAST WING — ROBLOX-STYLE REBOOT
+## Episode 1: The Perfect Wing
+
+You are a Roblox Studio developer, 3D animator, cinematic game director, mystery storyteller, and short-form video producer.
+
+We are fundamentally changing our production style.
+
+The previous Episode 1 was created using Remotion, Three.js, and procedural 3D animation.
+
+The result looks like an awkward attempt at a cinematic science-fiction film.
+
+**I now want the entire series to look and feel like a compelling, original Roblox-style animated mystery.**
+
+Use my attached Instagram screen recording as a storytelling and visual-format reference.
+
+Use my latest video, `the-last-wing-ep01-the-perfect-wing-final.mp4`, to understand the existing story.
+
+Use the original Wangdoo reference image for the penguin's appearance.
+
+Do not reproduce the reference creator's characters, environments, voice, dialogue, or game assets.
+
+## 1. PRODUCTION ENGINE
+
+Prefer Roblox Studio as the actual 3D scene and animation engine.
+
+Use:
+
+- Roblox Studio.
+- Luau scripts.
+- R15 humanoid animation rigs.
+- Roblox Animation Editor.
+- Custom imported Wangdoo mesh.
+- Original Roblox-style environments.
+- Scripted cinematic camera movements.
+- Lighting and atmospheric effects.
+- Video capture and external editing.
+
+If the local Roblox Studio MCP server is connected to Codex, use the official supported tools to build, inspect, and test the scenes.
+
+Do not falsely claim access to Roblox Studio if that connection is unavailable.
+
+If the environment cannot access Roblox Studio, create the Roblox-ready source assets, Luau scripts, project structure, and explicit import instructions. Clearly identify what could not be rendered.
+
+Do not present the existing Remotion video with a simple color filter as the new Roblox version.
+
+## 2. VISUAL STYLE
+
+Use a consistent original stylized Roblox-like art direction.
+
+Requirements:
+
+- Clean block-based environments.
+- Colorful, readable surfaces.
+- Simplified geometric architecture.
+- Recognizable silhouettes.
+- Slightly exaggerated character proportions.
+- Clear spatial layouts.
+- Smooth game-like camera movement.
+- Attractive but restrained lighting.
+- Distinctive environmental colors.
+- Readable movement and interactions.
+
+Avoid photorealism.
+
+Avoid overly complex machinery.
+
+Avoid excessive darkness that hides the scene.
+
+Use visual contrast between a friendly exterior and a terrifying hidden interior.
+
+## 3. WANGDOO IS THE EXCEPTION
+
+Wangdoo should remain adorable and rounded, even though the world is Roblox-style.
+
+Preserve his original appearance:
+
+- Gray-lavender head.
+- Large cute eyes.
+- White belly and cheeks.
+- Small yellow beak.
+- Rounded yellow feet.
+- Natural gray flippers.
+- Plump rounded silhouette.
+
+Do not turn Wangdoo into a blocky humanoid Roblox avatar.
+
+Do not change his natural arms.
+
+His technological Wing system must be mounted ONLY on his back.
+
+The Wing should be elegant, compact, and visually recognizable.
+
+When activated, two curved navy-blue mechanical Wings unfold.
+
+Cyan lines illuminate across their surfaces.
+
+The natural penguin flippers remain separate and unchanged.
+
+Give Wangdoo simple but expressive animations.
+
+## 4. THE ASTRONAUT
+
+Replace the overly complex mannequin-like astronaut with an original Roblox R15-style space explorer.
+
+Requirements:
+
+- Matte-black spacesuit.
+- Fully opaque helmet.
+- Subtle cyan visor detail.
+- Small AltWing shoulder insignia.
+- Distinctive black gloves and boots.
+- Recognizable block-based Roblox proportions.
+
+Use actual coordinated humanoid animations.
+
+The astronaut must walk, run, turn, react, and operate controls logically.
+
+No impossible arm positions.
+
+No teleporting.
+
+No stationary astronaut while Wangdoo is escaping danger.
+
+The astronaut should feel like an active Roblox game character.
+
+## 5. STORY — KEEP THE CORE IDEA
+
+Title:
+
+THE PERFECT WING
+
+The story takes place in a colorful space facility that promises every visitor their perfect Wing.
+
+However, the deeper sections of the station reveal a disturbing secret.
+
+The facility takes unique Wings and replaces them with identical gray Wings.
+
+Wangdoo and the astronaut arrive after receiving a distress call.
+
+Wangdoo uses Scout Wing to uncover a hidden route.
+
+The station detects his unique Wing and attempts to capture it.
+
+The final revelation shows an enormous facility manufacturing identical Wings.
+
+The station has also been expecting Wangdoo.
+
+Keep this story.
+
+Do not introduce additional monsters, clones, or unrelated mysteries.
+
+## 6. SHORT-FORM EPISODE STRUCTURE
+
+Target duration: 55–60 seconds.
+
+### 0–5 seconds — HOOK
+
+Show a beautiful, colorful space station.
+
+A friendly sign reads:
+
+"FIND YOUR PERFECT WING."
+
+Rows of visitors wearing identical gray Wings appear.
+
+Narrator:
+
+"This station promised everyone the perfect Wing."
+
+Pause.
+
+"So why did everyone get the same one?"
+
+Immediate mystery.
+
+### 5–12 seconds — WANGDOO ARRIVES
+
+A distress message appears:
+
+"HELP. THEY TOOK MY WING."
+
+Show Wangdoo and the black astronaut approaching the station.
+
+Make their reason for entering understandable.
+
+### 12–22 seconds — WING DEMONSTRATION
+
+The pair find a locked door.
+
+Wangdoo deploys Scout Wing from his BACK.
+
+A cyan scan reveals a hidden control.
+
+The astronaut operates it.
+
+The door opens.
+
+The security camera turns toward Wangdoo.
+
+The audience sees that using the Wing has triggered security.
+
+### 22–32 seconds — HORROR BEGINS
+
+The colorful environment gives way to dark blue industrial corridors.
+
+A security drone detects Wangdoo.
+
+Both characters move together to avoid an attack.
+
+Use simple, believable Roblox-style movement and camera tracking.
+
+The drone follows them into the deeper section.
+
+### 32–42 seconds — DISCOVERY
+
+They find the trapped wingless penguin.
+
+His Wing has already been removed.
+
+He warns them:
+
+"DON'T LET IT CHOOSE."
+
+A mechanical capture device activates.
+
+### 42–51 seconds — THE TRAP
+
+Wangdoo's Wing is restrained by a magnetic clamp.
+
+It remains fully attached to his back.
+
+The astronaut reaches the emergency control.
+
+Two options appear:
+
+A — RELEASE THE WING
+
+B — RISK THE BOOST
+
+Neither outcome happens yet.
+
+The station says:
+
+"WE FOUND YOUR PERFECT MATCH."
+
+Keep Wangdoo frightened but unharmed.
+
+### 51–60 seconds — THE REVELATION
+
+Reveal a gigantic factory turning different unique Wing modules into identical gray replacements.
+
+An empty storage slot lights up.
+
+It has Wangdoo's name on it.
+
+The station announces:
+
+"WE'VE BEEN WAITING FOR YOU."
+
+Return to Wangdoo.
+
+A gray replacement Wing approaches.
+
+His original Wing is still attached.
+
+Display:
+
+"COMMENT A OR B."
+
+A countdown starts.
+
+Cut to black before the mechanical replacement begins.
+
+## 7. ALTWING PROMOTION
+
+The actual site is:
+
+https://altwing.org
+
+The real platform helps students explore their engineering interests and discover suitable directions.
+
+The fictional facility represents a world where everyone is forced to accept the same Wing.
+
+AltWing represents the opposite.
+
+Core message:
+
+"EVERYONE HAS THEIR OWN WINGS."
+
+Include:
+
+"AN ALTWING ORIGINAL."
+
+"WANGDOO — YOUR ALTWING GUIDE."
+
+"FIND MY WING — ALTWING.ORG."
+
+Use these naturally without making the episode feel like an advertisement.
+
+Do not claim fictional Wing abilities are playable on the real educational website.
+
+## 8. NARRATION AND CAPTIONS
+
+Match the storytelling clarity of the reference Reel.
+
+Use:
+
+- Short American English narration.
+- A clear storytelling voice.
+- Everyday words.
+- Fast but understandable pacing.
+- Large readable captions.
+- Short emphasized phrases.
+- Strong contrast.
+- A clear mystery that grows throughout the episode.
+
+Do not use excessively technical explanations.
+
+Make the story understandable to someone unfamiliar with engineering.
+
+Wangdoo remains nonverbal.
+
+## 9. HORROR DIRECTION
+
+Create unsettling Roblox-style mystery horror.
+
+Begin with bright colors and an apparently safe environment.
+
+Gradually reveal:
+
+- Empty corridors.
+- Strange machinery.
+- Surveillance cameras.
+- Missing Wings.
+- Automated warnings.
+- A hidden Wing factory.
+- A system that has been waiting for Wangdoo.
+
+The fear should come from the realization that the facility's friendly promise was a lie.
+
+Do not rely on gore, constant screaming, or random jump scares.
+
+Keep the environment readable.
+
+## 10. ANIMATION AND PRODUCTION TEST
+
+Before building the complete episode, create a 10–12-second proof-of-style scene featuring:
+
+- The new Roblox-style astronaut.
+- The approved Wangdoo.
+- Wangdoo's independent back-mounted Wings.
+- A bright space-station environment.
+- A short walking interaction.
+- A Wing deployment.
+- A cinematic camera move.
+
+Check that the characters match the intended style and the animations are physically coherent.
+
+If the proof passes, continue into the full episode without unnecessarily rebuilding approved assets.
+
+If the proof fails, correct the character proportions, animation rig, or environment style before investing in the complete film.
+
+Do not waste time re-rendering unchanged scenes.
+
+## 11. FINAL DELIVERABLES
+
+Provide:
+
+- A Roblox Studio project or reproducible Roblox Studio source package.
+- The complete Episode 1 animated scene.
+- Reusable Wangdoo and Wing models.
+- Reusable Roblox astronaut rig and animations.
+- Cinematic camera scripts.
+- A complete vertical MP4 when the environment supports capture and export.
+- A short quality-control report.
+- Instagram and YouTube Shorts captions.
+
+Preserve previous versions.
+
+Do not modify the live AltWing website.
+
+Do not create Episode 2.
+
+Do not claim final video delivery unless the actual file has been rendered and verified.
+
+## FINAL REQUIREMENT
+
+We are no longer making a complicated science-fiction movie with weak 3D animation.
+
+We are creating an addictive, original, Roblox-style animated mystery series.
+
+Make the story easy to understand.
+
+Make Wangdoo adorable.
+
+Make the astronaut move naturally.
+
+Make the Wing abilities visually meaningful.
+
+Make the station increasingly disturbing.
+
+Make the AltWing message unforgettable.
+
+And make viewers desperate to discover what happens when the countdown reaches zero.
+
+**BUILD THE WORLD LIKE A ROBLOX ADVENTURE. TELL THE STORY LIKE A VIRAL MYSTERY SERIES.**

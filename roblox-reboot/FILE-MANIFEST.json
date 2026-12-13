@@ -1,0 +1,410 @@
+{
+  "scope": "All delivered source files except this self-referential manifest",
+  "files": [
+    {
+      "file": ".gitignore",
+      "bytes": 61,
+      "sha256": "9f283c5a31efe98d3c4cbd8cdfcfd8c7120883b488ec21c86471add0b4490831"
+    },
+    {
+      "file": "AltWing-The-Perfect-Wing-Roblox.rbxlx",
+      "bytes": 1137188,
+      "sha256": "d0d7caf7ced6de447a033a389492f0b348a487969aaf2a1a5436714f6a57ec57"
+    },
+    {
+      "file": "CREDITS.md",
+      "bytes": 3328,
+      "sha256": "25ae995208370a8247bb0ce9abeefed9293d41baba6bb89e1472b43a4eebc672"
+    },
+    {
+      "file": "DELIVERY-STATUS.json",
+      "bytes": 771,
+      "sha256": "1f6b93bc93c9b8b729735ace9da945bc63623baeecd534fbd978ec19c32e2f63"
+    },
+    {
+      "file": "QUALITY-CONTROL.md",
+      "bytes": 5103,
+      "sha256": "d9f6f75e2d0db76c67b463abdc224f912fba8bf01befee3ac5a2bba234bb5ffe"
+    },
+    {
+      "file": "README.md",
+      "bytes": 9018,
+      "sha256": "d181d300f9fe654eaac8a2934a8c501859e34e2430a3b123ab166f6689c35197"
+    },
+    {
+      "file": "SOCIAL-CAPTIONS.md",
+      "bytes": 1209,
+      "sha256": "0611cb5d729664710c60ca318484a828dd498c8ed90ce085bd7d88e671d3a57e"
+    },
+    {
+      "file": "assets/Astronaut-Animation-Clips.rbxmx",
+      "bytes": 1965780,
+      "sha256": "bc69216044aed6c99238fd7381a2f978207ba19210eaa228883f33ecfc31406f"
+    },
+    {
+      "file": "assets/Astronaut-R15.rbxmx",
+      "bytes": 28291,
+      "sha256": "0bb1efb76a4224b0f34fd0aec70e99221e4c88d054f566ad3ef7e814983ca77f"
+    },
+    {
+      "file": "assets/Wangdoo-Albedo.png",
+      "bytes": 360365,
+      "sha256": "71d305385fbeb73abf90654161b649f76e3d46deea25e7d337291af957e209e7"
+    },
+    {
+      "file": "assets/Wangdoo-Scout-Rig.fbx",
+      "bytes": 2625148,
+      "sha256": "d33f121890278e5a3bc50daad3db9de8836af6be6547c95c79dd643180a600f4"
+    },
+    {
+      "file": "assets/Wangdoo-Scout-Rig.glb",
+      "bytes": 2970716,
+      "sha256": "bfdcd555105fca495c7b78a3cef0e35d450db04d83ceeb6c6b51b6b3da4d6b98"
+    },
+    {
+      "file": "assets/Wangdoo-Scout-editable.blend",
+      "bytes": 2043580,
+      "sha256": "e1535263885cf01922dc525763ad3add7ed76d253266f7dda546e1a4c274440a"
+    },
+    {
+      "file": "assets/asset-manifest.json",
+      "bytes": 13593,
+      "sha256": "18d729c8b439cf886128dc666918eb30502fdb9955bb815c9fdf0aabd9bf38cc"
+    },
+    {
+      "file": "assets/asset-review-back.png",
+      "bytes": 339720,
+      "sha256": "d35953b0b787b9f8d4b9d6a7c43b9caed869942d8fda6f3146330dc3f0f0187e"
+    },
+    {
+      "file": "assets/asset-review-front.png",
+      "bytes": 316185,
+      "sha256": "77d4866527ea09af83541b6aed07c71ef954a512169d243a4b6cfb8886b1c8b1"
+    },
+    {
+      "file": "assets/audio/captions.json",
+      "bytes": 3080,
+      "sha256": "778bef0b2b220b3e4b915ca7643da7a7ab8472dab41f35b7378e76bf7bc6666f"
+    },
+    {
+      "file": "assets/audio/captions.srt",
+      "bytes": 1936,
+      "sha256": "27773c32714103c97bd33baf7f920b6c79d356985458da3213d5143ec111eac2"
+    },
+    {
+      "file": "assets/audio/edit-master.m4a",
+      "bytes": 1371910,
+      "sha256": "f0e3963bd58cccf946f746a859ba56274a914a86b6a16c3cf023e107c76519ce"
+    },
+    {
+      "file": "assets/audio/edit-master.wav",
+      "bytes": 5760044,
+      "sha256": "46db54c7c529f01bc50b69f73391b7e59d377e3be88267ba48f956eae9b32280"
+    },
+    {
+      "file": "assets/audio/narration-script.txt",
+      "bytes": 744,
+      "sha256": "135b6735e25e9fb76a52513aad8acdf9a8e22820aa579bd95397fafcc284337c"
+    },
+    {
+      "file": "assets/audio/narration-stem.wav",
+      "bytes": 5760044,
+      "sha256": "64f5576bc0d3626142d1c0f2ef9311d4b6fb5e0287bd52361406ffa1bcd771d4"
+    },
+    {
+      "file": "assets/audio/original-music-and-effects.wav",
+      "bytes": 5760044,
+      "sha256": "94e9db9340744c06ef38d202fef9d8bcf9c9889ef8f103abb745c7e6965e8d2d"
+    },
+    {
+      "file": "assets/audio/provenance-and-timing.json",
+      "bytes": 22703,
+      "sha256": "8bac9d914eafe5ef6d2ab7f74c9a044fa82650f873fbfc6886f124a79c448175"
+    },
+    {
+      "file": "assets/audio/voice/00-narrator.wav",
+      "bytes": 105518,
+      "sha256": "373e37fb44796f3d688527b72931ce999578d1b1a05de48bb7cca55e8902bf91"
+    },
+    {
+      "file": "assets/audio/voice/01-narrator.wav",
+      "bytes": 104134,
+      "sha256": "409c9b7532ad7e50c108362a3e2b39b393197cc508093ff8a39dad9b8ceb8661"
+    },
+    {
+      "file": "assets/audio/voice/02-narrator.wav",
+      "bytes": 145912,
+      "sha256": "28aa549abf53b76613174b5812a6a493be5a2a2e75880e984b3b2c2fe210543b"
+    },
+    {
+      "file": "assets/audio/voice/03-narrator.wav",
+      "bytes": 60092,
+      "sha256": "f11ef44e6bcaad77b6f2dce90702771c16ecd516adc94332611ed27087744a88"
+    },
+    {
+      "file": "assets/audio/voice/04-narrator.wav",
+      "bytes": 105610,
+      "sha256": "1538d68d13969356b7acd5e47b7903ef0c73a4c4b5ce30aae6a2949281edc478"
+    },
+    {
+      "file": "assets/audio/voice/05-narrator.wav",
+      "bytes": 104770,
+      "sha256": "766681759dc70eb2885abb4407b437fc8b8dba5fb7cdc4352e95f6bd1d55f86b"
+    },
+    {
+      "file": "assets/audio/voice/06-narrator.wav",
+      "bytes": 95522,
+      "sha256": "efc5b3b569f3617258a4d3a9e2778659787515beac5564d1aa3f11ede3675e5e"
+    },
+    {
+      "file": "assets/audio/voice/07-narrator.wav",
+      "bytes": 78954,
+      "sha256": "eaad35251b0010493b5b56a61ba0502c87d95e17a3e5656ec1566e02b15034e9"
+    },
+    {
+      "file": "assets/audio/voice/08-narrator.wav",
+      "bytes": 142322,
+      "sha256": "c245bad32b23012c9c4067458f63239aff1c6a5688c23c01e4022309bfbc3b0a"
+    },
+    {
+      "file": "assets/audio/voice/09-narrator.wav",
+      "bytes": 54752,
+      "sha256": "4d6990886adc8e7840510ce188c495b28d7365b934ef4c5ae9fddb7028fef811"
+    },
+    {
+      "file": "assets/audio/voice/10-narrator.wav",
+      "bytes": 80998,
+      "sha256": "53580054493f4ffb86e98cf2773b04b8ee3ddc570fb127e6b1e2dce226527fe9"
+    },
+    {
+      "file": "assets/audio/voice/11-station.wav",
+      "bytes": 69232,
+      "sha256": "a13001f6e7e72d9fbc6233618d108e9694e722e4c32e469c1809553c1fc9be5b"
+    },
+    {
+      "file": "assets/audio/voice/12-narrator.wav",
+      "bytes": 93502,
+      "sha256": "84ce8fb6fe24c079fb5b910a493fec27d12985b1488b59a690c6f8009122c88a"
+    },
+    {
+      "file": "assets/audio/voice/13-narrator.wav",
+      "bytes": 153144,
+      "sha256": "28845cb5dc281e9c6bad6d43d72e4c8a4c542eaa33c6f23e463a857904de992a"
+    },
+    {
+      "file": "assets/audio/voice/14-narrator.wav",
+      "bytes": 79550,
+      "sha256": "c1cf3d125f21623935296a870fe4963800e49deb904dbf8dbbf02eb62d90a06d"
+    },
+    {
+      "file": "assets/audio/voice/15-station.wav",
+      "bytes": 57252,
+      "sha256": "dfd53bddf18d7c1f92431c7a97b1c7bb83617f2f1b3583b2faaaa0bd6899c457"
+    },
+    {
+      "file": "assets/audio/voice-timing.json",
+      "bytes": 5017,
+      "sha256": "c3ad6741532bfc8658e8fade74a3ca92cb79b27671ace96e26095f88542d189e"
+    },
+    {
+      "file": "assets/source/scout-wing-original.glb",
+      "bytes": 598448,
+      "sha256": "b01c0ecf0eb7b48dbd7ea818075d8540e9c25dbc472631ecc43f3a7a7c3cbe85"
+    },
+    {
+      "file": "assets/source/wangdoo-original.glb",
+      "bytes": 11962816,
+      "sha256": "12f04a2862b487397a0d84cf77ebdc7a174e5bdf54b1ce8e2e0f42d1b159142b"
+    },
+    {
+      "file": "default.project.json",
+      "bytes": 914857,
+      "sha256": "a9330f6e36f63634f5d50911b5604840eae3d1f7b197036fce048acf5759eb49"
+    },
+    {
+      "file": "docs/BUILD-TOOLS.json",
+      "bytes": 507,
+      "sha256": "1a32276b5ce4999d123a26d2c4a8c1b2905883c083609ab5a028d8a68a7b18d1"
+    },
+    {
+      "file": "docs/PRESERVED-BASELINE.json",
+      "bytes": 1048,
+      "sha256": "b65216e7ff45f6786f5aa1a7f4d374c7182c85c7079e2158dcadf19a08fe0988"
+    },
+    {
+      "file": "docs/PRODUCTION-BRIEF.txt",
+      "bytes": 10260,
+      "sha256": "260f3951b0d0541d86303dcfe94a1d0ef89d7f3bad8bd2b18df61c99ea1fa7d7"
+    },
+    {
+      "file": "docs/VOICE-RUNTIME.json",
+      "bytes": 1040,
+      "sha256": "e74e7d8bb7ca1746af69770e486231af00380a49855107190de336bb83a2f86e"
+    },
+    {
+      "file": "generated/animation-samples.json",
+      "bytes": 1287422,
+      "sha256": "0e240373f9c75548b883794d139f4b39e07586afaddbe49a03aa00ddfdae77e8"
+    },
+    {
+      "file": "generated/r15-definition.json",
+      "bytes": 10253,
+      "sha256": "292d764ce8bb87f040cc91a1004a1c8c6ed61e9329c51cff5cbcc0dde0086c75"
+    },
+    {
+      "file": "generated/world-layout.json",
+      "bytes": 429058,
+      "sha256": "403dff4e4da005091033d109b016baee98e434515784ccc47c4f40fb3b5e2217"
+    },
+    {
+      "file": "scripts/build-place.py",
+      "bytes": 19100,
+      "sha256": "e1c3e6537ef71246bfdad0831b4fb7d6900f3e4a5427ade0cac3633a7cb67462"
+    },
+    {
+      "file": "scripts/check-audio.py",
+      "bytes": 2421,
+      "sha256": "02f511af6f659b38d84e0280b3a08631ae3417c49d72f50b8466e180ae522719"
+    },
+    {
+      "file": "scripts/check-source.py",
+      "bytes": 4908,
+      "sha256": "666109d48a23b4a850b3f4a024b1c3672add0a02e3d28db33c3084a7a39651b6"
+    },
+    {
+      "file": "scripts/export-wangdoo.py",
+      "bytes": 12608,
+      "sha256": "4ed17a129eb9179942a71799ae765e65275381298fd7b599184ba649b57763cd"
+    },
+    {
+      "file": "scripts/make-audio.py",
+      "bytes": 8035,
+      "sha256": "93168c237bf01b57819aa3234f0c308e83e4c31fbb27e1f89b49d5b9c9f20ac9"
+    },
+    {
+      "file": "scripts/mesh-safety.py",
+      "bytes": 581,
+      "sha256": "af5ad27348e957bb90916ce1a1d171e202d3d9e4b597bbd76d036bca80df0d16"
+    },
+    {
+      "file": "scripts/mux-capture.py",
+      "bytes": 3549,
+      "sha256": "7a9b143ef998f22081cc5878345a62217adbbc29e945c75aaec4bfb5880d14be"
+    },
+    {
+      "file": "scripts/review-exported-asset.py",
+      "bytes": 2867,
+      "sha256": "693c22f6fb77e6dbb10d8893e45cc251aac4bc8a8816fd410791b18a26eff5bc"
+    },
+    {
+      "file": "scripts/seal-exported-asset.py",
+      "bytes": 1172,
+      "sha256": "b2dfd7837806a6f2b590bea5ab6c50de12f89b7b3015ab3fc8bdedddc61d35b1"
+    },
+    {
+      "file": "scripts/verify-assets.py",
+      "bytes": 2816,
+      "sha256": "b812360230e23a9da92a108394b4ea0d6a0b6fd643b315f2dffb6fc2a6c00b4f"
+    },
+    {
+      "file": "src/ReplicatedStorage/AltWing/AssetData.luau",
+      "bytes": 10068,
+      "sha256": "5b5e793c42bd1b1b16f5d17751342800de96b81f99cd74eaa7ea34f784feab50"
+    },
+    {
+      "file": "src/ReplicatedStorage/AltWing/CaptionData.luau",
+      "bytes": 1886,
+      "sha256": "2cae922eaa9dee7e3ab357bbfae34c8c6bcb2998be5d751520a03c27952d1eb4"
+    },
+    {
+      "file": "src/ReplicatedStorage/AltWing/Convert.luau",
+      "bytes": 682,
+      "sha256": "60bedc82495c9a0e665e6d0f78e6823fe0fe85188b06179c5ae4cd1d59924c46"
+    },
+    {
+      "file": "src/ReplicatedStorage/AltWing/Hud.luau",
+      "bytes": 4758,
+      "sha256": "e76d05b2b4dae054e7b033bbee13005393d89096d488db787a7d2d5f98144dd5"
+    },
+    {
+      "file": "src/ReplicatedStorage/AltWing/Motion.luau",
+      "bytes": 15351,
+      "sha256": "a0c46887dd5ef006727d4792ac8c565dc190e57191b09082b6d84e84355f5217"
+    },
+    {
+      "file": "src/ReplicatedStorage/AltWing/R15Controller.luau",
+      "bytes": 3295,
+      "sha256": "3649b0833b1306da4b1d76efe657644489e2a18136b8988369563530d7a25915"
+    },
+    {
+      "file": "src/ReplicatedStorage/AltWing/SceneData.luau",
+      "bytes": 346,
+      "sha256": "40878938fdb857810cfeac855127be076cffac0c5514b2ca007c3463d250f90f"
+    },
+    {
+      "file": "src/ReplicatedStorage/AltWing/WangdooController.luau",
+      "bytes": 6730,
+      "sha256": "e0d2d0b89a0bce65931e6f159fe0511d6f08a3ccfa75a0a264dec7246cfc33ca"
+    },
+    {
+      "file": "src/ReplicatedStorage/AltWing/WorldController.luau",
+      "bytes": 4902,
+      "sha256": "86bb6fbb6b4be1b3f297707249e6c4b0756fdd3c3e812a0832e8de17a2105166"
+    },
+    {
+      "file": "src/ServerScriptService/StudioOnly.server.luau",
+      "bytes": 213,
+      "sha256": "8f77e3e35b03d87390b88144eb134de6df6d56fa8f00dab55c5c17af08a87ee3"
+    },
+    {
+      "file": "src/StarterPlayer/StarterPlayerScripts/Cinema.client.luau",
+      "bytes": 7751,
+      "sha256": "cc14083e45b34a49b9ae118170da80810d2b1e1f37ee4dedfaec9f4dd2265c65"
+    },
+    {
+      "file": "tests/asset-roundtrip-result.json",
+      "bytes": 9409,
+      "sha256": "71e8c58f4c79559f18869bdfc2404686dc04dee2cdaa56f895f393c0bd1a17a1"
+    },
+    {
+      "file": "tests/audio-result.json",
+      "bytes": 3567,
+      "sha256": "f50598109080e48f732469e4fd839e4e8a31ac1281c8d51fcf10e6d3528a4391"
+    },
+    {
+      "file": "tests/capture-guard-result.json",
+      "bytes": 301,
+      "sha256": "09fad02ebea4500aa31bac4c72cc89363c7ca736f5d0ec861195c07b7f403669"
+    },
+    {
+      "file": "tests/export-data.luau",
+      "bytes": 1332,
+      "sha256": "fa5a7c43d619ce203ef871660e743c71e69bb397a5ebe1564568e50b5c31caa6"
+    },
+    {
+      "file": "tests/motion-result.txt",
+      "bytes": 856,
+      "sha256": "1c31ace9d95a23329c12a9e9ae9453c2f767e0a0b7d567f7351221f11e78f735"
+    },
+    {
+      "file": "tests/motion.spec.luau",
+      "bytes": 3441,
+      "sha256": "96734d621219b9f35906b4924060e51732d3da47aba18f5001cbc16f7210d00f"
+    },
+    {
+      "file": "tests/place-build-result.json",
+      "bytes": 456,
+      "sha256": "080c3400b5712bb9b1096936677547a4fc58fcd89357442a83b876a42029b482"
+    },
+    {
+      "file": "tests/source-result.json",
+      "bytes": 804,
+      "sha256": "a8d2d175691164ac269e2374cdbc690599e8ac4fe05d39d077ddb1605d478d3a"
+    },
+    {
+      "file": "tests/standalone-rebuild-result.json",
+      "bytes": 469,
+      "sha256": "ac045955150504eb2f6f6d1979315763f4d012cda346f488ba0a9f391751eb42"
+    }
+  ]
+}

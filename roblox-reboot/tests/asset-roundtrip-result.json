@@ -1,0 +1,416 @@
+{
+  "status": "PASS_OFFLINE_FBX_ROUNDTRIP_ONLY",
+  "engine": "Blender4.3.2FBXimporter",
+  "studioImportExecuted": false,
+  "sourceSHA256": "d33f121890278e5a3bc50daad3db9de8836af6be6547c95c79dd643180a600f4",
+  "meshes": [
+    {
+      "mesh": "BackCore_00",
+      "triangles": 576,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackCore_01",
+      "triangles": 128,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackCore_02",
+      "triangles": 128,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackCore_03",
+      "triangles": 952,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackCore_04",
+      "triangles": 128,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackCore_05",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackCore_06",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackCore_07",
+      "triangles": 640,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackCore_08",
+      "triangles": 252,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingL_00",
+      "triangles": 780,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingL_01",
+      "triangles": 226,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingL_02",
+      "triangles": 780,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingL_03",
+      "triangles": 780,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingL_04",
+      "triangles": 226,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingL_05",
+      "triangles": 252,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingL_06",
+      "triangles": 226,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingR_00",
+      "triangles": 780,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingR_01",
+      "triangles": 226,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingR_02",
+      "triangles": 226,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingR_03",
+      "triangles": 780,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingR_04",
+      "triangles": 252,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingR_05",
+      "triangles": 226,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "BackWingR_06",
+      "triangles": 780,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "MarkerBackMount",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "MarkerEmitterL",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "MarkerEmitterR",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "MarkerFront",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "MarkerHingeL",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "MarkerHingeLFront",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "MarkerHingeLUp",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "MarkerHingeR",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "MarkerHingeRFront",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "MarkerHingeRUp",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "MarkerOrigin",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "MarkerUp",
+      "triangles": 12,
+      "maxInfluences": 0,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "Body_01",
+      "triangles": 17820,
+      "maxInfluences": 3,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FaceOpen_02",
+      "triangles": 720,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FaceSmile_02",
+      "triangles": 440,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FaceSmile_06",
+      "triangles": 788,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FootL_04",
+      "triangles": 2976,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FootR_03",
+      "triangles": 68,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "HeadDetail_02",
+      "triangles": 5948,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FaceBrow_01",
+      "triangles": 404,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FaceOpen_03",
+      "triangles": 2976,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FaceSmile_03",
+      "triangles": 788,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FootL_01",
+      "triangles": 2976,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FootL_05",
+      "triangles": 2976,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FootR_04",
+      "triangles": 2976,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FaceBrow_02",
+      "triangles": 404,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FaceOpen_04",
+      "triangles": 720,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FaceSmile_04",
+      "triangles": 440,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FootL_02",
+      "triangles": 68,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FootR_01",
+      "triangles": 2976,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FootR_05",
+      "triangles": 2976,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FaceOpen_01",
+      "triangles": 2976,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FaceSmile_01",
+      "triangles": 440,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FaceSmile_05",
+      "triangles": 440,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FootL_03",
+      "triangles": 68,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "FootR_02",
+      "triangles": 68,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    },
+    {
+      "mesh": "HeadDetail_01",
+      "triangles": 5944,
+      "maxInfluences": 1,
+      "boundaryEdgesAfterGeometricWeld": 0
+    }
+  ],
+  "meshCount": 60,
+  "largestMeshTriangles": 17820,
+  "maxBoneInfluences": 3,
+  "skeletonBones": [
+    "Body",
+    "FlipperL",
+    "FlipperR",
+    "FootL",
+    "FootR",
+    "Head",
+    "Root"
+  ],
+  "openEyeMeshesHaveNonzeroGeometry": [
+    {
+      "mesh": "FaceOpen_02",
+      "worldDimensions": [
+        0.010339997708797455,
+        0.00559505820274353,
+        0.011280059814453125
+      ]
+    },
+    {
+      "mesh": "FaceOpen_03",
+      "worldDimensions": [
+        0.04888003319501877,
+        0.02634681761264801,
+        0.0639200210571289
+      ]
+    },
+    {
+      "mesh": "FaceOpen_04",
+      "worldDimensions": [
+        0.010339997708797455,
+        0.005205094814300537,
+        0.011280059814453125
+      ]
+    },
+    {
+      "mesh": "FaceOpen_01",
+      "worldDimensions": [
+        0.04888002574443817,
+        0.026424691081047058,
+        0.0639200210571289
+      ]
+    }
+  ],
+  "rootInfluences": 0,
+  "boundaryFindingScope": "Geometric welding is measured on a temporary copy; this is not an assertion that the Roblox importer accepted every mesh."
+}

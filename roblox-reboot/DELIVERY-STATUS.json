@@ -1,0 +1,20 @@
+{
+  "edition": "The Last Wing \u2014 The Perfect Wing \u2014 Roblox reboot",
+  "delivery": "SOURCE_ONLY",
+  "fullTimelineSeconds": 60,
+  "proofTimelineSeconds": 12,
+  "offlineChecks": "PASS_WITH_SCOPE_LIMITS",
+  "LuauMotionAndSource": "tests/source-result.json",
+  "FBXRoundtripInBlender": "tests/asset-roundtrip-result.json",
+  "AudioFileAndCueChecks": "tests/audio-result.json",
+  "captureGuard": "tests/capture-guard-result.json",
+  "pythonSyntaxFiles": 10,
+  "StudioImport": "UNVERIFIED",
+  "StudioProof": "UNVERIFIED",
+  "fullStudioEpisode": "UNVERIFIED",
+  "newRobloxMP4": "NOT_RENDERED",
+  "previousEpisodePreserved": true,
+  "productionAltWingChanged": false,
+  "humanAudioListening": "UNVERIFIED",
+  "referencedInstagramRecording": "UNAVAILABLE_NOT_INSPECTED"
+}

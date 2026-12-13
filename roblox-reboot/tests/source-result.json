@@ -1,0 +1,27 @@
+{
+  "status": "PASS_OFFLINE_CHECKS_ONLY",
+  "environment": {
+    "python": "3.12.14",
+    "Luau": "0.750",
+    "Rojo": "7.7.1"
+  },
+  "compiledLuauFiles": 13,
+  "portableMotionAssertions": 244153,
+  "portableMotionFailures": 0,
+  "placeInstanceReferencesResolved": 35,
+  "R15Motor6DReferences": 15,
+  "RojoModelSchemaRoundtrip": "PASS",
+  "KeyframeSequences": 5,
+  "audioFullDecode": "PASS",
+  "audioDuration": 60.0,
+  "captionSegments": 40,
+  "voiceCues": 16,
+  "assetManifestHashes": "PASS",
+  "originalSourceHashes": "PASS",
+  "placeSHA256": "d0d7caf7ced6de447a033a389492f0b348a487969aaf2a1a5436714f6a57ec57",
+  "StudioImport": "UNVERIFIED",
+  "StudioProofPlayback": "UNVERIFIED",
+  "StudioFullEpisodePlayback": "UNVERIFIED",
+  "RobloxVideoCapture": "NOT_AVAILABLE",
+  "newFinalMP4": "NOT_RENDERED"
+}

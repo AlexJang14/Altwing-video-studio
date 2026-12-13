@@ -1,0 +1,16 @@
+[
+  {
+    "tool": "rojo",
+    "source": "https://github.com/rojo-rbx/rojo/releases/download/v7.7.1/rojo-7.7.1-linux-x86_64.zip",
+    "bytes": 5832480,
+    "sha256": "00feb4fa0829a1dd72b49df2639da519a352bfe13cadcd83969e2ba2bb5693c4",
+    "ZIP_CRC": "PASS"
+  },
+  {
+    "tool": "luau",
+    "source": "https://github.com/luau-lang/luau/releases/download/0.750/luau-ubuntu.zip",
+    "bytes": 7967755,
+    "sha256": "4590dfc8af7dfcec163ab8a0947a5f90dbdca7bb5e12e2cb169dbe8f6e878cab",
+    "ZIP_CRC": "PASS"
+  }
+]

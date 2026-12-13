@@ -1,0 +1,112 @@
+{
+  "status": "PASS_AUDIO_FILE_AND_CUE_PRESENCE_ONLY",
+  "duration": 60.0,
+  "codec": "aac",
+  "sampleRate": 48000,
+  "channels": 2,
+  "integratedLUFS": -17.91,
+  "truePeakDBTP": -4.89,
+  "masterSHA256": "f0e3963bd58cccf946f746a859ba56274a914a86b6a16c3cf023e107c76519ce",
+  "actualWaveformCorrelations": [
+    {
+      "file": "voice/00-narrator.wav",
+      "actualMasterOffsetSeconds": 0.06,
+      "correlationAtAuthoredOffset": 0.9951161162988512,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/01-narrator.wav",
+      "actualMasterOffsetSeconds": 2.55,
+      "correlationAtAuthoredOffset": 0.9978815376447017,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/02-narrator.wav",
+      "actualMasterOffsetSeconds": 5.2,
+      "correlationAtAuthoredOffset": 0.9727123342897831,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/03-narrator.wav",
+      "actualMasterOffsetSeconds": 9.65,
+      "correlationAtAuthoredOffset": 0.9941200976206278,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/04-narrator.wav",
+      "actualMasterOffsetSeconds": 12.3,
+      "correlationAtAuthoredOffset": 0.9785641736891454,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/05-narrator.wav",
+      "actualMasterOffsetSeconds": 17.4,
+      "correlationAtAuthoredOffset": 0.9950997451442786,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/06-narrator.wav",
+      "actualMasterOffsetSeconds": 21.1,
+      "correlationAtAuthoredOffset": 0.98322647757707,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/07-narrator.wav",
+      "actualMasterOffsetSeconds": 25.0,
+      "correlationAtAuthoredOffset": 0.9851640165419219,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/08-narrator.wav",
+      "actualMasterOffsetSeconds": 32.2,
+      "correlationAtAuthoredOffset": 0.9821301915057068,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/09-narrator.wav",
+      "actualMasterOffsetSeconds": 37.1,
+      "correlationAtAuthoredOffset": 0.946668917129604,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/10-narrator.wav",
+      "actualMasterOffsetSeconds": 42.1,
+      "correlationAtAuthoredOffset": 0.9664554857195354,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/11-station.wav",
+      "actualMasterOffsetSeconds": 44.7,
+      "correlationAtAuthoredOffset": 0.9780733968000214,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/12-narrator.wav",
+      "actualMasterOffsetSeconds": 47.0,
+      "correlationAtAuthoredOffset": 0.9966783836565041,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/13-narrator.wav",
+      "actualMasterOffsetSeconds": 51.15,
+      "correlationAtAuthoredOffset": 0.9949022497476453,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/14-narrator.wav",
+      "actualMasterOffsetSeconds": 55.45,
+      "correlationAtAuthoredOffset": 0.9887446975251198,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    },
+    {
+      "file": "voice/15-station.wav",
+      "actualMasterOffsetSeconds": 57.35,
+      "correlationAtAuthoredOffset": 0.9866072018181359,
+      "status": "PASS_WAVEFORM_PRESENCE_ONLY"
+    }
+  ],
+  "humanListening": false,
+  "StudioPlaybackVerified": false,
+  "videoCaptured": false,
+  "audioVideoSyncVerified": false
+}

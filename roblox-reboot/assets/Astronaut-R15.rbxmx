@@ -1,0 +1,568 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4"><Item class="Model" referent="13">
+          <Properties>
+            <string name="Name">AstronautR15</string>
+            <bool name="NeedsPivotMigration">false</bool>
+          <Ref name="PrimaryPart">23</Ref></Properties>
+          <Item class="Part" referent="14">
+            <Properties>
+              <string name="Name">AltWingShoulder</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <Color3uint8 name="Color3uint8">1120034</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>-1.35</X>
+                <Y>4.06</Y>
+                <Z>-0.415</Z>
+              </Vector3>
+              <Vector3 name="size">
+                <X>0.56</X>
+                <Y>0.38</Y>
+                <Z>0.04</Z>
+              </Vector3>
+            </Properties>
+            <Item class="WeldConstraint" referent="15">
+              <Properties>
+                <string name="Name">BadgeWeld</string>
+              <Ref name="Part0">31</Ref><Ref name="Part1">14</Ref></Properties>
+            </Item>
+            <Item class="SurfaceGui" referent="16">
+              <Properties>
+                <string name="Name">Insignia</string>
+                <token name="Face">5</token>
+                <float name="LightInfluence">0</float>
+                <float name="PixelsPerStud">180</float>
+                <token name="SizingMode">1</token>
+              </Properties>
+              <Item class="TextLabel" referent="17">
+                <Properties>
+                  <string name="Name">Text</string>
+                  <float name="BackgroundTransparency">1</float>
+                  <Font name="FontFace">
+                    <Family>
+                      <url>rbxasset://fonts/families/GothamSSm.json</url>
+                    </Family>
+                    <Weight>700</Weight>
+                    <Style>Normal</Style>
+                  </Font>
+                  <UDim2 name="Size">
+                    <XS>1</XS>
+                    <XO>0</XO>
+                    <YS>1</YS>
+                    <YO>0</YO>
+                  </UDim2>
+                  <string name="Text">ALTWING</string>
+                  <Color3 name="TextColor3">
+                    <R>0.9019608</R>
+                    <G>0.73333335</G>
+                    <B>0.39607844</B>
+                  </Color3>
+                  <bool name="TextScaled">true</bool>
+                </Properties>
+              </Item>
+            </Item>
+          </Item>
+          <Item class="Part" referent="18">
+            <Properties>
+              <string name="Name">CyanVisor</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <Color3uint8 name="Color3uint8">4577791</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">288</token>
+              <Vector3 name="Position">
+                <X>0</X>
+                <Y>5.48</Y>
+                <Z>-0.68</Z>
+              </Vector3>
+              <Vector3 name="size">
+                <X>1.02</X>
+                <Y>0.065</Y>
+                <Z>0.06</Z>
+              </Vector3>
+            </Properties>
+            <Item class="WeldConstraint" referent="19">
+              <Properties>
+                <string name="Name">VisorWeld</string>
+              <Ref name="Part0">20</Ref><Ref name="Part1">18</Ref></Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="20">
+            <Properties>
+              <string name="Name">Head</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">1120034</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>0</X>
+                <Y>5.35</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <token name="shape">0</token>
+              <Vector3 name="size">
+                <X>1.45</X>
+                <Y>1.35</Y>
+                <Z>1.35</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+          </Item>
+          <Item class="Humanoid" referent="21">
+            <Properties>
+              <string name="Name">Humanoid</string>
+              <bool name="AutoRotate">false</bool>
+              <bool name="BreakJointsOnDeath">false</bool>
+              <token name="DisplayDistanceType">2</token>
+              <bool name="EvaluateStateMachine">false</bool>
+              <token name="RigType">1</token>
+            </Properties>
+            <Item class="Animator" referent="22">
+              <Properties>
+                <string name="Name">Animator</string>
+              </Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="23">
+            <Properties>
+              <string name="Name">HumanoidRootPart</string>
+              <bool name="Anchored">true</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">2108214</Color3uint8>
+              <bool name="Massless">false</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>0</X>
+                <Y>2.95</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">127</int>
+              <Vector3 name="size">
+                <X>2</X>
+                <Y>2</Y>
+                <Z>1</Z>
+              </Vector3>
+              <float name="Transparency">1</float>
+            </Properties>
+            <Item class="Motor6D" referent="24">
+              <Properties>
+                <string name="Name">Root</string>
+              <Ref name="Part0">23</Ref><Ref name="Part1">35</Ref><CoordinateFrame name="C0"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="25">
+            <Properties>
+              <string name="Name">LeftFoot</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">1120034</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>-0.48</X>
+                <Y>0.25</Y>
+                <Z>-0.12</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>0.84</X>
+                <Y>0.5</Y>
+                <Z>1.18</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="26">
+            <Properties>
+              <string name="Name">LeftHand</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">1120034</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>-1.35</X>
+                <Y>2.175</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>0.68</X>
+                <Y>0.45</Y>
+                <Z>0.78</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="27">
+            <Properties>
+              <string name="Name">LeftLowerArm</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">2108214</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>-1.35</X>
+                <Y>2.925</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>0.65</X>
+                <Y>1.05</Y>
+                <Z>0.75</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+            <Item class="Motor6D" referent="28">
+              <Properties>
+                <string name="Name">LeftWrist</string>
+              <Ref name="Part0">27</Ref><Ref name="Part1">26</Ref><CoordinateFrame name="C0"><X>0</X><Y>-0.5249999999999999</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0.2250000000000001</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="29">
+            <Properties>
+              <string name="Name">LeftLowerLeg</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">2108214</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>-0.48</X>
+                <Y>1.025</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>0.7</X>
+                <Y>1.05</Y>
+                <Z>0.82</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+            <Item class="Motor6D" referent="30">
+              <Properties>
+                <string name="Name">LeftAnkle</string>
+              <Ref name="Part0">29</Ref><Ref name="Part1">25</Ref><CoordinateFrame name="C0"><X>0</X><Y>-0.5249999999999999</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0.25</Y><Z>0.12</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="31">
+            <Properties>
+              <string name="Name">LeftUpperArm</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">2108214</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>-1.35</X>
+                <Y>3.975</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>0.7</X>
+                <Y>1.05</Y>
+                <Z>0.8</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+            <Item class="Motor6D" referent="32">
+              <Properties>
+                <string name="Name">LeftElbow</string>
+              <Ref name="Part0">31</Ref><Ref name="Part1">27</Ref><CoordinateFrame name="C0"><X>0</X><Y>-0.5249999999999999</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0.5250000000000004</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="33">
+            <Properties>
+              <string name="Name">LeftUpperLeg</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">2108214</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>-0.48</X>
+                <Y>2.075</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>0.73</X>
+                <Y>1.05</Y>
+                <Z>0.85</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+            <Item class="Motor6D" referent="34">
+              <Properties>
+                <string name="Name">LeftKnee</string>
+              <Ref name="Part0">33</Ref><Ref name="Part1">29</Ref><CoordinateFrame name="C0"><X>0</X><Y>-0.5250000000000001</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0.5250000000000001</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="35">
+            <Properties>
+              <string name="Name">LowerTorso</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">2108214</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>0</X>
+                <Y>2.95</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>1.65</X>
+                <Y>0.7</Y>
+                <Z>0.9</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+            <Item class="Motor6D" referent="36">
+              <Properties>
+                <string name="Name">LeftHip</string>
+              <Ref name="Part0">35</Ref><Ref name="Part1">33</Ref><CoordinateFrame name="C0"><X>-0.48</X><Y>-0.3500000000000001</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0.5249999999999999</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+            <Item class="Motor6D" referent="37">
+              <Properties>
+                <string name="Name">RightHip</string>
+              <Ref name="Part0">35</Ref><Ref name="Part1">47</Ref><CoordinateFrame name="C0"><X>0.48</X><Y>-0.3500000000000001</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0.5249999999999999</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+            <Item class="Motor6D" referent="38">
+              <Properties>
+                <string name="Name">Waist</string>
+              <Ref name="Part0">35</Ref><Ref name="Part1">49</Ref><CoordinateFrame name="C0"><X>0</X><Y>0.34999999999999964</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>-0.7000000000000002</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="39">
+            <Properties>
+              <string name="Name">RightFoot</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">1120034</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>0.48</X>
+                <Y>0.25</Y>
+                <Z>-0.12</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>0.84</X>
+                <Y>0.5</Y>
+                <Z>1.18</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="40">
+            <Properties>
+              <string name="Name">RightHand</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">1120034</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>1.35</X>
+                <Y>2.175</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>0.68</X>
+                <Y>0.45</Y>
+                <Z>0.78</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+          </Item>
+          <Item class="Part" referent="41">
+            <Properties>
+              <string name="Name">RightLowerArm</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">2108214</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>1.35</X>
+                <Y>2.925</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>0.65</X>
+                <Y>1.05</Y>
+                <Z>0.75</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+            <Item class="Motor6D" referent="42">
+              <Properties>
+                <string name="Name">RightWrist</string>
+              <Ref name="Part0">41</Ref><Ref name="Part1">40</Ref><CoordinateFrame name="C0"><X>0</X><Y>-0.5249999999999999</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0.2250000000000001</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="43">
+            <Properties>
+              <string name="Name">RightLowerLeg</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">2108214</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>0.48</X>
+                <Y>1.025</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>0.7</X>
+                <Y>1.05</Y>
+                <Z>0.82</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+            <Item class="Motor6D" referent="44">
+              <Properties>
+                <string name="Name">RightAnkle</string>
+              <Ref name="Part0">43</Ref><Ref name="Part1">39</Ref><CoordinateFrame name="C0"><X>0</X><Y>-0.5249999999999999</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0.25</Y><Z>0.12</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="45">
+            <Properties>
+              <string name="Name">RightUpperArm</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">2108214</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>1.35</X>
+                <Y>3.975</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>0.7</X>
+                <Y>1.05</Y>
+                <Z>0.8</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+            <Item class="Motor6D" referent="46">
+              <Properties>
+                <string name="Name">RightElbow</string>
+              <Ref name="Part0">45</Ref><Ref name="Part1">41</Ref><CoordinateFrame name="C0"><X>0</X><Y>-0.5249999999999999</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0.5250000000000004</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="47">
+            <Properties>
+              <string name="Name">RightUpperLeg</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">2108214</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>0.48</X>
+                <Y>2.075</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>0.73</X>
+                <Y>1.05</Y>
+                <Z>0.85</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+            <Item class="Motor6D" referent="48">
+              <Properties>
+                <string name="Name">RightKnee</string>
+              <Ref name="Part0">47</Ref><Ref name="Part1">43</Ref><CoordinateFrame name="C0"><X>0</X><Y>-0.5250000000000001</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0.5250000000000001</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+          </Item>
+          <Item class="Part" referent="49">
+            <Properties>
+              <string name="Name">UpperTorso</string>
+              <bool name="Anchored">false</bool>
+              <bool name="CanCollide">false</bool>
+              <bool name="CanQuery">false</bool>
+              <bool name="CanTouch">false</bool>
+              <Color3uint8 name="Color3uint8">2108214</Color3uint8>
+              <bool name="Massless">true</bool>
+              <token name="Material">272</token>
+              <Vector3 name="Position">
+                <X>0</X>
+                <Y>4</Y>
+                <Z>0</Z>
+              </Vector3>
+              <int name="RootPriority">-127</int>
+              <Vector3 name="size">
+                <X>1.9</X>
+                <Y>1.4</Y>
+                <Z>1</Z>
+              </Vector3>
+              <float name="Transparency">0</float>
+            </Properties>
+            <Item class="Motor6D" referent="50">
+              <Properties>
+                <string name="Name">LeftShoulder</string>
+              <Ref name="Part0">49</Ref><Ref name="Part1">31</Ref><CoordinateFrame name="C0"><X>-1.35</X><Y>0.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0.5249999999999999</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+            <Item class="Motor6D" referent="51">
+              <Properties>
+                <string name="Name">Neck</string>
+              <Ref name="Part0">49</Ref><Ref name="Part1">20</Ref><CoordinateFrame name="C0"><X>0</X><Y>0.7000000000000002</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>-0.6499999999999995</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+            <Item class="Motor6D" referent="52">
+              <Properties>
+                <string name="Name">RightShoulder</string>
+              <Ref name="Part0">49</Ref><Ref name="Part1">45</Ref><CoordinateFrame name="C0"><X>1.35</X><Y>0.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><CoordinateFrame name="C1"><X>0</X><Y>0.5249999999999999</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame></Properties>
+            </Item>
+          </Item>
+        </Item>
+      </roblox>

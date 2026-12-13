@@ -1,0 +1,14 @@
+{
+  "status": "PASS_STANDALONE_SOURCE_REBUILD",
+  "environment": "Isolated temporary folder, no parent repository assets or Node.js",
+  "commands": [
+    "python3 scripts/build-place.py",
+    "python3 scripts/check-source.py"
+  ],
+  "placeSHA256": "d0d7caf7ced6de447a033a389492f0b348a487969aaf2a1a5436714f6a57ec57",
+  "matchesDeliveredPlace": true,
+  "portableMotionAssertions": 244153,
+  "StudioExecution": false,
+  "audioModelsNeeded": false,
+  "NodeNeeded": false
+}
