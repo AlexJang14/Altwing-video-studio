@@ -13,4 +13,4 @@ for name,start,duration in clips:
  assert int(v['nb_read_frames'])==duration*30 and v['width']==540 and v['height']==960
  reports.append({'file':p.name,'sourceStart':start,'duration':duration,'frames':duration*30,'width':540,'height':960,'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'derivedFromActualEncodedWholeEpisode':True})
 (out/'critical-motion-clips.json').write_text(json.dumps({'sourceFilm':film.name,'sourceSHA256':source_hash,'clips':reports,'visualReviewRequired':True},indent=2)+'\n')
-print('Exported five actual continuous critical-motion clips; frame counts verified.')
+print('Exported six actual continuous critical-motion clips; frame counts verified.')

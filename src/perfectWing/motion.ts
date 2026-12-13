@@ -3,7 +3,7 @@ import {ramp,between,blendV,yawMix,type V3} from '../characters/performance';
 import {walk,turnPenguin,turnPerson,restGripWorld,type Person,type Foot} from '../reset/rig';
 import {type Plush} from '../call/face';
 export const FPS=30,DURATION=65,FRAMES=1950,BLACK=64.82;
-export const CUTS=[1.40,2.65,5,7.4,10.1,12,13.55,14.65,16.0,17.1,18.55,19.75,21,24.5,26.1,30,31.8,33.8,36.5,39,41.0,43.0,46.0,49,56,57,58.35,59.75,60.85,62.85,63.7];
+export const CUTS=[1.40,2.65,5,7.4,10.1,12,13.55,14.65,16.0,17.1,18.55,19.75,21,27.5,30,31.8,33.8,36.5,39,41.0,43.0,46.0,49,56,57,58.35,59.75,60.85,62.85,63.7];
 export const BUTTON:V3=[1.70,1.16,-1.12],CANCEL:V3=[-2.15,1.42,-10.50],HOVER:V3=[-2.00,1.13,-10.50];
 const WSTART:V3=[-.55,0,1.8],ASTART:V3=[.45,0,1.90],WEND:V3=[-1.05,0,-9.25],AEND:V3=[-1.80,0,-8.60];
 const emptyFeet=(small:boolean):Foot[]=>[-1,1].map(s=>({p:[s*(small?.108:.132),small?0:.07,small?.014:0],yaw:0}));
@@ -12,8 +12,9 @@ export const scan=(t:number)=>between(t,14.70,16.65,.15),scanX=(t:number)=>-1.75
 export const reveal=(t:number)=>ramp(t,16.1,16.55),buttonPush=(t:number)=>between(t,17.85,18.5,.12),gateOpen=(t:number)=>ramp(t,18.55,19.50),security=(t:number)=>ramp(t,19.88,20.38);
 export const trap=(t:number)=>ramp(t,39.2,40.5),held=(t:number)=>t>=40.75,droneFire=(t:number)=>between(t,23.25,23.35,.035);
 export const boostFlicker=(t:number)=>between(t,48.45,49.35,.12)*(.2+.8*Math.sin(t*19)**8);
+export const replacementPose=(t:number)=>({p:[-.23,1.9-.94*ramp(t,46.5,64.7),-9.90+.65*ramp(t,46.5,64.7)]as V3,yaw:-1.90});
 export function dronePosition(t:number):V3{if(t<22.40)return blendV([2.70,1.38,-5.45],[.30,1.43,-5.15],ramp(t,21.45,22.4));if(t<24.4)return blendV([.30,1.43,-5.15],[.35,1.46,-4.80],ramp(t,22.4,24.2));if(t<29.8)return blendV([.35,1.46,-4.80],[.55,1.46,-7.25],ramp(t,24.4,29.8));return [.55,1.46,-7.25];}
-export const droneHit:V3=[-1.30,.83,-4.61];
+export const droneHit:V3=[-.323,.92,-4.46];
 export function blocking(t:number){
  let w:Plush={p:WSTART,yaw:Math.PI,expression:'curious',pose:{feet:emptyFeet(true),wingL:.02,wingR:.02}},a:Person={p:ASTART,yaw:Math.PI,pose:{feet:emptyFeet(false)}};
  if(t<12){w={...w,p:[-.50,0,.65],yaw:.28,expression:t<10?'afraid':'determined',pose:{feet:emptyFeet(true),headYaw:.12,wingL:.03,wingR:.03}};a={...a,p:[.48,0,.22],yaw:-.20,pose:{feet:emptyFeet(false),headYaw:t>9?-.35:.05}};}
@@ -50,9 +51,8 @@ export function camera(t:number):{p:V3;look:V3;fov:number}{
  if(t<18.55)return shot([2.15,1.45,-.15],[1.70,1.16,-1.12],55);
  if(t<19.75)return shot([-.7,1.65,1.8],[0,1.30,-1.45],62);
  if(t<21)return shot([1.1,2.28,-.08],[1.67,2.60,-1.60],72);
- if(t<24.5)return shot([2.05,2.05,-1.55],[-.45,1.15,-4.25],70);
- if(t<26.1)return shot(blendV([1.7,1.85,-1.9],[1.65,1.75,-2.9],ramp(t,24.5,26.1)),[.15,.65,-4.8],70);
- if(t<30)return shot([b.w.p[0]-1.65,1.65,b.w.p[2]-2.15],[b.w.p[0]+.1,.8,b.w.p[2]+.3],71);
+ if(t<27.5)return shot([0,2.60,1.80],[0,.85,-4.50],78);
+ if(t<30)return shot([-1.60,2.20,-10.90],[.45,.80,-6.80],78);
  if(t<31.8)return shot([1.6,1.12,-10.5],[.6,.60,-9.25],46);
  if(t<33.8)return shot([.1,1.2,-10.7],[-.42,.7,-9.25],57);
  if(t<36.5)return shot([-1.96,1.48,-8.0],[.05,.74,-9.3],57);

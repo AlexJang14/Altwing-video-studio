@@ -92,7 +92,7 @@ jobs:
         run: |
           if [ ! -x /usr/bin/ffmpeg ]; then sudo apt-get update -qq; sudo apt-get install -y ffmpeg; fi
           python3 -m venv /tmp/perfect-wing-tools
-          /tmp/perfect-wing-tools/bin/pip install pillow==11.3.0
+          /tmp/perfect-wing-tools/bin/pip install pillow==11.3.0 numpy==2.3.5
       - uses: actions/download-artifact@v4
         with:
           pattern: perfect-wing-chunk-*
@@ -117,6 +117,7 @@ jobs:
           /tmp/perfect-wing-tools/bin/python scripts/perfect-wing/contact-sheet.py "$MODE"
           python3 scripts/perfect-wing/critical-motion.py "$MODE"
           python3 scripts/perfect-wing/media-check.py "$MODE"
+          /tmp/perfect-wing-tools/bin/python scripts/perfect-wing/sync-check.py "$MODE"
           python3 -m http.server 8150 --directory work/perfect-wing/deliverables --bind 127.0.0.1 > /tmp/perfect-wing-http.log 2>&1 &
           CHROME_PATH=$(command -v google-chrome) node scripts/perfect-wing/playback.mjs "$MODE"
           cp work/perfect-wing/*verification.json work/perfect-wing/deliverables/

@@ -13,7 +13,7 @@ npm ci --no-audit --no-fund
 npm run typecheck
 npx tsx scripts/perfect-wing/checks.ts
 npx tsx scripts/perfect-wing/clearance.ts
-npx remotion studio src/perfectWing/index.tsx
+npm run perfect:studio
 ```
 
 The active composition is `The-Perfect-Wing-Episode1`, 1950 frames, 1080 × 1920, 30 FPS. The six-view asset inspection is `Perfect-Wing-Character-Inspection`. The render/assemble/media/playback scripts are under `scripts/perfect-wing`; the workflow is `.github/workflows/perfect-wing-render.yml`. A final render requires an actual complete preview review and matching frozen input hashes. The full audio master is remuxed continuously during assembly; section audio is not concatenated.

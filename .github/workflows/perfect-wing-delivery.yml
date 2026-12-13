@@ -1,0 +1,42 @@
+name: Publish inspected Perfect Wing episode
+on:
+  push:
+    branches: [codex/ep01-the-perfect-wing]
+    paths: [docs/perfect-wing/PUBLISH-REQUEST.json]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - id: request
+        run: |
+          RENDER_RUN=$(node -p "JSON.parse(require('fs').readFileSync('docs/perfect-wing/PUBLISH-REQUEST.json')).renderRun")
+          echo "run_id=$RENDER_RUN" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: Episode1-The-Perfect-Wing-final
+          run-id: ${{ steps.request.outputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/perfect-wing/deliverables
+      - uses: actions/download-artifact@v4
+        with:
+          name: Perfect-Wing-critical-motion-final
+          run-id: ${{ steps.request.outputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/perfect-wing/action-review-final
+      - name: Package and publish exact inspected Perfect Wing film
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/perfect-wing/publish.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Perfect-Wing-publication-receipt
+          path: |
+            work/perfect-wing/publication-verification.json
+            work/perfect-wing/publication/MANIFEST.json
+            work/perfect-wing/publication/source-integrity-verification.json
