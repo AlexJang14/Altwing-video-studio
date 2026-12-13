@@ -1,0 +1,28 @@
+name: Publish Roblox reboot source only — no video render
+on:
+  push:
+    branches: [codex/ep01-roblox-reboot]
+    paths:
+      - .github/workflows/roblox-reboot-delivery.yml
+      - scripts/roblox-reboot/publish-source.py
+permissions:
+  contents: write
+jobs:
+  publish-source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Package immutable source and publish separate prerelease
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/roblox-reboot/publish-source.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Roblox-source-publication-receipt
+          path: |
+            work/roblox-reboot/source-publication/DOWNLOAD-MANIFEST.json
+            work/roblox-reboot/source-publication/publication-receipt.json
