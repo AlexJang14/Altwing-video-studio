@@ -1,10 +1,10 @@
 {
-  "mode": "preview",
-  "revision": 2,
+  "mode": "final",
+  "revision": 3,
   "duration": 65,
   "frames": 1950,
   "preservedBaseline": "a16c8f8c36746085d132ce60e0464ef7e33110a1",
-  "purpose": "Second complete preview after actual first-film inspection: clear chase and arrival cameras, visible empty receiver, grounded astronaut support, corrected mirrored Wing panels, readable RELEASE and A/B controls, separated gray replacement, coherent factory disassembly and pure-black ending",
+  "purpose": "Native final export from actual inspected corrected complete preview2; no story or asset changes",
   "originalOrganicBodyUnchanged": true,
   "episode2Animation": false,
   "liveAltWingChanges": false
