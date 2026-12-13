@@ -1,0 +1,818 @@
+{
+  "title": "The Last Wing \u2014 Episode1: The Perfect Wing",
+  "technicalAndSampledVisualReviewComplete": true,
+  "fullFilmExists": true,
+  "criticalMotionInspected": true,
+  "renderRun": 49046532575,
+  "renderCommit": "74f68072f2ca9074132b7720496868680aacac5d",
+  "renderCodeCommit": "5fe84d2c25bcd65d4ecd26581edf39f37772c717",
+  "branch": "codex/ep01-the-perfect-wing",
+  "nativeWorkflowJobs": {
+    "total": 29,
+    "successful": 29,
+    "failed": 0
+  },
+  "media": {
+    "file": "the-last-wing-ep01-the-perfect-wing-final.mp4",
+    "sha256": "5aea128f6e97820b56755bf984795d046554f0411af260f47c284a87ef642e90",
+    "bytes": 13370880,
+    "duration": 65.0,
+    "frames": 1950,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "audioChannels": 2,
+    "decodedAllFrames": true,
+    "integratedLUFS": -17.22,
+    "truePeakDBTP": -1.69,
+    "humanAudioAudition": false,
+    "status": "PASS"
+  },
+  "playback": {
+    "file": "the-last-wing-ep01-the-perfect-wing-final.mp4",
+    "fileSHA256": "5aea128f6e97820b56755bf984795d046554f0411af260f47c284a87ef642e90",
+    "browser": "158.0.8127.88",
+    "method": "Actual full MP4 fetched into a browser Blob, continuous headless Chromium playback and asserted decoded seeks; byte-range HTTP server support is not assumed",
+    "audioHumanAudition": false,
+    "ended": true,
+    "duration": 65,
+    "currentTime": 65,
+    "width": 1080,
+    "height": 1920,
+    "elapsedSeconds": 65.16940000000002,
+    "totalVideoFrames": 1950,
+    "droppedVideoFrames": 0,
+    "presentedCallbacks": 1950,
+    "error": null,
+    "seeks": [
+      {
+        "requested": 0.65,
+        "actual": 0.65,
+        "readyState": 4
+      },
+      {
+        "requested": 1.9,
+        "actual": 1.9,
+        "readyState": 4
+      },
+      {
+        "requested": 3.6,
+        "actual": 3.6,
+        "readyState": 4
+      },
+      {
+        "requested": 5.9,
+        "actual": 5.9,
+        "readyState": 4
+      },
+      {
+        "requested": 8.4,
+        "actual": 8.4,
+        "readyState": 4
+      },
+      {
+        "requested": 13.9,
+        "actual": 13.9,
+        "readyState": 4
+      },
+      {
+        "requested": 16.4,
+        "actual": 16.399999,
+        "readyState": 4
+      },
+      {
+        "requested": 18.1,
+        "actual": 18.1,
+        "readyState": 4
+      },
+      {
+        "requested": 20.1,
+        "actual": 20.1,
+        "readyState": 4
+      },
+      {
+        "requested": 21.9,
+        "actual": 21.9,
+        "readyState": 4
+      },
+      {
+        "requested": 23.32,
+        "actual": 23.32,
+        "readyState": 4
+      },
+      {
+        "requested": 25.2,
+        "actual": 25.2,
+        "readyState": 4
+      },
+      {
+        "requested": 28.5,
+        "actual": 28.5,
+        "readyState": 4
+      },
+      {
+        "requested": 30.7,
+        "actual": 30.7,
+        "readyState": 4
+      },
+      {
+        "requested": 34.5,
+        "actual": 34.5,
+        "readyState": 4
+      },
+      {
+        "requested": 38.6,
+        "actual": 38.6,
+        "readyState": 4
+      },
+      {
+        "requested": 40.9,
+        "actual": 40.9,
+        "readyState": 4
+      },
+      {
+        "requested": 42.1,
+        "actual": 42.1,
+        "readyState": 4
+      },
+      {
+        "requested": 46.5,
+        "actual": 46.5,
+        "readyState": 4
+      },
+      {
+        "requested": 49.6,
+        "actual": 49.6,
+        "readyState": 4
+      },
+      {
+        "requested": 53.5,
+        "actual": 53.5,
+        "readyState": 4
+      },
+      {
+        "requested": 57.5,
+        "actual": 57.5,
+        "readyState": 4
+      },
+      {
+        "requested": 59,
+        "actual": 59,
+        "readyState": 4
+      },
+      {
+        "requested": 60.3,
+        "actual": 60.3,
+        "readyState": 4
+      },
+      {
+        "requested": 61.7,
+        "actual": 61.7,
+        "readyState": 4
+      },
+      {
+        "requested": 63.5,
+        "actual": 63.5,
+        "readyState": 4
+      },
+      {
+        "requested": 64.5,
+        "actual": 64.5,
+        "readyState": 4
+      }
+    ],
+    "errors": [],
+    "status": "PASS"
+  },
+  "audioSync": {
+    "status": "PASS",
+    "method": "FFT matched correlation between each actual source voice WAV and the final exported AAC decoded at24kHz; tests placement, not subjective intelligibility",
+    "file": "the-last-wing-ep01-the-perfect-wing-final.mp4",
+    "maximumAbsoluteOffsetSeconds": 0.0,
+    "humanListening": false,
+    "cues": [
+      {
+        "text": "Perfect Wings for anyone. So why did everyone leave with the same one?",
+        "role": "narrator",
+        "expectedStart": 0.06,
+        "matchedStart": 0.06,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "Then Wangdoo received a message from someone who had lost theirs.",
+        "role": "narrator",
+        "expectedStart": 5.25,
+        "matchedStart": 5.25,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "They came to help.",
+        "role": "narrator",
+        "expectedStart": 10.17,
+        "matchedStart": 10.17,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "Luckily, he'd learned to use his Scout Wing.",
+        "role": "narrator",
+        "expectedStart": 12.1,
+        "matchedStart": 12.1,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "The scan found what the door was hiding.",
+        "role": "narrator",
+        "expectedStart": 16.02,
+        "matchedStart": 16.02,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "But the station wasn't looking for people.",
+        "role": "narrator",
+        "expectedStart": 20.96,
+        "matchedStart": 20.96,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "It was looking for Wings.",
+        "role": "narrator",
+        "expectedStart": 24.35,
+        "matchedStart": 24.35,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "Someone had already taken his Wing.",
+        "role": "narrator",
+        "expectedStart": 30.2,
+        "matchedStart": 30.2,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "The warning was clear. Don't let it choose.",
+        "role": "narrator",
+        "expectedStart": 34.06,
+        "matchedStart": 34.06,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "The clamp caught his Wing. His explorer reached the controls.",
+        "role": "narrator",
+        "expectedStart": 39.08,
+        "matchedStart": 39.08,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "We've found your perfect match.",
+        "role": "station",
+        "expectedStart": 43.22,
+        "matchedStart": 43.22,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "Replacement ready.",
+        "role": "station",
+        "expectedStart": 46.14,
+        "matchedStart": 46.14,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "Lose his Wing... or risk a Boost he'd never mastered?",
+        "role": "narrator",
+        "expectedStart": 49.08,
+        "matchedStart": 49.08,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "Every unique Wing became the same gray answer.",
+        "role": "narrator",
+        "expectedStart": 56.08,
+        "matchedStart": 56.08,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "A place... for Wangdoo.",
+        "role": "narrator",
+        "expectedStart": 60.72,
+        "matchedStart": 60.72,
+        "offsetSeconds": 0.0
+      },
+      {
+        "text": "We've been waiting for you.",
+        "role": "station",
+        "expectedStart": 62.3,
+        "matchedStart": 62.3,
+        "offsetSeconds": 0.0
+      }
+    ]
+  },
+  "captionSegments": 51,
+  "maximumCaptionWords": 3,
+  "visualReview": {
+    "actualEncodedWholeFilmOverviewFrames": 48,
+    "range": [
+      0.65,
+      64.9
+    ],
+    "nativeCriticalWindows": [
+      [
+        12,
+        21
+      ],
+      [
+        21,
+        30
+      ],
+      [
+        30,
+        39
+      ],
+      [
+        39,
+        49
+      ],
+      [
+        49,
+        56
+      ],
+      [
+        56,
+        65
+      ]
+    ],
+    "nativeCriticalWindowsSamplingFPS": [
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.4,
+      0.3
+    ],
+    "finalCountdownWindow": [
+      63.7,
+      65
+    ],
+    "finalCountdownSamplingFPS": 2.5,
+    "characterComparisonViewsInspected": 6,
+    "characterEvidence": "Six actual corrected preview2 model views; all851 frozen inputs unchanged in native render",
+    "scope": "Sampled actual encoded frames and critical-window frames plus complete browser playback and decoding. Not frame-by-frame human visual review or subjective audience testing."
+  },
+  "physicalEvidence": {
+    "status": "PASS",
+    "frames": 1950,
+    "duration": 65,
+    "unchangedOrganicBodyAndNaturalFlippers": true,
+    "protectedSHA256": {
+      "public/signal/wangdoo-preferred-organic-locked.glb": "12f04a2862b487397a0d84cf77ebdc7a174e5bdf54b1ce8e2e0f42d1b159142b",
+      "public/polish/astronaut-explorer.glb": "b61b416f26005366c81e15ac052b7c0f86cbf63cd7692cd16f98ffb1b238ba5a",
+      "src/call/face.ts": "e6309eb896aecebab3338576c0dc4f4e91e2f7401a7d7563b9cd34ac99d14644",
+      "src/reset/rig.ts": "e3727fd3eb8f9d65bcf648cfe57d8f520b82f2142ca28e128c628f3dd4b3f6c3",
+      "public/polish/wangdoo-curved-back-wings.glb": "8e2dd3a83eb7d29c6010ed46218cfeefb458427387f5a0d02092c3e408f61b74"
+    },
+    "maxMountError": 0,
+    "maxPalmError": 9.27857446429197e-08,
+    "unreachableTargets": [],
+    "unexplainedRootJumps": [],
+    "unsupportedBothFeetSamples": [],
+    "unsupportedBootSurfaceSamples": [],
+    "actualObjectContacts": [
+      {
+        "t": 18.1,
+        "kind": "revealed-button",
+        "error": 9.06192510100048e-08
+      },
+      {
+        "t": 42.1,
+        "kind": "emergency-stop",
+        "error": 7.853683549287049e-08
+      }
+    ],
+    "minCrewRootSeparation": 0.6846528621420701,
+    "minDroneDistance": 0.7751647204459607,
+    "actualScoutEmitterOrigins": [
+      [
+        -1.2599326236705921,
+        0.6566168360094373,
+        0.2769999999999993
+      ],
+      [
+        -0.1400673763294077,
+        0.6566168360094373,
+        0.2769999999999997
+      ]
+    ],
+    "captionSegments": 51,
+    "spokenWords": 114,
+    "unselectedControlClearances": [
+      {
+        "t": 49,
+        "button": "A",
+        "disjoint": true
+      },
+      {
+        "t": 49,
+        "button": "B",
+        "disjoint": true
+      },
+      {
+        "t": 53.5,
+        "button": "A",
+        "disjoint": true
+      },
+      {
+        "t": 53.5,
+        "button": "B",
+        "disjoint": true
+      },
+      {
+        "t": 63.9,
+        "button": "A",
+        "disjoint": true
+      },
+      {
+        "t": 63.9,
+        "button": "B",
+        "disjoint": true
+      },
+      {
+        "t": 64.5,
+        "button": "A",
+        "disjoint": true
+      },
+      {
+        "t": 64.5,
+        "button": "B",
+        "disjoint": true
+      }
+    ],
+    "selectedOutcome": null,
+    "wingExtraction": 0,
+    "replacementInstallation": 0,
+    "scope": "Actual GLB per-frame mounting/reach and sampled foot-support checks; full encoded-film visual inspection and sampled geometry clearances are separate. No unperformed subjective appeal or human listening check is marked PASS."
+  },
+  "preciseClearance": {
+    "status": "PASS",
+    "method": "Precise transformed GLB vertex AABBs against a conservative physical ring envelope from reviewed scene dimensions; disjoint AABBs certify those sampled mesh-pair separations. Transparent magnetic field is not a solid surface. This is sampled, not exhaustive continuous geometry certification.",
+    "samples": [
+      {
+        "t": 39.3,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 39.8,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 40.3,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 40.8,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 41.5,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 42.1,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 43.5,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 46.5,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 49.6,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 53.5,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 56,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 62.9,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 63.9,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      },
+      {
+        "t": 64.5,
+        "bodyRingGap": 0.07753589841909714,
+        "wingRingGap": 0.0315515852272511,
+        "wingSuitDisjoint": true,
+        "grayBodyClear": true,
+        "grayWingClear": true,
+        "graySuitClear": true
+      }
+    ]
+  },
+  "blackCut": {
+    "status": "PASS",
+    "method": "Decode actual native final frames1945-1949 to RGB24; all pixels at16x16downsample are zero",
+    "blackFrames": 5,
+    "firstBlackFrame": 1945,
+    "lastFrame": 1949,
+    "maximumRGB": 0,
+    "fileSHA256": "5aea128f6e97820b56755bf984795d046554f0411af260f47c284a87ef642e90"
+  },
+  "previewSequence": {
+    "firstCompletePreview": {
+      "run": 49043139289,
+      "commit": "c145795f3c545b29a5f631de8665ff65a545a622",
+      "technicalResult": "PASS",
+      "visualProblems": [
+        "Chase tracking camera occlusion",
+        "Captive receiver buried in body",
+        "Boot support missed by initial root-level checks"
+      ],
+      "retained": true
+    },
+    "correctedCompletePreview": {
+      "run": 49045259923,
+      "commit": "5fe84d2c25bcd65d4ecd26581edf39f37772c717",
+      "sha256": "870d66d236acc2a3dafa1687515ff5cca08b255a2449987b85f751a2886dbaa3",
+      "all16Jobs": "PASS",
+      "actualFullOverviewAndAllSixCriticalWindowsInspected": true
+    }
+  },
+  "creativeAcceptance": [
+    {
+      "id": "E01",
+      "criterion": "Opening curiosity",
+      "status": "IMPLEMENTED_AND_INSPECTED",
+      "evidence": "0\u20135s: orbital facility, welcoming promise and identical gray Wings; the narrator poses the contradiction. Actual audience curiosity is unmeasured."
+    },
+    {
+      "id": "E02",
+      "criterion": "Station promise",
+      "status": "IMPLEMENTED_AND_INSPECTED",
+      "evidence": "FIND YOUR PERFECT WING and colorful displays precede three gray-Wing visitors."
+    },
+    {
+      "id": "E03",
+      "criterion": "Reason for rescue visit",
+      "status": "IMPLEMENTED_AND_INSPECTED",
+      "evidence": "5\u201312s: HELP. THEY TOOK MY WING, empty receiver, worried travelers and approach to the station."
+    },
+    {
+      "id": "E04",
+      "criterion": "Recognizable appealing Wangdoo",
+      "status": "IMPLEMENTED_AND_INSPECTED",
+      "evidence": "Six actual asset views and native face shots inspected. Original organic asset hash preserved. Appeal is a visual judgment, not audience research."
+    },
+    {
+      "id": "E05",
+      "criterion": "Natural flippers unchanged",
+      "status": "PASS",
+      "evidence": "Protected organic GLB, face implementation and rig hashes match the preserved baseline."
+    },
+    {
+      "id": "E06",
+      "criterion": "Independent back Wing",
+      "status": "PASS",
+      "evidence": "All1950 actual rig poses retain the new assembly on WangBody at its secure back mount; maximum anchor error0."
+    },
+    {
+      "id": "E07",
+      "criterion": "Scout ability",
+      "status": "IMPLEMENTED_AND_INSPECTED",
+      "evidence": "12\u201321s: rounded panels deploy, actual Wing-tip emitter scan reveals RELEASE, astronaut presses it and gate opens."
+    },
+    {
+      "id": "E08",
+      "criterion": "Coherent drone avoidance",
+      "status": "IMPLEMENTED_AND_INSPECTED",
+      "evidence": "21\u201330s: actual bay, shared dodge, pulse impact on cover, joint right bypass and reverse arrival. Prior camera occlusion corrected. Root/drone distances checked; this is not exhaustive mesh certification."
+    },
+    {
+      "id": "E09",
+      "criterion": "Logical astronaut action",
+      "status": "IMPLEMENTED_AND_INSPECTED",
+      "evidence": "Actual reachable hidden button and emergency-stop actions; shared escape route and final unselected controls."
+    },
+    {
+      "id": "E10",
+      "criterion": "Captive warning",
+      "status": "IMPLEMENTED_AND_INSPECTED",
+      "evidence": "Visible empty receiver, frightened gesture, narration and short captions communicate DON\u2019T LET IT CHOOSE. World sign is partially outside close-up framing."
+    },
+    {
+      "id": "E11",
+      "criterion": "Restraint without extraction",
+      "status": "PASS",
+      "evidence": "Back-only magnetic ring inspected;14 transformed-vertex bounds samples separate body, ring, Wing and hovering replacement. Extraction remains0 in all1950frames."
+    },
+    {
+      "id": "E12",
+      "criterion": "Neither audience choice happens",
+      "status": "PASS",
+      "evidence": "selectedOutcome stays null; installation and extraction stay0. Actual glove/pad bounds are disjoint at four sampled decision/final times."
+    },
+    {
+      "id": "E13",
+      "criterion": "Standardization factory",
+      "status": "IMPLEMENTED_AND_INSPECTED",
+      "evidence": "56\u201361s:503 fictional varied module props across8 shapes/colors, original intake disassembly and48 identical gray outputs. These are scene objects, not student or impact statistics."
+    },
+    {
+      "id": "E14",
+      "criterion": "Wangdoo reserved position",
+      "status": "IMPLEMENTED_AND_INSPECTED",
+      "evidence": "61\u201362s: actual empty framed slot, two receiver contacts and WANGDOO nameplate visibly shown; no copy of his Wing occupies it."
+    },
+    {
+      "id": "E15",
+      "criterion": "Unresolved countdown",
+      "status": "PASS",
+      "evidence": "Native ending shows3 then2. Last5 encoded frames are black; no0, removal, installation, button selection or escape occurs."
+    },
+    {
+      "id": "E16",
+      "criterion": "Authentic AltWing invitation",
+      "status": "IMPLEMENTED_AND_INSPECTED",
+      "evidence": "Official wordmark and guide identification, station/AltWing contrast and FIND MY WING \u00b7 ALTWING.ORG appear in-film. The supplied Instagram caption and pinned comment explicitly explain engineering decisions, interests and activities, and distinguish fictional powers from the real platform. In-film wording remains metaphorical; audience comprehension was not measured."
+    },
+    {
+      "id": "E17",
+      "criterion": "Readable mobile captions",
+      "status": "IMPLEMENTED_AND_INSPECTED",
+      "evidence": "51 short caption segments, maximum3 words, native font70\u201385px; actual encoded360px and contact-sheet frames inspected. Physical-device/platform UI overlay tests are unperformed."
+    },
+    {
+      "id": "E18",
+      "criterion": "Synchronized audio",
+      "status": "PASS_TECHNICAL_ONLY",
+      "evidence": "All16 actual exported-AAC/source-WAV cue starts match by correlation with0s measured offset. Actual mix\u221217.22LUFS/\u22121.69dBTP. Grammar-assisted word alignment is not independent transcription. Human listening is unperformed."
+    },
+    {
+      "id": "E19",
+      "criterion": "Playable complete MP4",
+      "status": "PASS",
+      "evidence": "65.0s,1950frames,1080\u00d71920,30FPS,H264/yuv420p,AAC48k stereo. All frames decoded; actual65s Chromium158 playback and27 seeks pass without errors or dropped frames."
+    }
+  ],
+  "limitations": [
+    "No Instagram reference recording was accessible; only the supplied written direction was followed. Its content, music, UI and precise pacing were not copied or claimed reviewed.",
+    "No human audio listening, physical phone/platform overlay review, audience comprehension, retention or appeal study was performed. No10/10 rating or proven audience response is claimed.",
+    "Sampled bounds and visual frames do not certify every continuous mesh intersection. Some in-world signage is intentionally cropped in close-ups; the full warning is present in narration/captions.",
+    "A/B is an audience-comment vote; an MP4 does not provide clickable branching. Neither outcome is rendered.",
+    "Existing reference-image rights uncertainty and accepted exception remain; no new third-party clearance or exclusive copyright is claimed."
+  ],
+  "preservation": {
+    "previousSource": "a16c8f8c36746085d132ce60e0464ef7e33110a1",
+    "previousRelease": "ep01-the-wrong-wing-corrected-v1",
+    "allPreviousFilmsAndBranchesPreserved": true,
+    "organicAssetAndNaturalFlippersByteUnchanged": true,
+    "astronautAssetByteUnchanged": true,
+    "liveAltWingChanged": false,
+    "productionDataWritten": false,
+    "paidServiceUsed": false,
+    "newEpisode2Animation": false
+  },
+  "artifactReceipts": [
+    {
+      "artifact": 16647847754,
+      "name": "Episode1-The-Perfect-Wing-final",
+      "bytes": 23934804,
+      "sha256": "e06e4f4f6e980d8529e332430fc0bd4f35655c5632c76630ac830543f38af1db",
+      "entries": 46,
+      "ZIP_CRC": "PASS",
+      "paths": "PASS"
+    },
+    {
+      "artifact": 16647714522,
+      "name": "Perfect-Wing-critical-motion-final",
+      "bytes": 51274748,
+      "sha256": "16ef6f772f751180e4189ee0797ed02d51b40e5f69ae08bf8e997b678213c0c4",
+      "entries": 771,
+      "ZIP_CRC": "PASS",
+      "paths": "PASS"
+    }
+  ],
+  "files": [
+    {
+      "file": "audio-sync-verification-final.json",
+      "bytes": 3248,
+      "sha256": "b3d736a02e2572316cbc29d2d55d39bdb9b4a4635250e7efad1a9322ba505258"
+    },
+    {
+      "file": "clearance-verification.json",
+      "bytes": 3582,
+      "sha256": "097275949a0a5910ef9d8896d3580584bdd5b202153a32f99e672c503e30a71a"
+    },
+    {
+      "file": "episode-browser-playback.jpg",
+      "bytes": 29253,
+      "sha256": "e7790838475f22f5360ebdc9fb2c043cd98e11c11c4ecb8d8eb34726fbba69e3"
+    },
+    {
+      "file": "episode1-perfect-wing-contact-sheet-final.jpg",
+      "bytes": 1557775,
+      "sha256": "5a63f867fed724deb14bf1c531efc5d41a2c39f0ce0251bfe9c4780e189bd8cb"
+    },
+    {
+      "file": "media-verification-final.json",
+      "bytes": 605,
+      "sha256": "d3f551b0d38d2a5a1f35e470a56ba5918bb4558db0a43e6b031766f5ee8ec126"
+    },
+    {
+      "file": "physical-verification.json",
+      "bytes": 260548,
+      "sha256": "4a3b1edd5058bd4f30ff24d62ae80688e72cef8cb56818c40c432943a37e2ec2"
+    },
+    {
+      "file": "playback-final.json",
+      "bytes": 3582,
+      "sha256": "66463249694741d32fac3855c5183b5835674c0c2be12cf6759dc8dcc31f574a"
+    },
+    {
+      "file": "the-last-wing-ep01-the-perfect-wing-final.mp4",
+      "bytes": 13370880,
+      "sha256": "5aea128f6e97820b56755bf984795d046554f0411af260f47c284a87ef642e90"
+    },
+    {
+      "file": "verification-final.json",
+      "bytes": 3637,
+      "sha256": "05440bc9cf8482a1b44e933aa1298b2373f077211f3439c22b47dde06937482c"
+    }
+  ]
+}
