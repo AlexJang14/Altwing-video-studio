@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import {ramp,between,blendV,type V3} from '../characters/performance';
+import {ramp,between,blendV,yawMix,type V3} from '../characters/performance';
 import * as baseline from '../perfectWing/motion';
 import {walk}from'../reset/rig';
 export const FPS=30,DURATION=65,FRAMES=1950,BLACK=64.82;
@@ -11,15 +11,21 @@ export function sceneTime(t:number){for(let i=1;i<timing.length;i++){if(t<=timin
 export function storyAt(s:number){for(let i=1;i<timing.length;i++){if(s<=timing[i][1]&&timing[i][1]>timing[i-1][1]){const[a,x]=timing[i-1],[b,y]=timing[i];return THREE.MathUtils.lerp(a,b,(s-x)/(y-x));}}return 65;}
 export const CUTS=[2.8,6.4,9.4,11.4,13,15.5,18.8,20,22.1,24.7,26.8,28,31.2,35.4,37,39.2,41,43,45.4,47.1,50,51.3,52.7,55,57,59.8,61.6,63.5];
 export const escapeScan=(t:number)=>between(t,33.2,34.7,.15);
-export function blocking(t:number){const b=baseline.blocking(sceneTime(t));b.deploy=Math.max(b.deploy,escapeScan(t)*.72);b.power=Math.max(b.power,escapeScan(t));
- if(t<20){const goal=baseline.blocking(13.55),w=walk(t,[[-.50,0,.65],goal.w.p],18.2,20,true),a=walk(t,[[.48,0,.22],goal.a.p],18.2,20);
-  b.w={...b.w,p:w.p,yaw:t<18.2?.28:w.yaw,expression:t<18.2?'curious':'determined',pose:{feet:w.feet,bob:.005*w.gait}};
-  b.a={p:a.p,yaw:t<18.2?-.20:a.yaw,pose:{feet:a.feet,gait:a.gait,phase:a.phase}};
+function rawBlocking(t:number){const b=baseline.blocking(sceneTime(t));b.deploy=Math.max(b.deploy,escapeScan(t)*.72);b.power=Math.max(b.power,escapeScan(t));
+ if(t<20){const goal=baseline.blocking(13.55),w=walk(t,[[-.50,0,.65],goal.w.p],18.5,20,true),a=walk(t,[[.48,0,.22],goal.a.p],18.5,20);
+  const wy=yawMix(yawMix(.28,w.yaw,ramp(t,17.85,18.5)),goal.w.yaw,ramp(t,19.7,20)),ay=yawMix(yawMix(-.20,a.yaw,ramp(t,17.85,18.5)),goal.a.yaw,ramp(t,19.7,20));
+  b.w={...b.w,p:w.p,yaw:wy,expression:t<18.2?'curious':'determined',pose:{feet:w.feet,bob:.005*w.gait}};
+  b.a={p:a.p,yaw:ay,pose:{feet:a.feet,gait:a.gait,phase:a.phase}};
  }
  // Restrained reactions; preserve the original tested reachable palm targets.
  if(b.a.pose.lean)b.a.pose.lean=Math.min(.08,b.a.pose.lean);
  if(b.a.pose.crouch)b.a.pose.crouch=Math.min(.36,b.a.pose.crouch);
  return b;}
+export function blocking(t:number){const b=rawBlocking(t),samples=[-3,-2,-1,0,1,2,3].map(i=>({b:rawBlocking(Math.max(0,Math.min(65,t+i*.045))),w:4-Math.abs(i)}));
+ for(const key of['w','a']as const){const actor=b[key],original=actor.yaw;let delta=0,total=0;for(const s of samples){const d=s.b[key].yaw-original;delta+=Math.atan2(Math.sin(d),Math.cos(d))*s.w;total+=s.w;}actor.yaw=original+delta/total;
+  // Counter-rotate local foot targets so world-space planted feet stay fixed.
+  if(actor.pose.feet)actor.pose.feet=actor.pose.feet.map(f=>({p:new THREE.Vector3(...f.p).applyAxisAngle(new THREE.Vector3(0,1,0),original-actor.yaw).toArray()as V3,yaw:f.yaw+original-actor.yaw}));
+ }return b;}
 export const scoutDeploy=(t:number)=>blocking(t).deploy,scan=(t:number)=>baseline.scan(sceneTime(t));
 export const scanX=(t:number)=>baseline.scanX(sceneTime(t)),reveal=(t:number)=>baseline.reveal(sceneTime(t));
 export const buttonPush=(t:number)=>baseline.buttonPush(sceneTime(t)),gateOpen=(t:number)=>baseline.gateOpen(sceneTime(t));
