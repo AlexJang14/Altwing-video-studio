@@ -1,0 +1,42 @@
+name: Publish inspected Wing City MP4 and editable Remotion source
+on:
+  push:
+    branches: [codex/ep01-wing-city]
+    paths: [docs/wing-city/PUBLISH-REQUEST.json]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - id: request
+        run: |
+          RUN_ID=$(node -p "JSON.parse(require('fs').readFileSync('docs/wing-city/PUBLISH-REQUEST.json')).renderRun")
+          echo "run_id=$RUN_ID" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: Episode1-The-Wing-City-final
+          run-id: ${{ steps.request.outputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/wing-city/deliverables
+      - uses: actions/download-artifact@v4
+        with:
+          name: Wing-City-critical-motion-final
+          run-id: ${{ steps.request.outputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: work/wing-city/action-review-final
+      - name: Publish exact inspected movie without rendering
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/wing-city/publish.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Wing-City-publication-receipt
+          path: |
+            work/wing-city/publication-verification.json
+            work/wing-city/publication/MANIFEST.json
+            work/wing-city/publication/source-integrity-verification.json
