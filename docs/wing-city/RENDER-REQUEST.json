@@ -1,9 +1,10 @@
 {
-  "mode": "preview",
+  "mode": "final",
   "request": "Complete65-second Wing City preview, return to original Remotion/Three.js pipeline",
   "duration": 65,
   "frames": 1950,
   "preservedStoryBaseline": "3cd235a99fab409f3ef02696954bd0e8d838dc21",
   "productionWebsiteChange": false,
-  "revision": "Smooth planted-foot turns and restaged open processing view"
+  "revision": "Inspected complete corrected preview; native full-resolution final",
+  "previewSHA256": "fc063d4a1ef66c016059691fcffcc5d143c6802d412d0b86d26435a86087dbed"
 }
