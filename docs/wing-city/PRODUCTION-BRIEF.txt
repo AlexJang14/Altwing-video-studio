@@ -1,0 +1,742 @@
+# ALTWING — THE LAST WING
+## EPISODE 1: WING CITY
+### REBUILD IN THE ACTUAL STYLE OF MY REFERENCE REEL
+
+You are an expert short-form storytelling director, stylized 3D animation artist, narrative editor, cinematographer, sound designer, and senior Remotion/Three.js engineer.
+
+I am attaching an Instagram Reel screen recording.
+
+**This recording is the PRIMARY reference for the visual presentation, storytelling rhythm, narration style, environmental design, and overall viewing experience.**
+
+Our previous Episode 1 attempts did NOT successfully reproduce the feeling I wanted.
+
+They looked like awkward science-fiction game cutscenes with captions.
+
+I do NOT want another cinematic spaceship movie.
+
+I want an addictive, clearly narrated, colorful Roblox-like 3D mystery story, similar in overall presentation to the reference.
+
+Do not copy the reference's copyrighted characters, game map, exact plot, narration, or music.
+
+Use the storytelling techniques to create an ORIGINAL AltWing universe.
+
+# 1. IMPORTANT: KEEP THE ORIGINAL PRODUCTION PIPELINE
+
+Repository:
+
+AlexJang14/Altwing-video-studio
+
+Use the existing:
+
+- Remotion framework.
+- Three.js scene system.
+- Existing character assets.
+- Existing narration and audio pipeline.
+- Existing MP4 export workflow.
+
+DO NOT use Roblox Studio.
+
+DO NOT create another Roblox Studio ZIP.
+
+DO NOT require me to manually import FBX models, configure game engines, or record gameplay.
+
+The final deliverable must be an automatically rendered, playable MP4.
+
+The look should resemble a polished stylized blocky 3D adventure video, even though we are rendering it with our existing tools.
+
+# 2. STUDY MY REFERENCE VIDEO FIRST
+
+Before modifying the project, inspect the actual attached screen recording.
+
+Pay attention to the following:
+
+### Visual presentation
+
+- Bright, colorful, simplified game-like world.
+- Clean low-poly and block-based environments.
+- Clear character silhouettes.
+- Readable 3D geography.
+- Wide establishing shots.
+- Simple but purposeful camera movement.
+- Strong contrast between friendly and frightening locations.
+- No unnecessary photorealism.
+
+### Storytelling
+
+The reference immediately establishes a world with a mysterious difference between two areas.
+
+It introduces a strange rule.
+
+The narration gradually reveals new information.
+
+Characters explore increasingly unsettling locations.
+
+The mystery escalates toward a larger hidden truth.
+
+The ending creates urgency through a major development and a countdown.
+
+### Narration and captions
+
+- Natural conversational storytelling voice.
+- Simple everyday English.
+- Clear spoken sentences.
+- Short synchronized caption segments.
+- Emphasized key words.
+- Continuous forward narrative progression.
+- No excessive technical jargon.
+
+### Critical requirement
+
+Do not merely recreate the previous episode using blocky models.
+
+**The entire film grammar must change.**
+
+The environment, narration, pacing, editing, suspense, and scene composition should follow the storytelling principles of the supplied reference.
+
+# 3. NEW ORIGINAL WORLD: WING CITY
+
+Create an enormous stylized space colony called WING CITY.
+
+It floats in orbit above a colorful planet.
+
+Wing City is known for one thing:
+
+Everyone visits to discover their perfect Wing.
+
+The city appears beautiful and welcoming.
+
+It has:
+
+- Colorful buildings.
+- Bright pathways.
+- Cheerful public areas.
+- Wing display shops.
+- Floating platforms.
+- A large central tower.
+- Interesting stylized space architecture.
+- Many original block-style visitors.
+
+Different colorful Wings are advertised throughout the city.
+
+However, all visitors actually leave with exactly the same gray Wing.
+
+The city has one disturbing rule:
+
+"ONCE MATCHED, NEVER CHANGE YOUR WING."
+
+No one knows what happens to people who refuse.
+
+Behind the bright city is a dark industrial sector.
+
+It contains the hidden system responsible for replacing everyone's unique Wing.
+
+The bright city and dark industrial district must look visually distinct.
+
+### Bright city
+
+Use:
+
+- Green and warm-yellow environments.
+- Colorful low-poly buildings.
+- Blue skies and stylized space scenery.
+- Warm lighting.
+- Friendly architectural shapes.
+- Welcoming signs.
+- Attractive clean compositions.
+
+### Forbidden district
+
+Use:
+
+- Deep cobalt-blue environments.
+- Cold industrial lighting.
+- Empty streets.
+- Abandoned equipment.
+- Unsettling mechanical sounds.
+- Long shadows.
+- Strange identical Wing displays.
+- Dark corridors and machinery.
+
+Both districts must belong to the same original stylized world.
+
+The difference should be immediately visible.
+
+# 4. CHARACTER DESIGN
+
+## Wangdoo
+
+Preserve the existing approved organic penguin model.
+
+Do NOT rebuild his body.
+
+Do NOT redesign his face.
+
+Do NOT change his natural flippers.
+
+Wangdoo must remain:
+
+- Cute.
+- Rounded.
+- Gray-lavender.
+- White-bellied.
+- Yellow-beaked.
+- Expressive.
+- Lovable.
+
+His cybernetic Wings are attached ONLY to his back.
+
+Use elegant, compact, curved mechanical Wings with cyan illumination and subtle orange propulsion details.
+
+Do not give him robotic arms.
+
+Do not merge the Wings with the flippers.
+
+Wangdoo should be visually more polished and adorable than the surrounding characters.
+
+He is the main recognizable character of this universe.
+
+## The astronaut
+
+Use a stylized block-proportioned black astronaut.
+
+Keep:
+
+- Black spacesuit.
+- Fully opaque helmet.
+- Small AltWing emblem.
+- Cyan accent lights.
+
+Use simple, clean animation.
+
+Walking, running, turning, pointing, and operating buttons must look natural and physically understandable.
+
+Avoid complicated arm interactions.
+
+The astronaut and Wangdoo must behave like companions facing the same events.
+
+# 5. STORY — EPISODE 1: WING CITY
+
+Target duration: approximately 85–95 seconds.
+
+Do not force the story into 60 seconds if important information becomes unclear.
+
+The reference is a longer narrated story, and maintaining narrative clarity is more important than an arbitrary short runtime.
+
+However, avoid unnecessary pauses.
+
+## 0:00–0:07 — THE PERFECT CITY
+
+Start with a stunning but simple wide shot of Wing City.
+
+Colorful buildings, cheerful visitors, and Wing advertisements.
+
+Narrator:
+
+"Far above Earth, there's a city where everyone comes to find their perfect Wing."
+
+Show Wing designs in different colors and shapes.
+
+Then show visitors leaving the matching station.
+
+Every visitor has the EXACT SAME gray Wing.
+
+Narrator:
+
+"But there's something nobody talks about."
+
+Hold on the identical Wings.
+
+The visual mystery is immediate.
+
+## 0:07–0:15 — THE RULE
+
+Show a large sign near the central matching tower.
+
+"ONCE MATCHED, NEVER CHANGE YOUR WING."
+
+Several visitors walk past it.
+
+One visitor looks uneasily toward the dark industrial district.
+
+A security drone turns toward that visitor.
+
+Narrator:
+
+"Once they choose a Wing for you, you're never allowed to change it."
+
+Cut to a locked entrance beyond the bright city.
+
+The industrial district is almost completely dark.
+
+Narrator:
+
+"And nobody is allowed to see where the old Wings go."
+
+Make this line a setup for the later reveal.
+
+## 0:15–0:24 — WANGDOO ARRIVES
+
+Show the black astronaut and Wangdoo arriving in a small exploration craft.
+
+Wangdoo receives a mysterious distress message.
+
+"THEY TOOK MY WING. HELP."
+
+The signal originates from the forbidden industrial district.
+
+Show Wangdoo reacting.
+
+Narrator:
+
+"Then Wangdoo received a message from someone who had lost theirs."
+
+Wangdoo and the astronaut decide to investigate.
+
+The audience must clearly understand why they are there.
+
+## 0:24–0:35 — WANGDOO'S SCOUT WING
+
+They reach the locked industrial entrance.
+
+Wangdoo looks at the blocked doorway.
+
+He turns around.
+
+Show his beautiful back-mounted Wing system.
+
+The Wings unfold smoothly.
+
+Cyan light flows through the mechanism.
+
+A scanning wave travels across the wall.
+
+The scan reveals a hidden maintenance switch.
+
+Wangdoo directs the astronaut toward it.
+
+The astronaut presses the switch.
+
+The door opens.
+
+Narrator:
+
+"Wangdoo had a Wing of his own. One that helped him find things others couldn't see."
+
+The scanning power must be visually understandable.
+
+No unnecessary technical UI.
+
+No unexplained automatic door opening.
+
+The Wing must clearly reveal the hidden mechanism before the astronaut acts.
+
+## 0:35–0:46 — THE CITY'S SECRET SIDE
+
+They enter the industrial district.
+
+The color palette changes completely.
+
+The vibrant, friendly world is replaced by a dark-blue mechanical environment.
+
+The streets are empty.
+
+A conveyor moves above them.
+
+Rows of identical gray Wings pass overhead.
+
+The astronaut and Wangdoo notice a warning sign:
+
+"UNAUTHORIZED WINGS WILL BE REPLACED."
+
+Narrator:
+
+"But on the other side of the city, everything was different."
+
+A security camera turns toward Wangdoo.
+
+A red light activates.
+
+The camera recognizes his unique Wing.
+
+The audience must see the camera detect Wangdoo.
+
+## 0:46–0:57 — THE PURSUIT
+
+A security drone emerges.
+
+It aims toward Wangdoo's Wing.
+
+The astronaut notices immediately.
+
+Both characters move behind the same equipment barrier.
+
+The drone fires.
+
+The shot strikes the obstacle.
+
+Wangdoo uses Scout Wing to identify a maintenance passage.
+
+They run together toward that passage.
+
+The drone follows.
+
+Show spatially consistent movement.
+
+Use a wide shot that establishes the characters, drone, obstacle, and escape route.
+
+Do not teleport the drone.
+
+Do not leave the astronaut standing still while Wangdoo escapes.
+
+Narrator:
+
+"The machines weren't protecting the city."
+
+Pause.
+
+"They were protecting its secret."
+
+## 0:57–1:08 — THE MISSING WING
+
+The pair reach a locked holding area.
+
+Inside is another small penguin.
+
+The captive has the same natural body style as Wangdoo, but the back-mounted Wing is completely missing.
+
+Show the empty Wing attachment.
+
+The captive notices Wangdoo's Wing.
+
+His eyes widen.
+
+He urgently points toward the ceiling.
+
+A sign on the wall reads:
+
+"DON'T LET THEM CHOOSE."
+
+A mechanical sound echoes from above.
+
+Narrator:
+
+"They finally found who sent the message."
+
+Pause.
+
+"But he wasn't the only one."
+
+Show several empty holding rooms.
+
+The audience realizes there may have been many victims.
+
+## 1:08–1:19 — THE REAL HORROR
+
+The lights turn red.
+
+The exit seals.
+
+A ceiling-mounted magnetic clamp descends toward Wangdoo.
+
+Wangdoo tries to move.
+
+The magnetic clamp locks around his BACK-mounted Wing.
+
+His organic arms remain completely free.
+
+The astronaut runs to the emergency control panel.
+
+A plain gray replacement Wing appears on a conveyor.
+
+The station announces in a calm voice:
+
+"Congratulations. We've found your perfect match."
+
+Wangdoo looks terrified.
+
+Narrator:
+
+"Now the station wanted Wangdoo's Wing too."
+
+His original Wing remains fully attached.
+
+No extraction happens.
+
+## 1:19–1:27 — THE TWIST
+
+The camera moves upward into a large industrial processing chamber.
+
+Hundreds of beautiful different Wing designs fill the storage racks.
+
+They move along a massive conveyor.
+
+The machine dismantles them.
+
+Identical gray Wings come out the other side.
+
+Narrator:
+
+"The station wasn't helping people discover their Wings."
+
+Pause.
+
+"It was making everyone the same."
+
+Show the production system clearly.
+
+This is the major revelation.
+
+## 1:27–1:33 — THE CLIFFHANGER
+
+The astronaut discovers two emergency choices.
+
+A — DETACH
+
+Release Wangdoo's Wing and escape.
+
+B — BOOST
+
+Risk using an unmastered propulsion ability to break free with the Wing.
+
+Both options are available.
+
+Neither has happened.
+
+Display:
+
+"WHAT WOULD YOU CHOOSE?"
+
+"A — DETACH"
+
+"B — BOOST"
+
+"COMMENT A OR B"
+
+The camera reveals an empty Wing storage position.
+
+A display identifies the next target:
+
+"WANGDOO."
+
+The station says:
+
+"We've been waiting for you."
+
+A countdown appears:
+
+"REPLACEMENT IN 3..."
+
+Wangdoo looks at the astronaut.
+
+"2..."
+
+CUT TO BLACK.
+
+Do not reveal the decision.
+
+Do not remove the Wing.
+
+Do not install the replacement.
+
+Do not add an advertisement after the ending.
+
+# 6. NATURAL ALTWING BRAND INTEGRATION
+
+The real platform is:
+
+https://altwing.org
+
+The message is:
+
+"EVERYONE HAS THEIR OWN WINGS."
+
+The fictional Wing City forces everyone to accept an identical Wing.
+
+The real AltWing platform encourages people to explore their own engineering interests and possibilities.
+
+The moral conflict must be visible through the story.
+
+Show:
+
+"AN ALTWING ORIGINAL" in a small opening identifier.
+
+"WANGDOO — YOUR ALTWING GUIDE" during the character introduction.
+
+During the audience's final decision, include a short branded invitation:
+
+"THEY CHOOSE YOUR WING."
+
+"YOU CAN FIND YOUR OWN."
+
+"FIND MY WING — ALTWING.ORG"
+
+Use readable text.
+
+Do not cover the characters or interfere with the cliffhanger.
+
+Do not present Wing City as a real game available on the website.
+
+The actual AltWing platform is an educational exploration experience, not the fictional city.
+
+# 7. CAPTION STYLE
+
+Create short, highly readable caption chunks synchronized to the narration.
+
+Use a consistent bold sans-serif typeface.
+
+Most caption chunks should contain approximately one to four words.
+
+Use carefully timed emphasis.
+
+Use high-contrast white and yellow for important information.
+
+Do not blindly copy the original creator's exact fonts or layout.
+
+Position captions so they do not cover faces or important story action.
+
+The captions should feel integrated into a narrated 3D storytelling Reel.
+
+Do not use long subtitle paragraphs.
+
+# 8. CAMERA AND EDITING
+
+Use a more observational, game-world storytelling camera style.
+
+Prefer:
+
+- Wide overhead views to establish places.
+- Medium shots of characters moving through the environment.
+- Clear tracking shots.
+- Simple close-ups of reactions.
+- Purposeful push-ins when something important is revealed.
+- Visually strong contrast between locations.
+
+Avoid:
+
+- Excessive cinematic lens effects.
+- Random camera rotations.
+- Constant handheld shaking.
+- Long dramatic pauses with no new information.
+- Extremely dark scenes.
+- Repeated identical corridors.
+- Overly complicated character animations.
+- Fast cuts that conceal spatial mistakes.
+
+The audience must understand each event immediately.
+
+# 9. ANIMATION QUALITY
+
+Use coherent stylized animation.
+
+The goal is not realistic human motion.
+
+The goal is smooth, clear, readable motion appropriate for a polished blocky 3D adventure video.
+
+Character paths must be physically consistent.
+
+Use explicit positions and destinations for the astronaut, Wangdoo, and drones.
+
+Ensure they react to threats together.
+
+Avoid unrealistic arm movements.
+
+Avoid impossible hand-to-object contacts.
+
+Use simple actions when necessary.
+
+Wangdoo's Wing must remain attached until after the audience's decision in a future episode.
+
+Keep the approved natural penguin body unchanged.
+
+# 10. SOUND DESIGN
+
+Use one natural, conversational American English narrator.
+
+Use calm storytelling rather than exaggerated movie-trailer narration.
+
+Add:
+
+- Warm city ambience.
+- Friendly introductory sounds.
+- Distant mechanical humming.
+- Distinct Scout Wing activation.
+- Security-camera movement.
+- Drone detection and warning fire.
+- Dark industrial ambience.
+- Conveyor machinery.
+- A soft, unsettling station voice.
+- A final countdown.
+
+The dark district should sound noticeably different from the bright city.
+
+Make the audio reinforce the contrast between the two worlds.
+
+Only use original or properly licensed sound assets.
+
+# 11. PRODUCTION AND DELIVERY
+
+Use the existing Remotion and Three.js project.
+
+Do not switch production engines.
+
+Do not build a Roblox game.
+
+Do not deliver a source-only ZIP in place of a requested video.
+
+Use a separate Git branch.
+
+Preserve existing versions.
+
+Before final rendering:
+
+1. Generate and inspect a complete low-resolution preview.
+2. Verify Wangdoo's body and back-mounted Wings.
+3. Verify all character movement.
+4. Check the Wing ability demonstration.
+5. Confirm the bright/dark world contrast.
+6. Confirm the story is understandable without technical explanations.
+7. Check that the final choice occurs before any Wing replacement.
+8. Verify the AltWing branding.
+9. Verify final narration and captions.
+
+Correct significant problems.
+
+Then render the complete final H.264 MP4 at 1080×1920, 30 FPS.
+
+Deliver the MP4, updated editable source, contact sheet, caption script, and QA report.
+
+Do not create Episode 2.
+
+Do not modify AltWing.org.
+
+Do not use paid external generation services without authorization.
+
+If a shot cannot be made convincing using available tools, simplify or restage it. Do not silently deliver incoherent movement.
+
+# FINAL DIRECTOR'S REQUIREMENT
+
+I want the entire video to feel like the reference Reel in its storytelling presentation.
+
+A bright and interesting stylized world.
+
+A simple mysterious rule.
+
+A forbidden darker location.
+
+Clear narrated worldbuilding.
+
+A character we care about.
+
+A gradually escalating secret.
+
+One terrifying revelation.
+
+A meaningful unresolved choice.
+
+An ending that makes us want to see the next episode.
+
+And throughout the story, one central idea:
+
+**EVERYONE DESERVES TO DISCOVER THEIR OWN WING.**
+
+Create the complete original AltWing Episode 1 using this approach.

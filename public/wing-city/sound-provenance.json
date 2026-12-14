@@ -1,0 +1,18 @@
+{
+  "duration": 65,
+  "score": "Original deterministic NumPy warm city chimes, industrial ambience, scan/servo/cover foley",
+  "voiceRoles": {
+    "narrator": "Kokoro am_michael",
+    "station": "Kokoro af_sarah"
+  },
+  "voiceCloning": false,
+  "paidServices": false,
+  "dronePulse": 30.20108695652174,
+  "coverImpact": 30.269565217391303,
+  "countdownTones": [
+    63.25,
+    64.12
+  ],
+  "silenceAfter": 64.74,
+  "humanAudioListening": false
+}

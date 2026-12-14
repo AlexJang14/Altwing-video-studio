@@ -1,0 +1,289 @@
+[
+  {
+    "at": 0.085,
+    "end": 1.12,
+    "text": "FAR ABOVE EARTH,",
+    "role": "narrator",
+    "cueFile": "voice/00-narrator.wav"
+  },
+  {
+    "at": 1.285,
+    "end": 2.365,
+    "text": "WING CITY PROMISED",
+    "role": "narrator",
+    "cueFile": "voice/00-narrator.wav"
+  },
+  {
+    "at": 2.365,
+    "end": 3.595,
+    "text": "EVERYONE THEIR PERFECT",
+    "role": "narrator",
+    "cueFile": "voice/00-narrator.wav"
+  },
+  {
+    "at": 3.595,
+    "end": 5.065,
+    "text": "WING. BUT EVERYONE",
+    "role": "narrator",
+    "cueFile": "voice/00-narrator.wav"
+  },
+  {
+    "at": 5.065,
+    "end": 5.605,
+    "text": "LEFT WITH THE",
+    "role": "narrator",
+    "cueFile": "voice/00-narrator.wav"
+  },
+  {
+    "at": 5.605,
+    "end": 6.8307,
+    "text": "SAME GRAY ONE.",
+    "role": "narrator",
+    "cueFile": "voice/00-narrator.wav"
+  },
+  {
+    "at": 7.105,
+    "end": 8.275,
+    "text": "ONE RULE: ONCE",
+    "role": "narrator",
+    "cueFile": "voice/01-narrator.wav"
+  },
+  {
+    "at": 8.275,
+    "end": 9.85,
+    "text": "MATCHED, NEVER CHANGE.",
+    "role": "narrator",
+    "cueFile": "voice/01-narrator.wav"
+  },
+  {
+    "at": 10.135,
+    "end": 11.065,
+    "text": "NOBODY SAW WHERE",
+    "role": "narrator",
+    "cueFile": "voice/01-narrator.wav"
+  },
+  {
+    "at": 11.065,
+    "end": 11.785,
+    "text": "THE OLD WINGS",
+    "role": "narrator",
+    "cueFile": "voice/01-narrator.wav"
+  },
+  {
+    "at": 11.785,
+    "end": 12.28,
+    "text": "WENT.",
+    "role": "narrator",
+    "cueFile": "voice/01-narrator.wav"
+  },
+  {
+    "at": 13.25,
+    "end": 14.125,
+    "text": "THEN WANGDOO GOT",
+    "role": "narrator",
+    "cueFile": "voice/02-narrator.wav"
+  },
+  {
+    "at": 14.125,
+    "end": 15.055,
+    "text": "A MESSAGE. THEY",
+    "role": "narrator",
+    "cueFile": "voice/02-narrator.wav"
+  },
+  {
+    "at": 15.055,
+    "end": 16.015,
+    "text": "TOOK MY WING.",
+    "role": "narrator",
+    "cueFile": "voice/02-narrator.wav"
+  },
+  {
+    "at": 16.015,
+    "end": 16.6,
+    "text": "HELP.",
+    "role": "narrator",
+    "cueFile": "voice/02-narrator.wav"
+  },
+  {
+    "at": 21.005,
+    "end": 21.995,
+    "text": "SCOUT WING FOUND",
+    "role": "narrator",
+    "cueFile": "voice/03-narrator.wav"
+  },
+  {
+    "at": 21.995,
+    "end": 22.94,
+    "text": "A HIDDEN SWITCH.",
+    "role": "narrator",
+    "cueFile": "voice/03-narrator.wav"
+  },
+  {
+    "at": 24.805,
+    "end": 26.125,
+    "text": "HIS EXPLORER OPENED",
+    "role": "narrator",
+    "cueFile": "voice/04-narrator.wav"
+  },
+  {
+    "at": 26.125,
+    "end": 26.65,
+    "text": "THE WAY.",
+    "role": "narrator",
+    "cueFile": "voice/04-narrator.wav"
+  },
+  {
+    "at": 28.205,
+    "end": 29.135,
+    "text": "BEHIND THE CITY,",
+    "role": "narrator",
+    "cueFile": "voice/05-narrator.wav"
+  },
+  {
+    "at": 29.135,
+    "end": 30.4366,
+    "text": "EVERYTHING CHANGED.",
+    "role": "narrator",
+    "cueFile": "voice/05-narrator.wav"
+  },
+  {
+    "at": 32.05,
+    "end": 33.045,
+    "text": "THE MACHINES WEREN'T",
+    "role": "narrator",
+    "cueFile": "voice/06-narrator.wav"
+  },
+  {
+    "at": 33.045,
+    "end": 34.335,
+    "text": "PROTECTING THEM. THEY",
+    "role": "narrator",
+    "cueFile": "voice/06-narrator.wav"
+  },
+  {
+    "at": 34.335,
+    "end": 35.115,
+    "text": "WERE PROTECTING THE",
+    "role": "narrator",
+    "cueFile": "voice/06-narrator.wav"
+  },
+  {
+    "at": 35.115,
+    "end": 35.758,
+    "text": "SECRET.",
+    "role": "narrator",
+    "cueFile": "voice/06-narrator.wav"
+  },
+  {
+    "at": 37.15,
+    "end": 37.635,
+    "text": "THEY FOUND THE",
+    "role": "narrator",
+    "cueFile": "voice/07-narrator.wav"
+  },
+  {
+    "at": 37.635,
+    "end": 38.955,
+    "text": "CALLER. HIS WING",
+    "role": "narrator",
+    "cueFile": "voice/07-narrator.wav"
+  },
+  {
+    "at": 38.955,
+    "end": 39.75,
+    "text": "WAS GONE.",
+    "role": "narrator",
+    "cueFile": "voice/07-narrator.wav"
+  },
+  {
+    "at": 43.205,
+    "end": 44.045,
+    "text": "NOW THE STATION",
+    "role": "narrator",
+    "cueFile": "voice/08-narrator.wav"
+  },
+  {
+    "at": 44.045,
+    "end": 45.305,
+    "text": "WANTED WANGDOO'S WING",
+    "role": "narrator",
+    "cueFile": "voice/08-narrator.wav"
+  },
+  {
+    "at": 45.305,
+    "end": 45.8,
+    "text": "TOO.",
+    "role": "narrator",
+    "cueFile": "voice/08-narrator.wav"
+  },
+  {
+    "at": 47.155,
+    "end": 48.835,
+    "text": "CONGRATULATIONS. WE'VE FOUND",
+    "role": "station",
+    "cueFile": "voice/09-station.wav"
+  },
+  {
+    "at": 48.835,
+    "end": 49.87,
+    "text": "YOUR PERFECT MATCH.",
+    "role": "station",
+    "cueFile": "voice/09-station.wav"
+  },
+  {
+    "at": 50.805,
+    "end": 51.855,
+    "text": "IT WASN'T FINDING",
+    "role": "narrator",
+    "cueFile": "voice/10-narrator.wav"
+  },
+  {
+    "at": 51.855,
+    "end": 53.295,
+    "text": "ANYONE'S WING. IT",
+    "role": "narrator",
+    "cueFile": "voice/10-narrator.wav"
+  },
+  {
+    "at": 53.295,
+    "end": 54.345,
+    "text": "WAS MAKING EVERYONE",
+    "role": "narrator",
+    "cueFile": "voice/10-narrator.wav"
+  },
+  {
+    "at": 54.345,
+    "end": 55.05,
+    "text": "THE SAME.",
+    "role": "narrator",
+    "cueFile": "voice/10-narrator.wav"
+  },
+  {
+    "at": 57.205,
+    "end": 58.255,
+    "text": "DETACH IT... OR",
+    "role": "narrator",
+    "cueFile": "voice/11-narrator.wav"
+  },
+  {
+    "at": 58.255,
+    "end": 59.35,
+    "text": "RISK THE BOOST?",
+    "role": "narrator",
+    "cueFile": "voice/11-narrator.wav"
+  },
+  {
+    "at": 61.705,
+    "end": 62.395,
+    "text": "WE'VE BEEN WAITING",
+    "role": "station",
+    "cueFile": "voice/12-station.wav"
+  },
+  {
+    "at": 62.395,
+    "end": 62.95,
+    "text": "FOR YOU.",
+    "role": "station",
+    "cueFile": "voice/12-station.wav"
+  }
+]

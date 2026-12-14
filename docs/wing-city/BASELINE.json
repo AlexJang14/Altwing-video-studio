@@ -1,0 +1,23 @@
+{
+  "branch": "codex/ep01-wing-city",
+  "storytellingBaselineCommit": "3cd235a99fab409f3ef02696954bd0e8d838dc21",
+  "storytellingBaselineRelease": "ep01-the-perfect-wing-v1",
+  "baselineFilmSHA256": "5aea128f6e97820b56755bf984795d046554f0411af260f47c284a87ef642e90",
+  "protectedSHA256": {
+    "public/signal/wangdoo-preferred-organic-locked.glb": "12f04a2862b487397a0d84cf77ebdc7a174e5bdf54b1ce8e2e0f42d1b159142b",
+    "public/polish/astronaut-explorer.glb": "b61b416f26005366c81e15ac052b7c0f86cbf63cd7692cd16f98ffb1b238ba5a",
+    "src/call/face.ts": "e6309eb896aecebab3338576c0dc4f4e91e2f7401a7d7563b9cd34ac99d14644",
+    "src/reset/rig.ts": "e3727fd3eb8f9d65bcf648cfe57d8f520b82f2142ca28e128c628f3dd4b3f6c3",
+    "public/polish/wangdoo-curved-back-wings.glb": "8e2dd3a83eb7d29c6010ed46218cfeefb458427387f5a0d02092c3e408f61b74",
+    "public/perfect-wing/compact-scout-wing.glb": "b01c0ecf0eb7b48dbd7ea818075d8540e9c25dbc472631ecc43f3a7a7c3cbe85"
+  },
+  "runtimePriority": "Direct request 55\u201365 seconds takes precedence over attachment 85\u201395 seconds",
+  "duration": 65,
+  "referenceReelAvailable": false,
+  "referenceReelReviewed": false,
+  "preservedRobloxBranch": "codex/ep01-roblox-reboot",
+  "newFilmUsesRoblox": false,
+  "liveAltWingChanged": false,
+  "paidServices": false,
+  "episode2": false
+}

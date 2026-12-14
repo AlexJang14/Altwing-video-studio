@@ -1,0 +1,145 @@
+[
+  {
+    "at": 0.08,
+    "end": 6.770666666666667,
+    "limit": 6.85,
+    "text": "Far above Earth, Wing City promised everyone their perfect Wing. But everyone left with the same gray one.",
+    "role": "narrator",
+    "file": "voice/00-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.1349999999999998,
+    "sha256": "5e914a178cdb4eceff655b9d7fc17d5d44f05a37fd9267d9222c2ecad5687f89"
+  },
+  {
+    "at": 7.1,
+    "end": 12.226083333333333,
+    "limit": 12.75,
+    "text": "One rule: once matched, never change. Nobody saw where the old Wings went.",
+    "role": "narrator",
+    "file": "voice/01-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.02,
+    "sha256": "08c96292fa172bc053ec72b41f6382d15f016a7162018ba7afc8043eba9e9b5c"
+  },
+  {
+    "at": 13.25,
+    "end": 16.542666666666666,
+    "limit": 18.65,
+    "text": "Then Wangdoo got a message. They took my Wing. Help.",
+    "role": "narrator",
+    "file": "voice/02-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "ff5b5416d051472371982ee6c4b94ea4381ed0b40803b10ed7ac742b74439fe9"
+  },
+  {
+    "at": 21.0,
+    "end": 22.918208333333332,
+    "limit": 24.1,
+    "text": "Scout Wing found a hidden switch.",
+    "role": "narrator",
+    "file": "voice/03-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "36d4398a8682de370ee3bcec373667e419be455662517d1db684fc249a8988fd"
+  },
+  {
+    "at": 24.8,
+    "end": 26.613083333333336,
+    "limit": 27.75,
+    "text": "His explorer opened the way.",
+    "role": "narrator",
+    "file": "voice/04-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "80b6b9dad710a79bc1213ae232146643a521a3e3b1c1fadf0fa6f50c9c93fe00"
+  },
+  {
+    "at": 28.2,
+    "end": 30.376625,
+    "limit": 31.1,
+    "text": "Behind the city, everything changed.",
+    "role": "narrator",
+    "file": "voice/05-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "26200b1a00b91ce412f86f06979d4fc8fadcdef11204f996efff4d0c77f19d8e"
+  },
+  {
+    "at": 32.05,
+    "end": 35.69804166666666,
+    "limit": 36.6,
+    "text": "The machines weren't protecting them. They were protecting the secret.",
+    "role": "narrator",
+    "file": "voice/06-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "6d657e1731dcc4d22236a6694a922fb444c408eb660d20756512e089c4e50edd"
+  },
+  {
+    "at": 37.15,
+    "end": 39.70829166666667,
+    "limit": 41.05,
+    "text": "They found the caller. His Wing was gone.",
+    "role": "narrator",
+    "file": "voice/07-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "4e7ae86b561c9a442420519fcbca03531e4c5220a49c7228e9de84214b15e7c1"
+  },
+  {
+    "at": 43.2,
+    "end": 45.77245833333333,
+    "limit": 46.7,
+    "text": "Now the station wanted Wangdoo's Wing too.",
+    "role": "narrator",
+    "file": "voice/08-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "2aa41dd010f1c4cc0b14ba338372beb698fdc7a778dc51143b6d7452c1544d26"
+  },
+  {
+    "at": 47.15,
+    "end": 49.84925,
+    "limit": 49.85,
+    "text": "Congratulations. We've found your perfect match.",
+    "role": "station",
+    "file": "voice/09-station.wav",
+    "voice": "af_sarah",
+    "speed": 1.035,
+    "sha256": "b9229e609572144021484844f3667c034585bc4d2b83360d1ed5d2372fe3183a"
+  },
+  {
+    "at": 50.8,
+    "end": 55.04204166666666,
+    "limit": 56.3,
+    "text": "It wasn't finding anyone's Wing. It was making everyone the same.",
+    "role": "narrator",
+    "file": "voice/10-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "ecc58f786f58f40689358236e3698c1aa05937f6deebd98f54231ce3d173be66"
+  },
+  {
+    "at": 57.2,
+    "end": 59.30975,
+    "limit": 59.65,
+    "text": "Detach it... or risk the Boost?",
+    "role": "narrator",
+    "file": "voice/11-narrator.wav",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "sha256": "c27e2330a54b9927458584616e71604314f99e16b4015e453a77f743711484cd"
+  },
+  {
+    "at": 61.7,
+    "end": 62.9545,
+    "limit": 64.42,
+    "text": "We've been waiting for you.",
+    "role": "station",
+    "file": "voice/12-station.wav",
+    "voice": "af_sarah",
+    "speed": 0.96,
+    "sha256": "445babcd3b3e3110523efa11babf5643e9ecab3cbb6876c10cb980538e75b2fb"
+  }
+]
