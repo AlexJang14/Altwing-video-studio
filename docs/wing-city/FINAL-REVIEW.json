@@ -1,0 +1,175 @@
+{
+  "episode": "THE LAST WING — Episode 1: WING CITY",
+  "fullFilmExists": true,
+  "fullEpisodeInspected": true,
+  "finalContactSheetInspected": true,
+  "actualMotionClipsInspected": true,
+  "renderCommit": "4259415c36f97e1d23b0254ba7fde1d317cafc50",
+  "renderRun": 49191029036,
+  "renderJobs": {
+    "PASS": 29,
+    "FAIL": 0
+  },
+  "storytellingBaseline": "3cd235a99fab409f3ef02696954bd0e8d838dc21",
+  "film": {
+    "file": "the-last-wing-ep01-wing-city-final.mp4",
+    "sha256": "ff3316a51563ec80b0f5ee5d103ef5846ab1c2759a1d5d7b2326a24f252be8eb",
+    "bytes": 14880955,
+    "duration": 65.0,
+    "frames": 1950,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "videoCodec": "h264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "aac",
+    "audioRate": "48000",
+    "audioChannels": 2,
+    "decodedAllFrames": true,
+    "integratedLUFS": -17.15,
+    "truePeakDBTP": -1.79,
+    "humanAudioAudition": false,
+    "status": "PASS"
+  },
+  "visualInspection": {
+    "method": "Supported sampled visual inspection across the complete encoded episode, complete 50-panel final contact sheet, corrected low-resolution full-episode contact sheet and video-frame windows. Actual native-final drone and factory continuous clips were inspected through distributed frame samples. Actual preview scan, threat, trap and ending windows were also reviewed. Full technical continuous browser playback is recorded separately.",
+    "everyFrameHumanViewing": false,
+    "referenceInstagramRecordingAvailable": false,
+    "referenceInstagramRecordingReviewed": false,
+    "significantPreviewCorrections": [
+      "Arrival camera clears obstructing storefront and keeps the astronaut visible. Intro label uses a readable dark backdrop.",
+      "Scout camera widens the portrait frame so the revealed maintenance switch remains visible."
+    ],
+    "finalSampleObservations": [
+      "Organic Wangdoo appearance and natural flippers remain intact; mechanical Wing is independent and mounted behind the body.",
+      "Scanner reveals the switch before the explorer reaches and presses it.",
+      "Drone pursuit uses shared cover and coordinated character movement.",
+      "Factory imagery contrasts captured colored Wings with identical gray output.",
+      "Wangdoo remains attached to his Wing through the final unselected choice; reserved slot and station message identify him.",
+      "Final countdown cuts from two to a black and silent ending."
+    ]
+  },
+  "browserPlayback": {
+    "browser": "158.0.8127.88",
+    "method": "Actual full MP4 fetched into a browser Blob, continuous headless Chromium playback and asserted decoded seeks; byte-range HTTP server support is not assumed",
+    "ended": true,
+    "duration": 65,
+    "currentTime": 65,
+    "elapsedSeconds": 65.14530000000005,
+    "totalVideoFrames": 1950,
+    "droppedVideoFrames": 0,
+    "presentedCallbacks": 1950,
+    "error": null,
+    "errors": [],
+    "status": "PASS"
+  },
+  "audio": {
+    "placement": "PASS",
+    "cues": 13,
+    "maximumAbsoluteOffsetSeconds": 0.0,
+    "integratedLUFS": -17.15,
+    "truePeakDBTP": -1.79,
+    "humanListening": false,
+    "audioPerceptionSupportedByActiveModel": false,
+    "limitation": "No subjective listening or pronunciation certification is claimed. The soundtrack, narration and effects are present and technically checked."
+  },
+  "geometry": {
+    "status": "PASS",
+    "framesChecked": 1950,
+    "maxMountError": 0,
+    "maxPalmError": 9.27857446429197e-08,
+    "unreachableTargets": [],
+    "unexplainedRootJumps": [],
+    "unsupportedBothFeetSamples": [],
+    "unsupportedBootSurfaceSamples": [],
+    "actualObjectContacts": [
+      {
+        "t": 24.885906040268456,
+        "kind": "revealed-button",
+        "error": 9.06192510100048e-08
+      },
+      {
+        "t": 45.89999999999999,
+        "kind": "emergency-stop",
+        "error": 7.853683549287049e-08
+      }
+    ],
+    "clearanceStatus": "PASS",
+    "clearanceScope": "Precise transformed GLB vertex AABBs against a conservative physical ring envelope from reviewed scene dimensions; disjoint AABBs certify those sampled mesh-pair separations. Transparent magnetic field is not a solid surface. This is sampled, not exhaustive continuous geometry certification.",
+    "exhaustiveContinuousMeshCollisionCertification": false
+  },
+  "ending": {
+    "selectedOutcome": null,
+    "wingExtraction": 0,
+    "replacementInstallation": 0,
+    "encodedEndingMeasurement": {
+      "status": "PASS_ACTUAL_ENCODED_BLACK_AND_QUIET_TAIL",
+      "fileSHA256": "ff3316a51563ec80b0f5ee5d103ef5846ab1c2759a1d5d7b2326a24f252be8eb",
+      "sampleAtSeconds": 64.9,
+      "blackRGBMaximum": 0,
+      "audioPeakAfterCut": 0.0,
+      "scope": "Direct decoded-file measurement; source-state and sampled final countdown views are separate checks."
+    },
+    "audienceChoice": "A/B comment vote, not clickable branching in an MP4"
+  },
+  "preservation": {
+    "protectedBaselineFiles": 6,
+    "baselineHashesMatch": true,
+    "previousCompletedFilmSHA256": "5aea128f6e97820b56755bf984795d046554f0411af260f47c284a87ef642e90",
+    "previousCompletedFilmUnchanged": true,
+    "frozenRuntimeInputHashesMatch": true,
+    "frozenRuntimeInputCount": 275,
+    "RobloxRuntimeUsed": false,
+    "liveAltWingChanged": false,
+    "paidServiceUsed": false,
+    "episode2Created": false
+  },
+  "rights": "Recorded account-holder permission and accepted unresolved reference-image rights exception preserved; no new exclusive copyright or third-party clearance assertion.",
+  "files": [
+    {
+      "file": "the-last-wing-ep01-wing-city-final.mp4",
+      "bytes": 14880955,
+      "sha256": "ff3316a51563ec80b0f5ee5d103ef5846ab1c2759a1d5d7b2326a24f252be8eb"
+    },
+    {
+      "file": "episode1-wing-city-contact-sheet-final.jpg",
+      "bytes": 1872085,
+      "sha256": "a8f62af6249f25dcf3831264436651f27ec6d02a6dcfa92f97b9ca2b1af44115"
+    },
+    {
+      "file": "verification-final.json",
+      "bytes": 3552,
+      "sha256": "d6760a2d57a2a4674a00d4945c247314d9de723690a275484c4958506dba92cc"
+    },
+    {
+      "file": "media-verification-final.json",
+      "bytes": 598,
+      "sha256": "f2812408c858d6d6a661a09c62b0143947ea0970dfda72243654819408847416"
+    },
+    {
+      "file": "audio-sync-verification-final.json",
+      "bytes": 2815,
+      "sha256": "767210cb2ad7fb34536c760cfd83d5596fa3c3e07a680e38f3f2db2c3e90c29d"
+    },
+    {
+      "file": "playback-final.json",
+      "bytes": 3575,
+      "sha256": "e317248979c90cde456559cb676157b97d79758f246136d910c0d7bce06b47f4"
+    },
+    {
+      "file": "physical-verification.json",
+      "bytes": 260748,
+      "sha256": "aca6e131c620f2f00e7825421a9e0743491518f2e4f32531c69117fd82a15cff"
+    },
+    {
+      "file": "clearance-verification.json",
+      "bytes": 3745,
+      "sha256": "46240be10ba54c68737ff5b52b443b236c9439f4d37679e6788f153325da6e08"
+    },
+    {
+      "file": "episode-browser-playback.jpg",
+      "bytes": 43302,
+      "sha256": "3963e150ad3ea4ba03fee256112ad14f4b9266dc5fd343f3a69cb160f6971d4f"
+    }
+  ]
+}

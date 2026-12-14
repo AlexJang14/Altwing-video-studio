@@ -1,4 +1,4 @@
-"""Reuse unchanged actual preview frames; replace only the widened scan shot.
+"""Reuse unchanged actual preview frames; correct arrival and scan framing.
 Requires an already assembled, fully rendered original preview and a real
 Remotion-rendered 150-frame replacement. No static/synthetic footage is used.
 """
